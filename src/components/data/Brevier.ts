@@ -96,9 +96,9 @@ export const brevierData = {
           "oration_lat": "Da, quǽsumus, omnípotens Deus, hanc tuis fidélibus voluntátem, ut, Christo tuo veniénti iustis opéribus occurréntes, eius déxteræ sociáti, regnum mereántur possidére cæléste.^ORlV"
         },
         "ErsteV": {
-          "ant1": "Verkündet unter den Völkern: Seht, Gott kommt, unser Retter.",
-          "ant2": "Seht, der Herr wird kommen und alle seine Heiligen mit ihm. An jenem Tag leuchtet ein helles Licht.^HALLxq",
-          "ant3": "Der Herr kommt mit großer Macht. Alles Fleisch wird ihn schauen.",
+          "ant1": "Verkündet unter den Völkern: Seht,°Gott°kommt, unser°Retter.",
+          "ant2": "Seht, der Herr wird kommen und alle seine Heiligen mit ihm. An°jenem Tag leuchtet ein helles Licht.^HALLxq",
+          "ant3": "Der Herr kommt mit großer Macht. Alles°Fleisch wird ihn schauen.",
           "mode1": "VIII",
           "mode2": "III",
           "mode3": "V",
@@ -117,7 +117,7 @@ export const brevierData = {
         "Laudes": {
           "ant1": "An jenem Tag triefen die Berge von Süßigkeit, und von den Höhen strömen Milch und Honig.^HALLxq",
           "ant2": "Berge und Hügel hallen wider vom Lobe Gottes, die Bäume des Waldes neigen sich. Denn der Herr kommt und ergreift seine ewige Herrschaft.^HALLxq",
-          "ant3": "Seht, es kommt der große Prophet; er macht Jerusalem neu.^HALLxq",
+          "ant3": "Seht, es kommt der große Prophet; er°macht°Jerusalem°neu.^HALLxq",
           "mode1": "I",
           "mode2": "IV",
           "mode3": "II",
@@ -131,9 +131,9 @@ export const brevierData = {
           "antc_lat": "Respícite et leváte cápita vestra, quóniam appropínquat redémptio vestra."
         },
         "Vesper": {
-          "ant1": "Juble laut, Tochter Zion! Jauchze, Tochter Jerusalem!^HALLxq",
-          "ant2": "Unser König wird kommen, Christus, den Johannes verkündet hat als das Lamm Gottes.",
-          "ant3": "So spricht der Herr: Siehe, ich komme bald, und mit mir kommt mein Lohn. Ich werde jedem vergelten nach seinem Tun.",
+          "ant1": "Juble laut, Tochter Zion! Jauchze,°Tochter°Jerusalem!^HALLxq",
+          "ant2": "Unser König wird kommen, Christus, den Johannes verkündet hat als das Lamm°Gottes.",
+          "ant3": "So spricht der Herr: Siehe, ich komme bald, und mit mir kommt mein Lohn. Ich werde jedem vergelten nach°seinem°Tun.",
           "mode1": "VII",
           "mode2": "VIIIa",
           "mode3": "III",
@@ -246,7 +246,7 @@ export const brevierData = {
           "oration_lat": "Omnípotens et miséricors Deus, in tui occúrsum Fílii festinántes nulla ópera terréni actus impédiant, sed sapiéntiæ cæléstis erudítio nos fáciat eius esse consórtes.^ORlR"
         },
         "ErsteV": {
-          "ant1": "Freue dich und juble, neues Jerusalem; dein König kommt. Er ist gütig und rettet uns.",
+          "ant1": "Freue dich und juble, neues Jerusalem; dein°König°kommt. Er°ist°gütig°und°rettet°uns.",
           "ant2": "Stärkt die schwachen Hände, macht fest die wankenden Knie: Gott selbst wird kommen und euch erlösen.^HALLxq",
           "ant3": "Durch Mose kam das Gesetz, durch Jesus Christus aber die Gnade und Wahrheit.",
           "mode1": "VII",
@@ -282,8 +282,8 @@ export const brevierData = {
         },
         "Vesper": {
           "ant1": "Siehe, auf den Wolken des Himmels kommt der Herr mit großer Macht und Herrlichkeit.^HALLxq",
-          "ant2": "Siehe, der Herr wird kommen, denn sein Wort ist wahr. Wenn er auch säumt, warte auf ihn: er kommt und bleibt nicht aus.^HALLxq",
-          "ant3": "Der Herr ist unser König, er gibt uns Weisung und Gesetz. Er selbst wird kommen und uns retten.",
+          "ant2": "Siehe, der Herr wird kommen, denn sein Wort ist wahr. Wenn er auch säumt, warte auf ihn: er kommt und bleibt nicht°aus.^HALLxq",
+          "ant3": "Der Herr ist unser König, er gibt uns Weisung und Gesetz. Er selbst wird kommen und°uns°retten.",
           "mode1": "VII",
           "mode2": "II",
           "mode3": "I",
@@ -590,6 +590,7 @@ export const brevierData = {
           "bitten_e": "Lasst uns beten zu Christus, der Freude aller, die sein Kommen erwarten:",
           "bitten_r": "Komm, Herr, und säume nicht.",
           "bitten": "Wir bitten dich für alle, die deine Ankunft erwarten;^qkomm, Herr Jesus.^pDu bist vor aller Zeit;^qkomm in unsere Zeit und offenbare dich denen, die dich nicht kennen.^pDu hast die Erde erschaffen und alle, die auf ihr wohnen;^qkomm und erlöse das Werk deiner Hände.^pDu hast dich nicht gescheut, unsere sterbliche Natur anzunehmen;^qkomm und entreiße die Welt der Macht des Todes.^pDu willst alle Menschen in deinem Reich vereinen;^qlass die Verstorbenen dein Angesicht schauen.",
+          "hymn_1_lat": 3143.0,
           "hymn_2_lat": 0.0,
           "les_text_lat": "Ipse Deus pacis sanctíficet vos per ómnia, et ínteger spíritus vester et ánima et corpus sine queréla in advéntu Dómini nostri Iesu Christi servétur. Fidélis est, qui vocat vos, qui étiam fáciet."
         },
@@ -4296,7 +4297,6 @@ export const brevierData = {
           "oration_lat": "^rIn der Kirche, deren Weihefest begangen wird:^0r^lGroßer und heiliger Gott, jedes Jahr feiern wir den Weihetag dieses heiligen Hauses. Höre auf die Bitten deines Volkes. Hilf uns, dass wir an diesem Ort in rechter Gesinnung den heiligen Dienst vollziehen und den Reichtum der Erlösungsgnade empfangen.^ORlV^p^rAußerhalb der Kirche, deren Weihefest begangen wird:^0r^lErhabener Gott, du erbaust dir aus lebendigen und erlesenen Steinen ein ewiges Haus. Mache die Kirche reich an Früchten des Geistes, den du ihr geschenkt hast, und lass alle Gläubigen in der Gnade wachsen, bis das Volk, das dir gehört, im himmlischen Jerusalem vollendet wird.^ORlV^ODERAllmächtiger Gott, du hast gewollt, dass dein Volk Kirche heiße, denn wir sind das Haus, in dem deine Herrlichkeit wohnt. Gib, dass die Gläubigen, die sich in deinem Namen ver¬sam-meln, dich ehren, dich lieben und dir gehorchen damit sie unter deiner Führung das ewige Erbe erlangen.^ORlV"
         },
         "ErsteV": {
-          "hymn_1_lat": 1154.0,
           "ant1_lat": "Im Heiligtum des Herrn rufen alle: O°herrlicher Gott!",
           "ant2_lat": "Der Herr hat die Riegel deiner Tore festgemacht, die Kinder in deiner Mitte gesegnet.^Ö",
           "ant3_lat": "Ehre sei dir, o°Gott, durch Christus in deiner Kirche.",
@@ -4312,7 +4312,6 @@ export const brevierData = {
           "ant0_lat": "Wie ein Bräutigam liebt Christus seine Kirche; kommt, wir beten ihn an!^Ö^ODER^ANTChristus, den Herrn, der seine Kirche liebt – kommt, wir beten ihn an!^Ö"
         },
         "Lesehore": {
-          "hymn_1_lat": 1139.0,
           "ant1_lat": "Ihr Tore, hebt euch nach oben, hebt euch, ihr uralten Pforten!^Ö",
           "ant2_lat": "Wie liebenswert ist deine Wohnung, Herr der Heerscharen!^Ö",
           "ant3_lat": "Herrliches sagt man von dir, du Stadt unseres Gottes.^Ö",
@@ -4330,7 +4329,6 @@ export const brevierData = {
           "ant0_lat": "Benedíctus es in templo sancto glóriæ tuæ, quod ædificátum est ad laudem et glóriam nóminis tui, Dómine.^ALLxq"
         },
         "Laudes": {
-          "hymn_1_lat": 1150.0,
           "ant1_lat": "Mein Haus wird ein Haus des Gebetes sein für alle Völker.^Ö",
           "ant2_lat": "Gepriesen bist du, Herr, in deinem heiligen Tempel.^Ö",
           "ant3_lat": "Lobt den Herrn in der Gemeinde der Heiligen.^Ö",
@@ -4362,7 +4360,6 @@ export const brevierData = {
           "les_text_lat": "Hört das Wort des Herrn, ganz Juda, alle, die ihr durch diese Tore kommt, um dem Herrn zu huldigen! Vertraut nicht auf die trügerischen Worte: Der Tempel des Herrn, der Tempel des Herrn, der Tempel des Herrn ist hier. Denn nur wenn ihr euer Verhalten und euer Tun von Grund auf bessert, will ich bei euch wohnen hier an diesem Ort."
         },
         "Vesper": {
-          "hymn_1_lat": 1154.0,
           "ant1_lat": "Geheiligt hat der Herr sein Haus. Gott wohnt in seiner Mitte, darum wankt es nicht.^Ö",
           "ant2_lat": "Voll Freude ziehen wir hinauf zum Hause des Herrn.^Ö",
           "ant3_lat": "Alle Völker werden kommen und niederfallen vor dir, unserm Gott und Herrn.",

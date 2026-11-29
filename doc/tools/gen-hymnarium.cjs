@@ -20,9 +20,13 @@ const sol = load('Sollemnities.ts', 'sollemnitiesData');
 const HOURS = ['Lesehore', 'Laudes', 'Terz', 'Sext', 'Non', 'Vesper', 'Komplet'];
 const DAYS = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
 const ROM = ['', 'I', 'II', 'III', 'IV'];
+const ALL_FIELDS = ['hymn_nacht', 'hymn_1', 'hymn_2', 'hymn_3', 'hymn_nacht_lat', 'hymn_1_lat', 'hymn_2_lat', 'hymn_3_lat', 'hymn_kl'];
 const LANG = {
-  de: { fields: ['hymn_1', 'hymn_2', 'hymn_3', 'hymn_nacht', 'hymn_kl'], text: 'text', title: 'title' },
-  lat: { fields: ['hymn_1_lat', 'hymn_2_lat', 'hymn_3_lat', 'hymn_nacht_lat'], text: 'text_lat', title: 'title_lat' },
+  // wie HymnSelector.js: in jeder Sprache werden alle Felder gelesen; ein Hymnus erscheint,
+  // wenn er in der gewählten Sprache Text hat (text bzw. text_lat) –
+  // so wird z. B. ein lateinischer Eigenhymnus aus hymn_1 auch bei Sprachwahl Latein gefunden
+  de: { fields: ALL_FIELDS, text: 'text', title: 'title' },
+  lat: { fields: ALL_FIELDS, text: 'text_lat', title: 'title_lat' },
 };
 // Felder, die nur im Jahreskreis gelten (nicht in die geprägten Zeiten übernehmen)
 const ONLY_J = ['hymn_kl', 'hymn_nacht', 'hymn_nacht_lat'];
@@ -62,9 +66,9 @@ const clean = t => t.replace(/°/g, ' ').replace(/\^ß/g, ' ').replace(/\^\//g, 
 function title(ref, L) {
   const e = resolve(ref);
   if (!e) return '⚠ nicht gefunden';
-  if (e[L.title]) return clean(e[L.title]);
   const t = e[L.text] || '';
-  if (!t) return L === LANG.de ? '⚠ ohne deutschen Text' : '⚠ ohne lateinischen Text';
+  if (!t) return (e[L.title] ? clean(e[L.title]) + ' ' : '') + '⚠ Text fehlt';
+  if (e[L.title]) return clean(e[L.title]);
   return clean(t.split(/\^l|\^p/)[0]);
 }
 const get = (o, p) => p.reduce((o, k) => o?.[k], o);
@@ -112,7 +116,13 @@ function add(G, hour, ref, notes = []) {
 function build(L) {
   const F = L.fields;
   const used = new Set();
-  const addU = (G, h, ref, notes) => { used.add(fmtRef(ref)); add(G, h, ref, notes); };
+  const hasText = ref => !!resolve(ref)?.[L.text]?.replace('LEER', '');
+  const isBroken = ref => { const e = resolve(ref); return !e || (!e.text && !e.text_lat); };
+  // Einträge ohne Text: in der Sprache des vorhandenen Titels aufführen (sonst deutsch), mit Warnung
+  const brokenLang = ref => (resolve(ref)?.title_lat ? LANG.lat : LANG.de);
+  // 9999 = beabsichtigter Platzhalter in Sollemnities.ts (Kirchweihe, Kleine Horen): nicht aufführen
+  const take = ref => ref !== 9999 && (hasText(ref) || (isBroken(ref) && L === brokenLang(ref)));
+  const addU = (G, h, ref, notes) => { if (!take(ref)) return; used.add(fmtRef(ref)); add(G, h, ref, notes); };
 
   // Sammelt über Tage/Wochen: occ[hour][refKey] = {ref, f, erstev, days:Set, weeks:Set}
   function collect(layersFor, skip) {
@@ -173,6 +183,7 @@ function build(L) {
   // --- Commune (Brevier com + Sollemnities)
   const commune = [];
   for (const [typ, subs] of Object.entries(brev.com)) for (const sub of Object.keys(subs)) {
+    if (typ === 'kirchw') continue; // obsolet: Kirchweihe kommt aus Sollemnities.ts
     const xs = hymnsIn(brev.com[typ][sub], F);
     if (!xs.length) continue;
     const G = {};
@@ -214,7 +225,7 @@ function build(L) {
       for (const [h, v] of Object.entries(e)) {
         if (!v || typeof v !== 'object') continue;
         if (v.button && (!name || h === 'Laudes')) name = v.button;
-        for (const f of F) if (v[f]) {
+        for (const f of F) if (v[f] && take(v[f])) {
           const k = fmtRef(v[f]);
           used.add(k);
           if (!G.has(k)) G.set(k, { ref: v[f], hours: [], notes: [] });
@@ -231,7 +242,7 @@ function build(L) {
   }
 
   // --- Preisungen und Gebete (nur deutsch)
-  const preis = L === LANG.de ? PREISUNGEN.map(r => { used.add(fmtRef(r)); return { ref: r, notes: [auch(fmtRef(r))].filter(Boolean) }; }) : [];
+  const preis = L === LANG.de ? PREISUNGEN.filter(take).map(r => { used.add(fmtRef(r)); return { ref: r, notes: [auch(fmtRef(r))].filter(Boolean) }; }) : [];
 
   // --- nicht zugeordnet (zusätzlich: fest verdrahtete Hymnen in HymnSelector.js)
   const hs = fs.readFileSync(path.join(D, '../selectors/HymnSelector.js'), 'utf8');
@@ -285,7 +296,11 @@ for (const [dio] of R.de.calOut) {
     if (!byKey.has(k)) byKey.set(k, { ...f, items: [] });
     const t = byKey.get(k);
     if (!t.name && f.name) t.name = f.name;
-    for (const x of f.G.values()) t.items.push({ ...x, lang });
+    for (const x of f.G.values()) {
+      const dup = t.items.find(y => fmtRef(y.ref) === fmtRef(x.ref));
+      if (dup) { x.hours.forEach(h => !dup.hours.includes(h) && dup.hours.push(h)); continue; }
+      t.items.push({ ...x, lang });
+    }
   }
   calendar.push([dio, [...byKey.values()].sort((a, b) => a.m - b.m || a.d - b.d)]);
 }
@@ -294,7 +309,13 @@ for (const [dio] of R.de.calOut) {
 const out = [];
 const P = s => out.push(s);
 const DIO = { AAA: 'Allgemeiner Regionalkalender' };
-const item = (e, notes = e.notes) => `${fmtRef(e.ref)} ${title(e.ref, LANG[e.lang || 'de'])}` + (notes && notes.length ? ` *(${notes.join('; ')})*` : '');
+const latAlso = e => {
+  const h = resolve(e.ref);
+  if ((e.lang || 'de') !== 'de' || !h?.text || !h?.text_lat) return '';
+  const tl = title(e.ref, LANG.lat);
+  return tl !== title(e.ref, LANG.de) ? ` / *lat.:* ${tl}` : '';
+};
+const item = (e, notes = e.notes) => `${fmtRef(e.ref)} ${title(e.ref, LANG[e.lang || 'de'])}${latAlso(e)}` + (notes && notes.length ? ` *(${notes.join('; ')})*` : '');
 const sorted = m => [...m.values()].sort((a, b) => (a.lang === b.lang ? 0 : a.lang === 'de' ? -1 : 1) || (b.base ? 1 : 0) - (a.base ? 1 : 0));
 function emitList(label, items, showEmpty = true) {
   if (!items.length) { if (showEmpty) P(`- **${label}:** –`); return; }
@@ -318,6 +339,20 @@ const hoursLabel = hs => {
   if (['Terz', 'Sext', 'Non'].every(h => order.includes(h))) order.splice(order.indexOf('Terz'), 3, 'Kleine Horen');
   return order.join(', ');
 };
+
+// Stundengruppe → je Hymnus eine Zeile, Horen in den Bemerkungen
+function flatten(G) {
+  const items = new Map();
+  for (const h of HOURS) for (const e of G[h]?.values() || []) {
+    const k = fmtRef(e.ref);
+    if (!items.has(k)) items.set(k, { ref: e.ref, lang: e.lang, hours: [], notes: [] });
+    const x = items.get(k);
+    if (!x.hours.includes(h)) x.hours.push(h);
+    for (const n of e.notes) if (!x.notes.includes(n)) x.notes.push(n);
+  }
+  return [...items.values()].sort((a, b) => (a.lang === b.lang ? 0 : a.lang === 'de' ? -1 : 1));
+}
+const printItems = items => { for (const x of items) P(`- ${item(x, [hoursLabel(x.hours), ...x.notes])}`); };
 
 // Teil B für Terz/Sext/Non/Komplet: eine Liste, Zeiten und Tage in den Bemerkungen
 function mergedHour(h) {
@@ -359,7 +394,9 @@ function mergedHour(h) {
 P('# Hymnarium – Verzeichnis der Hymnen'); P('');
 P('Stand: ' + new Date().toISOString().slice(0, 10) + ' · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs doc/Hymnarium.md` aus `Brevier.ts`, `Calendar.ts`, `Sollemnities.ts` und `PsHymn.ts`. **Nicht von Hand bearbeiten** – Änderungen gehören in die Daten oder in die Konfiguration am Anfang des Skripts.'); P('');
 P('**Konventionen**'); P('');
-P('- In jeder Liste stehen zuerst die deutschen Hymnen (`hymn_1`, `hymn_2`, `hymn_3`, `hymn_nacht`, `hymn_kl`), danach die lateinischen (`hymn_*_lat`).');
+P('- In jeder Liste stehen zuerst die deutschen, danach die lateinischen Hymnen. Maßgeblich ist wie im HymnSelector nicht der Feldname, sondern der vorhandene Text (`text` bzw. `text_lat`); daher erscheint z. B. ein lateinischer Eigenhymnus aus `hymn_1` auch bei Sprachwahl Latein.');
+P('- *lat.:* = dieselbe ID hat auch einen lateinischen Text (wird bei Sprachwahl Latein angezeigt).');
+P('- ⚠ Text fehlt = Eintrag in `PsHymn.ts` ohne Text (nur Titel); ⚠ nicht gefunden = ID existiert nicht.');
 P('- Nummer = Hymnen-ID wie in den Daten (`3142.1` = Variante 1 von Hymnus 3142); Titel = Feld `title`/`title_lat`, sonst erste Zeile des Textes.');
 P('- Erste Vesper und Vesper sind zusammengefasst; „1. Vesper“ in Klammern nur als Herkunftshinweis.');
 P('- **Kleine Horen** = Terz, Sext und Non mit denselben Hymnen.');
@@ -409,16 +446,16 @@ for (const [dio, feasts] of calendar) {
     const isDate = +f.dk >= 1 && +f.dk <= 31 && +f.mk >= 1 && +f.mk <= 12;
     const date = isDate ? `${f.dk}.${f.mk}.` : `[${f.mk}/${f.dk}]`;
     P(`### ${date} ${f.name || CAL_NAMES[f.mk + '/' + f.dk] || '(ohne Bezeichnung)'}${f.src !== 'oblig' ? ` [${f.src}]` : ''}`); P('');
-    const items = f.items.sort((a, b) => (a.lang === b.lang ? 0 : a.lang === 'de' ? -1 : 1) || HOURS.indexOf(a.hours[0]) - HOURS.indexOf(b.hours[0]));
-    for (const x of items) P(`- ${item(x, [hoursLabel(x.hours), ...x.notes])}`);
+    printItems(f.items.sort((a, b) => (a.lang === b.lang ? 0 : a.lang === 'de' ? -1 : 1) || HOURS.indexOf(a.hours[0]) - HOURS.indexOf(b.hours[0])));
     P('');
   }
 }
 P('---'); P('');
 
 P('# Teil D – Commune'); P('');
-P('Gruppen `com-…` aus `Brevier.ts`, `kirchw-…` (Kirchweihe) und `verst-…` (Totenoffizium) aus `Sollemnities.ts`.'); P('');
-for (const [name, G] of commune) { P(`### ${name}`); P(''); block(G); P(''); }
+P('Gruppen `com-…` aus `Brevier.ts` (ohne das überholte `com-kirchw`), `kirchw-…` (Kirchweihe) und `verst-…` (Totenoffizium) aus `Sollemnities.ts`.'); P('');
+P('In Klammern: Hore(n), in denen der Hymnus genommen wird.'); P('');
+for (const [name, G] of commune) { const it = flatten(G); if (!it.length) continue; P(`### ${name}`); P(''); printItems(it); P(''); }
 P('---'); P('');
 
 P('# Teil E – Preisungen und Gebete'); P('');

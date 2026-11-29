@@ -1,10 +1,12 @@
 # Hymnarium – Verzeichnis der Hymnen
 
-Stand: 2026-11-26 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs doc/Hymnarium.md` aus `Brevier.ts`, `Calendar.ts`, `Sollemnities.ts` und `PsHymn.ts`. **Nicht von Hand bearbeiten** – Änderungen gehören in die Daten oder in die Konfiguration am Anfang des Skripts.
+Stand: 2026-11-28 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs doc/Hymnarium.md` aus `Brevier.ts`, `Calendar.ts`, `Sollemnities.ts` und `PsHymn.ts`. **Nicht von Hand bearbeiten** – Änderungen gehören in die Daten oder in die Konfiguration am Anfang des Skripts.
 
 **Konventionen**
 
-- In jeder Liste stehen zuerst die deutschen Hymnen (`hymn_1`, `hymn_2`, `hymn_3`, `hymn_nacht`, `hymn_kl`), danach die lateinischen (`hymn_*_lat`).
+- In jeder Liste stehen zuerst die deutschen, danach die lateinischen Hymnen. Maßgeblich ist wie im HymnSelector nicht der Feldname, sondern der vorhandene Text (`text` bzw. `text_lat`); daher erscheint z. B. ein lateinischer Eigenhymnus aus `hymn_1` auch bei Sprachwahl Latein.
+- *lat.:* = dieselbe ID hat auch einen lateinischen Text (wird bei Sprachwahl Latein angezeigt).
+- ⚠ Text fehlt = Eintrag in `PsHymn.ts` ohne Text (nur Titel); ⚠ nicht gefunden = ID existiert nicht.
 - Nummer = Hymnen-ID wie in den Daten (`3142.1` = Variante 1 von Hymnus 3142); Titel = Feld `title`/`title_lat`, sonst erste Zeile des Textes.
 - Erste Vesper und Vesper sind zusammengefasst; „1. Vesper“ in Klammern nur als Herkunftshinweis.
 - **Kleine Horen** = Terz, Sext und Non mit denselben Hymnen.
@@ -27,10 +29,10 @@ Stand: 2026-11-26 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs d
 - **Lesehore:**
   - 2110 Das ist dein Tag, Herr Jesus Christ *(Wo. I, III)*
   - 3411 Heil dem Tage, der unsre Tage krönt *(Wo. II, IV)*
-  - 4102 Dies ætásque céteris *(Wo. I, III)*
   - 4102.1 Primo diérum ómnium *(in der Nacht; Wo. I, III)*
-  - 4202 Salve dies, diérum glória *(Wo. II, IV)*
+  - 4102 Dies ætásque céteris *(Wo. I, III)*
   - 4202.1 Médiæ noctis tempus est *(in der Nacht; Wo. II, IV)*
+  - 4202 Salve dies, diérum glória *(Wo. II, IV)*
 - **Laudes:**
   - 2210 O ew’ger Schöpfer aller Welt *(Wo. I, III)*
   - 2220 Seht, wie die Schatten dunkler Nacht verblassen *(Wo. II, IV)*
@@ -57,10 +59,10 @@ Stand: 2026-11-26 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs d
 - **Lesehore:**
   - 2111 Göttliches Wort, der Gottheit Schrein
   - 2114 Du Gott des Lichts, dem Vater gleich *(in der Nacht)*
-  - 4112 Ætérna lux, divínitas *(Wo. I, III)*
   - 4112.1 Somno reféctis ártubus *(in der Nacht; Wo. I, III)*
-  - 4212 Vita sanctórum, via, spes salúsque *(Wo. II, IV)*
+  - 4112 Ætérna lux, divínitas *(Wo. I, III)*
   - 4212.1 Ipsum nunc nobis tempus est *(in der Nacht; Wo. II, IV)*
+  - 4212 Vita sanctórum, via, spes salúsque *(Wo. II, IV)*
 - **Laudes:**
   - 2211 Du Abglanz von des Vaters Pracht
   - 1110 Geist, der das Leben weckt *(KlStB; Wo. II)*
@@ -81,10 +83,10 @@ Stand: 2026-11-26 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs d
 - **Lesehore:**
   - 2112 Wort Gottes, dessen Macht und Ruf
   - 3212 Erwacht und singt in der Nacht *(in der Nacht)*
-  - 4122 O sacrosáncta Trínitas *(Wo. I, III)*
   - 4122.1 Consors patérni lúminis *(in der Nacht; Wo. I, III)*
-  - 4222 Ad preces nostras deitátis aures *(Wo. II, IV)*
+  - 4122 O sacrosáncta Trínitas *(Wo. I, III)*
   - 4222.1 Nocte surgéntes vigilémus omnes *(in der Nacht; Wo. II, IV)*
+  - 4222 Ad preces nostras deitátis aures *(Wo. II, IV)*
 - **Laudes:**
   - 2212 Schon zieht herauf des Tages Licht
   - 2111 Göttliches Wort, der Gottheit Schrein *(KlStB; Wo. II)*
@@ -105,10 +107,10 @@ Stand: 2026-11-26 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs d
 - **Lesehore:**
   - 2113 Du Wort, das der Vater spricht
   - 3112 Erwartet den Herrn *(in der Nacht)*
-  - 4132 Scientiárum Dómino *(Wo. I, III)*
   - 4132.1 Rerum creátor óptime *(in der Nacht; Wo. I, III)*
-  - 4232 Christe, lux vera, bónitas et vita *(Wo. II, IV)*
+  - 4132 Scientiárum Dómino *(Wo. I, III)*
   - 4232.1 O sator rerum, reparátor ævi *(in der Nacht; Wo. II, IV)*
+  - 4232 Christe, lux vera, bónitas et vita *(Wo. II, IV)*
 - **Laudes:**
   - 2213 Nacht und Gewölk und Finsternis
   - 2112 Wort Gottes, dessen Macht und Ruf *(KlStB; Wo. II)*
@@ -129,10 +131,10 @@ Stand: 2026-11-26 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs d
 - **Lesehore:**
   - 2111 Göttliches Wort, der Gottheit Schrein
   - 2114 Du Gott des Lichts, dem Vater gleich *(in der Nacht)*
-  - 4142 Christe, precámur ádnuas *(Wo. I, III)*
   - 4142.1 Nox atra rerum cóntegit *(in der Nacht; Wo. I, III)*
-  - 4242 Amóris sensus érige *(Wo. II, IV)*
+  - 4142 Christe, precámur ádnuas *(Wo. I, III)*
   - 4242.1 Ales diéi núntius *(in der Nacht; Wo. II, IV)*
+  - 4242 Amóris sensus érige *(Wo. II, IV)*
 - **Laudes:**
   - 2214 Seht, golden steigt das Licht empor
   - 3112 Erwartet den Herrn *(KlStB; Wo. II)*
@@ -153,10 +155,10 @@ Stand: 2026-11-26 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs d
 - **Lesehore:**
   - 2112 Wort Gottes, dessen Macht und Ruf
   - 3212 Erwacht und singt in der Nacht *(in der Nacht)*
-  - 4152 Adésto, Christe, córdibus *(Wo. I, III)*
   - 4152.1 Tu, Trinitátis Unitas *(in der Nacht; Wo. I, III)*
-  - 4252 Adésto, rerum cónditor *(Wo. II, IV)*
+  - 4152 Adésto, Christe, córdibus *(Wo. I, III)*
   - 4252.1 Galli cantu mediánte *(in der Nacht; Wo. II, IV)*
+  - 4252 Adésto, rerum cónditor *(Wo. II, IV)*
 - **Laudes:**
   - 2215 Du Licht des Himmels, großer Gott
   - 2113 Du Wort, das der Vater spricht *(KlStB; Wo. II)*
@@ -177,10 +179,10 @@ Stand: 2026-11-26 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs d
 - **Lesehore:**
   - 2113 Du Wort, das der Vater spricht
   - 3112 Erwartet den Herrn *(in der Nacht)*
-  - 4162 Auctor perénnis glóriæ *(Wo. I, III)*
   - 4162.1 Summæ Deus cleméntiæ *(in der Nacht; Wo. I, III)*
-  - 4262 Deus de nullo véniens *(Wo. II, IV)*
+  - 4162 Auctor perénnis glóriæ *(Wo. I, III)*
   - 4262.1 Lux ætérna, lumen potens *(in der Nacht; Wo. II, IV)*
+  - 4262 Deus de nullo véniens *(Wo. II, IV)*
 - **Laudes:**
   - 2216 Die Nacht ist vergangen
   - 1027 Sei gegrüßt, die den König gebar *(KlStB; Wo. II)*
@@ -224,8 +226,6 @@ Stand: 2026-11-26 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs d
   - 3142 Du Heiland aller Völker, komm
   - 3142.1 Du Heiland aller Völker, komm *(ab 17. Dez.)*
   - 3143 Cónditor alme síderum
-  - 4100 Deus, creátor ómnium *(Wo. I, III)*
-  - 4200 Rerum, Deus, fons ómnium *(Wo. II, IV)*
   - 3144 Verbum salútis ómnium *(ab 17. Dez.)*
 
 ## A3 Weihnachtszeit
@@ -334,52 +334,52 @@ Stand: 2026-11-26 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs d
 - **Sonntag:**
   - 2110 Das ist dein Tag, Herr Jesus Christ *(Wo. I, III)*
   - 3411 Heil dem Tage, der unsre Tage krönt *(Wo. II, IV)*
-  - 4102 Dies ætásque céteris *(Wo. I, III)*
   - 4102.1 Primo diérum ómnium *(in der Nacht; Wo. I, III)*
-  - 4202 Salve dies, diérum glória *(Wo. II, IV)*
+  - 4102 Dies ætásque céteris *(Wo. I, III)*
   - 4202.1 Médiæ noctis tempus est *(in der Nacht; Wo. II, IV)*
+  - 4202 Salve dies, diérum glória *(Wo. II, IV)*
 - **Montag:**
   - 2111 Göttliches Wort, der Gottheit Schrein
   - 2114 Du Gott des Lichts, dem Vater gleich *(in der Nacht)*
-  - 4112 Ætérna lux, divínitas *(Wo. I, III)*
   - 4112.1 Somno reféctis ártubus *(in der Nacht; Wo. I, III)*
-  - 4212 Vita sanctórum, via, spes salúsque *(Wo. II, IV)*
+  - 4112 Ætérna lux, divínitas *(Wo. I, III)*
   - 4212.1 Ipsum nunc nobis tempus est *(in der Nacht; Wo. II, IV)*
+  - 4212 Vita sanctórum, via, spes salúsque *(Wo. II, IV)*
 - **Dienstag:**
   - 2112 Wort Gottes, dessen Macht und Ruf
   - 3212 Erwacht und singt in der Nacht *(in der Nacht)*
-  - 4122 O sacrosáncta Trínitas *(Wo. I, III)*
   - 4122.1 Consors patérni lúminis *(in der Nacht; Wo. I, III)*
-  - 4222 Ad preces nostras deitátis aures *(Wo. II, IV)*
+  - 4122 O sacrosáncta Trínitas *(Wo. I, III)*
   - 4222.1 Nocte surgéntes vigilémus omnes *(in der Nacht; Wo. II, IV)*
+  - 4222 Ad preces nostras deitátis aures *(Wo. II, IV)*
 - **Mittwoch:**
   - 2113 Du Wort, das der Vater spricht
   - 3112 Erwartet den Herrn *(in der Nacht)*
-  - 4132 Scientiárum Dómino *(Wo. I, III)*
   - 4132.1 Rerum creátor óptime *(in der Nacht; Wo. I, III)*
-  - 4232 Christe, lux vera, bónitas et vita *(Wo. II, IV)*
+  - 4132 Scientiárum Dómino *(Wo. I, III)*
   - 4232.1 O sator rerum, reparátor ævi *(in der Nacht; Wo. II, IV)*
+  - 4232 Christe, lux vera, bónitas et vita *(Wo. II, IV)*
 - **Donnerstag:**
   - 2111 Göttliches Wort, der Gottheit Schrein
   - 2114 Du Gott des Lichts, dem Vater gleich *(in der Nacht)*
-  - 4142 Christe, precámur ádnuas *(Wo. I, III)*
   - 4142.1 Nox atra rerum cóntegit *(in der Nacht; Wo. I, III)*
-  - 4242 Amóris sensus érige *(Wo. II, IV)*
+  - 4142 Christe, precámur ádnuas *(Wo. I, III)*
   - 4242.1 Ales diéi núntius *(in der Nacht; Wo. II, IV)*
+  - 4242 Amóris sensus érige *(Wo. II, IV)*
 - **Freitag:**
   - 2112 Wort Gottes, dessen Macht und Ruf
   - 3212 Erwacht und singt in der Nacht *(in der Nacht)*
-  - 4152 Adésto, Christe, córdibus *(Wo. I, III)*
   - 4152.1 Tu, Trinitátis Unitas *(in der Nacht; Wo. I, III)*
-  - 4252 Adésto, rerum cónditor *(Wo. II, IV)*
+  - 4152 Adésto, Christe, córdibus *(Wo. I, III)*
   - 4252.1 Galli cantu mediánte *(in der Nacht; Wo. II, IV)*
+  - 4252 Adésto, rerum cónditor *(Wo. II, IV)*
 - **Samstag:**
   - 2113 Du Wort, das der Vater spricht
   - 3112 Erwartet den Herrn *(in der Nacht)*
-  - 4162 Auctor perénnis glóriæ *(Wo. I, III)*
   - 4162.1 Summæ Deus cleméntiæ *(in der Nacht; Wo. I, III)*
-  - 4262 Deus de nullo véniens *(Wo. II, IV)*
+  - 4162 Auctor perénnis glóriæ *(Wo. I, III)*
   - 4262.1 Lux ætérna, lumen potens *(in der Nacht; Wo. II, IV)*
+  - 4262 Deus de nullo véniens *(Wo. II, IV)*
 - **Sonderfälle im Jahreskreis:**
   - 3991 Ehre sei dir, Christe, der du littest Not *(Christkönigssonntag)*
   - 3991.1 Iesu, rex admirábilis *(Christkönigssonntag)*
@@ -605,8 +605,6 @@ Stand: 2026-11-26 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs d
   - 3142 Du Heiland aller Völker, komm
   - 3142.1 Du Heiland aller Völker, komm *(ab 17. Dez.)*
   - 3143 Cónditor alme síderum
-  - 4100 Deus, creátor ómnium *(Wo. I, III)*
-  - 4200 Rerum, Deus, fons ómnium *(Wo. II, IV)*
   - 3144 Verbum salútis ómnium *(ab 17. Dez.)*
 - **Weihnachtszeit:**
   - 3241 Christus, Erlöser aller Welt
@@ -1092,10 +1090,7 @@ Einträge in eckigen Klammern [Monat/Tag] sind bewegliche Feiern bzw. Sonderkenn
 
 ### 14.2. Hl. Valentin [d1]
 
-- 1123 Brüder, preiset im Lob *(Lesehore; auch: com-MärtPl-each, com-MärtSg-each)*
-- 8105.2 Johannes, unser Schutzpatron *(Laudes, Vesper)*
-- 1210 Du Krone deiner Heiligen *(Laudes; auch: com-Mann-each)*
-- 1151 Herr Jesus Christus, du gingst heim zum Vater *(Vesper; auch: com-Hirten-each, Jahreskreis (KlStB))*
+- 1123 Brüder, preiset im Lob *(Lesehore, Vesper; auch: com-MärtPl-each, com-MärtSg-each)*
 
 ### 23.4. Hochfest des hl. Georg
 
@@ -1275,13 +1270,13 @@ Einträge in eckigen Klammern [Monat/Tag] sind bewegliche Feiern bzw. Sonderkenn
 
 ### 23.7. Hl. Liborius
 
-- 8723.1 Christus, Wort des ew’gen Vaters *(Lesehore)*
-- 8723.2 Die Sonne der Gerechtigkeit *(Laudes)*
-- 8723.3 Komm, Geist des Lebens, Geist des Lichts *(Kleine Horen)*
+- 8723.1 Christus, Wort des ew’gen Vaters / *lat.:* Verbum, ab ætérno Patre *(Lesehore)*
+- 8723.2 Die Sonne der Gerechtigkeit / *lat.:* Exsúrgens sol iustítiæ *(Laudes)*
+- 8723.3 Komm, Geist des Lebens, Geist des Lichts / *lat.:* Adésto, Sancte Spíritus *(Kleine Horen)*
 - 8723.401 Du warst ein strahlend Licht zu Frankreichs Ehre *(Vesper)*
-- 8723.402 Heil’ger Libori, Licht im Land der Franken *(Vesper)*
-- 8723.403 O Jesu, deiner Gläub’gen Kron’ *(Vesper)*
-- 8723.4 Im Reich der Franken warst du Hirt der Seelen *(Vesper)*
+- 8723.402 Heil’ger Libori, Licht im Land der Franken / *lat.:* Fránciæ quondam decus atque lumen *(Vesper)*
+- 8723.403 O Jesu, deiner Gläub’gen Kron’ / *lat.:* Iesu, coróna méntium *(Vesper)*
+- 8723.4 Im Reich der Franken warst du Hirt der Seelen / *lat.:* Fránc>ia in regno vigil es tu pastor *(Vesper)*
 
 ## Diözese Dresden-Meißen
 
@@ -1294,278 +1289,214 @@ Einträge in eckigen Klammern [Monat/Tag] sind bewegliche Feiern bzw. Sonderkenn
 
 # Teil D – Commune
 
-Gruppen `com-…` aus `Brevier.ts`, `kirchw-…` (Kirchweihe) und `verst-…` (Totenoffizium) aus `Sollemnities.ts`.
+Gruppen `com-…` aus `Brevier.ts` (ohne das überholte `com-kirchw`), `kirchw-…` (Kirchweihe) und `verst-…` (Totenoffizium) aus `Sollemnities.ts`.
+
+In Klammern: Hore(n), in denen der Hymnus genommen wird.
 
 ### com-Apostel-each
 
-- **Lesehore:**
-  - 1068 Was habt ihr gesehen in jener Zeit
-  - 5493 O sempitérnæ cúriæ
-- **Laudes:**
-  - 1072 Christus, du Licht vom wahren Licht
-  - 5493 O sempitérnæ cúriæ
-- **Vesper:**
-  - 1076 Der Himmel jauchze Lobgesang
-  - 5497 Exsúltet cælum láudibus
-
-### com-Apostel-Johannes
-
-- **Vesper:**
-  - 9227 Den Jünger, der dem Herrn gefolgt
-  - 9227.2 Cohors beáta Séraphim
-
-### com-Apostel-o
-
-- **Laudes:**
-  - 1072.1 Der österlichen Sonne Glanz
-  - 5494 Claro pascháli gáudio
-- **Vesper:**
-  - 1076.1 Voll Trauer war der Jünger Schar
-  - 5498 Tristes erant Apóstoli
-
-### com-each-Kl
-
-- **Lesehore:** 2111 Göttliches Wort, der Gottheit Schrein
-
-### com-each-Ord
-
-- **Lesehore:**
-  - 2516 Christus, göttlicher Herr
-  - 1248 Selig, wem Christus auf dem Weg begegnet
-- **Laudes:**
-  - 1248 Selig, wem Christus auf dem Weg begegnet
-  - 5677 O redemptóris píetas colénda
-- **Vesper:** 1248 Selig, wem Christus auf dem Weg begegnet
-
-### com-Frau-each
-
-- **Lesehore:**
-  - 3112 Erwartet den Herrn
-  - 5656 Hæc fémina laudábilis
-- **Laudes:**
-  - 1234 Preiset die tüchtige Frau
-  - 5662 Nóbilem Christi fámulam disérta
-- **Vesper:**
-  - 1234 Preiset die tüchtige Frau
-  - 5667.1 Fortem viríli péctore
-
-### com-Hirten-each
-
-- **Lesehore:**
-  - 2112 Wort Gottes, dessen Macht und Ruf
-  - 5564.3 Christe, pastórum caput atque princeps
-- **Laudes:**
-  - 1151 Herr Jesus Christus, du gingst heim zum Vater
-  - 5580.3 Inclitus rector pater atque prudens
-- **Vesper:**
-  - 1151 Herr Jesus Christus, du gingst heim zum Vater
-  - 5585.1 Pro papa vel episcopo
-  - 5585.2 Pro presbytero
-  - 5586 Pro pluribus pastoribus
-
-### com-Jgfr-each
-
-- **Lesehore:**
-  - 1177 Es fiel das Feuer des Herrn in dich
-  - 5607 Dulci deprómat cármine
-- **Laudes:**
-  - 1185 Du, Herr, hast sie für dich erwählt
-  - 5616 Aptáta, virgo, lámpade
-- **Vesper:**
-  - 1185 Du, Herr, hast sie für dich erwählt
-  - 5620 Iesu, coróna vírginum
-
-### com-Jgfr-Kl
-
-- **Lesehore:** 2111 Göttliches Wort, der Gottheit Schrein
-
-### com-Mann-each
-
-- **Lesehore:**
-  - 1199 Heute preist unser Lob
-  - 5630 Iesu, redémptor ómnium
-- **Laudes:**
-  - 1210 Du Krone deiner Heiligen
-  - 5641 Iesu, coróna célsior
-- **Vesper:**
-  - 1215 Preis dem Bekenner, dessen Fest wir feiern
-  - 5630 Iesu, redémptor ómnium
-
-### com-Maria-each
-
-- **Lesehore:**
-  - 1026 Den Erde, Meer und Firmament
-  - 1027 Sei gegrüßt, die den König gebar
-  - 5463 Quem terra, pontus, ǽthera
-- **Laudes:**
-  - 1038 Du große Herrin, schönste Frau
-  - 5473 O gloriósa dómina
-- **Vesper:**
-  - 1019 Sei gegrüßt, du lichter Meeresstern
-  - 1020 Ave, Stern der Meere
-  - 1043 Meerstern, sei gegrüßet
-  - 5457 María, quæ mortálium
-  - 5478 Ave, maris stella, Dei mater alma
-
-### com-MariaSa-each
-
-- **Lesehore:**
-  - 1026 Den Erde, Meer und Firmament
-  - 1027 Sei gegrüßt, die den König gebar
-  - 5463 Quem terra, pontus, ǽthera
-  - 5464 O virgo mater, fília
-  - 5457 María, quæ mortálium
-- **Laudes:**
-  - 1038 Du große Herrin, schönste Frau
-  - 1019 Sei gegrüßt, du lichter Meeresstern
-  - 1043 Meerstern, sei gegrüßet
-  - 5473 O gloriósa dómina
-  - 5465 Quæ caritátis fúlgidum
-  - 5478 Ave, maris stella, Dei mater alma
-
-### com-MärtPl-each
-
-- **Lesehore:**
-  - 1110 Geist, der das Leben weckt
-  - 5509 Rex glorióse mártyrum
-- **Laudes:**
-  - 1118 Dem Herrn, der seiner Zeugen Dienst
-  - 5517 Ætérna Christi múnera
-- **Vesper:**
-  - 1123 Brüder, preiset im Lob
-  - 5523 Pro sancto viro martyre
-  - 5523.1 Pro sancta muliere martyre
-
-### com-MärtPl-Jgfr
-
-- **Laudes:** 1119 Du Sohn der Jungfrau, Schöpfer deiner Mutter
-- **Vesper:** 1119 Du Sohn der Jungfrau, Schöpfer deiner Mutter
-
-### com-MärtPl-UnschKinder
-
-- **Vesper:**
-  - 9228 Warum, ihr Mütter, klaget ihr
-  - 9228.2 Audit tyránnus ánxius
-
-### com-MärtSg-each
-
-- **Lesehore:**
-  - 1110 Geist, der das Leben weckt
-  - 5536 Pro sanctis viris
-  - 5536.1 Pro sanctis mulieribus
-- **Laudes:**
-  - 1118 Dem Herrn, der seiner Zeugen Dienst
-  - 5545 Martyr Dei, qui únicum
-- **Vesper:**
-  - 1123 Brüder, preiset im Lob
-  - 5552 Deus, tuórum mílitum
-
-### com-MärtSg-Jgfr
-
-- **Lesehore:** 5537 O Christe, flos convállium
-- **Laudes:**
-  - 1119 Du Sohn der Jungfrau, Schöpfer deiner Mutter
-  - 5546 O castitátis sígnifer
-- **Vesper:**
-  - 1119 Du Sohn der Jungfrau, Schöpfer deiner Mutter
-  - 5553 Vírginis Proles opiféxque Matris
-
-### com-MärtSg-Stephanus
-
-- **Vesper:**
-  - 9226 Lasst uns im Feste heut’ begehn
-  - 9226.2 Christus est vita véniens in orbem
-
-### kirchw-each
-
-- **Lesehore:**
-  - 1139 Eine große Stadt ersteht
-  - 5436 Christe, cunctórum dominátor alme
-- **Laudes:**
-  - 1150 „Halleluja“ hebt an
-  - 5446 Anguláris fundaméntum lapis Christus
-- **Kleine Horen:** 9999 ⚠ nicht gefunden
-- **Vesper:**
-  - 1154 Sel’ge Stätte voll des Friedens
-  - 5450 Urbs Ierúsalem beáta
-
-### verst-each
-
-- **Lesehore:**
-  - 2514 Mitten wir im Leben sind
-  - 1425 Du Türe zur Herrlichkeit: Christus
-  - 5698.1 Pro uno defuncto
-  - 5698.2 Pro una defuncta
-  - 5698.3 Pro pluribus defunctis
-- **Laudes:**
-  - 1440 Wenn wir im Tode leiblich zerfallen
-  - 5708.1 Pro uno defuncto
-  - 5708.2 Pro una defuncta
-  - 5708.3 Pro pluribus defunctis
-- **Terz:**
-  - 1440 Wenn wir im Tode leiblich zerfallen
-  - 5713.1 Pro uno defuncto
-  - 5713.2 Pro una defuncta
-  - 5713.3 Pro pluribus defunctis
-- **Sext:**
-  - 1440 Wenn wir im Tode leiblich zerfallen
-  - 5716.1 Pro uno defuncto
-  - 5716.2 Pro una defuncta
-  - 5716.3 Pro pluribus defunctis
-- **Non:**
-  - 1440 Wenn wir im Tode leiblich zerfallen
-  - 5719.1 Pro uno defuncto
-  - 5719.2 Pro una defuncta
-  - 5719.3 Pro pluribus defunctis
-- **Vesper:**
-  - 2512 Tod und Vergehen waltet in allem
-  - 5720.1 Pro uno defuncto
-  - 5720.2 Pro una defuncta
-  - 5720.3 Pro pluribus defunctis
+- 1068 Was habt ihr gesehen in jener Zeit *(Lesehore)*
+- 1072 Christus, du Licht vom wahren Licht *(Laudes)*
+- 1076 Der Himmel jauchze Lobgesang *(Vesper)*
+- 5493 O sempitérnæ cúriæ *(Lesehore, Laudes)*
+- 5497 Exsúltet cælum láudibus *(Vesper)*
 
 ### com-Apostel-Evang
 
-- **Lesehore:** 8425.1 O vir beát>e, Apóstolis
+- 8425.1 O vir beát>e, Apóstolis *(Lesehore)*
+
+### com-Apostel-Johannes
+
+- 9227 Den Jünger, der dem Herrn gefolgt *(Vesper)*
+- 9227.2 Cohors beáta Séraphim *(Vesper)*
+
+### com-Apostel-o
+
+- 1072.1 Der österlichen Sonne Glanz *(Laudes)*
+- 1076.1 Voll Trauer war der Jünger Schar *(Vesper)*
+- 5494 Claro pascháli gáudio *(Laudes)*
+- 5498 Tristes erant Apóstoli *(Vesper)*
+
+### com-each-Kl
+
+- 2111 Göttliches Wort, der Gottheit Schrein *(Lesehore)*
+
+### com-each-Ord
+
+- 2516 Christus, göttlicher Herr *(Lesehore)*
+- 1248 Selig, wem Christus auf dem Weg begegnet *(Lesehore, Laudes, Vesper)*
+- 5677 O redemptóris píetas colénda *(Laudes)*
+
+### com-Frau-each
+
+- 3112 Erwartet den Herrn *(Lesehore)*
+- 1234 Preiset die tüchtige Frau *(Laudes, Vesper)*
+- 5656 Hæc fémina laudábilis *(Lesehore)*
+- 5662 Nóbilem Christi fámulam disérta *(Laudes)*
+- 5667.1 Fortem viríli péctore *(Vesper)*
 
 ### com-Frau-Pl
 
-- **Lesehore:** 5657 ⚠ ohne lateinischen Text
-- **Laudes:** 5663 ⚠ ohne lateinischen Text
-- **Vesper:** 5667.2 ⚠ ohne lateinischen Text
+- 5657 Hæ féminæ laudábiles *(Lesehore)*
+- 5663 Nóbiles Christi fámulas disérta *(Laudes)*
+- 5667.2 Christe, cunctórum sator et redémptor *(Vesper)*
+
+### com-Hirten-each
+
+- 2112 Wort Gottes, dessen Macht und Ruf *(Lesehore)*
+- 1151 Herr Jesus Christus, du gingst heim zum Vater *(Laudes, Vesper)*
+- 5564.3 Christe, pastórum caput atque princeps *(Lesehore)*
+- 5580.3 Inclitus rector pater atque prudens *(Laudes)*
+- 5585.1 Pro papa vel episcopo *(Vesper)*
+- 5585.2 Pro presbytero *(Vesper)*
+- 5586 Pro pluribus pastoribus *(Vesper)*
 
 ### com-Hirten-Kl
 
-- **Lesehore:** 5600 Ætérne sol, qui lúmine
-- **Laudes:** 5599 Doctor ætérnus cóleris piúsque
-- **Vesper:** 5600 Ætérne sol, qui lúmine
+- 5600 Ætérne sol, qui lúmine *(Lesehore, Vesper)*
+- 5599 Doctor ætérnus cóleris piúsque *(Laudes)*
+
+### com-Jgfr-each
+
+- 1177 Es fiel das Feuer des Herrn in dich *(Lesehore)*
+- 1185 Du, Herr, hast sie für dich erwählt *(Laudes, Vesper)*
+- 5607 Dulci deprómat cármine *(Lesehore)*
+- 5616 Aptáta, virgo, lámpade *(Laudes)*
+- 5620 Iesu, coróna vírginum *(Vesper)*
+
+### com-Jgfr-Kl
+
+- 2111 Göttliches Wort, der Gottheit Schrein *(Lesehore)*
 
 ### com-Jgfr-Pl
 
-- **Lesehore:** 5608 Gaudentes festum colimus
-- **Laudes:** 5620 Iesu, coróna vírginum
+- 5608 Gaudéntes festum cólimus *(Lesehore)*
+- 5620 Iesu, coróna vírginum *(Laudes)*
+
+### com-Mann-each
+
+- 1199 Heute preist unser Lob *(Lesehore)*
+- 1210 Du Krone deiner Heiligen *(Laudes)*
+- 1215 Preis dem Bekenner, dessen Fest wir feiern *(Vesper)*
+- 5630 Iesu, redémptor ómnium *(Lesehore, Vesper)*
+- 5641 Iesu, coróna célsior *(Laudes)*
 
 ### com-Mann-Ord
 
-- **Lesehore:** 5678 Læti coléntes fámulum
-- **Vesper:** 5678 Læti coléntes fámulum
+- 5678 Læti coléntes fámulum *(Lesehore, Vesper)*
 
 ### com-Mann-Pl
 
-- **Lesehore:** 5647 Inclitos Christi famulos canamus
-- **Laudes:** 5642 Beati caeli gaudia
-- **Vesper:** 5647 Inclitos Christi famulos canamus
+- 5647 Inclitos Christi fámulos canámus *(Lesehore, Vesper)*
+- 5642 Beáta cæli gáudia *(Laudes)*
+
+### com-Maria-each
+
+- 1026 Den Erde, Meer und Firmament *(Lesehore)*
+- 1027 Sei gegrüßt, die den König gebar *(Lesehore)*
+- 1038 Du große Herrin, schönste Frau *(Laudes)*
+- 1019 Sei gegrüßt, du lichter Meeresstern *(Vesper)*
+- 1020 Ave, Stern der Meere *(Vesper)*
+- 1043 Meerstern, sei gegrüßet *(Vesper)*
+- 5463 Quem terra, pontus, ǽthera *(Lesehore)*
+- 5473 O gloriósa dómina *(Laudes)*
+- 5457 María, quæ mortálium *(Vesper)*
+- 5478 Ave, maris stella, Dei mater alma *(Vesper)*
+
+### com-MariaSa-each
+
+- 1026 Den Erde, Meer und Firmament *(Lesehore)*
+- 1027 Sei gegrüßt, die den König gebar *(Lesehore)*
+- 1038 Du große Herrin, schönste Frau *(Laudes)*
+- 1019 Sei gegrüßt, du lichter Meeresstern *(Laudes)*
+- 1043 Meerstern, sei gegrüßet *(Laudes)*
+- 5463 Quem terra, pontus, ǽthera *(Lesehore)*
+- 5464 O virgo mater, fília *(Lesehore)*
+- 5457 María, quæ mortálium *(Lesehore)*
+- 5473 O gloriósa dómina *(Laudes)*
+- 5465 Quæ caritátis fúlgidum *(Laudes)*
+- 5478 Ave, maris stella, Dei mater alma *(Laudes)*
+
+### com-MärtPl-each
+
+- 1110 Geist, der das Leben weckt *(Lesehore)*
+- 1118 Dem Herrn, der seiner Zeugen Dienst *(Laudes)*
+- 1123 Brüder, preiset im Lob *(Vesper)*
+- 5509 Rex glorióse mártyrum *(Lesehore)*
+- 5517 Ætérna Christi múnera *(Laudes)*
+- 5523 Pro sancto viro martyre *(Vesper)*
+- 5523.1 Pro sancta muliere martyre *(Vesper)*
+
+### com-MärtPl-Jgfr
+
+- 1119 Du Sohn der Jungfrau, Schöpfer deiner Mutter *(Laudes, Vesper)*
+
+### com-MärtPl-UnschKinder
+
+- 9228 Warum, ihr Mütter, klaget ihr *(Vesper)*
+- 9228.2 Audit tyránnus ánxius *(Vesper)*
+
+### com-MärtSg-each
+
+- 1110 Geist, der das Leben weckt *(Lesehore)*
+- 1118 Dem Herrn, der seiner Zeugen Dienst *(Laudes)*
+- 1123 Brüder, preiset im Lob *(Vesper)*
+- 5536 Pro sanctis viris *(Lesehore)*
+- 5536.1 Pro sanctis mulieribus *(Lesehore)*
+- 5545 Martyr Dei, qui únicum *(Laudes)*
+- 5552 Deus, tuórum mílitum *(Vesper)*
 
 ### com-MärtSg-Frau
 
-- **Lesehore:** 5536.1 Pro sanctis mulieribus
-- **Laudes:** 5545.1 Martyr Dei, quæ únicum
-- **Vesper:** 5552.1 Deus, tuórum mílitum
+- 5536.1 Pro sanctis mulieribus *(Lesehore)*
+- 5545.1 Martyr Dei, quæ únicum *(Laudes)*
+- 5552.1 Deus, tuórum mílitum *(Vesper)*
 
-### com-kirchw-each
+### com-MärtSg-Jgfr
 
-- **Lesehore:** 1139 ⚠ ohne lateinischen Text
-- **Laudes:** 1150 ⚠ ohne lateinischen Text
-- **Vesper:** 1154 ⚠ ohne lateinischen Text
+- 1119 Du Sohn der Jungfrau, Schöpfer deiner Mutter *(Laudes, Vesper)*
+- 5537 O Christe, flos convállium *(Lesehore)*
+- 5546 O castitátis sígnifer *(Laudes)*
+- 5553 Vírginis Proles opiféxque Matris *(Vesper)*
+
+### com-MärtSg-Stephanus
+
+- 9226 Lasst uns im Feste heut’ begehn *(Vesper)*
+- 9226.2 Christus est vita véniens in orbem *(Vesper)*
+
+### kirchw-each
+
+- 1139 Eine große Stadt ersteht *(Lesehore)*
+- 1150 „Halleluja“ hebt an *(Laudes)*
+- 1154 Sel’ge Stätte voll des Friedens *(Vesper)*
+- 5436 Christe, cunctórum dominátor alme *(Lesehore)*
+- 5446 Anguláris fundaméntum lapis Christus *(Laudes)*
+- 5450 Urbs Ierúsalem beáta *(Vesper)*
+
+### verst-each
+
+- 2514 Mitten wir im Leben sind *(Lesehore)*
+- 1425 Du Türe zur Herrlichkeit: Christus *(Lesehore)*
+- 1440 Wenn wir im Tode leiblich zerfallen *(Laudes, Kleine Horen)*
+- 2512 Tod und Vergehen waltet in allem *(Vesper)*
+- 5698.1 Pro uno defuncto *(Lesehore)*
+- 5698.2 Pro una defuncta *(Lesehore)*
+- 5698.3 Pro pluribus defunctis *(Lesehore)*
+- 5708.1 Pro uno defuncto *(Laudes)*
+- 5708.2 Pro una defuncta *(Laudes)*
+- 5708.3 Pro pluribus defunctis *(Laudes)*
+- 5713.1 Pro uno defuncto *(Terz)*
+- 5713.2 Pro una defuncta *(Terz)*
+- 5713.3 Pro pluribus defunctis *(Terz)*
+- 5716.1 Pro uno defuncto *(Sext)*
+- 5716.2 Pro una defuncta *(Sext)*
+- 5716.3 Pro pluribus defunctis *(Sext)*
+- 5719.1 Pro uno defuncto *(Non)*
+- 5719.2 Pro una defuncta *(Non)*
+- 5719.3 Pro pluribus defunctis *(Non)*
+- 5720.1 Pro uno defuncto *(Vesper)*
+- 5720.2 Pro una defuncta *(Vesper)*
+- 5720.3 Pro pluribus defunctis *(Vesper)*
 
 ---
 
@@ -1594,14 +1525,5 @@ Gruppen `com-…` aus `Brevier.ts`, `kirchw-…` (Kirchweihe) und `verst-…` (T
 
 Einträge in `PsHymn.ts` (ID ≥ 1000) mit deutschem bzw. lateinischem Text, die in der jeweiligen Sprache nirgends referenziert werden (Brevier.ts, Calendar.ts, Sollemnities.ts, fest verdrahtete Tabelle in HymnSelector.js, Teil E).
 
-- 8521.2 Gaude, felix Agrippína
-- 8723.1 Verbum, ab ætérno Patre
-- 8723.2 Exsúrgens sol iustítiæ
-- 8723.3 Adésto, Sancte Spíritus
-- 8723.4 Fránc>ia in regno vigil es tu pastor
-- 8723.402 Fránciæ quondam decus atque lumen
-- 8723.403 Iesu, coróna méntium
-- 8723.502 Iesu, vocátor géntium
-- 9010.2 Rex sempitérnæ lucis auctor únice
-- 9021.2 Vox sonat Sponsi: Diutúrna cessit
+*(keine)*
 
