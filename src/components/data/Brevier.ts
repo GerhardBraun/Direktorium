@@ -222,7 +222,7 @@ export const brevierData = {
           "antev_lat": "Ecce véniet Deus et homo de domo David, sedére in throno.^ALLxq"
         },
         "Vesper": {
-          "antev": "Aus Ägypten rief ich meinen Sohn. Er kommt, um sein Volk zu retten.",
+          "antev": "Aus Ägypten rief ich meinen Sohn. Er°kommt, um sein Volk zu retten.",
           "modeev": "IV",
           "antev_lat": "Ex Ægýpto vocávi Fílium meum: véniet ut salvet pópulum suum."
         }
@@ -283,7 +283,7 @@ export const brevierData = {
         "Vesper": {
           "ant1": "Siehe, auf den Wolken des Himmels kommt der Herr mit großer Macht und Herrlichkeit.^HALLxq",
           "ant2": "Siehe, der Herr wird kommen, denn sein Wort ist wahr. Wenn er auch säumt, warte auf ihn: er kommt und bleibt nicht°aus.^HALLxq",
-          "ant3": "Der Herr ist unser König, er gibt uns Weisung und Gesetz. Er selbst wird kommen und°uns°retten.",
+          "ant3": "Der Herr ist unser König, er gibt uns Weisung und Gesetz. Er°selbst wird kommen und°uns°retten.",
           "mode1": "VII",
           "mode2": "II",
           "mode3": "I",
@@ -683,8 +683,8 @@ export const brevierData = {
         "Laudes": {
           "les_buch": "›Jes",
           "les_stelle": "2,3",
-          "les_text": "Kommt, wir ziehen hinauf zum Berg des Herrn und zum Haus des Gottes Jakobs. Er zeige uns seine Wege, auf seinen Pfaden wollen wir gehen. Denn von Zion kommt die Weisung des Herrn, aus Jerusalem kommt sein Wort.",
-          "les_text_neu": "Auf, wir ziehen hinauf zum Berg des HERRN und zum Haus des Gottes Jakobs. Er unterweise uns in seinen Wegen, auf seinen Pfaden wollen wir gehen. Denn vom Zion zieht Weisung aus und das Wort des HERRN von Jerusalem.",
+          "les_text": "Kommt, wir ziehen hinauf zum Berg des Herrn und zum Haus des Gottes Jakobs. Er°zeige uns seine Wege, auf seinen Pfaden wollen wir gehen. Denn von Zion kommt die Weisung des Herrn, aus Jerusalem kommt sein Wort.",
+          "les_text_neu": "Auf, wir ziehen hinauf zum Berg des HERRN und zum Haus des Gottes Jakobs. Er°unterweise uns in seinen Wegen, auf seinen Pfaden wollen wir gehen. Denn vom Zion zieht Weisung aus und das Wort des HERRN von Jerusalem.",
           "bitten_e": "Gepriesen sei Christus, der Sohn des lebendigen Gottes. Zu ihm lasst uns beten:",
           "bitten_r": "Komm, Herr Jesus.",
           "bitten": "Du bist erschienen, um unsere Finsternis zu erhellen;^qerwecke unseren Glauben.^pZeige uns heute den rechten Weg,^qdamit wir ihn gehen in deinem Licht.^pLehre uns, heute gut zu sein,^qdamit deine Liebe unter den Menschen sichtbar wird.^pKomm und erneuere die Welt,^qlass Gerechtigkeit und Frieden auf ihr wohnen.",
@@ -751,8 +751,8 @@ export const brevierData = {
         "Terz": {
           "les_buch": "›Jer",
           "les_stelle": "23,5",
-          "les_text": "Es°kommen Tage – Spruch des Herrn –, da werde ich David einen gerechten Spross erwecken. Er wird als König herrschen und weise handeln, für Recht und Gerechtigkeit wird er sorgen im Land.",
-          "les_text_neu": "Siehe, Tage kommen – Spruch des HERRN –, da werde ich für David einen gerechten Spross erwecken. Er wird als König herrschen und weise handeln und Recht und Gerechtigkeit üben im Land.",
+          "les_text": "Es°kommen Tage – Spruch des Herrn –, da werde ich David einen gerechten Spross erwecken. Er°wird als König herrschen und weise handeln, für Recht und Gerechtigkeit wird er sorgen im Land.",
+          "les_text_neu": "Siehe, Tage kommen – Spruch des HERRN –, da werde ich für David einen gerechten Spross erwecken. Er°wird als König herrschen und weise handeln und Recht und Gerechtigkeit üben im Land.",
           "les_text_lat": "Ecce dies véniunt, dicit Dóminus, et suscitábo David germen iustum; et regnábit rex et sápiens erit et fáciet iudícium et iustítiam in terra."
         },
         "Sext": {
@@ -772,8 +772,8 @@ export const brevierData = {
         "Vesper": {
           "les_buch": "›vgl.°1°Kor",
           "les_stelle": "1,7b–9",
-          "les_text": "Wir warten auf die Offenbarung Jesu Christi, unseres Herrn. Er wird uns festigen bis ans Ende, so dass wir schuldlos dastehen am Tag Jesu, unseres Herrn. Treu ist Gott, durch den wir berufen worden sind zur Gemeinschaft mit seinem Sohn, unserem Herrn Jesus Christus.",
-          "les_text_neu": "Wir warten auf die Offenbarung Jesu Christi, unseres Herrn. Er wird uns festigen bis ans Ende, so dass wir schuldlos dastehen am Tag Jesu, unseres Herrn. Treu ist Gott, durch den wir berufen worden sind zur Gemeinschaft mit seinem Sohn Jesus Christus, unserem Herrn.",
+          "les_text": "Wir warten auf die Offenbarung Jesu Christi, unseres Herrn. Er°wird uns festigen bis ans Ende, so dass wir schuldlos dastehen am Tag Jesu, unseres Herrn. Treu ist Gott, durch den wir berufen worden sind zur Gemeinschaft mit seinem Sohn, unserem Herrn Jesus Christus.",
+          "les_text_neu": "Wir warten auf die Offenbarung Jesu Christi, unseres Herrn. Er°wird uns festigen bis ans Ende, so dass wir schuldlos dastehen am Tag Jesu, unseres Herrn. Treu ist Gott, durch den wir berufen worden sind zur Gemeinschaft mit seinem Sohn Jesus Christus, unserem Herrn.",
           "bitten_e": "Lasst uns beten zu Gott, dem Vater, der uns durch die Menschwerdung seines Sohnes den Weg zum Leben erschlossen hat:",
           "bitten_r": "Rette uns durch deinen Sohn.",
           "bitten": "Gott, in dem wir leben, in dem wir uns bewegen und in dem wir sind,^qlass die Menschen erkennen, dass sie aus deinem Geschlecht sind.^pGott, du bist keinem von uns fern;^qzeige dich allen, die dich suchen.^pVater der Armen und Gott allen Trostes,^qerbarme dich aller, die in Not sind.^pDu willst, dass alle Menschen gerettet werden;^qsteh denen bei, die in dieser Nacht sterben.^pDu hassest den Tod und liebst das Leben;^qschenke allen, die uns im Glauben vorangegangen sind, das ewige Leben.",
@@ -793,8 +793,8 @@ export const brevierData = {
         "Laudes": {
           "les_buch": "›Jes",
           "les_stelle": "7,14–15",
-          "les_text": "Seht, die Jungfrau wird ein Kind empfangen, sie wird einen Sohn gebären, und sie wird ihm den Namen Immanuel – Gott mit uns – geben. Er wird Butter und Honig essen bis zu der Zeit, in der er versteht, das Böse zu verwerfen und das Gute zu wählen.",
-          "les_text_neu": "Siehe, die Jungfrau hat empfangen, sie gebiert einen Sohn und wird ihm den Namen Immanuel geben. Er wird Butter und Honig essen bis zu der Zeit, in der er versteht, das Böse zu verwerfen und das Gute zu wählen.",
+          "les_text": "Seht, die Jungfrau wird ein Kind empfangen, sie wird einen Sohn gebären, und sie wird ihm den Namen Immanuel – Gott mit uns – geben. Er°wird Butter und Honig essen bis zu der Zeit, in der er versteht, das Böse zu verwerfen und das Gute zu wählen.",
+          "les_text_neu": "Siehe, die Jungfrau hat empfangen, sie gebiert einen Sohn und wird ihm den Namen Immanuel geben. Er°wird Butter und Honig essen bis zu der Zeit, in der er versteht, das Böse zu verwerfen und das Gute zu wählen.",
           "bitten_e": "Gepriesen sei das Wort Gottes, das unter uns gewohnt hat, damit wir seine Herrlichkeit schauen. Zu ihm lasst uns beten:",
           "bitten_r": "Zeige uns deine Herrlichkeit.",
           "bitten": "Immanuel, du führst die Welt zu ihrem Ziel;^qführe uns durch diesen Tag.^pDu urteilst nicht nach dem Augenschein;^qsieh auf unseren Willen zum Guten.^pHilf uns Neid und Rache überwinden;^qhilf uns einander vergeben.^pWenn du einst wiederkommst,^qdann gib, dass wir mit Zuversicht vor dein Angesicht treten können.",
@@ -813,8 +813,8 @@ export const brevierData = {
         "Sext": {
           "les_buch": "›Jes",
           "les_stelle": "12,2",
-          "les_text": "Gott ist meine Rettung; ihm will ich vertrauen und niemals verzagen. Denn meine Stärke und mein Lied ist Gott, der Herr. Er ist mir zum Retter geworden.",
-          "les_text_neu": "Siehe, Gott ist mein Heil; ich vertraue und erschrecke nicht. Denn meine Stärke und mein Lied ist Gott, der HERR. Er wurde mir zum Heil.",
+          "les_text": "Gott ist meine Rettung; ihm will ich vertrauen und niemals verzagen. Denn meine Stärke und mein Lied ist Gott, der Herr. Er°ist mir zum Retter geworden.",
+          "les_text_neu": "Siehe, Gott ist mein Heil; ich vertraue und erschrecke nicht. Denn meine Stärke und mein Lied ist Gott, der HERR. Er°wurde mir zum Heil.",
           "les_text_lat": "Ecce Deus salútis meæ; fiduciáliter agam et non timébo, quia fortitúdo mea et laus mea Dóminus, et factus est mihi in salútem."
         },
         "Non": {
@@ -861,8 +861,8 @@ export const brevierData = {
         "Terz": {
           "les_buch": "›Mi",
           "les_stelle": "5,3–4a",
-          "les_text": "Er wird auftreten und ihr Hirt sein in der Kraft des Herrn, im hohen Namen Jahwes, seines Gottes. Sie werden in Sicherheit leben, denn nun reicht seine Macht bis an die Grenzen der Erde. Und er wird der Friede sein.",
-          "les_text_neu": "Er wird auftreten und ihr Hirt sein in der Kraft des HERRN, in der Hoheit des Namens des HERRN, seines Gottes. Sie werden in Sicherheit wohnen; denn nun wird er groß sein bis an die Grenzen der Erde. Und er wird der Friede sein.",
+          "les_text": "Er°wird auftreten und ihr Hirt sein in der Kraft des Herrn, im hohen Namen Jahwes, seines Gottes. Sie werden in Sicherheit leben, denn nun reicht seine Macht bis an die Grenzen der Erde. Und er wird der Friede sein.",
+          "les_text_neu": "Er°wird auftreten und ihr Hirt sein in der Kraft des HERRN, in der Hoheit des Namens des HERRN, seines Gottes. Sie werden in Sicherheit wohnen; denn nun wird er groß sein bis an die Grenzen der Erde. Und er wird der Friede sein.",
           "les_text_lat": "Dominátor in Israel stabit et pascet in fortitúdine Dómini, in sublimitáte nóminis Dómini Dei sui; et habitábunt secúre, quia nunc magnus erit usque ad términos terræ, et erit iste pax."
         },
         "Sext": {
@@ -1250,7 +1250,7 @@ export const brevierData = {
       },
       "3": {
         "Laudes": {
-          "ant1": "Von Zion kommt der allmächtige Gott. Er wird sein Volk erlösen.",
+          "ant1": "Von Zion kommt der allmächtige Gott. Er°wird sein Volk erlösen.",
           "ant2": "Um Zions willen kann ich nicht schweigen, bis sein Gerechter aufstrahlt wie das Licht.",
           "ant3": "Der Geist des Herrn ruht auf mir. Der Herr hat mich gesandt, den Armen das Evangelium zu verkünden.",
           "mode1": "II",
@@ -1261,7 +1261,7 @@ export const brevierData = {
           "ant3_lat": "Spíritus Dómini super me, evangelizáre paupéribus misit me."
         },
         "Vesper": {
-          "ant1": "Von Zion kommt der allmächtige Gott. Er wird sein Volk erlösen.",
+          "ant1": "Von Zion kommt der allmächtige Gott. Er°wird sein Volk erlösen.",
           "ant2": "Um Zions willen kann ich nicht schweigen, bis sein Gerechter aufstrahlt wie das Licht.",
           "ant3": "Der Geist des Herrn ruht auf mir. Der Herr hat mich gesandt, den Armen das Evangelium zu verkünden.",
           "mode1": "II",
@@ -1621,8 +1621,8 @@ export const brevierData = {
           "mode3": "VIII",
           "les_buch": "›1°Kor",
           "les_stelle": "15,1–2a.3–4",
-          "les_text": "Ich erinnere euch, Brüder, an das Evangelium, das ich euch verkündigt habe. Ihr habt es angenommen; es ist der Grund, auf dem ihr steht. Durch dieses Evangelium werdet ihr gerettet. Vor allem habe ich euch überliefert, was auch ich empfangen habe: Christus ist für unsere Sünden gestorben, gemäß der Schrift, und ist begraben worden. Er ist am dritten Tag auferweckt worden, gemäß der Schrift.",
-          "les_text_neu": "Ich erinnere euch, Brüder und Schwestern, an das Evangelium, das ich euch verkündigt habe. Ihr habt es angenommen; es ist der Grund, auf dem ihr steht. Durch dieses Evangelium werdet ihr gerettet werden. Vor allem habe ich euch überliefert, was auch ich empfangen habe: Christus ist für unsere Sünden gestorben, gemäß der Schrift, und ist begraben worden. Er ist am dritten Tag auferweckt worden, gemäß der Schrift.",
+          "les_text": "Ich erinnere euch, Brüder, an das Evangelium, das ich euch verkündigt habe. Ihr habt es angenommen; es ist der Grund, auf dem ihr steht. Durch dieses Evangelium werdet ihr gerettet. Vor allem habe ich euch überliefert, was auch ich empfangen habe: Christus ist für unsere Sünden gestorben, gemäß der Schrift, und ist begraben worden. Er°ist am dritten Tag auferweckt worden, gemäß der Schrift.",
+          "les_text_neu": "Ich erinnere euch, Brüder und Schwestern, an das Evangelium, das ich euch verkündigt habe. Ihr habt es angenommen; es ist der Grund, auf dem ihr steht. Durch dieses Evangelium werdet ihr gerettet werden. Vor allem habe ich euch überliefert, was auch ich empfangen habe: Christus ist für unsere Sünden gestorben, gemäß der Schrift, und ist begraben worden. Er°ist am dritten Tag auferweckt worden, gemäß der Schrift.",
           "resp1": "Sie verkündeten die Stärke des Herrn",
           "resp2": "und seine ruhmreichen Taten.",
           "resp3": "Sie erzählten die Wunder, die er getan.",
@@ -1665,8 +1665,8 @@ export const brevierData = {
         "Non": {
           "les_buch": "›2°Tim",
           "les_stelle": "1,8b–9",
-          "les_text": "Leide mit mir für das Evangelium. Gott gibt dazu die Kraft: Er hat uns gerettet; mit einem heiligen Ruf hat er uns gerufen, nicht aufgrund unserer Werke, sondern aus eigenem Entschluss und aus Gnade, die uns schon vor ewigen Zeiten in Christus Jesus geschenkt wurde.",
-          "les_text_neu": "Leide mit mir für das Evangelium! Gott gibt dazu die Kraft: Er hat uns gerettet; mit einem heiligen Ruf hat er uns gerufen, nicht aufgrund unserer Taten, sondern aus eigenem Entschluss und aus Gnade, die uns schon vor ewigen Zeiten in Christus Jesus geschenkt wurde.",
+          "les_text": "Leide mit mir für das Evangelium. Gott gibt dazu die Kraft: Er°hat uns gerettet; mit einem heiligen Ruf hat er uns gerufen, nicht aufgrund unserer Werke, sondern aus eigenem Entschluss und aus Gnade, die uns schon vor ewigen Zeiten in Christus Jesus geschenkt wurde.",
+          "les_text_neu": "Leide mit mir für das Evangelium! Gott gibt dazu die Kraft: Er°hat uns gerettet; mit einem heiligen Ruf hat er uns gerufen, nicht aufgrund unserer Taten, sondern aus eigenem Entschluss und aus Gnade, die uns schon vor ewigen Zeiten in Christus Jesus geschenkt wurde.",
           "resp0": "So spricht der Herr: Freut euch und jubelt,^HALLo",
           "resp1": "Denn eure Namen sind im Himmel verzeichnet.^HALLo",
           "resp0_lat": "Gaudéte et exsultáte, dicit Dóminus.^ALLo",
@@ -1870,7 +1870,7 @@ export const brevierData = {
           "les_text_neu": "Die Weisheit von oben ist erstens heilig, sodann friedfertig, freundlich, gehorsam, reich an Erbarmen und guten Früchten, sie ist unparteiisch, sie heuchelt nicht. Die Frucht der Gerechtigkeit wird in Frieden für die gesät, die Frieden schaffen.",
           "resp1": "Der Herr tat ihm den Mund auf",
           "resp2": "inmitten°der°Kirche.",
-          "resp3": "Er gab ihm Weisheit und Einsicht in Fülle.",
+          "resp3": "Er°gab ihm Weisheit und Einsicht in Fülle.",
           "antev": "O Lehrer des Glaubens und Licht der Kirche, du hast Gottes Weisung geliebt. Heiliger ^VOK, bitte für uns bei Gottes Sohn.^HALLo",
           "modeev": "IIc",
           "hymn_2_lat": 0.0,
@@ -2385,7 +2385,7 @@ export const brevierData = {
           "mode0": "II",
           "les_buch": "›1°Tim",
           "les_stelle": "1,12",
-          "les_text": "Ich danke dem, der mir Kraft gegeben hat: Christus Jesus, unserem Herrn. Er hat mich für treu gehalten und in seinen Dienst genommen.",
+          "les_text": "Ich danke dem, der mir Kraft gegeben hat: Christus Jesus, unserem Herrn. Er°hat mich für treu gehalten und in seinen Dienst genommen.",
           "les_text_neu": "",
           "resp0": "Ich schäme mich nicht des Evangeliums.^HALLo",
           "resp1": "Es ist eine Kraft, die uns rettet.^HALLo",
@@ -2766,7 +2766,7 @@ export const brevierData = {
           "les_text_neu": "Die Weisheit von oben ist erstens heilig, sodann friedfertig, freundlich, gehorsam, reich an Erbarmen und guten Früchten, sie ist unparteiisch, sie heuchelt nicht. Die Frucht der Gerechtigkeit wird in Frieden für die gesät, die Frieden schaffen.",
           "resp1": "Der Herr tat ihr den Mund auf",
           "resp2": "inmitten°der°Kirche.",
-          "resp3": "Er gab ihr Weisheit und Einsicht in Fülle.",
+          "resp3": "Er°gab ihr Weisheit und Einsicht in Fülle.",
           "antev": "O Lehrerin des Glaubens und Licht der Kirche, du hast Gottes Weisung geliebt. Heilige ^VOK, bitte für uns bei Gottes Sohn.^HALLo",
           "modeev": "IIc"
         }
@@ -2934,9 +2934,9 @@ export const brevierData = {
           "les_stelle": "12,1–2",
           "les_text": "Angesichts des Erbarmens Gottes ermahne ich euch, meine Brüder, euch selbst als lebendiges und heiliges Opfer darzubringen, das Gott gefällt; das ist für euch der wahre und angemessene Gottesdienst. Gleicht euch nicht dieser Welt an, sondern wandelt euch und erneuert euer Denken, damit ihr prüfen und erkennen könnt, was der Wille Gottes ist: was ihm gefällt, was gut und vollkommen ist.",
           "les_text_neu": "Ich ermahne euch, Brüder und Schwestern, kraft der Barmherzigkeit Gottes, eure Leiber als lebendiges, heiliges und Gott wohlgefälliges Opfer darzubringen – als euren geistigen Gottesdienst. Und gleicht euch nicht dieser Welt an, sondern lasst euch verwandeln durch die Erneuerung des Denkens, damit ihr prüfen und erkennen könnt, was der Wille Gottes ist: das Gute, Wohlgefällige und Vollkommene!",
-          "resp1": "Er trägt die Weisung seines Gottes im Herzen,",
+          "resp1": "Er°trägt die Weisung seines Gottes im Herzen,",
           "resp2": "niemals wanken seine Schritte.",
-          "resp3": "Er wird nicht stürzen, denn der Herr hält ihn fest an der Hand.",
+          "resp3": "Er°wird nicht stürzen, denn der Herr hält ihn fest an der Hand.",
           "antev": "Wer die Wahrheit tut, der kommt zum Licht, damit offenbar wird, dass seine Taten in Gott vollbracht sind.^HALLo",
           "modeev": "VIII",
           "bitten_e": "Gepriesen sei Jesus Christus, das Urbild aller Heiligkeit. Zu ihm lasst uns beten:",
@@ -3022,7 +3022,7 @@ export const brevierData = {
           "psalm1": 15.0,
           "psalm2": 112.0,
           "psalm3": 155.0,
-          "ant1": "Sein Leben war ohne Makel. Er wurde geprüft und hat sich bewährt. Sein Ruhm wird bleiben für immer und ewig.^HALLo",
+          "ant1": "Sein Leben war ohne Makel. Er°wurde geprüft und hat sich bewährt. Sein Ruhm wird bleiben für immer und ewig.^HALLo",
           "ant2": "Gnade und Erbarmen wird den Heiligen zuteil. Gottes Auge ruht auf seinen Erwählten.^HALLo",
           "ant3": "Die Heiligen sangen ein neues Lied vor Gott und dem Lamm, und die Erde hallte wider von ihren Stimmen.^HALLo",
           "mode1": "I",
@@ -3058,7 +3058,7 @@ export const brevierData = {
       },
       "Ord": {
         "ErsteV": {
-          "antev": "So spricht der Herr: Wenn jemand nicht auf alles, was er hat, verzichtet, kann er mein Jünger nicht sein.^HALLo^ODER^ANTEr hat Segen empfangen vom Herrn und Heil von Gott, seinem Helfer; denn er gehörte zu jenen, die Gottes Antlitz suchen.^HALLo",
+          "antev": "So spricht der Herr: Wenn jemand nicht auf alles, was er hat, verzichtet, kann er mein Jünger nicht sein.^HALLo^ODER^ANTEr°hat Segen empfangen vom Herrn und Heil von Gott, seinem Helfer; denn er gehörte zu jenen, die Gottes Antlitz suchen.^HALLo",
           "modeev": "VII",
           "hymn_1_lat": 5678.0,
           "antev_lat": "Nisi quis renuntiáverit ómnibus quæ póssidet, non potest meus esse discípulus, dicit Dóminus.^ALLo^VELHic accípiet benedictiónem a Dómino, et misericórdiam a Deo salutári suo; quia hæc est generátio quæréntium Dóminum.^ALLo"
@@ -3195,7 +3195,7 @@ export const brevierData = {
           "versikel1": "Und es befolgen.^HALLo",
           "les_buch": "Aus dem ersten Buch der Chronik.",
           "les_stelle": "17,1–15",
-          "les_text": "^hVerheißung Gottes an David^pAls nun David in seinem Haus wohnte, sagte er zu dem Propheten Natan: Ich wohne in einem Haus aus Zedernholz, die Bundeslade des Herrn aber wohnt in einem Zelt. Natan antwortete David: Tu alles, was du im Sinn hast; denn Gott ist mit dir.^pAber in jener Nacht erging das Wort Gottes an Natan: Geh zu meinem Knecht David und sag zu ihm: So spricht der Herr: Nicht du sollst mir das Haus bauen, damit ich darin wohne.^pSeit dem Tag, als ich Israel aus Ägypten herausgeführt habe, habe ich bis zum heutigen Tag nie in einem Haus gewohnt, sondern bin von Zelt zu Zelt, von Wohnstätte zu Wohnstätte mitgewandert. Habe ich in der Zeit, als ich bei den Israeliten von Ort zu Ort zog, jemals zu einem der Richter Israels, die ich als Hirten über mein Volk eingesetzt hatte, ein Wort gesagt und sie gefragt: Warum habt ihr mir kein Haus aus Zedernholz gebaut?^pSag also jetzt meinem Knecht David: So spricht der Herr der Heere: Ich habe dich von der Weide und von der Herde weggeholt, damit du Fürst über mein Volk Israel wirst, und bin überall mit dir gewesen, wohin du auch gegangen bist. Ich habe alle deine Feinde vor deinen Augen vernichtet, und ich will dir einen Namen machen, der dem Namen der Großen auf der Erde gleich ist. Ich will meinem Volk Israel einen Platz zuweisen und will es einpflanzen, damit es an seinem Ort (sicher) wohnen kann und sich nicht mehr ängstigen muss und schlechte Menschen es nicht zugrunde richten wie am Anfang, seit den Tagen, als ich Richter in meinem Volk Israel eingesetzt habe. Ich werfe alle deine Feinde nieder und mache dich groß.^pDer Herr aber wird dir ein Haus bauen. Wenn deine Tage erfüllt sind und du zu deinen Vätern gehst, dann werde ich einen von deinen Nachkommen, einen von deinen Söhnen, als deinen Nachfolger einsetzen und seinem Königtum Bestand verleihen. Er wird für mich ein Haus bauen, und ich werde seinem Thron ewigen Bestand verleihen. Ich will für ihn Vater sein, und er wird für mich Sohn sein. Meine Huld will ich ihm nicht entziehen, wie ich sie dem entzogen habe, der vor dir König war. In meinem Haus und in meinem Königtum werde ich ihm ewigen Bestand verleihen; sein Thron wird für immer bestehenbleiben.^pNatan sprach zu David genauso, wie es (ihm) gesagt und offenbart worden war.",
+          "les_text": "^hVerheißung Gottes an David^pAls nun David in seinem Haus wohnte, sagte er zu dem Propheten Natan: Ich wohne in einem Haus aus Zedernholz, die Bundeslade des Herrn aber wohnt in einem Zelt. Natan antwortete David: Tu alles, was du im Sinn hast; denn Gott ist mit dir.^pAber in jener Nacht erging das Wort Gottes an Natan: Geh zu meinem Knecht David und sag zu ihm: So spricht der Herr: Nicht du sollst mir das Haus bauen, damit ich darin wohne.^pSeit dem Tag, als ich Israel aus Ägypten herausgeführt habe, habe ich bis zum heutigen Tag nie in einem Haus gewohnt, sondern bin von Zelt zu Zelt, von Wohnstätte zu Wohnstätte mitgewandert. Habe ich in der Zeit, als ich bei den Israeliten von Ort zu Ort zog, jemals zu einem der Richter Israels, die ich als Hirten über mein Volk eingesetzt hatte, ein Wort gesagt und sie gefragt: Warum habt ihr mir kein Haus aus Zedernholz gebaut?^pSag also jetzt meinem Knecht David: So spricht der Herr der Heere: Ich habe dich von der Weide und von der Herde weggeholt, damit du Fürst über mein Volk Israel wirst, und bin überall mit dir gewesen, wohin du auch gegangen bist. Ich habe alle deine Feinde vor deinen Augen vernichtet, und ich will dir einen Namen machen, der dem Namen der Großen auf der Erde gleich ist. Ich will meinem Volk Israel einen Platz zuweisen und will es einpflanzen, damit es an seinem Ort (sicher) wohnen kann und sich nicht mehr ängstigen muss und schlechte Menschen es nicht zugrunde richten wie am Anfang, seit den Tagen, als ich Richter in meinem Volk Israel eingesetzt habe. Ich werfe alle deine Feinde nieder und mache dich groß.^pDer Herr aber wird dir ein Haus bauen. Wenn deine Tage erfüllt sind und du zu deinen Vätern gehst, dann werde ich einen von deinen Nachkommen, einen von deinen Söhnen, als deinen Nachfolger einsetzen und seinem Königtum Bestand verleihen. Er°wird für mich ein Haus bauen, und ich werde seinem Thron ewigen Bestand verleihen. Ich will für ihn Vater sein, und er wird für mich Sohn sein. Meine Huld will ich ihm nicht entziehen, wie ich sie dem entzogen habe, der vor dir König war. In meinem Haus und in meinem Königtum werde ich ihm ewigen Bestand verleihen; sein Thron wird für immer bestehenbleiben.^pNatan sprach zu David genauso, wie es (ihm) gesagt und offenbart worden war.",
           "resp1": "Selig bist du, Jungfrau Maria; du hast den Herrn getragen, den Schöpfer der Welt;",
           "resp2": "du hast deinen Schöpfer geboren und bleibst dennoch Jungfrau auf ewig.",
           "resp3": "Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir.",
@@ -3278,7 +3278,7 @@ export const brevierData = {
           "mode0": "II",
           "les_buch": "›Sach",
           "les_stelle": "9,9a",
-          "les_text": "Juble laut, Tochter Zion! Jauchze, Tochter Jerusalem! Siehe, dein König kommt zu dir. Er ist gerecht und hilft.",
+          "les_text": "Juble laut, Tochter Zion! Jauchze, Tochter Jerusalem! Siehe, dein König kommt zu dir. Er°ist gerecht und hilft.",
           "les_text_neu": "Juble laut, Tochter Zion! Jauchze, Tochter Jerusalem! Siehe, dein König kommt zu dir. Gerecht ist er und Rettung wurde ihm zuteil.",
           "resp0": "Selig der Leib der Jungfrau Maria.^HALLo",
           "resp1": "Der den Sohn des ewigen Vaters getragen.^HALLo",
@@ -3436,17 +3436,17 @@ export const brevierData = {
           "ant2": "Die Gerechten leben in Ewigkeit, ihr Lohn ist der Herr.^HALLo",
           "ant3": "Ihr, meine Heiligen, habt in dieser Welt den Kampf bestanden; ich gebe euch den Lohn für eure Mühen.^HALLo",
           "versikel0": "Unsere Seele hofft auf den Herrn.^HALLo",
-          "versikel1": "Er ist für uns Schild und Hilfe.^HALLo",
+          "versikel1": "Er°ist für uns Schild und Hilfe.^HALLo",
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "8,18–39",
-          "les_text": "^hNichts kann uns scheiden von der Liebe Gottes, die offenbar geworden ist in Christus Jesus^pIch bin überzeugt, dass die Leiden der gegenwärtigen Zeit nichts bedeuten im Vergleich zu der Herrlichkeit, die an uns offenbar werden soll. Denn die ganze Schöpfung wartet sehnsüchtig auf das Offenbarwerden der Söhne Gottes. Die Schöpfung ist der Vergänglichkeit unterworfen, nicht aus eigenem Willen, sondern durch den, der sie unterworfen hat; aber zugleich gab er ihr Hoffnung: Auch die Schöpfung soll von der Sklaverei und Verlorenheit befreit werden zur Freiheit und Herrlichkeit der Kinder Gottes. Denn wir wissen, dass die gesamte Schöpfung bis zum heutigen Tag seufzt und in Geburtswehen liegt. Aber auch wir, obwohl wir als Erstlingsgabe den Geist haben, seufzen in unserem Herzen und warten darauf, dass wir mit der Erlösung unseres Leibes als Söhne offenbar werden. Denn wir sind gerettet, doch in der Hoffnung. Hoffnung aber, die man schon erfüllt sieht, ist keine Hoffnung. Wie kann man auf etwas hoffen, das man sieht? Hoffen wir aber auf das, was wir nicht sehen, dann harren wir aus in Geduld.^pSo nimmt sich auch der Geist unserer Schwachheit an. Denn wir wissen nicht, worum wir in rechter Weise beten sollen; der Geist selber tritt jedoch für uns ein mit Seufzen, das wir nicht in Worte fassen können. Und Gott, der die Herzen erforscht, weiß, was die Absicht des Geistes ist: Er tritt so, wie Gott es will, für die Heiligen ein. Wir wissen, dass Gott bei denen, die ihn lieben, alles zum Guten führt, bei denen, die nach seinem ewigen Plan berufen sind; denn alle, die er im Voraus erkannt hat, hat er auch im Voraus dazu bestimmt, an Wesen und Gestalt seines Sohnes teilzuhaben, damit dieser der Erstgeborene von vielen Brüdern sei. Die aber, die er vorausbestimmt hat, hat er auch berufen, und die er berufen hat, hat er auch gerecht gemacht; die er aber gerecht gemacht hat, die hat er auch verherrlicht.^pWas ergibt sich nun, wenn wir das alles bedenken? Ist Gott für uns, wer ist dann gegen uns? Er hat seinen eigenen Sohn nicht verschont, sondern ihn für uns alle hingegeben – wie sollte er uns mit ihm nicht alles schenken? Wer kann die Auserwählten Gottes anklagen? Gott ist es, der gerecht macht. Wer kann sie verurteilen? Christus Jesus, der gestorben ist, mehr noch: der auferweckt worden ist, sitzt zur Rechten Gottes und tritt für uns ein. Was kann uns scheiden von der Liebe Christi? Bedrängnis oder Not oder Verfolgung, Hunger oder Kälte, Gefahr oder Schwert? In der Schrift steht: Um deinetwillen sind wir den ganzen Tag dem Tod ausgesetzt; wir werden behandelt wie Schafe, die man zum Schlachten bestimmt hat.^pDoch all das überwinden wir durch den, der uns geliebt hat.^pDenn ich bin gewiss: Weder Tod noch Leben, weder Engel noch Mächte, weder Gegenwärtiges noch Zukünftiges, weder Gewalten der Höhe oder Tiefe noch irgendeine andere Kreatur können uns scheiden von der Liebe Gottes, die in Christus Jesus ist, unserem Herrn.",
+          "les_text": "^hNichts kann uns scheiden von der Liebe Gottes, die offenbar geworden ist in Christus Jesus^pIch bin überzeugt, dass die Leiden der gegenwärtigen Zeit nichts bedeuten im Vergleich zu der Herrlichkeit, die an uns offenbar werden soll. Denn die ganze Schöpfung wartet sehnsüchtig auf das Offenbarwerden der Söhne Gottes. Die Schöpfung ist der Vergänglichkeit unterworfen, nicht aus eigenem Willen, sondern durch den, der sie unterworfen hat; aber zugleich gab er ihr Hoffnung: Auch die Schöpfung soll von der Sklaverei und Verlorenheit befreit werden zur Freiheit und Herrlichkeit der Kinder Gottes. Denn wir wissen, dass die gesamte Schöpfung bis zum heutigen Tag seufzt und in Geburtswehen liegt. Aber auch wir, obwohl wir als Erstlingsgabe den Geist haben, seufzen in unserem Herzen und warten darauf, dass wir mit der Erlösung unseres Leibes als Söhne offenbar werden. Denn wir sind gerettet, doch in der Hoffnung. Hoffnung aber, die man schon erfüllt sieht, ist keine Hoffnung. Wie kann man auf etwas hoffen, das man sieht? Hoffen wir aber auf das, was wir nicht sehen, dann harren wir aus in Geduld.^pSo nimmt sich auch der Geist unserer Schwachheit an. Denn wir wissen nicht, worum wir in rechter Weise beten sollen; der Geist selber tritt jedoch für uns ein mit Seufzen, das wir nicht in Worte fassen können. Und Gott, der die Herzen erforscht, weiß, was die Absicht des Geistes ist: Er°tritt so, wie Gott es will, für die Heiligen ein. Wir wissen, dass Gott bei denen, die ihn lieben, alles zum Guten führt, bei denen, die nach seinem ewigen Plan berufen sind; denn alle, die er im Voraus erkannt hat, hat er auch im Voraus dazu bestimmt, an Wesen und Gestalt seines Sohnes teilzuhaben, damit dieser der Erstgeborene von vielen Brüdern sei. Die aber, die er vorausbestimmt hat, hat er auch berufen, und die er berufen hat, hat er auch gerecht gemacht; die er aber gerecht gemacht hat, die hat er auch verherrlicht.^pWas ergibt sich nun, wenn wir das alles bedenken? Ist Gott für uns, wer ist dann gegen uns? Er°hat seinen eigenen Sohn nicht verschont, sondern ihn für uns alle hingegeben – wie sollte er uns mit ihm nicht alles schenken? Wer kann die Auserwählten Gottes anklagen? Gott ist es, der gerecht macht. Wer kann sie verurteilen? Christus Jesus, der gestorben ist, mehr noch: der auferweckt worden ist, sitzt zur Rechten Gottes und tritt für uns ein. Was kann uns scheiden von der Liebe Christi? Bedrängnis oder Not oder Verfolgung, Hunger oder Kälte, Gefahr oder Schwert? In der Schrift steht: Um deinetwillen sind wir den ganzen Tag dem Tod ausgesetzt; wir werden behandelt wie Schafe, die man zum Schlachten bestimmt hat.^pDoch all das überwinden wir durch den, der uns geliebt hat.^pDenn ich bin gewiss: Weder Tod noch Leben, weder Engel noch Mächte, weder Gegenwärtiges noch Zukünftiges, weder Gewalten der Höhe oder Tiefe noch irgendeine andere Kreatur können uns scheiden von der Liebe Gottes, die in Christus Jesus ist, unserem Herrn.",
           "les_text_neu": "",
           "resp1": "Liebt eure Feinde, tut denen Gutes, die euch hassen, betet für die, die euch verfolgen und schmähen,",
           "resp2": "damit ihr Kinder eures Vaters werdet, der°im°Himmel ist.",
           "resp3": "Seid vollkommen, wie euer himmlischer Vater vollkommen ist,",
           "patr_autor": "Cyprian von Karthago (†°258)",
           "patr_werk": "Aus einem Brief. (Ep. 6,1–2)",
-          "patr_text": "^hWenn wir zu den Verheißungen des Herrn gelangen wollen, müssen wir den Herrn in allem nachahmen.^pIch grüße euch, liebe Brüder. Auch ich sehne mich danach, euch von Angesicht zu Angesicht zu sehen, aber der weite Weg gestattet mir nicht, zu euch zu kommen. Keine größere Freude könnte ich mir wünschen, als von euch umarmt zu werden, mit den Händen, die rein geblieben sind, mit denen ihr den Herrn im Glauben festgehalten und den Götzendienst zurückgewiesen habt.^pWas könnte liebenswerter sein, als euren Mund zu küssen, der mit herrlicher Stimme den Herrn bekannt hat, vor eure Augen zu treten, die sich von der Welt abgewandt haben und würdig geworden sind, Gott zu schauen?^pDa es mir aber nicht vergönnt ist, diese Freude mit euch zu teilen, schicke ich statt meiner für euer Ohr und Auge diesen Brief, mit dem ich euch ebenso beglückwünsche wie ermahne: Bleibt stark und standfest im Bekenntnis der überirdischen Herrlichkeit; schreitet in der Kraft des Geistes auf dem Weg der göttlichen Gnade voran, den ihr betreten habt, damit ihr den Siegeskranz erlangt. Der Herr wird euer Schützer und Führer sein gemäß seinem Wort: „Seht, ich bin bei euch alle Tage bis zum Ende der Welt“ {1#Mt 28, 20}.^pSelig der Kerker, den eure Haft erhellt hat! Selig der Kerker, der die Menschen Gottes zum Himmel entlässt! Finsternis, du bist leuchtender als die Sonne und heller als das irdische Licht, da in der Finsternis des Kerkers wurden eure Glieder als Tempel Gottes auferbaut und geheiligt durch das Zeugnis für Gottes Namen.^pIn Herz und Geist darf jetzt nichts anderes mehr Platz haben als Gottes Weisungen und die Gebote des Himmels, mit denen euch der Heilige Geist beständig durchatmet hat zur Kraft im Leiden. Keiner denke an Tod, sondern an die Unsterblichkeit, keiner an die Pein dieser Zeit, sondern an die ewige Herrlichkeit. Steht doch geschrieben: „Kostbar ist in den Augen des Herrn das Sterben seiner Frommen“ {2#Ps 116, 15} und: „Das Opfer, das Gott gefällt, ist ein zerknirschter Geist; ein zerbrochenes und zerschlagenes Herz wirst du, Gott, nicht verschmähen“ {3#Ps 51, 19}.^pUnd an anderer Stelle, wo die Heilige Schrift von den Qualen spricht, in denen die Zeugen Gottes geweiht und durch Bewährung im Leiden geheiligt werden, heißt es: „In den Augen der Menschen wurden sie gestraft, doch ihre Hoffnung ist voll Unsterblichkeit. Sie werden Völker richten und über Nationen herrschen, und der Herr wird ihr König sein in Ewigkeit“ {4#Weish 3, 4.8}.^pWenn ihr bedenkt, dass ihr mit Christus, dem Herrn, richten und herrschen werdet, könnt ihr nur jubeln und angesichts der Freude am Künftigen die Qualen der Gegenwart geringschätzen. Ihr wisst ja: Seit die Welt steht, ist es der Lauf der Dinge, dass die Gerechtigkeit es hier im Streit der Welt schwer hat. Wurde doch gleich zu Anfang der gerechte Abel ermordet und danach alle Gerechten und Apostel und Propheten, die Gott gesandt hat.^pIhnen allen hat der Herr in seiner Person ein Beispiel gegeben. Er hat gelehrt, dass in sein Reich nur jene gelangen, die ihm auf dem Weg gefolgt sind: „Wer sein Leben in dieser Welt liebt, verliert es. Wer aber sein Leben in dieser Welt hasst, wird es bewahren bis ins ewige Leben“ {5#Joh 12, 25} und: „Fürchtet euch nicht vor denen, die den Leib töten, die Seele aber nicht töten können, sondern fürchtet euch vielmehr vor dem, der Seele und Leib in der Hölle verderben kann“ {6#Mt 10, 28}.^pAuch Paulus mahnt uns: Wenn wir erlangen wollen, was der Herr uns verheißen hat, müssen wir ihn in allem nachahmen: „Wir sind Kinder Gottes. Sind wir aber Kinder, dann auch Erben; wir sind Erben Gottes und Miterben Christi, da wir mit ihm leiden, um auch mit ihm verherrlicht zu werden“ {7#Röm 8, 16-17}.",
+          "patr_text": "^hWenn wir zu den Verheißungen des Herrn gelangen wollen, müssen wir den Herrn in allem nachahmen.^pIch grüße euch, liebe Brüder. Auch ich sehne mich danach, euch von Angesicht zu Angesicht zu sehen, aber der weite Weg gestattet mir nicht, zu euch zu kommen. Keine größere Freude könnte ich mir wünschen, als von euch umarmt zu werden, mit den Händen, die rein geblieben sind, mit denen ihr den Herrn im Glauben festgehalten und den Götzendienst zurückgewiesen habt.^pWas könnte liebenswerter sein, als euren Mund zu küssen, der mit herrlicher Stimme den Herrn bekannt hat, vor eure Augen zu treten, die sich von der Welt abgewandt haben und würdig geworden sind, Gott zu schauen?^pDa es mir aber nicht vergönnt ist, diese Freude mit euch zu teilen, schicke ich statt meiner für euer Ohr und Auge diesen Brief, mit dem ich euch ebenso beglückwünsche wie ermahne: Bleibt stark und standfest im Bekenntnis der überirdischen Herrlichkeit; schreitet in der Kraft des Geistes auf dem Weg der göttlichen Gnade voran, den ihr betreten habt, damit ihr den Siegeskranz erlangt. Der Herr wird euer Schützer und Führer sein gemäß seinem Wort: „Seht, ich bin bei euch alle Tage bis zum Ende der Welt“ {1#Mt 28, 20}.^pSelig der Kerker, den eure Haft erhellt hat! Selig der Kerker, der die Menschen Gottes zum Himmel entlässt! Finsternis, du bist leuchtender als die Sonne und heller als das irdische Licht, da in der Finsternis des Kerkers wurden eure Glieder als Tempel Gottes auferbaut und geheiligt durch das Zeugnis für Gottes Namen.^pIn Herz und Geist darf jetzt nichts anderes mehr Platz haben als Gottes Weisungen und die Gebote des Himmels, mit denen euch der Heilige Geist beständig durchatmet hat zur Kraft im Leiden. Keiner denke an Tod, sondern an die Unsterblichkeit, keiner an die Pein dieser Zeit, sondern an die ewige Herrlichkeit. Steht doch geschrieben: „Kostbar ist in den Augen des Herrn das Sterben seiner Frommen“ {2#Ps 116, 15} und: „Das Opfer, das Gott gefällt, ist ein zerknirschter Geist; ein zerbrochenes und zerschlagenes Herz wirst du, Gott, nicht verschmähen“ {3#Ps 51, 19}.^pUnd an anderer Stelle, wo die Heilige Schrift von den Qualen spricht, in denen die Zeugen Gottes geweiht und durch Bewährung im Leiden geheiligt werden, heißt es: „In den Augen der Menschen wurden sie gestraft, doch ihre Hoffnung ist voll Unsterblichkeit. Sie werden Völker richten und über Nationen herrschen, und der Herr wird ihr König sein in Ewigkeit“ {4#Weish 3, 4.8}.^pWenn ihr bedenkt, dass ihr mit Christus, dem Herrn, richten und herrschen werdet, könnt ihr nur jubeln und angesichts der Freude am Künftigen die Qualen der Gegenwart geringschätzen. Ihr wisst ja: Seit die Welt steht, ist es der Lauf der Dinge, dass die Gerechtigkeit es hier im Streit der Welt schwer hat. Wurde doch gleich zu Anfang der gerechte Abel ermordet und danach alle Gerechten und Apostel und Propheten, die Gott gesandt hat.^pIhnen allen hat der Herr in seiner Person ein Beispiel gegeben. Er°hat gelehrt, dass in sein Reich nur jene gelangen, die ihm auf dem Weg gefolgt sind: „Wer sein Leben in dieser Welt liebt, verliert es. Wer aber sein Leben in dieser Welt hasst, wird es bewahren bis ins ewige Leben“ {5#Joh 12, 25} und: „Fürchtet euch nicht vor denen, die den Leib töten, die Seele aber nicht töten können, sondern fürchtet euch vielmehr vor dem, der Seele und Leib in der Hölle verderben kann“ {6#Mt 10, 28}.^pAuch Paulus mahnt uns: Wenn wir erlangen wollen, was der Herr uns verheißen hat, müssen wir ihn in allem nachahmen: „Wir sind Kinder Gottes. Sind wir aber Kinder, dann auch Erben; wir sind Erben Gottes und Miterben Christi, da wir mit ihm leiden, um auch mit ihm verherrlicht zu werden“ {7#Röm 8, 16-17}.",
           "patr_resp1": "Wenn wir in der Schlacht stehen und für den Glauben kämpfen, schaut Gott auf uns herab. Zuschauer sind die Engel, und auch Christus blickt auf uns.",
           "patr_resp2": "Welch erhabene Herrlichkeit, welche Glückseligkeit, in der Gegenwart Gottes zu kämpfen und von Christus, dem Richter, den Siegeskranz zu empfangen.^HALLo",
           "patr_resp3": "Wir wollen uns wappnen mit aller Kraft und uns zum Kampf rüsten mit lauterem Geist, zuversichtlichem Glauben und liebender Tugend.",
@@ -3482,8 +3482,8 @@ export const brevierData = {
           "mode3": "VII",
           "les_buch": "›2°Kor",
           "les_stelle": "1,3–5",
-          "les_text": "Gepriesen sei der Gott und Vater Jesu Christi, unseres Herrn, der Vater des Erbarmens und der Gott allen Trostes. Er tröstet uns in all unserer Not, damit auch wir die Kraft haben, alle zu trösten, die in Not sind, durch den Trost, mit dem auch wir von Gott getröstet werden. Wie uns nämlich die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil.",
-          "les_text_neu": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus, der Vater des Erbarmens und der Gott allen Trostes. Er tröstet uns in all unserer Not, damit auch wir die Kraft haben, alle zu trösten, die in Not sind, durch den Trost, mit dem auch wir von Gott getröstet werden. Wie uns nämlich die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil.",
+          "les_text": "Gepriesen sei der Gott und Vater Jesu Christi, unseres Herrn, der Vater des Erbarmens und der Gott allen Trostes. Er°tröstet uns in all unserer Not, damit auch wir die Kraft haben, alle zu trösten, die in Not sind, durch den Trost, mit dem auch wir von Gott getröstet werden. Wie uns nämlich die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil.",
+          "les_text_neu": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus, der Vater des Erbarmens und der Gott allen Trostes. Er°tröstet uns in all unserer Not, damit auch wir die Kraft haben, alle zu trösten, die in Not sind, durch den Trost, mit dem auch wir von Gott getröstet werden. Wie uns nämlich die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil.",
           "resp1": "Die Gerechten leben in Ewigkeit,",
           "resp2": "für immer wird der Herr ihr Lohn sein.",
           "resp3": "Sie empfangen das Reich der Herrlichkeit und die Krone der Schönheit.",
@@ -3518,7 +3518,7 @@ export const brevierData = {
           "les_text": "Der Gott aller Gnade, der euch in (der Gemeinschaft mit) Christus zu seiner ewigen Herrlichkeit berufen hat, wird euch, die ihr kurze Zeit leiden müsst, wieder aufrichten, stärken, kräftigen und auf festen Grund stellen. Sein ist die Macht in Ewigkeit. Amen.",
           "les_text_neu": "Der Gott aller Gnade, der euch in Christus zu seiner ewigen Herrlichkeit berufen hat, wird euch, die ihr kurze Zeit leiden müsst, wieder aufrichten, stärken, kräftigen und auf festen Grund stellen. Sein ist die Macht in Ewigkeit. Amen.",
           "resp0": "Die Heiligen vertrauen auf den Herrn.^HALLo",
-          "resp1": "Er gibt ihnen Kraft, und sie ermatten nicht.^HALLo",
+          "resp1": "Er°gibt ihnen Kraft, und sie ermatten nicht.^HALLo",
           "hymn_2_lat": 0.0,
           "ant0_lat": "Certámen forte dedit illis Dóminus, ut víncere scirent, quóniam ómnium poténtior est sapiéntia.^ALLo",
           "resp0_lat": "Sancti, qui sperant in Dómino.^ALLo",
@@ -3660,7 +3660,7 @@ export const brevierData = {
           "resp3": "Sie preisen, Herr, deinen heiligen Namen und loben deine schützende Hand.",
           "patr_autor": "Cyprian von Karthago (†°258)",
           "patr_werk": "Aus einem Brief. (Ep. 6,1–2)",
-          "patr_text": "^hWenn wir zu den Verheißungen des Herrn gelangen wollen, müssen wir den Herrn in allem nachahmen.^pIch grüße euch, liebe Brüder. Auch ich sehne mich danach, euch von Angesicht zu Angesicht zu sehen, aber der weite Weg gestattet mir nicht, zu euch zu kommen. Keine größere Freude könnte ich mir wünschen, als von euch umarmt zu werden, mit den Händen, die rein geblieben sind, mit denen ihr den Herrn im Glauben festgehalten und den Götzendienst zurückgewiesen habt.^pWas könnte liebenswerter sein, als euren Mund zu küssen, der mit herrlicher Stimme den Herrn bekannt hat, vor eure Augen zu treten, die sich von der Welt abgewandt haben und würdig geworden sind, Gott zu schauen?^pDa es mir aber nicht vergönnt ist, diese Freude mit euch zu teilen, schicke ich statt meiner für euer Ohr und Auge diesen Brief, mit dem ich euch ebenso beglückwünsche wie ermahne: Bleibt stark und standfest im Bekenntnis der überirdischen Herrlichkeit; schreitet in der Kraft des Geistes auf dem Weg der göttlichen Gnade voran, den ihr betreten habt, damit ihr den Siegeskranz erlangt. Der Herr wird euer Schützer und Führer sein gemäß seinem Wort: „Seht, ich bin bei euch alle Tage bis zum Ende der Welt“ {1#Mt 28, 20}.^pSelig der Kerker, den eure Haft erhellt hat! Selig der Kerker, der die Menschen Gottes zum Himmel entlässt! Finsternis, du bist leuchtender als die Sonne und heller als das irdische Licht, da in der Finsternis des Kerkers wurden eure Glieder als Tempel Gottes auferbaut und geheiligt durch das Zeugnis für Gottes Namen.^pIn Herz und Geist darf jetzt nichts anderes mehr Platz haben als Gottes Weisungen und die Gebote des Himmels, mit denen euch der Heilige Geist beständig durchatmet hat zur Kraft im Leiden. Keiner denke an Tod, sondern an die Unsterblichkeit, keiner an die Pein dieser Zeit, sondern an die ewige Herrlichkeit. Steht doch geschrieben: „Kostbar ist in den Augen des Herrn das Sterben seiner Frommen“ {2#Ps 116, 15} und: „Das Opfer, das Gott gefällt, ist ein zerknirschter Geist; ein zerbrochenes und zerschlagenes Herz wirst du, Gott, nicht verschmähen“ {3#Ps 51, 19}.^pUnd an anderer Stelle, wo die Heilige Schrift von den Qualen spricht, in denen die Zeugen Gottes geweiht und durch Bewährung im Leiden geheiligt werden, heißt es: „In den Augen der Menschen wurden sie gestraft, doch ihre Hoffnung ist voll Unsterblichkeit. Sie werden Völker richten und über Nationen herrschen, und der Herr wird ihr König sein in Ewigkeit“ {4#Weish 3, 4.8}.^pWenn ihr bedenkt, dass ihr mit Christus, dem Herrn, richten und herrschen werdet, könnt ihr nur jubeln und angesichts der Freude am Künftigen die Qualen der Gegenwart geringschätzen. Ihr wisst ja: Seit die Welt steht, ist es der Lauf der Dinge, dass die Gerechtigkeit es hier im Streit der Welt schwer hat. Wurde doch gleich zu Anfang der gerechte Abel ermordet und danach alle Gerechten und Apostel und Propheten, die Gott gesandt hat.^pIhnen allen hat der Herr in seiner Person ein Beispiel gegeben. Er hat gelehrt, dass in sein Reich nur jene gelangen, die ihm auf dem Weg gefolgt sind: „Wer sein Leben in dieser Welt liebt, verliert es. Wer aber sein Leben in dieser Welt hasst, wird es bewahren bis ins ewige Leben“ {5#Joh 12, 25} und: „Fürchtet euch nicht vor denen, die den Leib töten, die Seele aber nicht töten können, sondern fürchtet euch vielmehr vor dem, der Seele und Leib in der Hölle verderben kann“ {6#Mt 10, 28}.^pAuch Paulus mahnt uns: Wenn wir erlangen wollen, was der Herr uns verheißen hat, müssen wir ihn in allem nachahmen: „Wir sind Kinder Gottes. Sind wir aber Kinder, dann auch Erben; wir sind Erben Gottes und Miterben Christi, da wir mit ihm leiden, um auch mit ihm verherrlicht zu werden“ {7#Röm 8, 16-17}.",
+          "patr_text": "^hWenn wir zu den Verheißungen des Herrn gelangen wollen, müssen wir den Herrn in allem nachahmen.^pIch grüße euch, liebe Brüder. Auch ich sehne mich danach, euch von Angesicht zu Angesicht zu sehen, aber der weite Weg gestattet mir nicht, zu euch zu kommen. Keine größere Freude könnte ich mir wünschen, als von euch umarmt zu werden, mit den Händen, die rein geblieben sind, mit denen ihr den Herrn im Glauben festgehalten und den Götzendienst zurückgewiesen habt.^pWas könnte liebenswerter sein, als euren Mund zu küssen, der mit herrlicher Stimme den Herrn bekannt hat, vor eure Augen zu treten, die sich von der Welt abgewandt haben und würdig geworden sind, Gott zu schauen?^pDa es mir aber nicht vergönnt ist, diese Freude mit euch zu teilen, schicke ich statt meiner für euer Ohr und Auge diesen Brief, mit dem ich euch ebenso beglückwünsche wie ermahne: Bleibt stark und standfest im Bekenntnis der überirdischen Herrlichkeit; schreitet in der Kraft des Geistes auf dem Weg der göttlichen Gnade voran, den ihr betreten habt, damit ihr den Siegeskranz erlangt. Der Herr wird euer Schützer und Führer sein gemäß seinem Wort: „Seht, ich bin bei euch alle Tage bis zum Ende der Welt“ {1#Mt 28, 20}.^pSelig der Kerker, den eure Haft erhellt hat! Selig der Kerker, der die Menschen Gottes zum Himmel entlässt! Finsternis, du bist leuchtender als die Sonne und heller als das irdische Licht, da in der Finsternis des Kerkers wurden eure Glieder als Tempel Gottes auferbaut und geheiligt durch das Zeugnis für Gottes Namen.^pIn Herz und Geist darf jetzt nichts anderes mehr Platz haben als Gottes Weisungen und die Gebote des Himmels, mit denen euch der Heilige Geist beständig durchatmet hat zur Kraft im Leiden. Keiner denke an Tod, sondern an die Unsterblichkeit, keiner an die Pein dieser Zeit, sondern an die ewige Herrlichkeit. Steht doch geschrieben: „Kostbar ist in den Augen des Herrn das Sterben seiner Frommen“ {2#Ps 116, 15} und: „Das Opfer, das Gott gefällt, ist ein zerknirschter Geist; ein zerbrochenes und zerschlagenes Herz wirst du, Gott, nicht verschmähen“ {3#Ps 51, 19}.^pUnd an anderer Stelle, wo die Heilige Schrift von den Qualen spricht, in denen die Zeugen Gottes geweiht und durch Bewährung im Leiden geheiligt werden, heißt es: „In den Augen der Menschen wurden sie gestraft, doch ihre Hoffnung ist voll Unsterblichkeit. Sie werden Völker richten und über Nationen herrschen, und der Herr wird ihr König sein in Ewigkeit“ {4#Weish 3, 4.8}.^pWenn ihr bedenkt, dass ihr mit Christus, dem Herrn, richten und herrschen werdet, könnt ihr nur jubeln und angesichts der Freude am Künftigen die Qualen der Gegenwart geringschätzen. Ihr wisst ja: Seit die Welt steht, ist es der Lauf der Dinge, dass die Gerechtigkeit es hier im Streit der Welt schwer hat. Wurde doch gleich zu Anfang der gerechte Abel ermordet und danach alle Gerechten und Apostel und Propheten, die Gott gesandt hat.^pIhnen allen hat der Herr in seiner Person ein Beispiel gegeben. Er°hat gelehrt, dass in sein Reich nur jene gelangen, die ihm auf dem Weg gefolgt sind: „Wer sein Leben in dieser Welt liebt, verliert es. Wer aber sein Leben in dieser Welt hasst, wird es bewahren bis ins ewige Leben“ {5#Joh 12, 25} und: „Fürchtet euch nicht vor denen, die den Leib töten, die Seele aber nicht töten können, sondern fürchtet euch vielmehr vor dem, der Seele und Leib in der Hölle verderben kann“ {6#Mt 10, 28}.^pAuch Paulus mahnt uns: Wenn wir erlangen wollen, was der Herr uns verheißen hat, müssen wir ihn in allem nachahmen: „Wir sind Kinder Gottes. Sind wir aber Kinder, dann auch Erben; wir sind Erben Gottes und Miterben Christi, da wir mit ihm leiden, um auch mit ihm verherrlicht zu werden“ {7#Röm 8, 16-17}.",
           "patr_resp1": "Wenn wir in der Schlacht stehen und für den Glauben kämpfen, schaut Gott auf uns herab. Zuschauer sind die Engel, und auch Christus blickt auf uns.",
           "patr_resp2": "Welch erhabene Herrlichkeit, welche Glückseligkeit, in der Gegenwart Gottes zu kämpfen und von Christus, dem Richter, den Siegeskranz zu empfangen.^HALLo",
           "patr_resp3": "Wir wollen uns wappnen mit aller Kraft und uns zum Kampf rüsten mit lauterem Geist, zuversichtlichem Glauben und liebender Tugend.",
@@ -3772,7 +3772,7 @@ export const brevierData = {
           "resp3": "Ein Geist und ein Glaube war in ihnen.",
           "patr_autor": "Cyprian von Karthago (†°258)",
           "patr_werk": "Aus einem Brief. (Ep. 6,1–2)",
-          "patr_text": "^hWenn wir zu den Verheißungen des Herrn gelangen wollen, müssen wir den Herrn in allem nachahmen.^pIch grüße euch, liebe Brüder. Auch ich sehne mich danach, euch von Angesicht zu Angesicht zu sehen, aber der weite Weg gestattet mir nicht, zu euch zu kommen. Keine größere Freude könnte ich mir wünschen, als von euch umarmt zu werden, mit den Händen, die rein geblieben sind, mit denen ihr den Herrn im Glauben festgehalten und den Götzendienst zurückgewiesen habt.^pWas könnte liebenswerter sein, als euren Mund zu küssen, der mit herrlicher Stimme den Herrn bekannt hat, vor eure Augen zu treten, die sich von der Welt abgewandt haben und würdig geworden sind, Gott zu schauen?^pDa es mir aber nicht vergönnt ist, diese Freude mit euch zu teilen, schicke ich statt meiner für euer Ohr und Auge diesen Brief, mit dem ich euch ebenso beglückwünsche wie ermahne: Bleibt stark und standfest im Bekenntnis der überirdischen Herrlichkeit; schreitet in der Kraft des Geistes auf dem Weg der göttlichen Gnade voran, den ihr betreten habt, damit ihr den Siegeskranz erlangt. Der Herr wird euer Schützer und Führer sein gemäß seinem Wort: „Seht, ich bin bei euch alle Tage bis zum Ende der Welt“ {1#Mt 28, 20}.^pSelig der Kerker, den eure Haft erhellt hat! Selig der Kerker, der die Menschen Gottes zum Himmel entlässt! Finsternis, du bist leuchtender als die Sonne und heller als das irdische Licht, da in der Finsternis des Kerkers wurden eure Glieder als Tempel Gottes auferbaut und geheiligt durch das Zeugnis für Gottes Namen.^pIn Herz und Geist darf jetzt nichts anderes mehr Platz haben als Gottes Weisungen und die Gebote des Himmels, mit denen euch der Heilige Geist beständig durchatmet hat zur Kraft im Leiden. Keiner denke an Tod, sondern an die Unsterblichkeit, keiner an die Pein dieser Zeit, sondern an die ewige Herrlichkeit. Steht doch geschrieben: „Kostbar ist in den Augen des Herrn das Sterben seiner Frommen“ {2#Ps 116, 15} und: „Das Opfer, das Gott gefällt, ist ein zerknirschter Geist; ein zerbrochenes und zerschlagenes Herz wirst du, Gott, nicht verschmähen“ {3#Ps 51, 19}.^pUnd an anderer Stelle, wo die Heilige Schrift von den Qualen spricht, in denen die Zeugen Gottes geweiht und durch Bewährung im Leiden geheiligt werden, heißt es: „In den Augen der Menschen wurden sie gestraft, doch ihre Hoffnung ist voll Unsterblichkeit. Sie werden Völker richten und über Nationen herrschen, und der Herr wird ihr König sein in Ewigkeit“ {4#Weish 3, 4.8}.^pWenn ihr bedenkt, dass ihr mit Christus, dem Herrn, richten und herrschen werdet, könnt ihr nur jubeln und angesichts der Freude am Künftigen die Qualen der Gegenwart geringschätzen. Ihr wisst ja: Seit die Welt steht, ist es der Lauf der Dinge, dass die Gerechtigkeit es hier im Streit der Welt schwer hat. Wurde doch gleich zu Anfang der gerechte Abel ermordet und danach alle Gerechten und Apostel und Propheten, die Gott gesandt hat.^pIhnen allen hat der Herr in seiner Person ein Beispiel gegeben. Er hat gelehrt, dass in sein Reich nur jene gelangen, die ihm auf dem Weg gefolgt sind: „Wer sein Leben in dieser Welt liebt, verliert es. Wer aber sein Leben in dieser Welt hasst, wird es bewahren bis ins ewige Leben“ {5#Joh 12, 25} und: „Fürchtet euch nicht vor denen, die den Leib töten, die Seele aber nicht töten können, sondern fürchtet euch vielmehr vor dem, der Seele und Leib in der Hölle verderben kann“ {6#Mt 10, 28}.^pAuch Paulus mahnt uns: Wenn wir erlangen wollen, was der Herr uns verheißen hat, müssen wir ihn in allem nachahmen: „Wir sind Kinder Gottes. Sind wir aber Kinder, dann auch Erben; wir sind Erben Gottes und Miterben Christi, da wir mit ihm leiden, um auch mit ihm verherrlicht zu werden“ {7#Röm 8, 16-17}.",
+          "patr_text": "^hWenn wir zu den Verheißungen des Herrn gelangen wollen, müssen wir den Herrn in allem nachahmen.^pIch grüße euch, liebe Brüder. Auch ich sehne mich danach, euch von Angesicht zu Angesicht zu sehen, aber der weite Weg gestattet mir nicht, zu euch zu kommen. Keine größere Freude könnte ich mir wünschen, als von euch umarmt zu werden, mit den Händen, die rein geblieben sind, mit denen ihr den Herrn im Glauben festgehalten und den Götzendienst zurückgewiesen habt.^pWas könnte liebenswerter sein, als euren Mund zu küssen, der mit herrlicher Stimme den Herrn bekannt hat, vor eure Augen zu treten, die sich von der Welt abgewandt haben und würdig geworden sind, Gott zu schauen?^pDa es mir aber nicht vergönnt ist, diese Freude mit euch zu teilen, schicke ich statt meiner für euer Ohr und Auge diesen Brief, mit dem ich euch ebenso beglückwünsche wie ermahne: Bleibt stark und standfest im Bekenntnis der überirdischen Herrlichkeit; schreitet in der Kraft des Geistes auf dem Weg der göttlichen Gnade voran, den ihr betreten habt, damit ihr den Siegeskranz erlangt. Der Herr wird euer Schützer und Führer sein gemäß seinem Wort: „Seht, ich bin bei euch alle Tage bis zum Ende der Welt“ {1#Mt 28, 20}.^pSelig der Kerker, den eure Haft erhellt hat! Selig der Kerker, der die Menschen Gottes zum Himmel entlässt! Finsternis, du bist leuchtender als die Sonne und heller als das irdische Licht, da in der Finsternis des Kerkers wurden eure Glieder als Tempel Gottes auferbaut und geheiligt durch das Zeugnis für Gottes Namen.^pIn Herz und Geist darf jetzt nichts anderes mehr Platz haben als Gottes Weisungen und die Gebote des Himmels, mit denen euch der Heilige Geist beständig durchatmet hat zur Kraft im Leiden. Keiner denke an Tod, sondern an die Unsterblichkeit, keiner an die Pein dieser Zeit, sondern an die ewige Herrlichkeit. Steht doch geschrieben: „Kostbar ist in den Augen des Herrn das Sterben seiner Frommen“ {2#Ps 116, 15} und: „Das Opfer, das Gott gefällt, ist ein zerknirschter Geist; ein zerbrochenes und zerschlagenes Herz wirst du, Gott, nicht verschmähen“ {3#Ps 51, 19}.^pUnd an anderer Stelle, wo die Heilige Schrift von den Qualen spricht, in denen die Zeugen Gottes geweiht und durch Bewährung im Leiden geheiligt werden, heißt es: „In den Augen der Menschen wurden sie gestraft, doch ihre Hoffnung ist voll Unsterblichkeit. Sie werden Völker richten und über Nationen herrschen, und der Herr wird ihr König sein in Ewigkeit“ {4#Weish 3, 4.8}.^pWenn ihr bedenkt, dass ihr mit Christus, dem Herrn, richten und herrschen werdet, könnt ihr nur jubeln und angesichts der Freude am Künftigen die Qualen der Gegenwart geringschätzen. Ihr wisst ja: Seit die Welt steht, ist es der Lauf der Dinge, dass die Gerechtigkeit es hier im Streit der Welt schwer hat. Wurde doch gleich zu Anfang der gerechte Abel ermordet und danach alle Gerechten und Apostel und Propheten, die Gott gesandt hat.^pIhnen allen hat der Herr in seiner Person ein Beispiel gegeben. Er°hat gelehrt, dass in sein Reich nur jene gelangen, die ihm auf dem Weg gefolgt sind: „Wer sein Leben in dieser Welt liebt, verliert es. Wer aber sein Leben in dieser Welt hasst, wird es bewahren bis ins ewige Leben“ {5#Joh 12, 25} und: „Fürchtet euch nicht vor denen, die den Leib töten, die Seele aber nicht töten können, sondern fürchtet euch vielmehr vor dem, der Seele und Leib in der Hölle verderben kann“ {6#Mt 10, 28}.^pAuch Paulus mahnt uns: Wenn wir erlangen wollen, was der Herr uns verheißen hat, müssen wir ihn in allem nachahmen: „Wir sind Kinder Gottes. Sind wir aber Kinder, dann auch Erben; wir sind Erben Gottes und Miterben Christi, da wir mit ihm leiden, um auch mit ihm verherrlicht zu werden“ {7#Röm 8, 16-17}.",
           "patr_resp1": "Wenn wir in der Schlacht stehen und für den Glauben kämpfen, schaut Gott auf uns herab. Zuschauer sind die Engel, und auch Christus blickt auf uns.",
           "patr_resp2": "Welch erhabene Herrlichkeit, welche Glückseligkeit, in der Gegenwart Gottes zu kämpfen und von Christus, dem Richter, den Siegeskranz zu empfangen.^HALLo",
           "patr_resp3": "Wir wollen uns wappnen mit aller Kraft und uns zum Kampf rüsten mit lauterem Geist, zuversichtlichem Glauben und liebender Tugend.",
@@ -3846,7 +3846,7 @@ export const brevierData = {
           "resp1": "Herr, du hast ihn gekrönt",
           "resp2": "mit°Herrlichkeit°und°Ehre.",
           "resp3": "Du hast ihn eingesetzt als Herrscher über das Werk deiner Hände.",
-          "antev": "Für das Gesetz seines Gottes hat dieser Heilige gekämpft bis in den Tod. Er schreckte nicht zurück vor seinen Feinden; denn er stand auf festem Grund.",
+          "antev": "Für das Gesetz seines Gottes hat dieser Heilige gekämpft bis in den Tod. Er°schreckte nicht zurück vor seinen Feinden; denn er stand auf festem Grund.",
           "modeev": "IIc",
           "bitten_e": "Lasst uns zu Jesus Christus beten, dem König der Märtyrer:",
           "bitten_r": "Herr Jesus Christus, wir preisen dich.",
@@ -3892,7 +3892,7 @@ export const brevierData = {
           "resp3": "Selig, die um der Gerechtigkeit willen verfolgt werden; denn ihnen gehört das Himmelreich.",
           "patr_autor": "Augustinus (†°430)",
           "patr_werk": "Aus einer Predigt zu einem Märtyrergedenken. (Sermo 329,1–2)",
-          "patr_text": "^hKostbar ist der Tod der Märtyrer, erkauft um den Preis des Todes Christi.^pDie ruhmreichen Taten der heiligen Märtyrer, die überall in der Kirche blühen, bezeugen uns, wie wahr das ist, was wir gesungen haben: „Kostbar ist in den Augen des Herrn das Sterben seiner Frommen“ {1#Ps 116,15}; denn es ist kostbar in unseren Augen und in den Augen dessen, für dessen Namen es erlitten wird.^pDer Preis für solch kostbares Sterben ist der Tod eines einzigen. Wie viele Tote hat der eine durch seinen Tod erkauft, ohne den das Samenkorn nicht vielfältige Frucht gebracht hätte! Ihr habt seine Worte gehört, als er sich seinem Leiden, nämlich unserer Erlösung, näherte: „Wenn das Weizenkorn nicht in die Erde fällt und stirbt, bleibt es allein. Wenn es aber stirbt, bringt es reiche Frucht“ {2#Joh 12,24}.^pAm Kreuz vollzog er einen erhabenen Tausch; dort wurde der Beutel mit unserem Kaufpreis geöffnet: Als seine Seite von der Lanze der Soldaten geöffnet wurde, floss der Kaufpreis für die ganze Welt heraus.^pLosgekauft wurden die Gläubigen und die Märtyrer; der Glaube der Märtyrer aber hat sich bewährt; davon zeugt das Blut. Was ihnen anvertraut war, haben sie zurückgezahlt.^pAnderswo heißt es: „Wenn du zu Tische sitzt bei einem Großen, achte genau darauf, was vor dir steht“ {3#Sir 31,12}; denn das Entsprechende musst du bieten. Groß ist die Tafel, an welcher der Herr des Tisches selber die Speise ist. Keiner speist seine Gäste mit sich selbst; Christus der Herr aber tut es. Er lädt ein; er ist Speise und Trank. Die Märtyrer haben begriffen, was sie empfingen und tranken, und sich selbst dafür wiedergegeben.^pDoch wie hätten sie wiedergeben können, hätte es nicht jener zuvor gegeben und zur Rückgabe anvertraut? „Kostbar ist in den Augen des Herrn das Sterben seiner Frommen“, das wir gesungen haben. Was will er von uns? Da hat ein Mensch darauf geachtet, wie groß die Gaben sind, die er von Gott empfangen hat. Er schaute sich um, was für große Gaben er von dem Geber des Allherrschenden er erhielt: Dieser hat ihn erschaffen, hat den Verlorenen gesucht, dem Wiedergefundenen vergeben, die schwachen Kräfte des Kämpfenden gestärkt, sich dem Gefährdeten nicht entzogen, den Sieger gekrönt und als Lohn sich selbst gegeben. Auf dies alles hat jener geachtet und ausgerufen: „Wie kann ich dem Herrn all das vergelten, was er mir Gutes getan hat? Ich will den Kelch des Heils erheben“ {4#Ps 116,12-13}.^pWas für ein Kelch ist das? Der bittere und heilbringende Kelch des Leidens, der Kelch, den ein Kranker sich sträuben würde, würde ihn nicht zuvor der Arzt trinken. Er ist selber dieser Kelch. Wir erkennen diesen Kelch am Munde Christi, der sagt: „Vater, wenn es möglich ist, gehe dieser Kelch an mir vorüber“ {5#Mt 26,39}.^pVom Kelch selbst sagten die Märtyrer: „Ich will den Kelch des Heils erheben und anrufen den Namen des Herrn“ {6#Ps 116,13}. Du fürchtest also nicht, dass du dabei versagst? Nein, antwortet er. Weshalb? Weil „ich anrufe den Namen des Herrn“. Wie könnten die Märtyrer siegen, siegte nicht in den Märtyrern er, der gesagt hat: „Habt Mut! Ich habe die Welt besiegt“ {7#Joh 16,33}. Der Herrscher der Himmel regierte ihr Herz und ihre Zunge; durch sie überwand er auf Erden den Teufel und krönte im Himmel die Märtyrer.^pSelig, die so den Kelch tranken! Vorüber sind ihre Leiden, und sie empfingen den Ehrenkranz. Habt also acht, meine Lieben: Was ihr mit den Augen nicht wahrnehmen könnt, bedenkt mit Geist und Seele und seht, dass „kostbar ist in den Augen des Herrn das Sterben seiner Frommen“.",
+          "patr_text": "^hKostbar ist der Tod der Märtyrer, erkauft um den Preis des Todes Christi.^pDie ruhmreichen Taten der heiligen Märtyrer, die überall in der Kirche blühen, bezeugen uns, wie wahr das ist, was wir gesungen haben: „Kostbar ist in den Augen des Herrn das Sterben seiner Frommen“ {1#Ps 116,15}; denn es ist kostbar in unseren Augen und in den Augen dessen, für dessen Namen es erlitten wird.^pDer Preis für solch kostbares Sterben ist der Tod eines einzigen. Wie viele Tote hat der eine durch seinen Tod erkauft, ohne den das Samenkorn nicht vielfältige Frucht gebracht hätte! Ihr habt seine Worte gehört, als er sich seinem Leiden, nämlich unserer Erlösung, näherte: „Wenn das Weizenkorn nicht in die Erde fällt und stirbt, bleibt es allein. Wenn es aber stirbt, bringt es reiche Frucht“ {2#Joh 12,24}.^pAm Kreuz vollzog er einen erhabenen Tausch; dort wurde der Beutel mit unserem Kaufpreis geöffnet: Als seine Seite von der Lanze der Soldaten geöffnet wurde, floss der Kaufpreis für die ganze Welt heraus.^pLosgekauft wurden die Gläubigen und die Märtyrer; der Glaube der Märtyrer aber hat sich bewährt; davon zeugt das Blut. Was ihnen anvertraut war, haben sie zurückgezahlt.^pAnderswo heißt es: „Wenn du zu Tische sitzt bei einem Großen, achte genau darauf, was vor dir steht“ {3#Sir 31,12}; denn das Entsprechende musst du bieten. Groß ist die Tafel, an welcher der Herr des Tisches selber die Speise ist. Keiner speist seine Gäste mit sich selbst; Christus der Herr aber tut es. Er°lädt ein; er ist Speise und Trank. Die Märtyrer haben begriffen, was sie empfingen und tranken, und sich selbst dafür wiedergegeben.^pDoch wie hätten sie wiedergeben können, hätte es nicht jener zuvor gegeben und zur Rückgabe anvertraut? „Kostbar ist in den Augen des Herrn das Sterben seiner Frommen“, das wir gesungen haben. Was will er von uns? Da hat ein Mensch darauf geachtet, wie groß die Gaben sind, die er von Gott empfangen hat. Er°schaute sich um, was für große Gaben er von dem Geber des Allherrschenden er erhielt: Dieser hat ihn erschaffen, hat den Verlorenen gesucht, dem Wiedergefundenen vergeben, die schwachen Kräfte des Kämpfenden gestärkt, sich dem Gefährdeten nicht entzogen, den Sieger gekrönt und als Lohn sich selbst gegeben. Auf dies alles hat jener geachtet und ausgerufen: „Wie kann ich dem Herrn all das vergelten, was er mir Gutes getan hat? Ich will den Kelch des Heils erheben“ {4#Ps 116,12-13}.^pWas für ein Kelch ist das? Der bittere und heilbringende Kelch des Leidens, der Kelch, den ein Kranker sich sträuben würde, würde ihn nicht zuvor der Arzt trinken. Er°ist selber dieser Kelch. Wir erkennen diesen Kelch am Munde Christi, der sagt: „Vater, wenn es möglich ist, gehe dieser Kelch an mir vorüber“ {5#Mt 26,39}.^pVom Kelch selbst sagten die Märtyrer: „Ich will den Kelch des Heils erheben und anrufen den Namen des Herrn“ {6#Ps 116,13}. Du fürchtest also nicht, dass du dabei versagst? Nein, antwortet er. Weshalb? Weil „ich anrufe den Namen des Herrn“. Wie könnten die Märtyrer siegen, siegte nicht in den Märtyrern er, der gesagt hat: „Habt Mut! Ich habe die Welt besiegt“ {7#Joh 16,33}. Der Herrscher der Himmel regierte ihr Herz und ihre Zunge; durch sie überwand er auf Erden den Teufel und krönte im Himmel die Märtyrer.^pSelig, die so den Kelch tranken! Vorüber sind ihre Leiden, und sie empfingen den Ehrenkranz. Habt also acht, meine Lieben: Was ihr mit den Augen nicht wahrnehmen könnt, bedenkt mit Geist und Seele und seht, dass „kostbar ist in den Augen des Herrn das Sterben seiner Frommen“.",
           "patr_resp1": "Ich habe den guten Kampf gekämpft, den Lauf vollendet, die Treue gehalten.",
           "patr_resp2": "Schon jetzt liegt für mich der Kranz der Gerechtigkeit bereit.^HALLo",
           "patr_resp3": "Ich sehe alles als Verlust an, weil die Erkenntnis Christi Jesu, meines Herrn, alles übertrifft. Christus will ich erkennen und die Gemeinschaft mit seinen Leiden; sein Tod soll mich prägen.",
@@ -3928,8 +3928,8 @@ export const brevierData = {
           "mode3": "VII",
           "les_buch": "›2°Kor",
           "les_stelle": "1,3–5",
-          "les_text": "Gepriesen sei der Gott und Vater Jesu Christi, unseres Herrn, der Vater des Erbarmens und der Gott allen Trostes. Er tröstet uns in all unserer Not, damit auch wir die Kraft haben, alle zu trösten, die in Not sind, durch den Trost, mit dem auch wir von Gott getröstet werden. Wie uns nämlich die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil.",
-          "les_text_neu": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus, der Vater des Erbarmens und der Gott allen Trostes. Er tröstet uns in all unserer Not, damit auch wir die Kraft haben, alle zu trösten, die in Not sind, durch den Trost, mit dem auch wir von Gott getröstet werden. Wie uns nämlich die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil.",
+          "les_text": "Gepriesen sei der Gott und Vater Jesu Christi, unseres Herrn, der Vater des Erbarmens und der Gott allen Trostes. Er°tröstet uns in all unserer Not, damit auch wir die Kraft haben, alle zu trösten, die in Not sind, durch den Trost, mit dem auch wir von Gott getröstet werden. Wie uns nämlich die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil.",
+          "les_text_neu": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus, der Vater des Erbarmens und der Gott allen Trostes. Er°tröstet uns in all unserer Not, damit auch wir die Kraft haben, alle zu trösten, die in Not sind, durch den Trost, mit dem auch wir von Gott getröstet werden. Wie uns nämlich die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil.",
           "resp1": "Siehe, Gott ist mein Retter,",
           "resp2": "der Herr ist meine Kraft und Stärke.",
           "resp3": "Der Herr ist mein Helfer, was können Menschen mir antun?",
@@ -4252,7 +4252,7 @@ export const brevierData = {
           "hymn_nacht": 0.0,
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "51,1–12",
-          "les_text": "^hDanklied^pIch will dich preisen, mein Herr und König, ich will dich loben, Gott meines Heils. Ich will deinen Namen verkünden, du Hort meines Lebens, denn du hast mich vom Tod errettet. Du hast meinen Leib vor dem Grab bewahrt, meinen Fuß dem Griff der Unterwelt entrissen. Du hast mich befreit von der Geißel böser Zungen, von den Lippen treuloser Lügner. Gegen meine Widersacher standest du mir zur Seite, in deiner großen Huld hast du mir geholfen aus der Schlinge derer, die auf meinen Fall lauern, aus der Hand jener, die mir nach dem Leben trachten.^pAus vielen Nöten hast du mich erlöst, aus der Bedrängnis der Flammen, die mich umringten, aus Gluten, die nicht (wirklich) geschürt, aus dem Schoß der Flut, nicht (wirklich) von Wasser, (sondern) von schändlichen Lippen und Erfindern von Lüge, von den Pfeilen der falschen Zunge.^pSchon war ich dem Tod nahe und mein Leben den Tiefen der Unterwelt. Ich wandte mich nach allen Seiten und fand keinen Helfer, ich spähte nach einem Beistand, doch keiner war da. Da dachte ich an das Erbarmen des Herrn, an die Taten seiner Huld, die seit Ewigkeit bestehen. Er hilft allen, die auf ihn vertrauen, und erlöst sie aus jeder Gefahr. So erhob ich von der Erde meine Stimme, ich schrie von den Toren der Unterwelt her. Ich rief:^pHerr, mein Vater bist du,^lmein Gott, mein rettender Held.^lVerlass mich nicht am Tag der Not,^lam Tag der Vernichtung und Verwüstung!^l Deinen Namen will ich allzeit loben,^lan dich denken im Gebet.^pDa hörte der Herr meine Stimme^lund achtete auf mein Flehen.^l Er erlöste mich von allem Unheil^lund rettete mich am Tag der Not.^lDarum danke ich dem Herrn^lund will seinen Namen loben und verherrlichen.",
+          "les_text": "^hDanklied^pIch will dich preisen, mein Herr und König, ich will dich loben, Gott meines Heils. Ich will deinen Namen verkünden, du Hort meines Lebens, denn du hast mich vom Tod errettet. Du hast meinen Leib vor dem Grab bewahrt, meinen Fuß dem Griff der Unterwelt entrissen. Du hast mich befreit von der Geißel böser Zungen, von den Lippen treuloser Lügner. Gegen meine Widersacher standest du mir zur Seite, in deiner großen Huld hast du mir geholfen aus der Schlinge derer, die auf meinen Fall lauern, aus der Hand jener, die mir nach dem Leben trachten.^pAus vielen Nöten hast du mich erlöst, aus der Bedrängnis der Flammen, die mich umringten, aus Gluten, die nicht (wirklich) geschürt, aus dem Schoß der Flut, nicht (wirklich) von Wasser, (sondern) von schändlichen Lippen und Erfindern von Lüge, von den Pfeilen der falschen Zunge.^pSchon war ich dem Tod nahe und mein Leben den Tiefen der Unterwelt. Ich wandte mich nach allen Seiten und fand keinen Helfer, ich spähte nach einem Beistand, doch keiner war da. Da dachte ich an das Erbarmen des Herrn, an die Taten seiner Huld, die seit Ewigkeit bestehen. Er°hilft allen, die auf ihn vertrauen, und erlöst sie aus jeder Gefahr. So erhob ich von der Erde meine Stimme, ich schrie von den Toren der Unterwelt her. Ich rief:^pHerr, mein Vater bist du,^lmein Gott, mein rettender Held.^lVerlass mich nicht am Tag der Not,^lam Tag der Vernichtung und Verwüstung!^l Deinen Namen will ich allzeit loben,^lan dich denken im Gebet.^pDa hörte der Herr meine Stimme^lund achtete auf mein Flehen.^l Er°erlöste mich von allem Unheil^lund rettete mich am Tag der Not.^lDarum danke ich dem Herrn^lund will seinen Namen loben und verherrlichen.",
           "les_text_neu": "",
           "resp1": "Ich will deinen Namen verkünden, Herr, du Hort meines Lebens.",
           "resp2": "Denn du hast mich vom Tod errettet.",
@@ -4280,7 +4280,7 @@ export const brevierData = {
           "les_text_neu": "",
           "resp1": "Siehe, Gott ist mein Retter,",
           "resp2": "der Herr ist meine Kraft und Stärke.",
-          "resp3": "Er ist mein Helfer. Was können Menschen mir antun?",
+          "resp3": "Er°ist mein Helfer. Was können Menschen mir antun?",
           "antev": "Die Pforten des Himmels taten sich auf für den heiligen Stephanus: Als erster empfing er den Siegeskranz der Märtyrer.",
           "modeev": "VII",
           "oration": "Allmächtiger Gott, wir ehren am heutigen Fest den ersten Märtyrer deiner Kirche. Gib, dass auch wir unsere Feinde lieben und so das Beispiel des heiligen Stephanus nachahmen, der sterbend für seine Verfolger gebetet hat.^ORV",
@@ -4559,7 +4559,7 @@ export const brevierData = {
           "modea": "IIc",
           "antb": "Die Zeit ist erfüllt, das Reich Gottes ist nahe. Bekehrt euch und glaubt an das Evangelium.",
           "modeb": "III",
-          "antc": "Der Geist des Herrn ruht auf mir; denn der Herr hat mich gesalbt. Er hat mich gesandt, den Armen die frohe Botschaft zu verkünden.",
+          "antc": "Der Geist des Herrn ruht auf mir; denn der Herr hat mich gesalbt. Er°hat mich gesandt, den Armen die frohe Botschaft zu verkünden.",
           "modec": "IIc",
           "anta_lat": "Ambulans iuxta mare Galilǽæ vidit duos fratres, mitténtes retes in mare, et vocávit eos. Illi autem contínuo, relíctis rétibus, secúti sunt eum.",
           "antb_lat": "Veníte post me, dicit Dóminus; fáciam vos fíeri piscatóres hóminum.",
@@ -4619,7 +4619,7 @@ export const brevierData = {
           "modea": "VIII",
           "antb": "Alle staunten über seine Lehre; denn er lehrte wie einer, der Macht hat.",
           "modeb": "IV",
-          "antc": "Die Leute von Nazaret trieben Jesus zur Stadt hinaus und zerrten ihn an den Abhang des Berges. Er aber schritt durch die Menge hindurch und ging weg.",
+          "antc": "Die Leute von Nazaret trieben Jesus zur Stadt hinaus und zerrten ihn an den Abhang des Berges. Er°aber schritt durch die Menge hindurch und ging weg.",
           "modec": "IIc",
           "anta_lat": "Beáti pacífici, quóniam fílii Dei vocabúntur, dicit Dóminus.",
           "antb_lat": "Miráti sunt omnes, et procéssit rumor eius statim ubíque in omnem regiónem Galilǽæ.",
@@ -4887,7 +4887,7 @@ export const brevierData = {
         "ErsteV": {
           "anta": "Barmherzigkeit will ich, nicht Opfer, nicht Brandopfer, sondern Erkenntnis Gottes.",
           "modea": "I",
-          "antb": "Gott, der Herr, sprach zur Schlange: Feindschaft stifte ich zwischen dir und der Frau, zwischen deinem Spross und ihrem Spross. Er wird dir den Kopf zertreten.",
+          "antb": "Gott, der Herr, sprach zur Schlange: Feindschaft stifte ich zwischen dir und der Frau, zwischen deinem Spross und ihrem Spross. Er°wird dir den Kopf zertreten.",
           "modeb": "III",
           "antc": "Elija nahm den Knaben und gab ihn seiner Mutter und sprach: Siehe, dein Sohn ist wieder am Leben.",
           "modec": "IV",
@@ -5145,7 +5145,7 @@ export const brevierData = {
         "Laudes": {
           "anta": "Der Same ist das Wort Gottes, und Christus ist der Sämann: wer das Wort aufnimmt, hat das ewige Leben.",
           "modea": "VIII",
-          "antb": "Jesus rief die Zwölf zu sich und sandte sie aus. Er gab ihnen Macht über die unreinen Geister.",
+          "antb": "Jesus rief die Zwölf zu sich und sandte sie aus. Er°gab ihnen Macht über die unreinen Geister.",
           "modeb": "IIc",
           "antc": "Du sollst deinen Nächsten lieben wie dich selbst.",
           "modec": "VIII",
@@ -5158,7 +5158,7 @@ export const brevierData = {
           "modea": "VI",
           "antb": "Die Zwölf zogen aus und riefen die Menschen zur Umkehr. Sie trieben Dämonen aus, salbten die Kranken mit Öl und heilten sie.",
           "modeb": "I",
-          "antc": "Ein Mann aus Samaria sah den Verwundeten und hatte Mitleid mit ihm. Er ging zu ihm hin, goss Öl und Wein auf seine Wunden und verband sie.",
+          "antc": "Ein Mann aus Samaria sah den Verwundeten und hatte Mitleid mit ihm. Er°ging zu ihm hin, goss Öl und Wein auf seine Wunden und verband sie.",
           "modec": "IV",
           "anta_lat": "Semen est verbum Dei, sator autem est Christus; omnis qui audit eum, manébit in ætérnum.",
           "antb_lat": "Dæmónia multa eiciébant discípuli et ungébant óleo multos ægrótos et sanábant.",
@@ -5252,7 +5252,7 @@ export const brevierData = {
           "antc_lat": "Pétite, et dábitur vobis; quǽrite, et inveniétis; pulsáte, et aperiétur vobis."
         },
         "Vesper": {
-          "anta": "Das Himmelreich ist wie ein Schatz, der in einem Acker vergraben lag. Ein Mann entdeckte ihn. Er verkaufte alles, was er besaß, und kaufte den Acker.",
+          "anta": "Das Himmelreich ist wie ein Schatz, der in einem Acker vergraben lag. Ein Mann entdeckte ihn. Er°verkaufte alles, was er besaß, und kaufte den Acker.",
           "modea": "VIII",
           "antb": "Als die Menschen das Zeichen sahen, das Jesus getan hatte, sagten sie: Das ist wahrhaftig der Prophet, der in die Welt kommen soll.",
           "modeb": "VII",
@@ -5379,7 +5379,7 @@ export const brevierData = {
           "modea": "I",
           "antb": "Kommt, esst von meinem Mahl und trinkt vom Wein, den ich gemischt.",
           "modeb": "VIII",
-          "antc": "Der Herr hörte mein Schreien. Er zog mich heraus aus der Grube des Grauens und legte mir ein neues Lied in den Mund.",
+          "antc": "Der Herr hörte mein Schreien. Er°zog mich heraus aus der Grube des Grauens und legte mir ein neues Lied in den Mund.",
           "modec": "VI",
           "oration": "Barmherziger Gott, was kein Auge geschaut und kein Ohr gehört hat, das hast du denen bereitet, die dich lieben. Gib uns ein Herz, das dich in allem und über alles liebt, damit wir den Reichtum deiner Verheißungen erlangen, der alles übersteigt, was wir ersehnen.^ORV",
           "anta_lat": "Múlier Chananǽa clamábat dicens: Fília mea male a dæmónio vexátur. Miserére mei, Dómine Fili David!",
@@ -5548,7 +5548,7 @@ export const brevierData = {
         "Vesper": {
           "anta": "Wo zwei oder drei in meinem Namen versammelt sind, da bin ich mitten unter ihnen.",
           "modea": "VIII",
-          "antb": "Er hat alles gut gemacht: Dem Tauben gibt er das Gehör und dem Stummen die Sprache.",
+          "antb": "Er°hat alles gut gemacht: Dem Tauben gibt er das Gehör und dem Stummen die Sprache.",
           "modeb": "III",
           "antc": "Wer nicht sein Kreuz trägt und mir nachfolgt, der kann nicht mein Jünger sein.",
           "modec": "IIc",
@@ -5795,7 +5795,7 @@ export const brevierData = {
           "modea": "VIII",
           "antb": "Wer um meinetwillen alles verlässt, wird das Hundertfache dafür empfangen und das ewige Leben erlangen.",
           "modeb": "I",
-          "antc": "Nur einer der Geheilten kehrte um, ein Mann aus Samaria. Er lobte Gott mit lauter Stimme, warf sich vor Jesus nieder und dankte ihm.",
+          "antc": "Nur einer der Geheilten kehrte um, ein Mann aus Samaria. Er°lobte Gott mit lauter Stimme, warf sich vor Jesus nieder und dankte ihm.",
           "modec": "IIc",
           "anta_lat": "Núptiæ quidem parátæ sunt, sed qui invitáti erant non fuérunt digni; ite ergo ad éxitum viárum et quoscúmque invenéritis, vocáte ad núptias.",
           "antb_lat": "Vos qui reliquístis ómnia, et secúti estis me, céntuplum accipiétis, et vitam ætérnam possidébitis.",
@@ -5882,7 +5882,7 @@ export const brevierData = {
           "modea": "VIII",
           "antb": "Jesus, Sohn Davids, erbarme dich meiner! – Was willst du, was soll ich für dich tun? – Rabbuni, ich möchte wieder sehen.",
           "modeb": "I",
-          "antc": "Der Zöllner wagte nicht, die Augen zum Himmel zu erheben. Er schlug an seine Brust und betete: Gott, sei mir Sünder gnädig.",
+          "antc": "Der Zöllner wagte nicht, die Augen zum Himmel zu erheben. Er°schlug an seine Brust und betete: Gott, sei mir Sünder gnädig.",
           "modec": "IV",
           "anta_lat": "Díliges próximum tuum sicut teípsum, dixit Dóminus discípulis suis.",
           "antb_lat": "Iesu Fili David, miserére mei! Quid vis tibi fáciam? Dómine, ut vídeam.",
@@ -6080,7 +6080,7 @@ export const brevierData = {
           "resp1": "Dein, o°Herr, sind Größe und Macht,",
           "resp2": "dein ist die Herrschaft und das Königtum.",
           "resp3": "Du erhebst dich als Haupt über alles.",
-          "antev": "Gott, der Herr, wird ihm den Thron seines Vaters David geben. Er wird herrschen über Jakobs Haus in Ewigkeit, und seine Herrschaft wird ohne Ende sein.^HALLxq",
+          "antev": "Gott, der Herr, wird ihm den Thron seines Vaters David geben. Er°wird herrschen über Jakobs Haus in Ewigkeit, und seine Herrschaft wird ohne Ende sein.^HALLxq",
           "modeev": "IV",
           "bitten_e": "Lasst uns beten zu Christus, der am Kreuz unser König geworden ist:",
           "bitten_r": "Sohn Davids, erbarme dich unser.",
@@ -6138,7 +6138,7 @@ export const brevierData = {
           "hymn_1": 3952.0,
           "hymn_3": 0.0,
           "ant1": "O wahre Sonne, Aufgang des neuen Lichts! Seht, unser König sitzt auf seinem Thron und herrscht. Frieden verkündet er den Völkern.",
-          "ant2": "Bis an die Enden der Erde reicht sein Ruhm. Er wird der Friede sein.",
+          "ant2": "Bis an die Enden der Erde reicht sein Ruhm. Er°wird der Friede sein.",
           "ant3": "Herrschaft, Würde und Königtum hat ihm der Herr gegeben; alle Völker, Stämme und Sprachen werden ihm dienen.",
           "mode1": "I",
           "mode2": "II",
@@ -6179,7 +6179,7 @@ export const brevierData = {
           "ant3": "",
           "les_buch": "›Kol",
           "les_stelle": "1,12-13",
-          "les_text": "Dankt dem Vater mit Freude! Er hat euch fähig gemacht, Anteil zu haben am Los der Heiligen, die im Licht sind. Er hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes.",
+          "les_text": "Dankt dem Vater mit Freude! Er°hat euch fähig gemacht, Anteil zu haben am Los der Heiligen, die im Licht sind. Er°hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes.",
           "les_text_neu": "",
           "resp0": "Der Herr thront als König in Ewigkeit.",
           "resp1": "Der Herr segne sein Volk mit Frieden.",
@@ -6199,8 +6199,8 @@ export const brevierData = {
           "mode0": "V",
           "les_buch": "›Kol",
           "les_stelle": "1,16ac.17-18",
-          "les_text": "In ihm wurde alles erschaffen im Himmel und auf Erden; alles ist durch ihn und auf ihn hin geschaffen. Er ist vor aller Schöpfung, in ihm hat alles Bestand. Er ist das Haupt des Leibes, der Leib aber ist die Kirche. Er ist der Ursprung, der Erstgeborene der Toten; so hat er in allem den Vorrang.",
-          "les_text_neu": "In ihm wurde alles erschaffen im Himmel und auf Erden; alles ist durch ihn und auf ihn hin erschaffen. Er ist vor aller Schöpfung, und in ihm hat alles Bestand. Er ist das Haupt, der Leib aber ist die Kirche. Er ist der Ursprung, der Erstgeborene der Toten; so hat er in allem den Vorrang.",
+          "les_text": "In ihm wurde alles erschaffen im Himmel und auf Erden; alles ist durch ihn und auf ihn hin geschaffen. Er°ist vor aller Schöpfung, in ihm hat alles Bestand. Er°ist das Haupt des Leibes, der Leib aber ist die Kirche. Er°ist der Ursprung, der Erstgeborene der Toten; so hat er in allem den Vorrang.",
+          "les_text_neu": "In ihm wurde alles erschaffen im Himmel und auf Erden; alles ist durch ihn und auf ihn hin erschaffen. Er°ist vor aller Schöpfung, und in ihm hat alles Bestand. Er°ist das Haupt, der Leib aber ist die Kirche. Er°ist der Ursprung, der Erstgeborene der Toten; so hat er in allem den Vorrang.",
           "resp0": "Singt unserem König, ja, singet ihm.",
           "resp1": "Denn er ist König über die ganze Erde.",
           "ant0_lat": "Exíbunt aquæ vivæ de Ierúsalem, et erit Dóminus rex super omnem terram.",
@@ -6221,7 +6221,7 @@ export const brevierData = {
           "les_text": "Gott wollte mit seiner ganzen Fülle in ihm wohnen, um durch ihn alles zu versöhnen. Alles im Himmel und auf Erden wollte er zu Christus führen, der Frieden gestiftet hat am Kreuz durch sein Blut.",
           "les_text_neu": "Gott wollte mit seiner ganzen Fülle in ihm wohnen, um durch ihn alles auf ihn hin zu versöhnen. Alles im Himmel und auf Erden wollte er zu Christus führen, der Frieden gestiftet hat am Kreuz durch sein Blut.",
           "resp0": "Jauchzt vor dem Herrn, dem König.",
-          "resp1": "Er kommt, die Erde zu richten.",
+          "resp1": "Er°kommt, die Erde zu richten.",
           "ant0_lat": "Multiplicábitur eius impérium, et pacis non erit finis.",
           "ant1_lat": "",
           "ant2_lat": "",
@@ -6571,7 +6571,7 @@ export const brevierData = {
           "les_stelle": "49,8b–9a",
           "les_text": "Ich habe dich geschaffen und dazu bestimmt, der Bund zu sein für das Volk, aufzuhelfen dem Land und das verödete Erbe neu zu verteilen, den Gefangenen zu sagen: Kommt heraus!, und denen, die in der Finsternis sind: Kommt ans Licht!",
           "les_text_neu": "Ich forme dich und mache dich zum Bund mit dem Volk, um das Land aufzurichten und das verödete Erbe zu verteilen, den Gefangenen zu sagen: Kommt heraus! und denen, die in der Finsternis sind: Zeigt euch!",
-          "antev": "Er lag in der Krippe, doch seine Herrlichkeit erfüllte den Himmel. Er erschien unter uns und ist doch beim Vater geblieben.",
+          "antev": "Er°lag in der Krippe, doch seine Herrlichkeit erfüllte den Himmel. Er°erschien unter uns und ist doch beim Vater geblieben.",
           "modeev": "III",
           "bitten_e": "Gepriesen sei unser Herr Jesus Christus, der neue Mensch, der vom Himmel stammt. Zu ihm lasst uns beten:",
           "bitten_r": "Kyrie, eleison.",
@@ -6606,8 +6606,8 @@ export const brevierData = {
         "Vesper": {
           "les_buch": "›Kol",
           "les_stelle": "1,13–15",
-          "les_text": "Gott hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes. Durch ihn haben wir die Erlösung, die Vergebung der Sünden. Er ist das Ebenbild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung.",
-          "les_text_neu": "Gott hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes. Durch ihn haben wir die Erlösung, die Vergebung der Sünden. Er ist das Bild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung.",
+          "les_text": "Gott hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes. Durch ihn haben wir die Erlösung, die Vergebung der Sünden. Er°ist das Ebenbild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung.",
+          "les_text_neu": "Gott hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes. Durch ihn haben wir die Erlösung, die Vergebung der Sünden. Er°ist das Bild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung.",
           "antev": "O seliges Kind, durch dich ist das Leben der Menschen erneuert! Wie der Bräutigam aus seinem Gemach, so trat Christus hervor aus dem Schoß der Jungfrau.",
           "modeev": "IV",
           "bitten_e": "Lasst uns beten zu Gott, der zu uns gesprochen hat durch seinen Sohn:",
@@ -6650,8 +6650,8 @@ export const brevierData = {
         "Terz": {
           "les_buch": "›Jes",
           "les_stelle": "2,3b–4",
-          "les_text": "Von Zion kommt die Weisung des Herrn, aus Jerusalem sein Wort. Er spricht Recht im Streit der Völker, er weist viele Nationen zurecht. Dann schmieden sie Pflugscharen aus ihren Schwertern und Winzermesser aus ihren Lanzen. Man zieht nicht mehr das Schwert, Volk gegen Volk, und übt nicht mehr für den Krieg.",
-          "les_text_neu": "Vom Zion zieht Weisung aus und das Wort des HERRN von Jerusalem. Er wird Recht schaffen zwischen den Nationen und viele Völker zurechtweisen. Dann werden sie ihre Schwerter zu Pflugscharen umschmieden und ihre Lanzen zu Winzermessern. Sie erheben nicht das Schwert, Nation gegen Nation, und sie erlernen nicht mehr den Krieg.",
+          "les_text": "Von Zion kommt die Weisung des Herrn, aus Jerusalem sein Wort. Er°spricht Recht im Streit der Völker, er weist viele Nationen zurecht. Dann schmieden sie Pflugscharen aus ihren Schwertern und Winzermesser aus ihren Lanzen. Man zieht nicht mehr das Schwert, Volk gegen Volk, und übt nicht mehr für den Krieg.",
+          "les_text_neu": "Vom Zion zieht Weisung aus und das Wort des HERRN von Jerusalem. Er°wird Recht schaffen zwischen den Nationen und viele Völker zurechtweisen. Dann werden sie ihre Schwerter zu Pflugscharen umschmieden und ihre Lanzen zu Winzermessern. Sie erheben nicht das Schwert, Nation gegen Nation, und sie erlernen nicht mehr den Krieg.",
           "les_text_lat": "De Sion exíbit lex et verbum Dómini de Ierúsalem. Et iudicábit gentes et árguet pópulos multos, et conflábunt gládios suos in vómeres et lánceas suas in falces; non levábit gens contra gentem gládium, nec exercebúntur ultra ad prœ́lium."
         },
         "Sext": {
@@ -6756,7 +6756,7 @@ export const brevierData = {
           "oration_lat": "Deus, qui pópulo tuo, Unigéniti tui nativitáte, redemptiónis efféctum mirabíliter inchoásti, ita, quǽsumus, fídei fámulis tuis tríbue firmitátem, ut usque ad promíssum glóriæ prǽmium, ipso gubernánte, pervéniant.^ORlV"
         },
         "Lesehore": {
-          "versikel0": "Er war das wahre Licht.",
+          "versikel0": "Er°war das wahre Licht.",
           "versikel1": "Das jeden Menschen erleuchtet.",
           "versikel0_lat": "Erat lux vera.",
           "versikel1_lat": "Quæ illúminat omnem hóminem."
@@ -6801,7 +6801,7 @@ export const brevierData = {
         "Vesper": {
           "les_buch": "›1°Joh",
           "les_stelle": "5,20",
-          "les_text": "Wir wissen: Der Sohn Gottes ist gekommen und er hat uns Einsicht geschenkt, damit wir den Wahren erkennen. Und wir sind in diesem Wahren, in seinem Sohn Jesus Christus. Er ist der wahre Gott und ewiges Leben.",
+          "les_text": "Wir wissen: Der Sohn Gottes ist gekommen und er hat uns Einsicht geschenkt, damit wir den Wahren erkennen. Und wir sind in diesem Wahren, in seinem Sohn Jesus Christus. Er°ist der wahre Gott und ewiges Leben.",
           "les_text_neu": "",
           "antev": "Wir haben den gefunden, über den Mose und die Propheten schrieben: Jesus von Nazaret, den Sohn Josefs.",
           "modeev": "I",
@@ -6823,7 +6823,7 @@ export const brevierData = {
         "Lesehore": {
           "versikel0": "Die Himmel künden seine Gerechtigkeit.",
           "versikel1": "Seine Herrlichkeit schauen alle°Völker.",
-          "resp1": "Der Geist des Herrn ist über mir; denn der Herr hat mich gesalbt. Er hat mich gesandt, den Armen die frohe Botschaft zu bringen,",
+          "resp1": "Der Geist des Herrn ist über mir; denn der Herr hat mich gesalbt. Er°hat mich gesandt, den Armen die frohe Botschaft zu bringen,",
           "resp2": "alle zu heilen, deren Herz bedrückt ist.",
           "resp3": "Ich bin nicht von mir aus gekommen, sondern der Vater hat mich gesandt.",
           "versikel0_lat": "Annuntiavérunt cæli iustítiam eius.",
@@ -6916,8 +6916,8 @@ export const brevierData = {
         "Terz": {
           "les_buch": "›Jes",
           "les_stelle": "45,13",
-          "les_text": "Ich habe ihn aus Gerechtigkeit zum Aufbruch veranlasst. Alle Wege ebne ich ihm. Er baut meine Stadt wieder auf, mein verschlepptes Volk lässt er frei, aber nicht für Lösegeld oder Geschenke. Der Herr der Heere hat gesprochen.",
-          "les_text_neu": "Ich habe ihn in Gerechtigkeit erweckt und all seine Wege ebne ich. Er baut meine Stadt wieder auf, mein verschlepptes Volk lässt er frei, aber nicht für Lösegeld oder Geschenke. Der HERR der Heerscharen hat gesprochen.",
+          "les_text": "Ich habe ihn aus Gerechtigkeit zum Aufbruch veranlasst. Alle Wege ebne ich ihm. Er°baut meine Stadt wieder auf, mein verschlepptes Volk lässt er frei, aber nicht für Lösegeld oder Geschenke. Der Herr der Heere hat gesprochen.",
+          "les_text_neu": "Ich habe ihn in Gerechtigkeit erweckt und all seine Wege ebne ich. Er°baut meine Stadt wieder auf, mein verschlepptes Volk lässt er frei, aber nicht für Lösegeld oder Geschenke. Der HERR der Heerscharen hat gesprochen.",
           "les_text_lat": "Suscitávi eum in iustítia et omnes vias eius dírigam; ipse ædificábit civitátem meam et captivitátem meam dimíttet, non in prétio neque in munéribus, dicit Dóminus exercítuum."
         },
         "Sext": {
@@ -7002,8 +7002,8 @@ export const brevierData = {
         "Vesper": {
           "les_buch": "›Kol",
           "les_stelle": "1,13–15",
-          "les_text": "Gott hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes. Durch ihn haben wir die Erlösung, die Vergebung der Sünden. Er ist das Ebenbild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung.",
-          "les_text_neu": "Gott hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes. Durch ihn haben wir die Erlösung, die Vergebung der Sünden. Er ist das Bild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung.",
+          "les_text": "Gott hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes. Durch ihn haben wir die Erlösung, die Vergebung der Sünden. Er°ist das Ebenbild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung.",
+          "les_text_neu": "Gott hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes. Durch ihn haben wir die Erlösung, die Vergebung der Sünden. Er°ist das Bild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung.",
           "antev": "Herodes fragte die Weisen: Was für ein Zeichen habt ihr gesehen für die Geburt des Königs? – Wir sahen einen leuchtenden Stern, der die ganze Erde erhellt.",
           "modeev": "Ig",
           "bitten_e": "Lasst uns beten zu Jesus Christus, der gekommen ist als Heiland der Welt:",
@@ -7046,8 +7046,8 @@ export const brevierData = {
         "Terz": {
           "les_buch": "›Jes",
           "les_stelle": "2,3b–4",
-          "les_text": "Von Zion kommt die Weisung des Herrn, aus Jerusalem sein Wort. Er spricht Recht im Streit der Völker, er weist viele Nationen zurecht. Dann schmieden sie Pflugscharen aus ihren Schwertern und Winzermesser aus ihren Lanzen. Man zieht nicht mehr das Schwert, Volk gegen Volk, und übt nicht mehr für den Krieg.",
-          "les_text_neu": "Vom Zion zieht Weisung aus und das Wort des HERRN von Jerusalem. Er wird Recht schaffen zwischen den Nationen und viele Völker zurechtweisen. Dann werden sie ihre Schwerter zu Pflugscharen umschmieden und ihre Lanzen zu Winzermessern. Sie erheben nicht das Schwert, Nation gegen Nation, und sie erlernen nicht mehr den Krieg.",
+          "les_text": "Von Zion kommt die Weisung des Herrn, aus Jerusalem sein Wort. Er°spricht Recht im Streit der Völker, er weist viele Nationen zurecht. Dann schmieden sie Pflugscharen aus ihren Schwertern und Winzermesser aus ihren Lanzen. Man zieht nicht mehr das Schwert, Volk gegen Volk, und übt nicht mehr für den Krieg.",
+          "les_text_neu": "Vom Zion zieht Weisung aus und das Wort des HERRN von Jerusalem. Er°wird Recht schaffen zwischen den Nationen und viele Völker zurechtweisen. Dann werden sie ihre Schwerter zu Pflugscharen umschmieden und ihre Lanzen zu Winzermessern. Sie erheben nicht das Schwert, Nation gegen Nation, und sie erlernen nicht mehr den Krieg.",
           "les_text_lat": "De Sion exíbit lex et verbum Dómini de Ierúsalem. Et iudicábit gentes et árguet pópulos multos, et conflábunt gládios suos in vómeres et lánceas suas in falces; non levábit gens contra gentem gládium, nec exercebúntur ultra ad prœ́lium."
         },
         "Sext": {
@@ -7152,7 +7152,7 @@ export const brevierData = {
           "oration_lat": "Omnípotens sempitérne Deus, qui per Unigénitum tuum novam creatúram nos tibi esse fecísti, præsta, quǽsumus, ut per grátiam tuam in illíus inveniámur forma, in quo tecum est nostra substántia.^ORlV"
         },
         "Lesehore": {
-          "versikel0": "Er war das wahre Licht.",
+          "versikel0": "Er°war das wahre Licht.",
           "versikel1": "Das jeden Menschen erleuchtet.",
           "versikel0_lat": "Erat lux vera.",
           "versikel1_lat": "Quæ illúminat omnem hóminem."
@@ -7193,6 +7193,118 @@ export const brevierData = {
           "les_text": "Ich werde ganz Jakob versammeln, den Rest von Israel will ich vereinen. Ich führe sie zusammen wie die Schafe im Pferch, wie die Herde mitten auf der Weide – eine wogende Menschenmenge.",
           "les_text_neu": "Sammeln, ja sammeln werde ich dich, Jakob, insgesamt. Zusammenbringen, ja zusammenbringen werde ich den Rest von Israel. Ich führe sie zusammen wie die Schafe im Pferch, wie die Herde mitten auf der Weide – eine tosende Menschenmenge.",
           "les_text_lat": "Congregatióne congregábo, Iacob, totum te; in unum condúcam relíquias Israel, páriter ponam illum quasi gregem in ovíli, quasi pecus in médio páscuæ."
+        }
+      },
+      "16": {
+        "each": {
+          "oration": "Gütiger Gott, erleuchte deine Gläubigen und mach ihre Herzen hell durch den Glanz deiner Gnade. Gib, dass wir in diesem Licht Christus als unseren Erlöser allezeit erkennen und ihn wahrhaft aufnehmen,^ORR",
+          "oration_lat": "Fidéles tuos, qǽsumus, Dómine, benígnus illúmina, et splendóre glóriæ tuæ corda eórum semper accénde, ut Salvatórem suum et incessánter agnóscant, et veráciter apprehéndant.^ORlV"
+        },
+        "Laudes": {
+          "les_buch": "›Jes",
+          "les_stelle": "61,1–2a",
+          "les_text": "Der Geist Gottes, des Herrn, ruht auf mir, denn der Herr hat mich gesalbt. Er°hat mich gesandt, damit ich den Armen eine frohe Botschaft bringe und alle heile, deren Herz zerbrochen ist, damit ich die Entlassung der Gefangenen verkünde und die Befreiung der Gefesselten, damit ich ein Jahr der Gnade des Herrn ausrufe.",
+          "les_text_neu": "Der Geist GOTTES, des Herrn, ruht auf mir. Denn der HERR hat mich gesalbt; er hat mich gesandt, um den Armen frohe Botschaft zu bringen, um die zu heilen, die gebrochenen Herzens sind, um den Gefangenen Freilassung auszurufen und den Gefesselten Befreiung, um ein Gnadenjahr des HERRN auszurufen.",
+          "antev": "Dieser ist es, der durch Wasser und Blut gekommen ist, Jesus Christus, unser Herr.",
+          "bitten_e": "Lob und Preis und Ehre dem Worte Gottes! Es war bei Gott vor aller Zeit und wurde für uns Mensch in der Zeit. Zu ihm lasst uns rufen:",
+          "bitten_r": "Es jauchze die Erde, denn du bist gekommen.",
+          "bitten": "Christus, ewiges Wort, du bist Fleisch geworden und hast unter uns gewohnt;^qmach unser Herz froh über deine Geburt.^pDu, unser Heiland, in dir ist die Treue Gottes offenbar geworden,^qgib, dass wir Gott die Treue halten.^pKönig des Himmels und der Erde, durch die Engel hast du den Menschen Frieden verkündet;^qbewahre uns in deinem Frieden.^pDu Spross Davids, du wurdest in die Welt eingepflanzt als der wahre Weinstock;^qgib, dass wir in dir bleiben und du in uns.",
+          "antev_lat": "Hic est qui venit per aquam et sánguinem, Iesus Christus, Dóminus noster.",
+          "bitten_e_lat": "Dignis láudibus Verbum Dei celebrémus, ante sǽcula exsístens et in témpore nobis natum. Iucúnde acclamémus, dicéntes:",
+          "bitten_r_lat": "Exsúltet terra, quia venísti.",
+          "bitten_lat": "Christe, Verbum ætérnum, qui in terram descéndens, exsultatiónis rore eam perfudísti,^qlætífica cor nostrum grátiæ tuæ visitatióne contínua.^pSalvátor noster, qui in nativitáte tua, fidelitátem Dei nobis ostendísti,^qconcéde nos plena fide promissiónes baptismáles serváre.^pRex cæli et terræ, qui pacem homínibus ab ángelis nuntiári fecísti,^qvitam nostram in tua pace consérva.^pDómine, qui venísti ut esses vitis vera, nobis fructum vitæ prodúcens,^qfac nos iúgiter pálmites in te manéntes, ne simus infructuósi.",
+          "les_text_lat": "Spíritus Dómini Dei super me, eo quod únxerit Dóminus me; ad annuntiándum læta mansuétis misit me, ut medérer contrítis corde et prædicárem captívis liberatiónem et clausis apertiónem; ut prædicárem annum placábilem Dómino."
+        },
+        "Terz": {
+          "les_buch": "›Jes",
+          "les_stelle": "11,1–2",
+          "les_text": "Aus dem Baumstumpf Isais wächst ein Reis hervor, ein junger Trieb aus seinen Wurzeln bringt Frucht. Der Geist des Herrn lässt sich nieder auf ihm: der Geist der Weisheit und der Einsicht, der Geist des Rates und der Stärke, der Geist der Erkenntnis und der Gottesfurcht.",
+          "les_text_neu": "Aus dem Baumstumpf Isais wächst ein Reis hervor, ein junger Trieb aus seinen Wurzeln bringt Frucht. Der Geist des Herrn ruht auf ihm: der Geist der Weisheit und der Einsicht, der Geist des Rates und der Stärke, der Geist der Erkenntnis und der Furcht des HERRN.",
+          "les_text_lat": "Egrediétur virga de stirpe Iesse, et flos de radíce eius ascéndet; et requiéscet super eum spíritus Dómini: spíritus sapiéntiæ et intelléctus, spíritus consílii et fortitúdinis, spíritus sciéntiæ et timóris Dómini; et delíciæ eius in timóre Dómini."
+        },
+        "Sext": {
+          "les_buch": "›Jes",
+          "les_stelle": "42,1",
+          "les_text": "Seht, das ist mein Knecht, den ich stütze; das ist mein Erwählter, an ihm finde ich Gefallen. Ich habe meinen Geist auf ihn gelegt, er bringt den Völkern das Recht.",
+          "les_text_neu": "Siehe, das ist mein Knecht, den ich stütze; das ist mein Erwählter, an ihm finde ich Gefallen. Ich habe meinen Geist auf ihn gelegt, er bringt den Nationen das Recht.",
+          "les_text_lat": "Ecce servus meus, suscípiam eum; eléctus meus, cómplacet sibi in illo ánima mea; dedi spíritum meum super eum, iudícium géntibus próferet."
+        },
+        "Non": {
+          "les_buch": "›Jes",
+          "les_stelle": "49,6",
+          "les_text": "Der Herr sagte zu mir: Es°ist zu wenig, dass du mein Knecht bist, nur um die Stämme Jakobs wieder aufzurichten und die Verschonten Israels heimzuführen. Ich mache dich zum Licht für die Völker; damit mein Heil bis an das Ende der Erde reicht.",
+          "les_text_neu": "Der HERR sagte zu mir: Es ist zu wenig, dass du mein Knecht bist, nur um die Stämme Jakobs wieder aufzurichten und die Verschonten Israels heimzuführen. Ich mache dich zum Licht der Nationen, damit mein Heil bis an das Ende der Erde reicht.",
+          "les_text_lat": "Dixit mihi Dóminus: «Parum est ut sis mihi servus ad suscitándas tribus Iacob et relíquias Israel reducéndas: dabo te in lucem géntium, ut sit salus mea usque ad extrémum terræ»."
+        },
+        "Vesper": {
+          "les_buch": "›Apg",
+          "les_stelle": "10,37–38",
+          "les_text": "Ihr wisst, was im ganzen Land der Juden geschehen ist, angefangen in Galiläa, nach der Taufe, die Johannes verkündet hat: wie Gott Jesus von Nazaret gesalbt hat mit dem Heiligen Geist und mit Kraft, wie dieser umherzog, Gutes tat und alle heilte, die in der Gewalt des Teufels waren; denn Gott war mit ihm.",
+          "les_text_neu": "",
+          "antev": "Eine Stimme aus dem Himmel rief: Du bist mein geliebter Sohn, dich habe ich erwählt.",
+          "bitten_e": "Lasst uns beten zu unserem Heiland, bei dessen Geburt Engel der Welt den Frieden verkündeten:",
+          "bitten_r": "Deine Geburt bringe Frieden den Menschen.",
+          "bitten": "Herr, schenke der Kirche die Fülle deiner Gaben;^qmache sie froh durch die Feier deiner Geburt.^pDu bist unser Hirt und Bischof;^qmache den Papst und die Bischöfe zu treuen Dienern deiner Gnade.^pKönig vor aller Zeit und in Ewigkeit, du hast dich eingrenzen lassen in die kurze Spanne menschlichen Lebens;^qgib den sterblichen Menschen Anteil an deiner Ewigkeit.^pVon Urzeit her erwartet, bist du gekommen, als die Zeit erfüllt war;^qoffenbare deine Ankunft denen, die noch auf dich warten.^pDu hast den Menschen, der dem Tod verfallen ist, durch deine Menschwerdung erneuert;^qvollende an unseren Verstorbenen das Werk der Erlösung.",
+          "antev_lat": "Vox facta est de cælis: Tu es Fílius meus diléctus, in te complácui mihi.",
+          "bitten_e_lat": "Christum iubilántes celebrémus, in cuius nativitáte ángeli pacem mundo nuntiavérunt, et devótis ánimis exorémus:",
+          "bitten_r_lat": "Natívitas tua pacem cunctis áfferat.",
+          "bitten_lat": "Reple, Dómine, ómnibus bonis Ecclésiam tuam,^qquam nativitátis tuæ mystério consoláris.^pQui, princeps pastórum venísti, et nostrárum epíscopus animárum,^qpapam et epíscopos nostros fidéles redde dispensatóres multifórmis grátiæ tuæ.^pRex æternitátis, qui, nascens, brevi vitæ spátio circumscríbi et hóminum vicissitúdines experíri voluísti,^qnos cadúcos et mortáles æternitátis tuæ redde consórtes.^pQui, a sǽculis exspectátus, in plenitúdine témporis venísti,^qmanifésta præséntiam tuam iis, qui adhuc te exspéctant.^pQui, caro factus, humánam substántiam morte corrúptam restaurásti,^qdefúnctis tuam plenam restauratiónem concéde.",
+          "les_text_lat": "Vos scitis quod factum est verbum per univérsam Iudǽam incípiens a Galilǽa post baptísmum, quod prædicávit Ioánnes: Iesum a Názareth, quómodo unxit eum Deus Spíritu Sancto et virtúte, qui pertransívit benefaciéndo et sanándo omnes oppréssos a Diábolo, quóniam Deus erat cum illo."
+        },
+        "Lesehore": {
+          "versikel0": "Singt dem Herrn und preist seinen Namen.",
+          "versikel1": "Kündet sein Heil von Tag zu Tag.",
+          "versikel0_lat": "Cantáte Dómino, et benedícite nómini eius.",
+          "versikel1_lat": "Annuntiáte de die in diem salutáre eius."
+        }
+      },
+      "17": {
+        "each": {
+          "oration": "Allmächtiger, ewiger Gott, durch die Menschwerdung deines Sohnes erstrahlst du der Welt in einem neuen Licht. Da er durch die Geburt aus der Jungfrau einer von uns geworden ist, lass uns Anteil haben am Reich seiner Gnade. Darum bitten wir durch ihn,^ORR",
+          "oration_lat": "Corda nostra, quǽsumus, Dómine, tuæ maiestátis splendor illústret, quo per mundi huius ténebras transíre valeámus, et perveniámus ad pátriam claritátis ætérnæ.^ORlV"
+        },
+        "Lesehore": {
+          "versikel0": "In dieser Endzeit hat Gott zu uns gesprochen durch°seinen°Sohn.",
+          "versikel1": "Durch den er auch die Welt erschaffen°hat.",
+          "versikel0_lat": "Novíssime Deus locútus est nobis in Fílio.",
+          "versikel1_lat": "Per quem fecit et sǽcula."
+        },
+        "Laudes": {
+          "les_buch": "›Jes",
+          "les_stelle": "9,5",
+          "les_text": "Ein Kind ist uns geboren, ein Sohn ist uns geschenkt. Die Herrschaft liegt auf seiner Schulter; man nennt ihn Wunderbarer Ratgeber, Starker Gott, Vater in Ewigkeit, Fürst des Friedens.",
+          "les_text_neu": "Ein Kind wurde uns geboren, ein Sohn wurde uns geschenkt. Die Herrschaft wurde auf seine Schulter gelegt. Man rief seinen Namen aus: Wunderbarer Ratgeber, Starker Gott, Vater in Ewigkeit, Fürst des Friedens.",
+          "antev": "Er ist es, von dem die Schrift sagt: Der Messias wird in Israel geboren, und sein Reich wird ohne Ende sein.",
+          "modeev": "VIIIc",
+          "bitten_e": "Gepriesen sei Jesus Christus, der Heiland der Welt. Zu ihm lasst uns beten:",
+          "bitten_r": "Ehre sei dir, Christus.",
+          "bitten": "Du bist in unserer Mitte;^qhilf uns, dich heute zu erkennen.^pDu hast uns zu deinen Brüdern und Schwestern gemacht;^qmach uns offen füreinander.^pDu bist der ewige Sohn Gottes;^qzeig uns den Vater.^pDu bist gekommen, die Schöpfung zu erneueren;^qgib uns einen neuen Geist in allem, was wir denken und tun.",
+          "antev_lat": "Ecce de quo scriptum est: Christus natus est in Israel, et regni eius non erit finis.",
+          "bitten_e_lat": "Christo, salutári Dei, quod vidérunt omnes fines terræ, laudes exsolvámus et lætánter acclamémus:",
+          "bitten_r_lat": "Glória tibi, Christe Dómine.",
+          "bitten_lat": "Redémptor ómnium, qui véniens murum separatiónis Iudǽi et Gentílis destruxísti,^qdiscrímina, quæ humánam dignitátem dedéceant, fac ut deleántur in mundo.^pQui per incarnatiónem et nativitátem tuam inter nos præséntiam instaurásti,^qdoce nos multímodam præséntiam tuam in Ecclésia et in homínibus agnóscere.^pQui Deum homínibus pleníssime revelásti,^qíndica nobis quómodo verbo tuo íntegra fide consentiámus et ópere.^pEmmánuel, qui ómnia mirabíliter reformásti,^qtríbue nobis, ut nova sint ómnia, corda, voces et ópera.",
+          "les_text_lat": "Párvulus natus est nobis, fílius datus est nobis; et factus est principátus super úmerum eius; et vocábitur nomen eius admirábilis Consiliárius, Deus fortis, Pater æternitátis, Princeps pacis."
+        },
+        "Terz": {
+          "les_buch": "›Dtn",
+          "les_stelle": "4,7",
+          "les_text": "Welche große Nation hätte Götter, die ihr so nah sind, wie Jahwe, unser Gott, uns nah ist, wo immer wir ihn anrufen?",
+          "les_text_neu": "Welche große Nation hätte Götter, die ihr so nah sind, wie der HERR, unser Gott, uns nah ist, wo immer wir ihn anrufen?",
+          "les_text_lat": "Quæ est ália nátio tam grandis, quæ hábeat deos appropinquántes sibi, sicut Dóminus Deus noster adest cunctis obsecratiónibus nostris?"
+        },
+        "Sext": {
+          "les_buch": "›Jes",
+          "les_stelle": "12,5–6",
+          "les_text": "Preist den Herrn, denn herrliche Taten hat er vollbracht; auf der ganzen Erde soll man es wissen. Jauchzt und jubelt, ihr Bewohner von Zion; denn groß ist in eurer Mitte der Heilige Israels.",
+          "les_text_neu": "Singt dem HERRN, denn Überragendes hat er vollbracht; bekannt gemacht sei dies auf der ganzen Erde. Jauchzt und jubelt, ihr Bewohner Zions; denn groß ist in eurer Mitte der Heilige Israels.",
+          "les_text_lat": "Cantáte Dómino, quóniam magnífice fecit; notum sit hoc in univérsa terra. Exsúlta et lauda, quæ hábitas in Sion, quia magnus in médio tui Sanctus Israel."
+        },
+        "Non": {
+          "les_buch": "›Tob",
+          "les_stelle": "14,8–9°Vg",
+          "les_text": "Die Heiden werden ihre Götzen verlassen, nach Jerusalem kommen und dort wohnen. Alle Könige der Erde werden sich dort freuen und niederfallen vor dem König von Israel.",
+          "les_text_neu": "",
+          "les_text_lat": "Et omnes natiónes in tota terra converténtur et timébunt Deum vere et relínquent omnes idóla sua. Et benedícent Deo ætérno in iustítia. Omnes fílii Israel, qui liberabúntur in diébus illis, mémores Dei in veritáte, colligéntur et vénient in Ierúsalem. Et gaudébunt, qui díligunt Deum in veritáte."
         }
       }
     },
@@ -7347,8 +7459,8 @@ export const brevierData = {
         "Laudes": {
           "les_buch": "›Jes",
           "les_stelle": "2,3",
-          "les_text": "Kommt, wir ziehen hinauf zum Berg des Herrn und zum Haus des Gottes Jakobs. Er zeige uns seine Wege, auf seinen Pfaden wollen wir gehen. Denn von Zion kommt die Weisung des Herrn, aus Jerusalem kommt sein Wort.",
-          "les_text_neu": "Auf, wir ziehen hinauf zum Berg des HERRN und zum Haus des Gottes Jakobs. Er unterweise uns in seinen Wegen, auf seinen Pfaden wollen wir gehen. Denn vom Zion zieht Weisung aus und das Wort des HERRN von Jerusalem.",
+          "les_text": "Kommt, wir ziehen hinauf zum Berg des Herrn und zum Haus des Gottes Jakobs. Er°zeige uns seine Wege, auf seinen Pfaden wollen wir gehen. Denn von Zion kommt die Weisung des Herrn, aus Jerusalem kommt sein Wort.",
+          "les_text_neu": "Auf, wir ziehen hinauf zum Berg des HERRN und zum Haus des Gottes Jakobs. Er°unterweise uns in seinen Wegen, auf seinen Pfaden wollen wir gehen. Denn vom Zion zieht Weisung aus und das Wort des HERRN von Jerusalem.",
           "antev": "Wie die Sonne aufgeht, so wird der Erlöser erscheinen; wie Tau auf das Gras kommt er herab in den Schoß der Jungfrau.",
           "modeev": "III",
           "bitten_e": "Gepriesen sei Jesus Christus, unser Erlöser. Zu ihm lasst uns beten:",
@@ -7428,8 +7540,8 @@ export const brevierData = {
         "Terz": {
           "les_buch": "›Jer",
           "les_stelle": "23,5",
-          "les_text": "Es°kommen Tage – Spruch des Herrn –, da werde ich David einen gerechten Spross erwecken. Er wird als König herrschen und weise handeln, für Recht und Gerechtigkeit wird er sorgen im Land.",
-          "les_text_neu": "Siehe, Tage kommen – Spruch des HERRN –, da werde ich für David einen gerechten Spross erwecken. Er wird als König herrschen und weise handeln und Recht und Gerechtigkeit üben im Land.",
+          "les_text": "Es°kommen Tage – Spruch des Herrn –, da werde ich David einen gerechten Spross erwecken. Er°wird als König herrschen und weise handeln, für Recht und Gerechtigkeit wird er sorgen im Land.",
+          "les_text_neu": "Siehe, Tage kommen – Spruch des HERRN –, da werde ich für David einen gerechten Spross erwecken. Er°wird als König herrschen und weise handeln und Recht und Gerechtigkeit üben im Land.",
           "les_text_lat": "Ecce dies véniunt, dicit Dóminus, et suscitábo David germen iustum; et regnábit rex et sápiens erit et fáciet iudícium et iustítiam in terra."
         },
         "Sext": {
@@ -7449,8 +7561,8 @@ export const brevierData = {
         "Vesper": {
           "les_buch": "›vgl.°1°Kor",
           "les_stelle": "1,7b–9",
-          "les_text": "Wir warten auf die Offenbarung Jesu Christi, unseres Herrn. Er wird uns festigen bis ans Ende, so dass wir schuldlos dastehen am Tag Jesu, unseres Herrn. Treu ist Gott, durch den wir berufen worden sind zur Gemeinschaft mit seinem Sohn, unserem Herrn Jesus Christus.",
-          "les_text_neu": "Wir warten auf die Offenbarung Jesu Christi, unseres Herrn. Er wird uns festigen bis ans Ende, so dass wir schuldlos dastehen am Tag Jesu, unseres Herrn. Treu ist Gott, durch den wir berufen worden sind zur Gemeinschaft mit seinem Sohn Jesus Christus, unserem Herrn.",
+          "les_text": "Wir warten auf die Offenbarung Jesu Christi, unseres Herrn. Er°wird uns festigen bis ans Ende, so dass wir schuldlos dastehen am Tag Jesu, unseres Herrn. Treu ist Gott, durch den wir berufen worden sind zur Gemeinschaft mit seinem Sohn, unserem Herrn Jesus Christus.",
+          "les_text_neu": "Wir warten auf die Offenbarung Jesu Christi, unseres Herrn. Er°wird uns festigen bis ans Ende, so dass wir schuldlos dastehen am Tag Jesu, unseres Herrn. Treu ist Gott, durch den wir berufen worden sind zur Gemeinschaft mit seinem Sohn Jesus Christus, unserem Herrn.",
           "antev": "O Schlüssel Davids, Zepter des Hauses Israel – du öffnest, und niemand kann schließen, du schließt, und keine Macht vermag zu öffnen: o°komm und öffne den Kerker der Finsternis und die Fessel des Todes!^ODER^ANTO clavis David, et sceptrum domus Israel; qui áperis, et nemo claudit; claudis, et nemo áperit: veni et educ vinctum de domo cárceris, sedéntem in ténebris et umbra mortis.",
           "modeev": "IIc",
           "bitten_e": "Lasst uns beten zu Christus, der am Jüngsten Tag sichtbar erscheinen wird. Zu ihm lasst uns beten:",
@@ -7477,8 +7589,8 @@ export const brevierData = {
         "Laudes": {
           "les_buch": "›Jes",
           "les_stelle": "7,14–15",
-          "les_text": "Seht, die Jungfrau wird ein Kind empfangen, sie wird einen Sohn gebären, und sie wird ihm den Namen Immanuel – Gott mit uns – geben. Er wird Butter und Honig essen bis zu der Zeit, in der er versteht, das Böse zu verwerfen und das Gute zu wählen.",
-          "les_text_neu": "Siehe, die Jungfrau hat empfangen, sie gebiert einen Sohn und wird ihm den Namen Immanuel geben. Er wird Butter und Honig essen bis zu der Zeit, in der er versteht, das Böse zu verwerfen und das Gute zu wählen.",
+          "les_text": "Seht, die Jungfrau wird ein Kind empfangen, sie wird einen Sohn gebären, und sie wird ihm den Namen Immanuel – Gott mit uns – geben. Er°wird Butter und Honig essen bis zu der Zeit, in der er versteht, das Böse zu verwerfen und das Gute zu wählen.",
+          "les_text_neu": "Siehe, die Jungfrau hat empfangen, sie gebiert einen Sohn und wird ihm den Namen Immanuel geben. Er°wird Butter und Honig essen bis zu der Zeit, in der er versteht, das Böse zu verwerfen und das Gute zu wählen.",
           "antev": "Fürchtet euch nicht: Am fünften Tag kommt unser Herr zu euch.",
           "modeev": "VIII",
           "bitten_e": "Gepriesen sei unser Herr Jesus Christus, der uns heimsucht mit seinem Erbarmen. Zu ihm lasst uns beten:",
@@ -7500,8 +7612,8 @@ export const brevierData = {
         "Sext": {
           "les_buch": "›Jes",
           "les_stelle": "12,2",
-          "les_text": "Gott ist meine Rettung; ihm will ich vertrauen und niemals verzagen. Denn meine Stärke und mein Lied ist Gott, der Herr. Er ist mir zum Retter geworden.",
-          "les_text_neu": "Siehe, Gott ist mein Heil; ich vertraue und erschrecke nicht. Denn meine Stärke und mein Lied ist Gott, der HERR. Er wurde mir zum Heil.",
+          "les_text": "Gott ist meine Rettung; ihm will ich vertrauen und niemals verzagen. Denn meine Stärke und mein Lied ist Gott, der Herr. Er°ist mir zum Retter geworden.",
+          "les_text_neu": "Siehe, Gott ist mein Heil; ich vertraue und erschrecke nicht. Denn meine Stärke und mein Lied ist Gott, der HERR. Er°wurde mir zum Heil.",
           "les_text_lat": "Ecce Deus salútis meæ; fiduciáliter agam et non timébo, quia fortitúdo mea et laus mea Dóminus, et factus est mihi in salútem."
         },
         "Non": {
@@ -7558,8 +7670,8 @@ export const brevierData = {
         "Terz": {
           "les_buch": "›Mi",
           "les_stelle": "5,3–4a",
-          "les_text": "Er wird auftreten und ihr Hirt sein in der Kraft des Herrn, im hohen Namen Jahwes, seines Gottes. Sie werden in Sicherheit leben, denn nun reicht seine Macht bis an die Grenzen der Erde. Und er wird der Friede sein.",
-          "les_text_neu": "Er wird auftreten und ihr Hirt sein in der Kraft des HERRN, in der Hoheit des Namens des HERRN, seines Gottes. Sie werden in Sicherheit wohnen; denn nun wird er groß sein bis an die Grenzen der Erde. Und er wird der Friede sein.",
+          "les_text": "Er°wird auftreten und ihr Hirt sein in der Kraft des Herrn, im hohen Namen Jahwes, seines Gottes. Sie werden in Sicherheit leben, denn nun reicht seine Macht bis an die Grenzen der Erde. Und er wird der Friede sein.",
+          "les_text_neu": "Er°wird auftreten und ihr Hirt sein in der Kraft des HERRN, in der Hoheit des Namens des HERRN, seines Gottes. Sie werden in Sicherheit wohnen; denn nun wird er groß sein bis an die Grenzen der Erde. Und er wird der Friede sein.",
           "les_text_lat": "Dominátor in Israel stabit et pascet in fortitúdine Dómini, in sublimitáte nóminis Dómini Dei sui; et habitábunt secúre, quia nunc magnus erit usque ad términos terræ, et erit iste pax."
         },
         "Sext": {
@@ -7852,7 +7964,7 @@ export const brevierData = {
           "les_stelle": "1,1–3",
           "les_text": "Was von Anfang an war, was wir gehört haben, was wir mit unseren Augen gesehen, was wir geschaut und was unsere Hände angefasst haben, das verkünden wir, vom Wort des Lebens sprechen wir. Denn das Leben wurde offenbart; wir haben gesehen und bezeugen und verkünden euch das ewige Leben, das beim Vater war und uns offenbart wurde. Was wir gesehen und gehört haben, das verkünden wir auch euch, damit auch ihr Gemeinschaft mit uns habt. Wir aber haben Gemeinschaft mit dem Vater und mit seinem Sohn Jesus Christus.",
           "les_text_neu": "Was von Anfang an war, was wir gehört, was wir mit unseren Augen gesehen, was wir geschaut und was unsere Hände angefasst haben vom Wort des Lebens – das Leben ist erschienen, und wir haben gesehen und bezeugen und verkünden euch das ewige Leben, das beim Vater war und uns erschienen ist –, was wir gesehen und gehört haben, das verkünden wir auch euch, damit auch ihr Gemeinschaft mit uns habt. Wir aber haben Gemeinschaft mit dem Vater und mit seinem Sohn Jesus Christus.",
-          "antev": "Der König des Himmels wurde von einer Jungfrau geboren. Er rief den Menschen, der verloren war, in das Reich des Himmels zurück.",
+          "antev": "Der König des Himmels wurde von einer Jungfrau geboren. Er°rief den Menschen, der verloren war, in das Reich des Himmels zurück.",
           "modeev": "I",
           "bitten_e": "Lasst uns beten zu Gott, dem barmherzigen Vater, der seinen Sohn als Heiland der Welt gesandt hat:",
           "bitten_r": "Barmherziger Gott, erbarme dich unser.",
@@ -7875,7 +7987,7 @@ export const brevierData = {
           "psalm3": 89.2,
           "ant1": "Treue sprosst aus der Erde hervor; Gerechtigkeit blickt vom Himmel hernieder.",
           "ant2": "Huld und Treue schreiten vor deinem Antlitz her.",
-          "ant3": "Er wird zu mir rufen: Mein Vater bist du.^HALLxq",
+          "ant3": "Er°wird zu mir rufen: Mein Vater bist du.^HALLxq",
           "versikel0": "Der Herr hat kundgemacht sein°Heil.^HALLxq",
           "versikel1": "Vor den Augen der Völker.^HALLxq",
           "ant1_lat": "Véritas de terra orta est, et iustítia de cælo prospéxit.",
@@ -7977,8 +8089,8 @@ export const brevierData = {
         "Terz": {
           "les_buch": "›Jes",
           "les_stelle": "45,13",
-          "les_text": "Ich habe ihn aus Gerechtigkeit zum Aufbruch veranlasst. Alle Wege ebne ich ihm. Er baut meine Stadt wieder auf, mein verschlepptes Volk lässt er frei, aber nicht für Lösegeld oder Geschenke. Der Herr der Heere hat gesprochen.",
-          "les_text_neu": "Ich habe ihn in Gerechtigkeit erweckt und all seine Wege ebne ich. Er baut meine Stadt wieder auf, mein verschlepptes Volk lässt er frei, aber nicht für Lösegeld oder Geschenke. Der HERR der Heerscharen hat gesprochen.",
+          "les_text": "Ich habe ihn aus Gerechtigkeit zum Aufbruch veranlasst. Alle Wege ebne ich ihm. Er°baut meine Stadt wieder auf, mein verschlepptes Volk lässt er frei, aber nicht für Lösegeld oder Geschenke. Der Herr der Heere hat gesprochen.",
+          "les_text_neu": "Ich habe ihn in Gerechtigkeit erweckt und all seine Wege ebne ich. Er°baut meine Stadt wieder auf, mein verschlepptes Volk lässt er frei, aber nicht für Lösegeld oder Geschenke. Der HERR der Heerscharen hat gesprochen.",
           "les_text_lat": "Suscitávi eum in iustítia et omnes vias eius dírigam; ipse ædificábit civitátem meam et captivitátem meam dimíttet, non in prétio neque in munéribus, dicit Dóminus exercítuum."
         },
         "Sext": {
@@ -8167,8 +8279,8 @@ export const brevierData = {
           "les_stelle": "2,6–7",
           "les_text": "Christus Jesus war Gott gleich, hielt aber nicht daran fest, wie Gott zu sein, sondern er entäußerte sich und wurde wie ein Sklave und den Menschen gleich. Sein Leben war das eines Menschen.",
           "les_text_neu": "",
-          "resp1": "Er musste in allem seinen Brüdern gleich sein, um Barmherzigkeit zu lernen.",
-          "resp2": "Er ist auf Erden erschienen, ein Mensch unter Menschen.",
+          "resp1": "Er°musste in allem seinen Brüdern gleich sein, um Barmherzigkeit zu lernen.",
+          "resp2": "Er°ist auf Erden erschienen, ein Mensch unter Menschen.",
           "antev": "Kind, wie konntest du uns das antun! Dein Vater und ich haben dich voll Angst gesucht. – Warum habt ihr mich gesucht? Wusstet ihr nicht, dass ich in dem sein muss, was meines Vaters ist?",
           "modeev": "I",
           "bitten_e": "Lasst uns beten zu Christus, dem Sohn des lebendigen Gottes, der sich nicht gescheut hat, Kind einer menschlichen Familie zu werden:",
@@ -8206,7 +8318,7 @@ export const brevierData = {
           "mode3": "VII",
           "les_buch": "›1°Joh",
           "les_stelle": "5,20",
-          "les_text": "Wir wissen: Der Sohn Gottes ist gekommen, und er hat uns Einsicht geschenkt, damit wir den Wahren erkennen. Und wir sind in diesem Wahren, in seinem Sohn Jesus Christus. Er ist der wahre Gott und das ewige Leben.",
+          "les_text": "Wir wissen: Der Sohn Gottes ist gekommen, und er hat uns Einsicht geschenkt, damit wir den Wahren erkennen. Und wir sind in diesem Wahren, in seinem Sohn Jesus Christus. Er°ist der wahre Gott und das ewige Leben.",
           "les_text_neu": "",
           "antev": "Voll der Gnade bist du, Jungfrau Maria, denn ein großes Geheimnis hat dein Schoß getragen.^HALLxq",
           "modeev": "IIc",
@@ -8283,7 +8395,7 @@ export const brevierData = {
         },
         "Vesper": {
           "ant1": "Aufgeleuchtet ist uns aufs neue der Tag der Erlösung, der uralte Sehnsucht erfüllt und ewige Glückseligkeit verheißt.",
-          "ant2": "Der Herr ist barmherzig und getreu. Er hat seinen Sohn gesandt, uns zu erlösen.",
+          "ant2": "Der Herr ist barmherzig und getreu. Er°hat seinen Sohn gesandt, uns zu erlösen.",
           "ant3": "Auf Erden ist uns geboren der Herr, der König der Könige. Siehe, schon ist gekommen das Heil der Welt, unsere Erlösung.^HALLxq",
           "mode1": "V",
           "mode2": "II",
@@ -8480,7 +8592,7 @@ export const brevierData = {
           "versikel1_lat": "Ut fides nostra et spes esset in Deo.^ALLo"
         },
         "Laudes": {
-          "antev": "Jesus sprach: Maria! Da wandte sich Maria um und sagte: Meister! Er sprach: Halte mich nicht fest, denn ich bin noch nicht aufgefahren zu meinem Vater.^HALLo",
+          "antev": "Jesus sprach: Maria! Da wandte sich Maria um und sagte: Meister! Er°sprach: Halte mich nicht fest, denn ich bin noch nicht aufgefahren zu meinem Vater.^HALLo",
           "modeev": "IIc",
           "antev_lat": "Dixit Iesus: María. Convérsa illa dicit ei: Rabbóni. Et dicit ei: Noli me tángere; nondum enim ascéndi ad Patrem meum.^ALLo"
         },
@@ -8508,7 +8620,7 @@ export const brevierData = {
           "ant2": "Herr, von der Herrlichkeit deiner Werke ist die Erde erfüllt.^HALLo",
           "ant3": "Ewig währe die Herrlichkeit des Herrn.^HALLo",
           "versikel0": "Gott hat den Herrn aus dem Grab erweckt.^HALLo",
-          "versikel1": "Er wird auch uns erwecken durch°seine°Kraft.^HALLo",
+          "versikel1": "Er°wird auch uns erwecken durch°seine°Kraft.^HALLo",
           "ant1_lat": "Dómine Deus meus, magnificátus es veheménter.^ALLo",
           "ant2_lat": "De fructu óperum tuórum, Dómine, sátias terram.^ALLo",
           "ant3_lat": "Sit glória Dómini in sǽculum.^ALLo",
@@ -8577,8 +8689,8 @@ export const brevierData = {
           "psalm2": 136.2,
           "psalm3": 136.3,
           "ant1": "Danket dem Herrn, er allein tut große Wunder.^HALLo",
-          "ant2": "Danket dem Herrn: Er hat Israel herausgeführt aus Ägypten.^HALLo",
-          "ant3": "Danket dem Herrn: Er hat uns den Feinden entrissen.^HALLo",
+          "ant2": "Danket dem Herrn: Er°hat Israel herausgeführt aus Ägypten.^HALLo",
+          "ant3": "Danket dem Herrn: Er°hat uns den Feinden entrissen.^HALLo",
           "versikel0": "Gott hat uns gezeugt zu lebendiger Hoffnung.^HALLo",
           "versikel1": "Durch die Auferstehung Jesu Christi von°den°Toten.^HALLo",
           "ant1_lat": "Confitémini Dómino, qui facit mirabília magna solus.^ALLo",
@@ -8680,7 +8792,7 @@ export const brevierData = {
           "resp1_lat": "Exsultémus et lætémur in ea.^ALLo"
         },
         "Sext": {
-          "ant0": "Er wurde hingegeben wegen unserer Sünden. Er°wurde auferweckt, um uns gerecht zu machen.^HALLo",
+          "ant0": "Er°wurde hingegeben wegen unserer Sünden. Er°wurde auferweckt, um uns gerecht zu machen.^HALLo",
           "ant1": "",
           "ant2": "",
           "ant3": "",
@@ -8828,7 +8940,7 @@ export const brevierData = {
           "resp1_lat": "Exsultémus et lætémur in ea.^ALLo"
         },
         "Sext": {
-          "ant0": "Er wurde hingegeben wegen unserer Sünden. Er°wurde auferweckt, um uns gerecht zu machen.^HALLo",
+          "ant0": "Er°wurde hingegeben wegen unserer Sünden. Er°wurde auferweckt, um uns gerecht zu machen.^HALLo",
           "ant1": "",
           "ant2": "",
           "ant3": "",
@@ -9744,7 +9856,7 @@ export const brevierData = {
       },
       "2": {
         "each": {
-          "oration": "Allmächtiger und barmherziger Gott, sende den Heiligen Geist auf uns herab. Er wohne in uns und mache uns zum Tempel seiner Herrlichkeit.^ORV",
+          "oration": "Allmächtiger und barmherziger Gott, sende den Heiligen Geist auf uns herab. Er°wohne in uns und mache uns zum Tempel seiner Herrlichkeit.^ORV",
           "oration_lat": "Præsta, quǽsumus, omnípotens et miséricors Deus, ut Spíritus Sanctus advéniens templum nos glóriæ suæ dignánter inhabitándo perfíciat.^ORlV"
         },
         "Laudes": {
@@ -9761,7 +9873,7 @@ export const brevierData = {
         "Vesper": {
           "les_buch": "›Röm",
           "les_stelle": "8,26–27",
-          "les_text": "Der Geist nimmt sich unserer Schwachheit an. Denn wir wissen nicht, worum wir in rechter Weise beten sollen; der Geist selber tritt jedoch für uns ein mit Seufzen, das wir nicht in Worte fassen können. Und Gott, der die Herzen erforscht, weiß, was die Absicht des Geistes ist: Er tritt so, wie Gott es will, für die Heiligen ein.",
+          "les_text": "Der Geist nimmt sich unserer Schwachheit an. Denn wir wissen nicht, worum wir in rechter Weise beten sollen; der Geist selber tritt jedoch für uns ein mit Seufzen, das wir nicht in Worte fassen können. Und Gott, der die Herzen erforscht, weiß, was die Absicht des Geistes ist: Er°tritt so, wie Gott es will, für die Heiligen ein.",
           "les_text_neu": "Der Geist nimmt sich unserer Schwachheit an. Denn wir wissen nicht, was wir in rechter Weise beten sollen; der Geist selber tritt jedoch für uns ein mit unaussprechlichen Seufzern. Der die Herzen erforscht, weiß, was die Absicht des Geistes ist. Denn er tritt so, wie Gott es will, für die Heiligen ein.",
           "antev": "Ihr werdet die Kraft des Heiligen Geistes empfangen und meine Zeugen sein bis an die Grenzen der Erde.^HALLo",
           "modeev": "VII",
@@ -9781,7 +9893,7 @@ export const brevierData = {
           "oration_lat": "Ecclésiæ tuæ, miséricors Deus, concéde propítius, ut, Sancto Spíritu congregáta, toto sit corde tibi devóta, et pura voluntáte concórdet.^ORlV"
         },
         "Laudes": {
-          "antev": "Dank sei Gott! Er hat uns den Sieg geschenkt durch Jesus Christus, unseren Herrn.^HALLo",
+          "antev": "Dank sei Gott! Er°hat uns den Sieg geschenkt durch Jesus Christus, unseren Herrn.^HALLo",
           "modeev": "VIII",
           "bitten_e": "Gepriesen sei Jesus Christus, der uns den Heiligen Geist verheißen hat. Zu ihm lasst uns beten:",
           "bitten_r": "Herr, sende uns deinen Geist.",
@@ -9810,7 +9922,7 @@ export const brevierData = {
       },
       "4": {
         "each": {
-          "oration": "Wir bitten dich, Herr, unser Gott, der Heilige Geist erfülle uns mit dem Reichtum seiner Gaben. Er schenke uns eine Gesinnung, die dir wohlgefällt, damit wir deinem Willen immer mehr entsprechen.^ORV",
+          "oration": "Wir bitten dich, Herr, unser Gott, der Heilige Geist erfülle uns mit dem Reichtum seiner Gaben. Er°schenke uns eine Gesinnung, die dir wohlgefällt, damit wir deinem Willen immer mehr entsprechen.^ORV",
           "oration_lat": "Spíritus tuus, quǽsumus, Dómine, spiritália nobis dona poténter infúndat, ut det nobis mentem, quæ tibi sit plácita, et aptet nos tuæ propítius voluntáti.^ORlV"
         },
         "Laudes": {
@@ -9847,7 +9959,7 @@ export const brevierData = {
           "oration_lat": "Deus, qui nobis æternitátis áditum glorificatióne Christi tui et Sancti Spíritus illuminatióne reserásti, concéde, quǽsumus, ut, tanti doni párticeps, devótio nostra profíciat, et ad fídei transferámur augméntum.^ORlV"
         },
         "Laudes": {
-          "antev": "Christus Jesus ist für uns gestorben und auferstanden. Er sitzt zur Rechten Gottes und tritt beim Vater für uns ein.^HALLo",
+          "antev": "Christus Jesus ist für uns gestorben und auferstanden. Er°sitzt zur Rechten Gottes und tritt beim Vater für uns ein.^HALLo",
           "modeev": "IIc",
           "bitten_e": "Gepriesen sei Jesus Christus, der uns den Heiligen Geist verheißen hat. Zu ihm lasst uns beten:",
           "bitten_r": "Herr, sende uns deinen Geist.",
@@ -10017,7 +10129,7 @@ export const brevierData = {
           "les_text": "Durch den einen Geist wurden wir in der Taufe alle in einen einzigen Leib aufgenommen, Juden und Griechen, Sklaven und Freie; und alle wurden wir mit dem einen Geist getränkt.",
           "les_text_neu": "",
           "resp0": "Der Beistand, den der Vater senden wird.^HALLo",
-          "resp1": "Er wird euch alles lehren.^HALLo",
+          "resp1": "Er°wird euch alles lehren.^HALLo",
           "oration": "Allmächtiger Gott, der Glanz deiner Herrlichkeit strahle über uns auf, und Christus, das Licht von deinem Licht, erleuchte die Herzen aller Getauften und stärke sie durch den Heiligen Geist.^ORV",
           "hymn_1_lat": 3438.1,
           "hymn_2_lat": 0.0,
@@ -10079,7 +10191,7 @@ export const brevierData = {
           "resp1": "Der Geist des Herrn erfüllt den Erdkreis.",
           "resp2": "Halleluja,°halleluja.",
           "resp3": "Er, der das All umfängt, kennt jede Sprache.",
-          "antev": "Heute sind die fünfzig Tage erfüllt. Heute erschien der Heilige Geist den Jüngern im Zeichen des Feuers. Heute schenkte er ihnen die Gaben der Gnade. Er sandte sie aus in die ganze Welt, zu predigen und zu bezeugen: Wer glaubt und sich taufen lässt, der wird gerettet. Halleluja,°halleluja,°halleluja.",
+          "antev": "Heute sind die fünfzig Tage erfüllt. Heute erschien der Heilige Geist den Jüngern im Zeichen des Feuers. Heute schenkte er ihnen die Gaben der Gnade. Er°sandte sie aus in die ganze Welt, zu predigen und zu bezeugen: Wer glaubt und sich taufen lässt, der wird gerettet. Halleluja,°halleluja,°halleluja.",
           "modeev": "I",
           "bitten_e": "Lasst uns beten zu Gott, dem Vater, der durch Christus seine Kirche im Heiligen Geist zusammenführt:",
           "bitten_r": "Sende aus deinen Geist und erneuere die Welt.",
@@ -10156,15 +10268,15 @@ export const brevierData = {
         "Terz": {
           "les_buch": "›1°Kor",
           "les_stelle": "15,3b–5",
-          "les_text": "Christus ist für unsere Sünden gestorben, gemäß der Schrift, und ist begraben worden. Er ist am dritten Tag auferweckt worden, gemäß der Schrift, und erschien dem Kephas, dann den Zwölf.",
+          "les_text": "Christus ist für unsere Sünden gestorben, gemäß der Schrift, und ist begraben worden. Er°ist am dritten Tag auferweckt worden, gemäß der Schrift, und erschien dem Kephas, dann den Zwölf.",
           "les_text_neu": "",
           "les_text_lat": "Christus mórtuus est pro peccátis nostris secúndum Scriptúras et sepúltus est et suscitátus est tértia die secúndum Scriptúras et visus est Cephæ et post hæc Duódecim."
         },
         "Sext": {
           "les_buch": "›Eph",
           "les_stelle": "2,4–6",
-          "les_text": "Gott, der voll Erbarmen ist, hat uns, die wir infolge unserer Sünden tot waren, in seiner großen Liebe, mit der er uns geliebt hat, zusammen mit Christus wieder lebendig gemacht. Aus Gnade seid ihr gerettet. Er hat uns mit Christus auferweckt und uns zusammen mit ihm einen Platz im Himmel gegeben.",
-          "les_text_neu": "Gott, der reich ist an Erbarmen, hat uns, die wir infolge unserer Sünden tot waren, in seiner großen Liebe, mit der er uns geliebt hat, zusammen mit Christus lebendig gemacht. Aus Gnade seid ihr gerettet. Er hat uns mit Christus Jesus auferweckt und uns zusammen mit ihm einen Platz in den himmlischen Bereichen gegeben.",
+          "les_text": "Gott, der voll Erbarmen ist, hat uns, die wir infolge unserer Sünden tot waren, in seiner großen Liebe, mit der er uns geliebt hat, zusammen mit Christus wieder lebendig gemacht. Aus Gnade seid ihr gerettet. Er°hat uns mit Christus auferweckt und uns zusammen mit ihm einen Platz im Himmel gegeben.",
+          "les_text_neu": "Gott, der reich ist an Erbarmen, hat uns, die wir infolge unserer Sünden tot waren, in seiner großen Liebe, mit der er uns geliebt hat, zusammen mit Christus lebendig gemacht. Aus Gnade seid ihr gerettet. Er°hat uns mit Christus Jesus auferweckt und uns zusammen mit ihm einen Platz in den himmlischen Bereichen gegeben.",
           "les_text_lat": "Deus, qui dives est in misericórdia, propter nímiam caritátem suam, qua diléxit nos, et cum essémus mórtui peccátis, convivificávit nos Christo — grátia estis salváti — et conresuscitávit et consedére fecit in cæléstibus in Christo Iesu."
         },
         "Non": {
@@ -10181,7 +10293,7 @@ export const brevierData = {
           "les_text_neu": "",
           "resp1": "Der Herr ist wahrhaft auferstanden.",
           "resp2": "Halleluja,°halleluja.",
-          "resp3": "Er ist dem Simon erschienen.",
+          "resp3": "Er°ist dem Simon erschienen.",
           "bitten_e": "Lasst uns beten zu Jesus Christus, unserem Herrn, der im Tode den Tod überwunden hat:",
           "bitten_r": "Du König der Herrlichkeit, höre uns.",
           "bitten": "Christus, siegreich von den Toten erstanden;^qgib allen in der Welt österliche Freude, die heute das Fest deiner Auferstehung feiern.^pGedenke aller Neugetauften, die wiedergeboren wurden aus dem Wasser und dem Heiligen Geist;^qlass das neue Leben in ihnen wachsen.^pSegne alle, die in diesem Jahr zum erstenmal zu deinem Tisch hinzutreten;^qstärke sie auf ihrem Lebensweg.^pLenke die Herzen derer, die uns regieren,^qund schenke allen Völkern der Erde Freiheit und Frieden.^pDu hast die Bande des Todes zerbrochen;^qschenke unseren Verstorbenen Anteil an deinem Ostersieg.",
@@ -10218,8 +10330,8 @@ export const brevierData = {
         "Terz": {
           "les_buch": "›Offb",
           "les_stelle": "1,17c–18",
-          "les_text": "Ich, Johannes, sah den Menschensohn. Er sprach zu mir: Fürchte dich nicht! Ich bin der Erste und der Letzte und der Lebendige. Ich war tot, doch nun lebe ich in alle Ewigkeit, und ich habe die Schlüssel des Todes und der Unterwelt.",
-          "les_text_neu": "Ich, Johannes, sah den Menschensohn. Er sprach zu mir: Fürchte dich nicht! Ich bin der Erste und der Letzte und der Lebendige. Ich war tot, doch siehe, ich lebe in alle Ewigkeit, und ich habe die Schlüssel des Todes und der Unterwelt.",
+          "les_text": "Ich, Johannes, sah den Menschensohn. Er°sprach zu mir: Fürchte dich nicht! Ich bin der Erste und der Letzte und der Lebendige. Ich war tot, doch nun lebe ich in alle Ewigkeit, und ich habe die Schlüssel des Todes und der Unterwelt.",
+          "les_text_neu": "Ich, Johannes, sah den Menschensohn. Er°sprach zu mir: Fürchte dich nicht! Ich bin der Erste und der Letzte und der Lebendige. Ich war tot, doch siehe, ich lebe in alle Ewigkeit, und ich habe die Schlüssel des Todes und der Unterwelt.",
           "les_text_lat": "Vidi Fílium hóminis, qui dixit mihi: Noli timére! Ego sum primus et novíssimus, et vivens et fui mórtuus et ecce sum vivens in sǽcula sæculórum et hábeo claves mortis et inférni."
         },
         "Sext": {
@@ -10363,7 +10475,7 @@ export const brevierData = {
       "4": {
         "Lesehore": {
           "versikel0": "Gott hat den Herrn aus dem Grab erweckt.^HALLo",
-          "versikel1": "Er wird auch uns erwecken durch°seine°Kraft.^HALLo",
+          "versikel1": "Er°wird auch uns erwecken durch°seine°Kraft.^HALLo",
           "versikel0_lat": "Deus et Dóminum suscitávit.^ALLo",
           "versikel1_lat": "Et nos suscitábit per virtútem suam.^ALLo"
         },
@@ -10397,15 +10509,15 @@ export const brevierData = {
         "Non": {
           "les_buch": "›vgl.°Kol",
           "les_stelle": "1,12–14",
-          "les_text": "Wir danken dem Vater mit Freude! Er hat uns fähig gemacht, Anteil zu haben am Los der Heiligen, die im Licht sind. Er hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes. Durch ihn haben wir die Erlösung, die Vergebung der Sünden.",
+          "les_text": "Wir danken dem Vater mit Freude! Er°hat uns fähig gemacht, Anteil zu haben am Los der Heiligen, die im Licht sind. Er°hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes. Durch ihn haben wir die Erlösung, die Vergebung der Sünden.",
           "les_text_neu": "",
           "les_text_lat": "Grátias agámus Patri, qui idóneos nos fecit in partem sortis sanctórum in lúmine; qui erípuit nos de potestáte tenebrárum et tránstulit in regnum Fílii dilectiónis suæ, in quo habémus redemptiónem, remissiónem peccatórum."
         },
         "Vesper": {
           "les_buch": "›1°Petr",
           "les_stelle": "3,18.22",
-          "les_text": "Christus ist der Sünden wegen ein einziges Mal gestorben, er, der Gerechte, für die Ungerechten, um euch zu Gott hinzuführen; dem Fleisch nach wurde er getötet, dem Geist nach lebendig gemacht. Er ist in den Himmel gegangen; dort ist er zur Rechten Gottes, und Engel, Gewalten und Mächte sind ihm unterworfen.^RESP",
-          "les_text_neu": "Christus ist der Sünden wegen ein einziges Mal gestorben, ein Gerechter für Ungerechte, damit er euch zu Gott hinführe, nachdem er dem Fleisch nach zwar getötet, aber dem Geist nach lebendig gemacht wurde. Er ist in den Himmel gegangen; dort ist er zur Rechten Gottes, und Engel, Gewalten und Mächte sind ihm unterworfen.^RESP",
+          "les_text": "Christus ist der Sünden wegen ein einziges Mal gestorben, er, der Gerechte, für die Ungerechten, um euch zu Gott hinzuführen; dem Fleisch nach wurde er getötet, dem Geist nach lebendig gemacht. Er°ist in den Himmel gegangen; dort ist er zur Rechten Gottes, und Engel, Gewalten und Mächte sind ihm unterworfen.^RESP",
+          "les_text_neu": "Christus ist der Sünden wegen ein einziges Mal gestorben, ein Gerechter für Ungerechte, damit er euch zu Gott hinführe, nachdem er dem Fleisch nach zwar getötet, aber dem Geist nach lebendig gemacht wurde. Er°ist in den Himmel gegangen; dort ist er zur Rechten Gottes, und Engel, Gewalten und Mächte sind ihm unterworfen.^RESP",
           "bitten_e": "Lasst uns beten zu Christus, dem Erstling der Entschlafenen:",
           "bitten_r": "Sohn des lebendigen Gottes, erbarme dich.",
           "bitten": "Du Licht, das nicht vergeht, wenn der Tag sich neigt;^qnimm das Abendlob deiner Kirche an.^pDu hast auf dem Fundament der Apostel deine Kirche erbaut;^qbreite sie aus bis an die Grenzen der Erde.^pDu bist der Arzt für Seele und Leib;^qrichte die Kranken auf und stärke die Trauernden.^pDu bist der Freund der Armen und Bedrängten;^qhilf denen, die von der Mühsal des Lebens erschöpft sind.^pErbarme dich unserer Verstorbenen;^qlass ihnen das Licht deiner Herrlichkeit leuchten.",
@@ -10507,7 +10619,7 @@ export const brevierData = {
         "Non": {
           "les_buch": "›2°Kor",
           "les_stelle": "5,14–15",
-          "les_text": "Die Liebe Christi drängt uns, da wir erkannt haben: Einer ist für alle gestorben, also sind alle gestorben. Er ist aber für alle gestorben, damit die Lebenden nicht mehr für sich leben, sondern für den, der für sie starb und auferweckt wurde.",
+          "les_text": "Die Liebe Christi drängt uns, da wir erkannt haben: Einer ist für alle gestorben, also sind alle gestorben. Er°ist aber für alle gestorben, damit die Lebenden nicht mehr für sich leben, sondern für den, der für sie starb und auferweckt wurde.",
           "les_text_neu": "",
           "les_text_lat": "Cáritas Christi urget nos, æstimántes hoc quóniam, si unus pro ómnibus mórtuus est, ergo omnes mórtui sunt; et pro ómnibus mórtuus est, ut et, qui vivunt, iam non sibi vivant, sed ei, qui pro ipsis mórtuus est et resurréxit."
         }
@@ -10557,7 +10669,7 @@ export const brevierData = {
           "ant2": "",
           "ant3": "",
           "resp0": "Der Herr ist wahrhaft auferstanden.^HALLo",
-          "resp1": "Er ist dem Simon erschienen.^HALLo",
+          "resp1": "Er°ist dem Simon erschienen.^HALLo",
           "hymn_1_lat": 4003.6,
           "hymn_2_lat": 0.0,
           "ant0_lat": "Allelúia,°allelúia,°allelúia.",
@@ -10947,8 +11059,8 @@ export const brevierData = {
           "mode3": "VII",
           "les_buch": "›2°Kor",
           "les_stelle": "1,3–4",
-          "les_text": "Gepriesen sei der Gott und Vater Jesu Christi, unseres Herrn, der Vater des Erbarmens und der Gott allen Trostes. Er tröstet uns in all unserer Not, damit auch wir die Kraft haben, alle zu trösten, die in Not sind, durch den Trost, mit dem auch wir von Gott getröstet werden.",
-          "les_text_neu": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus, der Vater des Erbarmens und der Gott allen Trostes. Er tröstet uns in all unserer Not, damit auch wir die Kraft haben, alle zu trösten, die in Not sind, durch den Trost, mit dem auch wir von Gott getröstet werden.",
+          "les_text": "Gepriesen sei der Gott und Vater Jesu Christi, unseres Herrn, der Vater des Erbarmens und der Gott allen Trostes. Er°tröstet uns in all unserer Not, damit auch wir die Kraft haben, alle zu trösten, die in Not sind, durch den Trost, mit dem auch wir von Gott getröstet werden.",
+          "les_text_neu": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus, der Vater des Erbarmens und der Gott allen Trostes. Er°tröstet uns in all unserer Not, damit auch wir die Kraft haben, alle zu trösten, die in Not sind, durch den Trost, mit dem auch wir von Gott getröstet werden.",
           "resp1": "Gepriesen bist du, Herr, am Gewölbe des Himmels.",
           "resp2": "Gerühmt und verherrlicht in Ewigkeit.",
           "resp3": "Gepriesen ist dein herrlicher Name.",
@@ -11004,7 +11116,7 @@ export const brevierData = {
           "les_text_neu": "Wer nicht arbeiten will, soll auch nicht essen. Wir hören aber, dass einige von euch ein unordentliches Leben führen und alles Mögliche treiben, nur nicht arbeiten. Diesen gebieten wir und wir ermahnen sie in Jesus Christus, dem Herrn, in Ruhe ihrer Arbeit nachzugehen und ihr eigenes Brot zu essen. Ihr aber, Brüder und Schwestern, werdet nicht müde, Gutes zu tun.",
           "resp1": "Gepriesen sei der Herr",
           "resp2": "von°Ewigkeit°zu°Ewigkeit.",
-          "resp3": "Er allein tut große Wunder",
+          "resp3": "Er°allein tut große Wunder",
           "antev": "Gepriesen sei der Herr, unser Gott.",
           "modeev": "VIIIc",
           "bitten_e": "Gepriesen sei Christus, unser Erlöser. Zu ihm lasst uns beten:",
@@ -11083,8 +11195,8 @@ export const brevierData = {
           "mode3": "VIII",
           "les_buch": "›Kol",
           "les_stelle": "1,9–11",
-          "les_text": "Wir hören nicht auf, inständig für euch zu beten, dass ihr in aller Weisheit und Einsicht, die der Geist schenkt, den Willen des Herrn ganz erkennt. Denn ihr sollt ein Leben führen, das des Herrn würdig ist und in allem sein Gefallen findet. Ihr sollt Frucht bringen in jeder Art von guten Werken und wachsen in der Erkenntnis Gottes. Er gebe euch in der Macht seiner Herrlichkeit viel Kraft, damit ihr in allem Geduld und Ausdauer habt.",
-          "les_text_neu": "Wir hören nicht auf, für euch zu beten und zu bitten, dass ihr mit der Erkenntnis seines Willens in aller Weisheit und geistlichen Einsicht erfüllt werdet. Denn ihr sollt ein Leben führen, das des Herrn würdig ist und in allem sein Gefallen findet. Ihr sollt Frucht bringen in jeder Art von guten Werken und wachsen in der Erkenntnis Gottes. Er gebe euch in der Macht seiner Herrlichkeit viel Kraft, damit ihr in allem Geduld und Ausdauer habt.",
+          "les_text": "Wir hören nicht auf, inständig für euch zu beten, dass ihr in aller Weisheit und Einsicht, die der Geist schenkt, den Willen des Herrn ganz erkennt. Denn ihr sollt ein Leben führen, das des Herrn würdig ist und in allem sein Gefallen findet. Ihr sollt Frucht bringen in jeder Art von guten Werken und wachsen in der Erkenntnis Gottes. Er°gebe euch in der Macht seiner Herrlichkeit viel Kraft, damit ihr in allem Geduld und Ausdauer habt.",
+          "les_text_neu": "Wir hören nicht auf, für euch zu beten und zu bitten, dass ihr mit der Erkenntnis seines Willens in aller Weisheit und geistlichen Einsicht erfüllt werdet. Denn ihr sollt ein Leben führen, das des Herrn würdig ist und in allem sein Gefallen findet. Ihr sollt Frucht bringen in jeder Art von guten Werken und wachsen in der Erkenntnis Gottes. Er°gebe euch in der Macht seiner Herrlichkeit viel Kraft, damit ihr in allem Geduld und Ausdauer habt.",
           "resp1": "Heile mich, o°Herr,",
           "resp2": "ich habe gegen dich gesündigt.",
           "resp3": "Erbarme dich meiner und sei mir gnädig.",
@@ -11175,8 +11287,8 @@ export const brevierData = {
           "mode3": "IVg",
           "les_buch": "›Jer",
           "les_stelle": "17,7–8",
-          "les_text": "Gesegnet der Mann, der auf den Herrn sich verlässt und dessen Hoffnung der Herr ist. Er ist wie ein Baum, der am Wasser gepflanzt ist und am Bach seine Wurzeln ausstreckt: Er hat nichts zu fürchten, wenn Hitze kommt; seine Blätter bleiben grün; auch in einem trockenen Jahr ist er ohne Sorge, unablässig bringt er seine Früchte.",
-          "les_text_neu": "Gesegnet der Mensch, der auf den HERRN vertraut und dessen Hoffnung der HERR ist. Er ist wie ein Baum, der am Wasser gepflanzt ist und zum Bach seine Wurzeln ausstreckt: Er hat nichts zu fürchten, wenn Hitze kommt; seine Blätter bleiben grün; auch in einem trockenen Jahr ist er ohne Sorge, er hört nicht auf, Frucht zu tragen.",
+          "les_text": "Gesegnet der Mann, der auf den Herrn sich verlässt und dessen Hoffnung der Herr ist. Er°ist wie ein Baum, der am Wasser gepflanzt ist und am Bach seine Wurzeln ausstreckt: Er°hat nichts zu fürchten, wenn Hitze kommt; seine Blätter bleiben grün; auch in einem trockenen Jahr ist er ohne Sorge, unablässig bringt er seine Früchte.",
+          "les_text_neu": "Gesegnet der Mensch, der auf den HERRN vertraut und dessen Hoffnung der HERR ist. Er°ist wie ein Baum, der am Wasser gepflanzt ist und zum Bach seine Wurzeln ausstreckt: Er°hat nichts zu fürchten, wenn Hitze kommt; seine Blätter bleiben grün; auch in einem trockenen Jahr ist er ohne Sorge, er hört nicht auf, Frucht zu tragen.",
           "resp0": "Den Redlichen versagt der Herr kein Gut.",
           "resp1": "Herr der Heerscharen, wohl dem, der dir vertraut.",
           "ant1_lat": "Beáti qui ámbulant in lege Dómini.",
@@ -11354,7 +11466,7 @@ export const brevierData = {
           "psalm3": 153.0,
           "ant1": "Der Herr ist mein Licht und mein Heil: Vor wem sollte ich mich fürchten?^FIRST",
           "ant2": "Dein Angesicht, Herr, will ich suchen; verbirg nicht dein Gesicht vor mir.",
-          "ant3": "Er ist der Erstgeborene der ganzen Schöpfung, in allem hat er den Vorrang.",
+          "ant3": "Er°ist der Erstgeborene der ganzen Schöpfung, in allem hat er den Vorrang.",
           "mode1": "VIII",
           "mode2": "IVa",
           "mode3": "VIIIa",
@@ -11467,8 +11579,8 @@ export const brevierData = {
         "Sext": {
           "les_buch": "›Am",
           "les_stelle": "5,8",
-          "les_text": "Er hat das Siebengestirn und den Orion erschaffen; er verwandelt die Finsternis in den hellen Morgen, er verdunkelt den Tag zur Nacht, er ruft das Wasser des Meeres und gießt es aus über die Erde – Jahwe ist sein Name.",
-          "les_text_neu": "Er hat das Siebengestirn und den Orion erschaffen; er verwandelt die Finsternis in den hellen Morgen, er verdunkelt den Tag zur Nacht, er ruft das Wasser des Meeres und gießt es aus über die Erde – HERR ist sein Name.",
+          "les_text": "Er°hat das Siebengestirn und den Orion erschaffen; er verwandelt die Finsternis in den hellen Morgen, er verdunkelt den Tag zur Nacht, er ruft das Wasser des Meeres und gießt es aus über die Erde – Jahwe ist sein Name.",
+          "les_text_neu": "Er°hat das Siebengestirn und den Orion erschaffen; er verwandelt die Finsternis in den hellen Morgen, er verdunkelt den Tag zur Nacht, er ruft das Wasser des Meeres und gießt es aus über die Erde – HERR ist sein Name.",
           "resp0": "Hoheit und Pracht sind vor seinem Angesicht.",
           "resp1": "Macht und Glanz erfüllen sein Heiligtum.",
           "resp0_lat": "Magnificéntia et pulchritúdo in conspéctu eius.",
@@ -11478,8 +11590,8 @@ export const brevierData = {
         "Non": {
           "les_buch": "›Am",
           "les_stelle": "9,6",
-          "les_text": "Er erbaut seine Hallen im Himmel und gründet sein Gewölbe auf die Erde; er ruft das Wasser des Meeres und gießt es aus über die Erde – Jahwe ist sein Name.",
-          "les_text_neu": "Er erbaut seine Hallen im Himmel und gründet sein Gewölbe auf die Erde; er ruft das Wasser des Meeres und gießt es aus über die Erde – HERR ist sein Name.",
+          "les_text": "Er°erbaut seine Hallen im Himmel und gründet sein Gewölbe auf die Erde; er ruft das Wasser des Meeres und gießt es aus über die Erde – Jahwe ist sein Name.",
+          "les_text_neu": "Er°erbaut seine Hallen im Himmel und gründet sein Gewölbe auf die Erde; er ruft das Wasser des Meeres und gießt es aus über die Erde – HERR ist sein Name.",
           "resp0": "Die Himmel rühmen Gottes Herrlichkeit.",
           "resp1": "Vom Werk seiner Hände kündet das Firmament.",
           "resp0_lat": "Cæli enárrant glóriam Dei.",
@@ -11641,7 +11753,7 @@ export const brevierData = {
           "les_text_neu": "Wir müssen als die Starken die Schwäche derer tragen, die schwach sind, und dürfen nicht für uns selbst leben. Jeder von uns soll dem Nächsten zu Gefallen leben, zum Gutes und zur Auferbauung. Denn auch Christus hat nicht sich selbst zu Gefallen gelebt; vielmehr steht geschrieben: Die Schmähungen derer, die dich schmähen, sind auf mich gefallen.",
           "resp1": "Christus hat uns geliebt,",
           "resp2": "uns durch sein Blut befreit von unsern Sünden.",
-          "resp3": "Er hat uns zu Königen gemacht und zu Priestern für den Dienst vor Gott.",
+          "resp3": "Er°hat uns zu Königen gemacht und zu Priestern für den Dienst vor Gott.",
           "antev": "Der Herr nimmt sich seiner Kinder an und denkt an sein Erbarmen.",
           "modeev": "I",
           "bitten_e": "Lasst uns beten zu Gott, dem Vater aller Menschen:",
@@ -11670,8 +11782,8 @@ export const brevierData = {
           "psalm2": 105.2,
           "psalm3": 105.3,
           "ant1": "Singet dem Herrn, gedenkt all seiner Wunder.^HALLo",
-          "ant2": "Den Gerechten, der verkauft worden war, hat der Herr nicht verlassen. Er befreite ihn aus den Händen der Sünder.^HALLo",
-          "ant3": "Der Herr dachte an sein heiliges Wort: Er hat sein Volk herausgeführt in Freude.^HALLo",
+          "ant2": "Den Gerechten, der verkauft worden war, hat der Herr nicht verlassen. Er°befreite ihn aus den Händen der Sünder.^HALLo",
+          "ant3": "Der Herr dachte an sein heiliges Wort: Er°hat sein Volk herausgeführt in Freude.^HALLo",
           "versikel0": "Kommt und schaut die Taten des°Herrn.",
           "versikel1": "Der Wunderbares vollbringt auf°der°Erde.",
           "ant1_lat": "Cantáte Dómino, mementóte mirabílium eius quae fecit.^ALLo",
@@ -11893,7 +12005,7 @@ export const brevierData = {
           "les_text": "Gott, der uns und euch in der Treue zu Christus festigt und der uns alle gesalbt hat, er ist es auch, der uns sein Siegel aufgedrückt und als ersten Anteil (am verheißenen Heil) den Geist in unser Herz gegeben hat.",
           "les_text_neu": "Gott, der uns mit euch auf Christus hin stärkt und der uns gesalbt hat, er ist es auch der uns sein Siegel aufgedrückt und als ersten Anteil den Geist in unsere Herzen gegeben hat.",
           "resp0": "Der Herr ist mein Licht und mein Heil.",
-          "resp1": "Er ist die Kraft meines Lebens.",
+          "resp1": "Er°ist die Kraft meines Lebens.",
           "resp0_lat": "Dóminus illuminátio mea et salus mea.",
           "resp1_lat": "Dóminus protéctor vitæ meæ.",
           "les_text_lat": "Confírmat nos vobíscum in Christum et unxit nos Deus, et signávit nos et dedit arrabónem Spíritus in córdibus nostris."
@@ -11970,7 +12082,7 @@ export const brevierData = {
           "resp1": "Ihr Gerechten, jubelt dem Herrn.",
           "resp2": "Gott zu loben ziemt sich für die Frommen.",
           "resp3": "Greift in die Saiten, singt ihm ein neues Lied.",
-          "antev": "Gepriesen sei der Herr, der Gott Israels. Er hat uns besucht und befreit.",
+          "antev": "Gepriesen sei der Herr, der Gott Israels. Er°hat uns besucht und befreit.",
           "modeev": "IIc",
           "bitten_e": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus. Zu ihm lasst uns beten:",
           "bitten_r": "Bewahre uns in deinem Dienst.",
@@ -12019,7 +12131,7 @@ export const brevierData = {
           "les_text": "Ich schließe mit ihnen einen ewigen Bund, dass ich mich nicht von ihnen abwenden will, sondern ihnen Gutes erweise. Ich lege ihnen die Furcht vor mir ins Herz, damit sie nicht von mir weichen.",
           "les_text_neu": "Ich schließe mit ihnen einen ewigen Bund, dass ich mich nicht von ihnen abwenden werde, sondern ihnen Gutes erweise. Ich lege ihnen die Furcht vor mir ins Herz, damit sie nicht von mir weichen.",
           "resp0": "Bei Gott ist mein Heil und meine Ehre.",
-          "resp1": "Er ist meine Zuflucht.",
+          "resp1": "Er°ist meine Zuflucht.",
           "resp0_lat": "In Deo salutáre meum et glória mea.",
           "resp1_lat": "Et refúgium meum in illo.",
           "les_text_lat": "Fériam eis pactum sempitérnum et non désinam eis benefácere et timórem meum dabo in corde eórum, ut non recédant a me."
@@ -12030,7 +12142,7 @@ export const brevierData = {
           "les_text": "Ihr seid meine Schafe, ihr seid die Herde meiner Weide. Ich bin euer Gott – Spruch Gottes, des Herrn.",
           "les_text_neu": "Ihr seid meine Schafe. Die Schafe meiner Weide seid ihr, Menschen. Ich bin euer Gott – Spruch GOTTES, des Herrn.",
           "resp0": "Der Herr ist mein Hirte, nichts wird mir fehlen.",
-          "resp1": "Er lässt mich lagern auf grünen Auen.",
+          "resp1": "Er°lässt mich lagern auf grünen Auen.",
           "resp0_lat": "Dóminus regit me et nihil mihi déerit.",
           "resp1_lat": "In loco páscuæ ibi me collocávit.",
           "les_text_lat": "Vos grex meus, grex páscuæ meæ vos, et ego Dóminus Deus vester, dicit Dóminus Deus."
@@ -12142,7 +12254,7 @@ export const brevierData = {
           "mode3": "VIII",
           "les_buch": "›1°Kor",
           "les_stelle": "12,4–6",
-          "les_text": "Es°gibt verschiedene Gnadengaben, aber nur den einen Geist. Es°gibt verschiedene Dienste, aber nur den einen Herrn. Es°gibt verschiedene Kräfte, die wirken, aber nur den einen Gott: Er wirkt alles in allen.",
+          "les_text": "Es°gibt verschiedene Gnadengaben, aber nur den einen Geist. Es°gibt verschiedene Dienste, aber nur den einen Herrn. Es°gibt verschiedene Kräfte, die wirken, aber nur den einen Gott: Er°wirkt alles in allen.",
           "resp0": "Sein Heil ist denen nahe, die ihn fürchten.",
           "resp1": "Seine Herrlichkeit wohne in unserem Lande.",
           "ant1_lat": "In loco peregrinatiónis meæ mandáta tua servávi.",
@@ -12468,7 +12580,7 @@ export const brevierData = {
           "les_text_neu": "Der Wahrheit gehorsam, habt ihr euer Herz rein gemacht für eine aufrichtige geschwisterliche Liebe; darum hört nicht auf, einander von Herzen zu lieben. Ihr seid neu gezeugt worden, nicht aus vergänglichem, sondern aus unvergänglichem Samen: aus Gottes Wort, das lebt und das bleibt.",
           "resp1": "Mein Hirte ist der Herr,",
           "resp2": "er weidet mich auf grünen Auen.",
-          "resp3": "Er leitet mich auf rechten Pfaden, treu seinem Namen.",
+          "resp3": "Er°leitet mich auf rechten Pfaden, treu seinem Namen.",
           "antev": "Selig, die hungern nach der Gerechtigkeit; der Herr wird sie sättigen und mit seinen Gaben beschenken.",
           "modeev": "III",
           "bitten_e": "Lasst uns beten zu unserem Herrn und Erlöser Jesus Christus:",
@@ -12521,11 +12633,11 @@ export const brevierData = {
           "mode3": "VII",
           "les_buch": "›Eph",
           "les_stelle": "2,13–16",
-          "les_text": "Jetzt seid ihr, die ihr einst in der Ferne wart, durch Christus Jesus, nämlich durch sein Blut, in die Nähe gekommen. Denn er ist unser Friede. Er vereinigte die beiden Teile, Juden und Heiden, und riss durch sein Sterben die trennende Wand der Feindschaft nieder. Er hob das Gesetz mit seinen Geboten und Forderungen auf, um die zwei in seiner Person zu dem einen neuen Menschen zu machen. Er stiftete Frieden und versöhnte die beiden durch das Kreuz mit Gott in einem einzigen Leib. Er hat in seiner Person die Feindschaft getötet.",
-          "les_text_neu": "Jetzt seid ihr, die ihr einst in der Ferne wart, in Christus Jesus, nämlich durch sein Blut, in die Nähe gekommen. Denn er ist unser Friede. Er vereinigte die beiden Teile und riss die trennende Wand der Feindschaft in seinem Fleisch nieder. Er hob das Gesetz mit seinen Geboten und Forderungen auf, um die zwei in sich zu einem neuen Menschen zu machen. Er stiftete Frieden und versöhnte die beiden durch das Kreuz mit Gott in einem einzigen Leib. Er hat in seiner Person die Feindschaft getötet.",
+          "les_text": "Jetzt seid ihr, die ihr einst in der Ferne wart, durch Christus Jesus, nämlich durch sein Blut, in die Nähe gekommen. Denn er ist unser Friede. Er°vereinigte die beiden Teile, Juden und Heiden, und riss durch sein Sterben die trennende Wand der Feindschaft nieder. Er°hob das Gesetz mit seinen Geboten und Forderungen auf, um die zwei in seiner Person zu dem einen neuen Menschen zu machen. Er°stiftete Frieden und versöhnte die beiden durch das Kreuz mit Gott in einem einzigen Leib. Er°hat in seiner Person die Feindschaft getötet.",
+          "les_text_neu": "Jetzt seid ihr, die ihr einst in der Ferne wart, in Christus Jesus, nämlich durch sein Blut, in die Nähe gekommen. Denn er ist unser Friede. Er°vereinigte die beiden Teile und riss die trennende Wand der Feindschaft in seinem Fleisch nieder. Er°hob das Gesetz mit seinen Geboten und Forderungen auf, um die zwei in sich zu einem neuen Menschen zu machen. Er°stiftete Frieden und versöhnte die beiden durch das Kreuz mit Gott in einem einzigen Leib. Er°hat in seiner Person die Feindschaft getötet.",
           "resp1": "Ich rufe zu Gott, dem Höchsten,",
           "resp2": "zu°Gott,°der°mir°beisteht.",
-          "resp3": "Er sendet mir Hilfe vom Himmel; zu ihm flüchte ich.",
+          "resp3": "Er°sendet mir Hilfe vom Himmel; zu ihm flüchte ich.",
           "antev": "Durch die barmherzige Liebe unseres Gottes hat uns besucht das aufstrahlende Licht aus der Höhe.",
           "modeev": "VII",
           "bitten_e": "Gepriesen sei Christus, der uns mit seinem kostbaren Blut erkauft hat. Zu ihm lasst uns beten:",
@@ -12746,8 +12858,8 @@ export const brevierData = {
           "mode3": "IVa",
           "les_buch": "›Hebr",
           "les_stelle": "13,20–21",
-          "les_text": "Der Gott des Friedens, der Jesus, unseren Herrn, den erhabenen Hirten seiner Schafe, von den Toten heraufgeführt hat durch das Blut eines ewigen Bundes, er mache euch tüchtig in allem Guten, damit ihr seinen Willen tut. Er bewirke in uns, was ihm gefällt, durch Jesus Christus, dem die Ehre sei in alle Ewigkeit! Amen.",
-          "les_text_neu": "Der Gott des Friedens, der Jesus, unseren Herrn, den erhabenen Hirten der Schafe, von den Toten heraufgeführt hat durch das Blut eines ewigen Bundes, er mache euch tüchtig in allem Guten, damit ihr seinen Willen tut. Er bewirke in uns, was ihm gefällt, durch Jesus Christus, dem die Ehre sei in alle Ewigkeit! Amen.",
+          "les_text": "Der Gott des Friedens, der Jesus, unseren Herrn, den erhabenen Hirten seiner Schafe, von den Toten heraufgeführt hat durch das Blut eines ewigen Bundes, er mache euch tüchtig in allem Guten, damit ihr seinen Willen tut. Er°bewirke in uns, was ihm gefällt, durch Jesus Christus, dem die Ehre sei in alle Ewigkeit! Amen.",
+          "les_text_neu": "Der Gott des Friedens, der Jesus, unseren Herrn, den erhabenen Hirten der Schafe, von den Toten heraufgeführt hat durch das Blut eines ewigen Bundes, er mache euch tüchtig in allem Guten, damit ihr seinen Willen tut. Er°bewirke in uns, was ihm gefällt, durch Jesus Christus, dem die Ehre sei in alle Ewigkeit! Amen.",
           "resp1": "Wie groß sind deine Werke, o°Herr.",
           "resp2": "Mit Weisheit hast du sie alle geschaffen.",
           "resp3": "Erfüllt ist die Erde von deinen Geschöpfen.",
@@ -12850,7 +12962,7 @@ export const brevierData = {
           "les_text": "Wir wissen, dass die gesamte Schöpfung bis zum heutigen Tag seufzt und in Geburtswehen liegt. Aber auch wir, obwohl wir als Erstlingsgabe den Geist haben, seufzen in unserem Herzen und warten darauf, dass wir mit der Erlösung unseres Leibes als Söhne offenbar werden.",
           "les_text_neu": "Wir wissen, dass die gesamte Schöpfung bis zum heutigen Tag seufzt und in Geburtswehen liegt. Aber nicht nur das, sondern auch wir, obwohl wir als Erstlingsgabe den Geist haben, auch wir seufzen in unserem Herzen und warten darauf, dass wir mit der Erlösung unseres Leibes als Söhne offenbar werden.",
           "resp0": "Lobe den Herrn, meine Seele.",
-          "resp1": "Er rettet dein Leben vor dem Untergang.",
+          "resp1": "Er°rettet dein Leben vor dem Untergang.",
           "resp0_lat": "Bénedic, ánima mea, Dómino.",
           "resp1_lat": "Qui rédimit de intéritu vitam tuam.",
           "les_text_lat": "Scimus quod omnis creatúra congemíscit et compárturit usque adhuc; non solum autem, sed et nos ipsi primítias Spíritus habéntes, et ipsi intra nos gémimus adoptiónem filiórum exspectántes, redemptiónem córporis nostri."
@@ -12861,7 +12973,7 @@ export const brevierData = {
           "les_text": "Gott hat uns gerettet; mit einem heiligen Ruf hat er uns gerufen, nicht aufgrund unserer Werke, sondern aus eigenem Entschluss und aus Gnade, die uns schon vor ewigen Zeiten in Christus Jesus geschenkt wurde.",
           "les_text_neu": "Gott hat uns gerettet; mit einem heiligen Ruf hat er uns gerufen, nicht aufgrund unserer Taten, sondern aus eigenem Entschluss und aus Gnade, die uns schon vor ewigen Zeiten in Christus Jesus geschenkt wurde.",
           "resp0": "Der Herr führte sie sicher, sie fürchteten nichts.",
-          "resp1": "Er brachte sie in sein heiliges Land.",
+          "resp1": "Er°brachte sie in sein heiliges Land.",
           "resp0_lat": "Dedúxit eos Dóminus in spe, et non timuérunt.",
           "resp1_lat": "Indúxit eos in fines sanctificatiónis suæ.",
           "les_text_lat": "Deus nos salvos fecit et vocávit vocatióne sancta, non secúndum ópera nostra sed secúndum propósitum suum et grátiam, quæ data est nobis in Christo Iesu ante témpora sæculária."
@@ -12880,8 +12992,8 @@ export const brevierData = {
           "mode3": "VII",
           "les_buch": "›1°Petr",
           "les_stelle": "1,3–5",
-          "les_text": "Gepriesen sei der Gott und Vater Jesu Christi, unseres Herrn: Er hat uns in seinem großen Erbarmen neu geboren, damit wir durch die Auferstehung Jesu Christi von den Toten eine lebendige Hoffnung haben und das unzerstörbare, makellose und unvergängliche Erbe empfangen, das im Himmel für euch aufbewahrt ist. Gottes Macht behütet euch durch den Glauben, damit ihr das Heil erlangt, das am Ende der Zeit offenbart werden soll.",
-          "les_text_neu": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus: Er hat uns in seinem großen Erbarmen neu gezeugt zu einer lebendigen Hoffnung durch die Auferstehung Jesu Christi von den Toten, zu einem unzerstörbaren, makellosen und unvergänglichen Erbe, das im Himmel für euch aufbewahrt ist. Gottes Kraft behütet euch durch den Glauben, damit ihr die Rettung erlangt, die am Ende der Zeit offenbart werden soll.",
+          "les_text": "Gepriesen sei der Gott und Vater Jesu Christi, unseres Herrn: Er°hat uns in seinem großen Erbarmen neu geboren, damit wir durch die Auferstehung Jesu Christi von den Toten eine lebendige Hoffnung haben und das unzerstörbare, makellose und unvergängliche Erbe empfangen, das im Himmel für euch aufbewahrt ist. Gottes Macht behütet euch durch den Glauben, damit ihr das Heil erlangt, das am Ende der Zeit offenbart werden soll.",
+          "les_text_neu": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus: Er°hat uns in seinem großen Erbarmen neu gezeugt zu einer lebendigen Hoffnung durch die Auferstehung Jesu Christi von den Toten, zu einem unzerstörbaren, makellosen und unvergänglichen Erbe, das im Himmel für euch aufbewahrt ist. Gottes Kraft behütet euch durch den Glauben, damit ihr die Rettung erlangt, die am Ende der Zeit offenbart werden soll.",
           "resp1": "Gepriesen bist du, Herr, am Gewölbe des Himmels.",
           "resp2": "Gerühmt und verherrlicht in Ewigkeit.",
           "resp3": "Gepriesen ist dein herrlicher Name.",
@@ -12938,7 +13050,7 @@ export const brevierData = {
           "les_text_neu": "Redet und handelt wie solche, die nach dem Gesetz der Freiheit gerichtet werden! Denn das Gericht ist erbarmungslos gegen den, der nicht mit Erbarmen gehandelt hat. Erbarmen triumphiert über das Gericht.",
           "resp1": "Gepriesen sei der Herr",
           "resp2": "von°Ewigkeit°zu°Ewigkeit.",
-          "resp3": "Er allein tut große Wunder",
+          "resp3": "Er°allein tut große Wunder",
           "antev": "Gepriesen sei der Herr, unser Gott.",
           "modeev": "VIIIc",
           "bitten_e": "Gepriesen sei Gott, der die Menschen ruft, dass sie wirken zu seiner Ehre. Zu ihm lasst uns beten:",
@@ -13115,7 +13227,7 @@ export const brevierData = {
           "les_text": "Sorgt für Recht und Gerechtigkeit und rettet den Ausgeplünderten aus der Hand des Gewalttäters! Fremde, Waisen und Witwen bedrängt und misshandelt nicht; vergießt kein unschuldiges Blut an diesem Ort!",
           "les_text_neu": "Übt Recht und Gerechtigkeit und rettet den Ausgeplünderten aus der Hand des Gewalttäters! Fremde, Waisen und Witwen bedrängt und misshandelt nicht; vergießt kein unschuldiges Blut an diesem Ort!",
           "resp0": "Der Herr richtet den Erdkreis gerecht.",
-          "resp1": "Er spricht den Völkern das Urteil, das sie verdienen.",
+          "resp1": "Er°spricht den Völkern das Urteil, das sie verdienen.",
           "ant1_lat": "Plenitúdo legis est diléctio.",
           "ant2_lat": "Memor esto congregatiónis tuæ, Dómine, quam possedísti ab inítio.",
           "ant3_lat": "Exsúrge, Dómine, et iúdica causam tuam.",
@@ -13138,7 +13250,7 @@ export const brevierData = {
           "les_stelle": "22,22–23",
           "les_text": "Beraube den Schwachen nicht, denn er ist ja so schwach, zertritt den Armen nicht am Tor! Denn der HERR führt den Rechtsstreit für sie und raubt denen das Leben, die sie berauben.",
           "resp0": "Der Herr rettet den Armen, der keinen Helfer hat.",
-          "resp1": "Er erbarmt sich des Gebeugten und Schwachen.",
+          "resp1": "Er°erbarmt sich des Gebeugten und Schwachen.",
           "resp0_lat": "Liberábit Dóminus páuperem, cui non erat adiútor.",
           "resp1_lat": "Et ánimas páuperum salvas fáciet.",
           "les_text_lat": "Non fácias violéntiam páuperi, quia pauper est, neque cónteras egénum in porta, quia iudicábit Dóminus causam eórum, et ánima spoliábit spoliatóres."
@@ -13289,7 +13401,7 @@ export const brevierData = {
           "psalm3": 153.0,
           "ant1": "Die mit Tränen säen, werden mit Jubel ernten.",
           "ant2": "Herr, erbaue uns das Haus und bewache die Stadt.",
-          "ant3": "Er ist der Erstgeborene der ganzen Schöpfung, in allem hat er den Vorrang.",
+          "ant3": "Er°ist der Erstgeborene der ganzen Schöpfung, in allem hat er den Vorrang.",
           "mode1": "VI",
           "mode2": "II",
           "mode3": "VIIIa",
@@ -13405,7 +13517,7 @@ export const brevierData = {
           "les_text": "Welche große Nation hätte Götter, die ihr so nah sind, wie Jahwe, unser Gott, uns nah ist, wo immer wir ihn anrufen?",
           "les_text_neu": "Welche große Nation hätte Götter, die ihr so nah sind, wie der HERR, unser Gott, uns nah ist, wo immer wir ihn anrufen?",
           "resp0": "Nahe ist der Herr allen, die zu ihm rufen.",
-          "resp1": "Er erhört ihr Schreien und rettet sie.",
+          "resp1": "Er°erhört ihr Schreien und rettet sie.",
           "resp0_lat": "Prope est Dóminus ómnibus invocántibus eum.",
           "resp1_lat": "Et deprecatiónem eórum exáudiet.",
           "les_text_lat": "Quæ est enim ália nátio tam grandis, quæ hábeat deos appropinquántes sibi, sicut Dóminus Deus noster adest cunctis obsecratiónibus nostris?"
@@ -13582,7 +13694,7 @@ export const brevierData = {
           "les_text_neu": "Nehmt es voll Freude auf, meine Brüder und Schwestern, wenn ihr in mancherlei Versuchungen geratet! Ihr wisst, dass die Prüfung eures Glaubens Geduld bewirkt. Die Geduld aber soll zu einem vollkommenen Werk führen, damit ihr vollkommen und untadelig seid und es euch an nichts fehlt.",
           "resp1": "Christus hat uns geliebt,",
           "resp2": "uns durch sein Blut befreit von unsern Sünden.",
-          "resp3": "Er hat uns zu Königen gemacht und zu Priestern für den Dienst vor Gott.",
+          "resp3": "Er°hat uns zu Königen gemacht und zu Priestern für den Dienst vor Gott.",
           "antev": "Der Herr nimmt sich seiner Kinder an und denkt an sein Erbarmen.",
           "modeev": "I",
           "bitten_e": "Lasst uns beten zu Jesus Christus, den der Vater um unserer Sünden willen in den Tod gegeben hat:",
@@ -13911,7 +14023,7 @@ export const brevierData = {
           "resp1": "Ihr Gerechten, jubelt dem Herrn.",
           "resp2": "Gott zu loben ziemt sich für die Frommen.",
           "resp3": "Greift in die Saiten, singt ihm ein neues Lied.",
-          "antev": "Gepriesen sei der Herr, der Gott Israels. Er hat uns besucht und befreit.",
+          "antev": "Gepriesen sei der Herr, der Gott Israels. Er°hat uns besucht und befreit.",
           "modeev": "IIc",
           "bitten_e": "Gepriesen sei unser Herr Jesus Christus, denn er rettet alle, die auf ihn vertrauen. Zu ihm lasst uns beten:",
           "bitten_r": "Herr, wir hoffen auf dich.",
@@ -13968,7 +14080,7 @@ export const brevierData = {
         "Non": {
           "les_buch": "›Bar",
           "les_stelle": "4,21–22",
-          "les_text": "Habt Vertrauen, meine Kinder, schreit zu Gott! Er wird euch der Gewalt entreißen, den Händen der Feinde. Denn ich erhoffe vom Ewigen eure Rettung; schon wurde mir vom Heiligen Freude zuteil wegen der Erbarmung, die bald zu euch kommt vom Ewigen, eurem Retter.",
+          "les_text": "Habt Vertrauen, meine Kinder, schreit zu Gott! Er°wird euch der Gewalt entreißen, den Händen der Feinde. Denn ich erhoffe vom Ewigen eure Rettung; schon wurde mir vom Heiligen Freude zuteil wegen der Erbarmung, die bald zu euch kommt vom Ewigen, eurem Retter.",
           "resp0": "Herr, denk an dein Erbarmen.",
           "resp1": "An die Taten deiner Huld; sie sind ja von Ewigkeit.",
           "resp0_lat": "Reminíscere miseratiónum tuárum, Dómine.",
@@ -14179,7 +14291,7 @@ export const brevierData = {
           "psalm2": 193.0,
           "psalm3": 146.0,
           "ant1": "Mein Herz ist bereit, o°Gott. Ich will dir singen und spielen.",
-          "ant2": "Ich will mich freuen über den Herrn. Er kleidet mich in Gewänder des Heils.",
+          "ant2": "Ich will mich freuen über den Herrn. Er°kleidet mich in Gewänder des Heils.",
           "ant3": "Den Herrn will ich loben, solange ich lebe.",
           "mode1": "VII",
           "mode2": "VIIIa",
@@ -14414,7 +14526,7 @@ export const brevierData = {
           "les_text_neu": "Ihr müsst im Glauben bleiben, fest und in ihm verwurzelt, und ihr dürft euch nicht von der Hoffnung des Evangeliums, das ihr gehört habt, abbringen lassen. In der ganzen Schöpfung unter dem Himmel wurde es verkündet.",
           "resp1": "Mein Hirte ist der Herr,",
           "resp2": "er weidet mich auf grünen Auen.",
-          "resp3": "Er leitet mich auf rechten Pfaden, treu seinem Namen.",
+          "resp3": "Er°leitet mich auf rechten Pfaden, treu seinem Namen.",
           "antev": "Selig, die hungern nach der Gerechtigkeit; der Herr wird sie sättigen und mit seinen Gaben beschenken.",
           "modeev": "III",
           "bitten_e": "Lasst uns beten zu Christus, dem Licht der Völker:",
@@ -14471,7 +14583,7 @@ export const brevierData = {
           "les_text_neu": "Ich bin mit Christus gekreuzigt worden. Nicht mehr ich lebe, sondern Christus lebt in mir. Was ich nun im Fleische lebe, lebe ich im Glauben an den Sohn Gottes, der mich geliebt und sich für mich hingegeben hat.",
           "resp1": "Ich rufe zu Gott, dem Höchsten,",
           "resp2": "zu°Gott,°der°mir°beisteht.",
-          "resp3": "Er sendet mir Hilfe vom Himmel; zu ihm flüchte ich.",
+          "resp3": "Er°sendet mir Hilfe vom Himmel; zu ihm flüchte ich.",
           "antev": "Durch die barmherzige Liebe unseres Gottes hat uns besucht das aufstrahlende Licht aus der Höhe.",
           "modeev": "VII",
           "bitten_e": "Gepriesen sei Jesus Christus, unsere Freude und Hoffnung. Zu ihm lasst uns beten:",
@@ -14519,7 +14631,7 @@ export const brevierData = {
         "Sext": {
           "les_buch": "›1°Joh",
           "les_stelle": "3,16",
-          "les_text": "Daran haben wir die Liebe erkannt, dass Er sein Leben für uns hingegeben hat. So müssen auch wir für die Brüder das Leben hingeben.",
+          "les_text": "Daran haben wir die Liebe erkannt, dass Er°sein Leben für uns hingegeben hat. So müssen auch wir für die Brüder das Leben hingeben.",
           "resp0": "Danket dem Herrn, denn er ist gütig.",
           "resp1": "Denn seine Huld währt ewig.",
           "resp0_lat": "Confitémini Dómino quóniam bonus.",
@@ -14583,7 +14695,7 @@ export const brevierData = {
           "psalm2": 78.5,
           "psalm3": 78.6,
           "ant1": "Denkt an Gottes mächtige Hand, denkt an den Tag, an dem er euch befreite.^HALLo",
-          "ant2": "Er brachte sie in sein heiliges Land, zum Berge, den seine Rechte sich erworben.^HALLo",
+          "ant2": "Er°brachte sie in sein heiliges Land, zum Berge, den seine Rechte sich erworben.^HALLo",
           "ant3": "Der Herr hat sich Juda zum Eigentum erwählt und David zum Hirten seines Volkes.^HALLo",
           "versikel0": "Wir hören nicht auf, für°euch°zu°beten.",
           "versikel1": "Dass ihr den Willen Gottes erkennt.",
@@ -14644,7 +14756,7 @@ export const brevierData = {
           "mode3": "VII",
           "les_buch": "›Dan",
           "les_stelle": "6,27b–28a",
-          "les_text": "Der Gott Israels ist der lebendige Gott; er lebt in Ewigkeit. Sein Reich geht niemals unter; seine Herrschaft hat kein Ende. Er rettet und befreit; er wirkt Zeichen und Wunder am Himmel und auf der Erde.",
+          "les_text": "Der Gott Israels ist der lebendige Gott; er lebt in Ewigkeit. Sein Reich geht niemals unter; seine Herrschaft hat kein Ende. Er°rettet und befreit; er wirkt Zeichen und Wunder am Himmel und auf der Erde.",
           "resp0": "Erkennt, dass ich Gott bin.",
           "resp1": "Erhaben über die Völker, erhaben auf Erden.",
           "ant1_lat": "Fiat manus tua ut ádiuvet me, quóniam mandáta tua elégi.",
@@ -14661,7 +14773,7 @@ export const brevierData = {
           "les_text": "Der Gott der Geduld und des Trostes schenke euch die Einmütigkeit, die Christus Jesus entspricht, damit ihr Gott, den Vater unseres Herrn Jesus Christus, einträchtig und mit einem Munde preist. Darum nehmt einander an, wie auch Christus uns angenommen hat, zur Ehre Gottes.",
           "les_text_neu": "Der Gott der Geduld und des Trostes schenke euch, eines Sinnes untereinander zu sein, Christus Jesus gemäß, damit ihr Gott, den Vater unseres Herrn Jesus Christus, einmütig und mit einem Munde preist. Darum nehmt einander an, wie auch Christus uns angenommen hat, zur Ehre Gottes!",
           "resp0": "Der Herr hat Gefallen an seinem Volk.",
-          "resp1": "Er krönt die Gebeugten mit Sieg.",
+          "resp1": "Er°krönt die Gebeugten mit Sieg.",
           "resp0_lat": "Beneplácitum est Dómino in pópulo suo.",
           "resp1_lat": "Et honorábit mansuétos in salútem.",
           "les_text_lat": "Deus patiéntiæ et solácii det vobis idípsum sápere in altérutrum secúndum Christum Iesum, ut unánimes uno ore glorificétis Deum et Patrem Dómini nostri Iesu Christi. Propter quod suscípite ínvicem, sicut et Christus suscépit vos, in glóriam Dei."
@@ -14816,7 +14928,7 @@ export const brevierData = {
       "4": {
         "Laudes": {
           "ant1": "Erhebe dich über die Himmel, o°Gott.^HALLo",
-          "ant2": "Der Herr hat sein Volk erlöst. Er hat es befreit aus der Hand seiner Feinde.^HALLo",
+          "ant2": "Der Herr hat sein Volk erlöst. Er°hat es befreit aus der Hand seiner Feinde.^HALLo",
           "ant3": "Der Herr ist unser Gott für immer und ewig.^HALLo",
           "mode1": "VII",
           "mode2": "VI",
@@ -14961,7 +15073,7 @@ export const brevierData = {
           "ant3_lat": "Cibávit nos Dóminus ex ádipe fruménti.^ALLo"
         },
         "Vesper": {
-          "ant1": "Er ist eingesetzt von Gott als Richter über Lebende und Tote.^HALLo",
+          "ant1": "Er°ist eingesetzt von Gott als Richter über Lebende und Tote.^HALLo",
           "ant2": "In ihm sollen gesegnet sein alle Völker der Erde.^HALLo",
           "ant3": "Jesus Christus ist derselbe gestern und heute und in Ewigkeit.^HALLo",
           "mode1": "VII",
@@ -14976,7 +15088,7 @@ export const brevierData = {
         "Laudes": {
           "ant1": "Hab Vertrauen, mein Sohn, deine Sünden sind dir vergeben.^HALLo",
           "ant2": "Herr, du zogst aus, dein Volk zu retten und deinem Gesalbten zu helfen.^HALLo",
-          "ant3": "Lobsinge, Zion, deinem Gott. Er verschafft deinen Grenzen Frieden.^HALLo",
+          "ant3": "Lobsinge, Zion, deinem Gott. Er°verschafft deinen Grenzen Frieden.^HALLo",
           "mode1": "IVa",
           "mode2": "II",
           "mode3": "VII",
@@ -15038,7 +15150,7 @@ export const brevierData = {
       "2": {
         "Laudes": {
           "ant1": "Herr, du schenkst uns neues Leben, und dein Volk freut sich in dir.^HALLo",
-          "ant2": "Wir haben auf den Herrn gehofft. Er hat uns Frieden geschenkt.^HALLo",
+          "ant2": "Wir haben auf den Herrn gehofft. Er°hat uns Frieden geschenkt.^HALLo",
           "ant3": "Das Land gab seinen Ertrag. Die Völker sollen sich freuen und jubeln.^HALLo",
           "mode1": "I",
           "mode2": "VI",
@@ -15222,7 +15334,7 @@ export const brevierData = {
         "Laudes": {
           "ant1": "Um deines Namens willen, Herr, erhältst du mich am Leben.^HALLo",
           "ant2": "Ich werde euch wiedersehen, und euer Herz wird sich freuen.^HALLo",
-          "ant3": "Der Herr baut Jerusalem wieder auf. Er heilt die gebrochenen Herzen.^HALLo",
+          "ant3": "Der Herr baut Jerusalem wieder auf. Er°heilt die gebrochenen Herzen.^HALLo",
           "mode1": "IVg",
           "mode2": "Im",
           "mode3": "VII",
@@ -15366,7 +15478,7 @@ export const brevierData = {
           "oration_lat": "Actiónes nostras, quǽsumus, Dómine, aspirándo prǽveni et adiuvándo proséquere, ut cuncta nostra operátio a te semper incípiat, et per te cœpta finiátur.^ORlV"
         },
         "Laudes": {
-          "antev": "Wer mein Jünger sein will, der verleugne sich selbst. Er nehme täglich sein Kreuz auf sich und folge mir nach.",
+          "antev": "Wer mein Jünger sein will, der verleugne sich selbst. Er°nehme täglich sein Kreuz auf sich und folge mir nach.",
           "modeev": "VII",
           "antev_lat": "Qui vult veníre post me, dicit Dóminus, ábneget semetípsum, et tollat crucem suam, et sequátur me."
         },
@@ -15603,7 +15715,7 @@ export const brevierData = {
         },
         "Vesper": {
           "ant1": "Der Herr reicht dir das Zepter deiner Macht, wenn du erscheinst in heiligem Schmuck.",
-          "ant2": "Er allein ist Gott. Ihn verehren wir. Himmel und Erde hat er geschaffen.",
+          "ant2": "Er°allein ist Gott. Ihn verehren wir. Himmel und Erde hat er geschaffen.",
           "ant3": "Seinen eigenen Sohn hat Gott nicht verschont, für uns alle hat er ihn hingegeben.",
           "mode1": "VII",
           "mode2": "IX",
@@ -15747,7 +15859,7 @@ export const brevierData = {
           "mode1": "VII",
           "mode2": "III",
           "mode3": "VIII",
-          "antev": "Jesus sprach: Reißt diesen Tempel nieder – in drei Tagen richte ich ihn wieder auf. Er meinte den Tempel seines Leibes.",
+          "antev": "Jesus sprach: Reißt diesen Tempel nieder – in drei Tagen richte ich ihn wieder auf. Er°meinte den Tempel seines Leibes.",
           "modeev": "III",
           "ant1_lat": "Super voces aquárum multárum, testimónia tua, Dómine, credibília facta sunt nimis.",
           "ant2_lat": "Benedícite, fontes, Dómino; laudáte et superexaltáte eum in sǽcula.",
@@ -15863,7 +15975,7 @@ export const brevierData = {
           "oration_lat": "Observatiónis huius ánnua celebritáte lætántes, quǽsumus, Dómine, ut, paschálibus sacraméntis inhæréntes, plenis eórum efféctibus gaudeámus.^ORlV"
         },
         "Laudes": {
-          "antev": "Der Zöllner wagte nicht, die Augen zum Himmel zu erheben. Er schlug an seine Brust und betete: Gott, sei mir Sünder gnädig.",
+          "antev": "Der Zöllner wagte nicht, die Augen zum Himmel zu erheben. Er°schlug an seine Brust und betete: Gott, sei mir Sünder gnädig.",
           "modeev": "IV",
           "antev_lat": "Stans a longe publicánus, nolébat óculos ad cælum leváre, sed percutiébat pectus suum dicens: Deus, propítius esto mihi peccatóri."
         }
@@ -15912,7 +16024,7 @@ export const brevierData = {
           "antc_lat": "Cito proférte stolam primam et indúite illum et date ánulum in manum eius et calceaménta in pedes: quia hic fílius meus mórtuus erat et revíxit, períerat et invéntus est."
         },
         "Vesper": {
-          "ant1": "Der Herr steht dir zur Seite. Er hat dich eingesetzt als Richter über Lebende und Tote.",
+          "ant1": "Der Herr steht dir zur Seite. Er°hat dich eingesetzt als Richter über Lebende und Tote.",
           "ant2": "Selig der Mann, der gütig und hilfreich ist, niemals gerät er ins Wanken.",
           "ant3": "Durch den Mund der Propheten hat Gott vorhergesagt, dass sein Gesalbter leiden muss. In Christus Jesus hat sich sein Wort erfüllt.",
           "mode1": "I",
@@ -16040,8 +16152,8 @@ export const brevierData = {
           "mode3": "II",
           "les_buch": "›1°Petr",
           "les_stelle": "1,18–21",
-          "les_text": "Ihr wisst, dass ihr aus eurer sinnlosen, von den Vätern ererbten Lebensweise nicht um einen vergänglichen Preis losgekauft wurdet, nicht um Silber oder Gold, sondern mit dem kostbaren Blut Christi, des Lammes ohne Fehl und Makel. Er war schon vor der Erschaffung der Welt dazu ausersehen, und euretwegen ist er am Ende der Zeiten erschienen. Durch ihn seid ihr zum Glauben an Gott gekommen, der ihn von den Toten auferweckt und ihm die Herrlichkeit gegeben hat, so dass ihr an Gott glauben und auf ihn hoffen könnt.",
-          "les_text_neu": "Ihr wisst, dass ihr aus eurer nichtigen, von den Vätern ererbten Lebensweise nicht um einen vergänglichen Preis losgekauft wurdet, nicht um Silber oder Gold, sondern mit dem kostbaren Blut Christi, des Lammes ohne Fehl und Makel. Er war schon vor der Grundlegung der Welt dazu ausersehen, und euretwegen ist er am Ende der Zeiten erschienen. Durch ihn seid ihr zum Glauben an Gott gekommen, der ihn von den Toten auferweckt und ihm die Herrlichkeit gegeben hat, so dass ihr an Gott glauben und auf ihn hoffen könnt.",
+          "les_text": "Ihr wisst, dass ihr aus eurer sinnlosen, von den Vätern ererbten Lebensweise nicht um einen vergänglichen Preis losgekauft wurdet, nicht um Silber oder Gold, sondern mit dem kostbaren Blut Christi, des Lammes ohne Fehl und Makel. Er°war schon vor der Erschaffung der Welt dazu ausersehen, und euretwegen ist er am Ende der Zeiten erschienen. Durch ihn seid ihr zum Glauben an Gott gekommen, der ihn von den Toten auferweckt und ihm die Herrlichkeit gegeben hat, so dass ihr an Gott glauben und auf ihn hoffen könnt.",
+          "les_text_neu": "Ihr wisst, dass ihr aus eurer nichtigen, von den Vätern ererbten Lebensweise nicht um einen vergänglichen Preis losgekauft wurdet, nicht um Silber oder Gold, sondern mit dem kostbaren Blut Christi, des Lammes ohne Fehl und Makel. Er°war schon vor der Grundlegung der Welt dazu ausersehen, und euretwegen ist er am Ende der Zeiten erschienen. Durch ihn seid ihr zum Glauben an Gott gekommen, der ihn von den Toten auferweckt und ihm die Herrlichkeit gegeben hat, so dass ihr an Gott glauben und auf ihn hoffen könnt.",
           "antev": "Wenn das Weizenkorn nicht in die Erde fällt und stirbt, bleibt es allein; wenn es aber stirbt, bringt es reiche Frucht.",
           "modeev": "IV",
           "ant1_lat": "Dabo legem meam in corde eórum, et ego ero eis in Deum, et ipsi erunt mihi in pópulum.",
@@ -16101,7 +16213,7 @@ export const brevierData = {
         "Vesper": {
           "ant1": "Wie Mose die Schlange in der Wüste erhöht hat, so muss der Menschensohn erhöht werden, damit jeder, der glaubt, in ihm das ewige Leben habe.",
           "ant2": "Der Herr der Heere schützt und befreit uns; er wird uns verschonen und retten.",
-          "ant3": "Er wurde durchbohrt wegen unserer Verbrechen, misshandelt wegen unserer Sünden. Durch seine Wunden sind wir geheilt.",
+          "ant3": "Er°wurde durchbohrt wegen unserer Verbrechen, misshandelt wegen unserer Sünden. Durch seine Wunden sind wir geheilt.",
           "mode1": "III",
           "mode2": "IX",
           "mode3": "II",
@@ -16330,29 +16442,29 @@ export const brevierData = {
         "Terz": {
           "les_buch": "›Jes",
           "les_stelle": "53,2–3",
-          "les_text": "Vor den Augen des HERRN wuchs er auf wie ein junger Spross, wie ein Wurzeltrieb aus trockenem Boden. Er hatte keine schöne und edle Gestalt, so dass wir ihn anschauen mochten. Er sah nicht so aus, dass wir Gefallen fanden an ihm. Er wurde verachtet und von den Menschen gemieden, ein Mann voller Schmerzen, mit Krankheit vertraut. Wie einer, vor dem man das Gesicht verhüllt, war er verachtet; wir schätzten ihn nicht.",
+          "les_text": "Vor den Augen des HERRN wuchs er auf wie ein junger Spross, wie ein Wurzeltrieb aus trockenem Boden. Er°hatte keine schöne und edle Gestalt, so dass wir ihn anschauen mochten. Er°sah nicht so aus, dass wir Gefallen fanden an ihm. Er°wurde verachtet und von den Menschen gemieden, ein Mann voller Schmerzen, mit Krankheit vertraut. Wie einer, vor dem man das Gesicht verhüllt, war er verachtet; wir schätzten ihn nicht.",
           "les_text_neu": "",
           "les_text_lat": "Ascéndit sicut virgúltum coram eo et sicut radix de terra sitiénti. Non erat spécies ei neque decor, ut aspicerémus eum, et non erat aspéctus, ut desiderarémus eum. Despéctus erat et novíssimus virórum, vir dolórum et sciens infirmitátem, et quasi abscondebámus vultum coram eo; despéctus, unde nec reputabámus eum."
         },
         "Sext": {
           "les_buch": "›Jes",
           "les_stelle": "53,4–5",
-          "les_text": "Er hat unsere Krankheiten getragen und unsere Schmerzen auf sich geladen. Wir meinten, er sei von Gott geschlagen, von ihm getroffen und gebeugt. Doch er wurde durchbohrt wegen unserer Verbrechen, wegen unserer Sünden zermalmt. Zu unserem Heil lag die Strafe auf ihm, durch seine Wunden sind wir geheilt.",
-          "les_text_neu": "Er hat unsere Krankheiten getragen und unsere Schmerzen auf sich geladen. Wir meinten, er sei von Gott geschlagen, von ihm getroffen und gebeugt. Doch er wurde durchbohrt wegen unserer Vergehen, wegen unserer Sünden zermalmt. Zu unserem Heil lag die Züchtigung auf ihm, durch seine Wunden sind wir geheilt.",
+          "les_text": "Er°hat unsere Krankheiten getragen und unsere Schmerzen auf sich geladen. Wir meinten, er sei von Gott geschlagen, von ihm getroffen und gebeugt. Doch er wurde durchbohrt wegen unserer Verbrechen, wegen unserer Sünden zermalmt. Zu unserem Heil lag die Strafe auf ihm, durch seine Wunden sind wir geheilt.",
+          "les_text_neu": "Er°hat unsere Krankheiten getragen und unsere Schmerzen auf sich geladen. Wir meinten, er sei von Gott geschlagen, von ihm getroffen und gebeugt. Doch er wurde durchbohrt wegen unserer Vergehen, wegen unserer Sünden zermalmt. Zu unserem Heil lag die Züchtigung auf ihm, durch seine Wunden sind wir geheilt.",
           "les_text_lat": "Vere languóres nostros ipse tulit et dolóres nostros ipse portávit; et nos putávimus eum quasi plagátum, percússum a Deo et humiliátum. Ipse autem vulnerátus est propter iniquitátes nostras, attrítus est propter scélera nostra; disciplína pacis nostræ super eum, et livóre eius sanáti sumus."
         },
         "Non": {
           "les_buch": "›Jes",
           "les_stelle": "53,6–7",
-          "les_text": "Wir hatten uns alle verirrt wie Schafe, jeder ging für sich seinen Weg. Doch der Herr lud auf ihn die Schuld von uns allen. Er wurde misshandelt und niedergedrückt, aber er tat seinen Mund nicht auf. Wie ein Lamm, das man zum Schlachten führt, und wie ein Schaf angesichts seiner Scherer, so tat auch er seinen Mund nicht auf.",
-          "les_text_neu": "Wir hatten uns alle verirrt wie Schafe, jeder ging für sich seinen Weg. Doch der HERR ließ auf ihn treffen die Schuld von uns allen. Er wurde bedrängt und misshandelt, aber er tat seinen Mund nicht auf. Wie ein Lamm, das man zum Schlachten führt, und wie ein Schaf vor seinen Scherern verstummt, so tat auch er seinen Mund nicht auf.",
+          "les_text": "Wir hatten uns alle verirrt wie Schafe, jeder ging für sich seinen Weg. Doch der Herr lud auf ihn die Schuld von uns allen. Er°wurde misshandelt und niedergedrückt, aber er tat seinen Mund nicht auf. Wie ein Lamm, das man zum Schlachten führt, und wie ein Schaf angesichts seiner Scherer, so tat auch er seinen Mund nicht auf.",
+          "les_text_neu": "Wir hatten uns alle verirrt wie Schafe, jeder ging für sich seinen Weg. Doch der HERR ließ auf ihn treffen die Schuld von uns allen. Er°wurde bedrängt und misshandelt, aber er tat seinen Mund nicht auf. Wie ein Lamm, das man zum Schlachten führt, und wie ein Schaf vor seinen Scherern verstummt, so tat auch er seinen Mund nicht auf.",
           "les_text_lat": "Omnes nos quasi oves errávimus, unusquísque in viam suam declinávit; et pósuit Dóminus in eo iniquitátem ómnium nostrum. Afflíctus est et ipse subiécit se et non apéruit os suum; sicut agnus, qui ad occisiónem dúcitur, et quasi ovis, quæ coram tondéntibus se obmútuit et non apéruit os suum."
         },
         "Vesper": {
           "les_buch": "›1°Petr",
           "les_stelle": "2,21b–24",
-          "les_text": "Christus hat für euch gelitten und euch ein Beispiel gegeben, damit ihr seinen Spuren folgt. Er hat keine Sünde begangen, und kein trügerisches Wort war in seinem Mund. Er wurde geschmäht, schmähte aber nicht; er litt, drohte aber nicht, sondern überließ seine Sache dem gerechten Richter. Er hat unsere Sünden mit seinem Leib auf das Holz des Kreuzes hinaufgetragen, damit wir tot seien für die Sünden und für die Gerechtigkeit leben. Durch seine Wunden seid ihr geheilt.^RESP",
-          "les_text_neu": "Christus hat für euch gelitten und euch ein Beispiel gegeben, damit ihr seinen Spuren folgt. Er hat keine Sünde begangen und in seinem Mund war keine Falschheit. Als er geschmäht wurde, schmähte er nicht; als er litt, drohte er nicht, sondern überließ seine Sache dem gerechten Richter. Er hat unsere Sünden mit seinem eigenen Leib auf das Holz des Kreuzes getragen, damit wir tot sind für die Sünden und leben für die Gerechtigkeit. Durch seine Wunden seid ihr geheilt.^RESP",
+          "les_text": "Christus hat für euch gelitten und euch ein Beispiel gegeben, damit ihr seinen Spuren folgt. Er°hat keine Sünde begangen, und kein trügerisches Wort war in seinem Mund. Er°wurde geschmäht, schmähte aber nicht; er litt, drohte aber nicht, sondern überließ seine Sache dem gerechten Richter. Er°hat unsere Sünden mit seinem Leib auf das Holz des Kreuzes hinaufgetragen, damit wir tot seien für die Sünden und für die Gerechtigkeit leben. Durch seine Wunden seid ihr geheilt.^RESP",
+          "les_text_neu": "Christus hat für euch gelitten und euch ein Beispiel gegeben, damit ihr seinen Spuren folgt. Er°hat keine Sünde begangen und in seinem Mund war keine Falschheit. Als er geschmäht wurde, schmähte er nicht; als er litt, drohte er nicht, sondern überließ seine Sache dem gerechten Richter. Er°hat unsere Sünden mit seinem eigenen Leib auf das Holz des Kreuzes getragen, damit wir tot sind für die Sünden und leben für die Gerechtigkeit. Durch seine Wunden seid ihr geheilt.^RESP",
           "antev": "Wenn ihr mir nicht glaubt, dann glaubt doch den Werken, die ich im Namen meines Vaters tue.",
           "modeev": "VIII",
           "antev_lat": "Si mihi non créditis, opéribus crédite, quæ ego fácio in nómine Dei.",
@@ -16384,7 +16496,7 @@ export const brevierData = {
         "Sext": {
           "les_buch": "›1°Joh",
           "les_stelle": "2,1b–2",
-          "les_text": "Wir haben einen Beistand beim Vater: Jesus Christus, den Gerechten. Er ist die Sühne für unsere Sünden, aber nicht nur für unsere Sünden, sondern auch für die der ganzen Welt.",
+          "les_text": "Wir haben einen Beistand beim Vater: Jesus Christus, den Gerechten. Er°ist die Sühne für unsere Sünden, aber nicht nur für unsere Sünden, sondern auch für die der ganzen Welt.",
           "les_text_neu": "",
           "les_text_lat": "Advocátum habémus ad Patrem, Iesum Christum iustum; et ipse est propitiátio pro peccátis nostris, non pro nostris autem tantum sed étiam pro totíus mundi."
         },
@@ -16424,14 +16536,14 @@ export const brevierData = {
           "hymn_3": 0.0,
           "ant1": "So lange war ich bei euch im Tempel und lehrte, und ihr habt mich nicht ergriffen; nun werdet ihr mich geißeln und kreuzigen.",
           "ant2": "Der Herr wird mir helfen; darum werde ich nicht in Schande enden.",
-          "ant3": "Jesus, der Herr, erniedrigte sich. Er war gehorsam bis zum Tod am Kreuze.",
+          "ant3": "Jesus, der Herr, erniedrigte sich. Er°war gehorsam bis zum Tod am Kreuze.",
           "mode1": "II",
           "mode2": "IVa",
           "mode3": "VIIIa",
           "les_buch": "›1°Petr",
           "les_stelle": "1,18–21",
-          "les_text": "Ihr wisst, dass ihr aus eurer sinnlosen, von den Vätern ererbten Lebensweise nicht um einen vergänglichen Preis losgekauft wurdet, nicht um Silber oder Gold, sondern mit dem kostbaren Blut Christi, des Lammes ohne Fehl und Makel. Er war schon vor der Erschaffung der Welt dazu ausersehen, und euretwegen ist er am Ende der Zeiten erschienen. Durch ihn seid ihr zum Glauben an Gott gekommen, der ihn von den Toten auferweckt und ihm die Herrlichkeit gegeben hat, so dass ihr an Gott glauben und auf ihn hoffen könnt.",
-          "les_text_neu": "Ihr wisst, dass ihr aus eurer nichtigen, von den Vätern ererbten Lebensweise nicht um einen vergänglichen Preis losgekauft wurdet, nicht um Silber oder Gold, sondern mit dem kostbaren Blut Christi, des Lammes ohne Fehl und Makel. Er war schon vor der Grundlegung der Welt dazu ausersehen, und euretwegen ist er am Ende der Zeiten erschienen. Durch ihn seid ihr zum Glauben an Gott gekommen, der ihn von den Toten auferweckt und ihm die Herrlichkeit gegeben hat, so dass ihr an Gott glauben und auf ihn hoffen könnt.",
+          "les_text": "Ihr wisst, dass ihr aus eurer sinnlosen, von den Vätern ererbten Lebensweise nicht um einen vergänglichen Preis losgekauft wurdet, nicht um Silber oder Gold, sondern mit dem kostbaren Blut Christi, des Lammes ohne Fehl und Makel. Er°war schon vor der Erschaffung der Welt dazu ausersehen, und euretwegen ist er am Ende der Zeiten erschienen. Durch ihn seid ihr zum Glauben an Gott gekommen, der ihn von den Toten auferweckt und ihm die Herrlichkeit gegeben hat, so dass ihr an Gott glauben und auf ihn hoffen könnt.",
+          "les_text_neu": "Ihr wisst, dass ihr aus eurer nichtigen, von den Vätern ererbten Lebensweise nicht um einen vergänglichen Preis losgekauft wurdet, nicht um Silber oder Gold, sondern mit dem kostbaren Blut Christi, des Lammes ohne Fehl und Makel. Er°war schon vor der Grundlegung der Welt dazu ausersehen, und euretwegen ist er am Ende der Zeiten erschienen. Durch ihn seid ihr zum Glauben an Gott gekommen, der ihn von den Toten auferweckt und ihm die Herrlichkeit gegeben hat, so dass ihr an Gott glauben und auf ihn hoffen könnt.",
           "resp1": "Wir beten dich an, Herr Jesus Christus,",
           "resp2": "wir preisen dein heiliges Leiden.",
           "resp3": "Durch deinen Tod am Kreuz hast du die Welt erlöst.",
@@ -16467,7 +16579,7 @@ export const brevierData = {
           "mode3": "VIII",
           "les_buch": "›Sach",
           "les_stelle": "9,9",
-          "les_text": "Juble laut, Tochter Zion! Jauchze, Tochter Jerusalem! Siehe, dein König kommt zu dir. Er ist gerecht und hilft; er ist demütig und reitet auf einem Esel, auf einem Fohlen, dem Jungen einer Eselin.",
+          "les_text": "Juble laut, Tochter Zion! Jauchze, Tochter Jerusalem! Siehe, dein König kommt zu dir. Er°ist gerecht und hilft; er ist demütig und reitet auf einem Esel, auf einem Fohlen, dem Jungen einer Eselin.",
           "les_text_neu": "Juble laut, Tochter Zion! Jauchze, Tochter Jerusalem! Siehe, dein König kommt zu dir. Gerecht ist er und Rettung wurde ihm zuteil, demütig ist er und reitet auf einem Esel, ja, auf einem Esel, dem Jungen einer Eselin.",
           "antev": "Mit Palmen huldigen wir unserem Herrn, der als Sieger kommt. Ihm ziehen wir entgegen mit Hymnen und Gesängen. Wir rühmen ihn und rufen: Gepriesen bist du, o°Herr.",
           "modeev": "VIII",
@@ -16508,7 +16620,7 @@ export const brevierData = {
           "les_text_lat": "Deus omnis grátiæ, qui vocávit vos in ætérnam suam glóriam in Christo Iesu, módicum passos ipse perfíciet, confirmábit, solidábit, fundábit. Ipsi impérium in sǽcula sæculórum. Amen."
         },
         "Vesper": {
-          "ant1": "Er wurde zerschlagen und erniedrigt, aber Gott hat ihn erhöht zu seiner Rechten.",
+          "ant1": "Er°wurde zerschlagen und erniedrigt, aber Gott hat ihn erhöht zu seiner Rechten.",
           "ant2": "Christi Blut macht uns rein für den Dienst vor dem lebendigen Gott.",
           "ant3": "Mit seinem eigenen Leib hat Christus unsere Sünden am Holz des Kreuzes getragen, damit wir tot sind für die Sünden und für die Gerechtigkeit leben.",
           "mode1": "IV",
@@ -16718,8 +16830,8 @@ export const brevierData = {
           "les_text_lat": "Christus, semel oblátus ad multórum auferénda peccáta, secúndo sine peccáto apparébit exspectántibus se in salútem."
         },
         "Vesper": {
-          "ant1": "Die Gottlosen sprachen zueinander: Lasst uns den Gerechten vernichten. Er steht unserem Tun im Weg.",
-          "ant2": "Er trug die Schuld der Vielen und trat ein für die Sünder.",
+          "ant1": "Die Gottlosen sprachen zueinander: Lasst uns den Gerechten vernichten. Er°steht unserem Tun im Weg.",
+          "ant2": "Er°trug die Schuld der Vielen und trat ein für die Sünder.",
           "ant3": "Durch Christus haben wir die Erlösung, die Vergebung der Sünden.",
           "mode1": "III",
           "mode2": "III",
@@ -16801,7 +16913,7 @@ export const brevierData = {
         "Vesper": {
           "hymn_1": 3344.0,
           "ant1": "Christus, der Erstgeborene von den Toten und Herrscher über die Könige der Erde, hat uns zu einem Königreich gemacht für seinen Gott und Vater.",
-          "ant2": "Er rettet den Gebeugten, der um Hilfe schreit, den Armen und den, der keinen Helfer hat.^FIRST",
+          "ant2": "Er°rettet den Gebeugten, der um Hilfe schreit, den Armen und den, der keinen Helfer hat.^FIRST",
           "ant3": "Die Heiligen haben gesiegt durch das Blut des Lammes und durch ihr Wort und ihr Zeugnis.",
           "mode1": "VII",
           "mode2": "VIII",
@@ -16818,7 +16930,7 @@ export const brevierData = {
           "bitten_e": "Lasst uns beten zu Jesus Christus, der seiner Kirche aufgetragen hat, das Gedächtnis seines Leidens und seiner Auferstehung zu feiern.",
           "bitten_r": "Heilige das Volk, das du mit deinem Blut erkauft hast.",
           "bitten": "Du hast das Reich Gottes verkündet und zur Umkehr aufgerufen;^qerneuere deine Kirche im Geist des Evangeliums.^pDu hast ein Herz gehabt für die Armen und Bedrängten;^qsteh denen bei, die keinen Helfer haben.^pDu berufst immer wieder Menschen in deine Kirche;^qerleuchte die Katechumenen, die sich auf die Taufe vorbereiten.^pDu willst nicht den Tod des Sünders, sondern dass er lebe;^qerbarme dich derer, die mit uns in diesen vierzig Tagen Buße tun.^pNimm unsere Verstorbenen gnädig auf^qund lass sie teilhaben an deiner Auferstehung.",
-          "oration": "Allmächtiger Gott, zu deiner Ehre und zum Heil der Menschen hast du Christus als ewigen Hohenpriester eingesetzt. Er hat dir durch sein kostbares Blut ein heiliges Volk erworben. Gib, dass wir das Gedächtnis deines Sohnes in Ehrfurcht feiern und die Kraft seines Kreuzes und seiner Auferstehung empfangen.^ORvR",
+          "oration": "Allmächtiger Gott, zu deiner Ehre und zum Heil der Menschen hast du Christus als ewigen Hohenpriester eingesetzt. Er°hat dir durch sein kostbares Blut ein heiliges Volk erworben. Gib, dass wir das Gedächtnis deines Sohnes in Ehrfurcht feiern und die Kraft seines Kreuzes und seiner Auferstehung empfangen.^ORvR",
           "hymn_1_lat": 3344.1,
           "ant1_lat": "Fecit nos Deo et Patri suo regnum, primogénitus mortuórum et princeps regum terræ.",
           "ant2_lat": "Liberábit Dóminus páuperem a poténte, et ínopem cui non erat adiútor.",
@@ -16872,7 +16984,7 @@ export const brevierData = {
           "psalm1": 51.0,
           "psalm2": 175.0,
           "psalm3": 147.2,
-          "ant1": "Seinen eigenen Sohn hat Gott nicht verschont: Er hat ihn hingegeben für uns alle.",
+          "ant1": "Seinen eigenen Sohn hat Gott nicht verschont: Er°hat ihn hingegeben für uns alle.",
           "ant2": "Jesus Christus hat uns geliebt und durch sein Blut von unseren Sünden befreit.",
           "ant3": "Dein Kreuz, o°Herr, verehren wir, und deine heilige Auferstehung preisen und rühmen wir; denn siehe, durch das Holz des Kreuzes kam Freude in alle Welt.",
           "mode1": "VI",
@@ -16910,7 +17022,7 @@ export const brevierData = {
           "mode0": "II",
           "les_buch": "›Jes",
           "les_stelle": "53,2–3",
-          "les_text": "Vor den Augen des HERRN wuchs er auf wie ein junger Spross, wie ein Wurzeltrieb aus trockenem Boden. Er hatte keine schöne und edle Gestalt, so dass wir ihn anschauen mochten. Er sah nicht so aus, dass wir Gefallen fanden an ihm. Er wurde verachtet und von den Menschen gemieden, ein Mann voller Schmerzen, mit Krankheit vertraut. Wie einer, vor dem man das Gesicht verhüllt, war er verachtet; wir schätzten ihn nicht.",
+          "les_text": "Vor den Augen des HERRN wuchs er auf wie ein junger Spross, wie ein Wurzeltrieb aus trockenem Boden. Er°hatte keine schöne und edle Gestalt, so dass wir ihn anschauen mochten. Er°sah nicht so aus, dass wir Gefallen fanden an ihm. Er°wurde verachtet und von den Menschen gemieden, ein Mann voller Schmerzen, mit Krankheit vertraut. Wie einer, vor dem man das Gesicht verhüllt, war er verachtet; wir schätzten ihn nicht.",
           "les_text_neu": "",
           "resp0": "Wir beten dich an, Herr Jesus Christus, und preisen dich.",
           "resp1": "Denn durch dein heiliges Kreuz hast du die Welt erlöst.",
@@ -16928,8 +17040,8 @@ export const brevierData = {
           "mode0": "I",
           "les_buch": "›Jes",
           "les_stelle": "53,4–5",
-          "les_text": "Er hat unsere Krankheiten getragen und unsere Schmerzen auf sich geladen. Wir meinten, er sei von Gott geschlagen, von ihm getroffen und gebeugt. Doch er wurde durchbohrt wegen unserer Verbrechen, wegen unserer Sünden zermalmt. Zu unserem Heil lag die Strafe auf ihm, durch seine Wunden sind wir geheilt.",
-          "les_text_neu": "Er hat unsere Krankheiten getragen und unsere Schmerzen auf sich geladen. Wir meinten, er sei von Gott geschlagen, von ihm getroffen und gebeugt. Doch er wurde durchbohrt wegen unserer Vergehen, wegen unserer Sünden zermalmt. Zu unserem Heil lag die Züchtigung auf ihm, durch seine Wunden sind wir geheilt.",
+          "les_text": "Er°hat unsere Krankheiten getragen und unsere Schmerzen auf sich geladen. Wir meinten, er sei von Gott geschlagen, von ihm getroffen und gebeugt. Doch er wurde durchbohrt wegen unserer Verbrechen, wegen unserer Sünden zermalmt. Zu unserem Heil lag die Strafe auf ihm, durch seine Wunden sind wir geheilt.",
+          "les_text_neu": "Er°hat unsere Krankheiten getragen und unsere Schmerzen auf sich geladen. Wir meinten, er sei von Gott geschlagen, von ihm getroffen und gebeugt. Doch er wurde durchbohrt wegen unserer Vergehen, wegen unserer Sünden zermalmt. Zu unserem Heil lag die Züchtigung auf ihm, durch seine Wunden sind wir geheilt.",
           "resp0": "Herr, gedenke meiner.",
           "resp1": "Wenn du in dein Reich kommst.",
           "hymn_1_lat": 4006.5,
@@ -16946,9 +17058,9 @@ export const brevierData = {
           "mode0": "II",
           "les_buch": "›Jes",
           "les_stelle": "53,6–7",
-          "les_text": "Wir hatten uns alle verirrt wie Schafe, jeder ging für sich seinen Weg. Doch der Herr lud auf ihn die Schuld von uns allen. Er wurde misshandelt und niedergedrückt, aber er tat seinen Mund nicht auf. Wie ein Lamm, das man zum Schlachten führt, und wie ein Schaf angesichts seiner Scherer, so tat auch er seinen Mund nicht auf.",
-          "les_text_neu": "Wir hatten uns alle verirrt wie Schafe, jeder ging für sich seinen Weg. Doch der HERR ließ auf ihn treffen die Schuld von uns allen. Er wurde bedrängt und misshandelt, aber er tat seinen Mund nicht auf. Wie ein Lamm, das man zum Schlachten führt, und wie ein Schaf vor seinen Scherern verstummt, so tat auch er seinen Mund nicht auf.",
-          "resp0": "Er lässt mich in der Finsternis wohnen",
+          "les_text": "Wir hatten uns alle verirrt wie Schafe, jeder ging für sich seinen Weg. Doch der Herr lud auf ihn die Schuld von uns allen. Er°wurde misshandelt und niedergedrückt, aber er tat seinen Mund nicht auf. Wie ein Lamm, das man zum Schlachten führt, und wie ein Schaf angesichts seiner Scherer, so tat auch er seinen Mund nicht auf.",
+          "les_text_neu": "Wir hatten uns alle verirrt wie Schafe, jeder ging für sich seinen Weg. Doch der HERR ließ auf ihn treffen die Schuld von uns allen. Er°wurde bedrängt und misshandelt, aber er tat seinen Mund nicht auf. Wie ein Lamm, das man zum Schlachten führt, und wie ein Schaf vor seinen Scherern verstummt, so tat auch er seinen Mund nicht auf.",
+          "resp0": "Er°lässt mich in der Finsternis wohnen",
           "resp1": "wie einen, der tot ist für immer.",
           "hymn_1_lat": 4009.5,
           "ant0_lat": "Hora nona exclamávit Iesus voce magna, dicens: Deus meus, Deus meus, ut quid dereliquísti me?",
@@ -16971,8 +17083,8 @@ export const brevierData = {
           "mode3": "II",
           "les_buch": "›1°Petr",
           "les_stelle": "2,21b–24",
-          "les_text": "Christus hat für euch gelitten und euch ein Beispiel gegeben, damit ihr seinen Spuren folgt. Er hat keine Sünde begangen, und kein trügerisches Wort war in seinem Mund. Er wurde geschmäht, schmähte aber nicht; er litt, drohte aber nicht, sondern überließ seine Sache dem gerechten Richter. Er hat unsere Sünden mit seinem Leib auf das Holz des Kreuzes hinaufgetragen, damit wir tot seien für die Sünden und für die Gerechtigkeit leben. Durch seine Wunden seid ihr geheilt.^RESP",
-          "les_text_neu": "Christus hat für euch gelitten und euch ein Beispiel gegeben, damit ihr seinen Spuren folgt. Er hat keine Sünde begangen und in seinem Mund war keine Falschheit. Als er geschmäht wurde, schmähte er nicht; als er litt, drohte er nicht, sondern überließ seine Sache dem gerechten Richter. Er hat unsere Sünden mit seinem eigenen Leib auf das Holz des Kreuzes getragen, damit wir tot sind für die Sünden und leben für die Gerechtigkeit. Durch seine Wunden seid ihr geheilt.^RESP",
+          "les_text": "Christus hat für euch gelitten und euch ein Beispiel gegeben, damit ihr seinen Spuren folgt. Er°hat keine Sünde begangen, und kein trügerisches Wort war in seinem Mund. Er°wurde geschmäht, schmähte aber nicht; er litt, drohte aber nicht, sondern überließ seine Sache dem gerechten Richter. Er°hat unsere Sünden mit seinem Leib auf das Holz des Kreuzes hinaufgetragen, damit wir tot seien für die Sünden und für die Gerechtigkeit leben. Durch seine Wunden seid ihr geheilt.^RESP",
+          "les_text_neu": "Christus hat für euch gelitten und euch ein Beispiel gegeben, damit ihr seinen Spuren folgt. Er°hat keine Sünde begangen und in seinem Mund war keine Falschheit. Als er geschmäht wurde, schmähte er nicht; als er litt, drohte er nicht, sondern überließ seine Sache dem gerechten Richter. Er°hat unsere Sünden mit seinem eigenen Leib auf das Holz des Kreuzes getragen, damit wir tot sind für die Sünden und leben für die Gerechtigkeit. Durch seine Wunden seid ihr geheilt.^RESP",
           "resp1": "",
           "resp2": "",
           "resp3": "",
@@ -17087,10 +17199,10 @@ export const brevierData = {
           "mode0": "III",
           "les_buch": "›1°Joh",
           "les_stelle": "2,1b–2",
-          "les_text": "Wir haben einen Beistand beim Vater: Jesus Christus, den Gerechten. Er ist die Sühne für unsere Sünden, aber nicht nur für unsere Sünden, sondern auch für die der ganzen Welt.",
+          "les_text": "Wir haben einen Beistand beim Vater: Jesus Christus, den Gerechten. Er°ist die Sühne für unsere Sünden, aber nicht nur für unsere Sünden, sondern auch für die der ganzen Welt.",
           "les_text_neu": "",
           "resp0": "Der Herr gibt den Tod und gibt das Leben.",
-          "resp1": "Er führt zu den Toten hinab und führt auch herauf.",
+          "resp1": "Er°führt zu den Toten hinab und führt auch herauf.",
           "hymn_1_lat": 4006.5,
           "ant0_lat": "Dómine, abstraxísti ab ínferis ánimam meam.",
           "resp0_lat": "Dóminus mortíficat, et vivíficat.",
@@ -17098,7 +17210,7 @@ export const brevierData = {
           "les_text_lat": "Advocátum habémus ad Patrem, Iesum Christum iustum; et ipse est propitiátio pro peccátis nostris, non pro nostris autem tantum sed étiam pro totíus mundi."
         },
         "Non": {
-          "ant0": "Er darf weilen an der Stätte des Friedens. Der Zion wurde seine Wohnung.",
+          "ant0": "Er°darf weilen an der Stätte des Friedens. Der Zion wurde seine Wohnung.",
           "mode0": "VIII",
           "les_buch": "›1°Joh",
           "les_stelle": "2,8b–10",
@@ -17118,14 +17230,14 @@ export const brevierData = {
           "psalm3": 156.0,
           "ant1": "O Tod, ich bin dein Tod. Totenreich, ich bin dein Untergang.",
           "ant2": "Wie Jona drei Tage und drei Nächte im Bauch des Fisches war, so wird auch der Menschensohn drei Tage und drei Nächte im Schoß der Erde sein.",
-          "ant3": "Jesus sprach: Reißt diesen Tempel nieder – in drei Tagen richte ich ihn wieder auf. Er meinte den Tempel seines Leibes.",
+          "ant3": "Jesus sprach: Reißt diesen Tempel nieder – in drei Tagen richte ich ihn wieder auf. Er°meinte den Tempel seines Leibes.",
           "mode1": "VII",
           "mode2": "I",
           "mode3": "III",
           "les_buch": "›1°Petr",
           "les_stelle": "1,18–21",
-          "les_text": "Ihr wisst, dass ihr aus eurer sinnlosen, von den Vätern ererbten Lebensweise nicht um einen vergänglichen Preis losgekauft wurdet, nicht um Silber oder Gold, sondern mit dem kostbaren Blut Christi, des Lammes ohne Fehl und Makel. Er war schon vor der Erschaffung der Welt dazu ausersehen, und euretwegen ist er am Ende der Zeiten erschienen. Durch ihn seid ihr zum Glauben an Gott gekommen, der ihn von den Toten auferweckt und ihm die Herrlichkeit gegeben hat, so dass ihr an Gott glauben und auf ihn hoffen könnt.^RESP",
-          "les_text_neu": "Ihr wisst, dass ihr aus eurer nichtigen, von den Vätern ererbten Lebensweise nicht um einen vergänglichen Preis losgekauft wurdet, nicht um Silber oder Gold, sondern mit dem kostbaren Blut Christi, des Lammes ohne Fehl und Makel. Er war schon vor der Grundlegung der Welt dazu ausersehen, und euretwegen ist er am Ende der Zeiten erschienen. Durch ihn seid ihr zum Glauben an Gott gekommen, der ihn von den Toten auferweckt und ihm die Herrlichkeit gegeben hat, so dass ihr an Gott glauben und auf ihn hoffen könnt.^RESP",
+          "les_text": "Ihr wisst, dass ihr aus eurer sinnlosen, von den Vätern ererbten Lebensweise nicht um einen vergänglichen Preis losgekauft wurdet, nicht um Silber oder Gold, sondern mit dem kostbaren Blut Christi, des Lammes ohne Fehl und Makel. Er°war schon vor der Erschaffung der Welt dazu ausersehen, und euretwegen ist er am Ende der Zeiten erschienen. Durch ihn seid ihr zum Glauben an Gott gekommen, der ihn von den Toten auferweckt und ihm die Herrlichkeit gegeben hat, so dass ihr an Gott glauben und auf ihn hoffen könnt.^RESP",
+          "les_text_neu": "Ihr wisst, dass ihr aus eurer nichtigen, von den Vätern ererbten Lebensweise nicht um einen vergänglichen Preis losgekauft wurdet, nicht um Silber oder Gold, sondern mit dem kostbaren Blut Christi, des Lammes ohne Fehl und Makel. Er°war schon vor der Grundlegung der Welt dazu ausersehen, und euretwegen ist er am Ende der Zeiten erschienen. Durch ihn seid ihr zum Glauben an Gott gekommen, der ihn von den Toten auferweckt und ihm die Herrlichkeit gegeben hat, so dass ihr an Gott glauben und auf ihn hoffen könnt.^RESP",
           "resp1": "",
           "resp2": "",
           "resp3": "",
@@ -17188,7 +17300,7 @@ export const brevierData = {
           "ant2": "",
           "ant3": "",
           "mode0": "IV",
-          "resp0": "Er wurde geopfert, weil er selbst es wollte.",
+          "resp0": "Er°wurde geopfert, weil er selbst es wollte.",
           "resp1": "Und tat seinen Mund nicht auf.",
           "ant0_lat": "Ante diem festum Paschæ, sciens Iesus quia venit hora eius, cum dilexísset suos, in finem diléxit eos.",
           "ant1_lat": "",
@@ -17322,7 +17434,7 @@ export const brevierData = {
         "Non": {
           "les_buch": "›Dtn",
           "les_stelle": "4,29b–31",
-          "les_text": "Du wirst den HERRN, deinen Gott, finden, wenn du dich mit ganzem Herzen und mit ganzer Seele um ihn bemühst. Wenn du in Not bist, werden alle diese Worte dich finden. In späteren Tagen wirst du zum HERRN, deinem Gott, zurückkehren und auf seine Stimme hören. Denn der HERR, dein Gott, ist ein barmherziger Gott. Er lässt dich nicht fallen und gibt dich nicht dem Verderben preis und vergisst nicht den Bund mit deinen Vätern, den er ihnen beschworen hat.",
+          "les_text": "Du wirst den HERRN, deinen Gott, finden, wenn du dich mit ganzem Herzen und mit ganzer Seele um ihn bemühst. Wenn du in Not bist, werden alle diese Worte dich finden. In späteren Tagen wirst du zum HERRN, deinem Gott, zurückkehren und auf seine Stimme hören. Denn der HERR, dein Gott, ist ein barmherziger Gott. Er°lässt dich nicht fallen und gibt dich nicht dem Verderben preis und vergisst nicht den Bund mit deinen Vätern, den er ihnen beschworen hat.",
           "les_text_neu": "",
           "les_text_lat": "Cum quæsíeris Dóminum Deum tuum, invénies eum; si tamen toto corde quæsíeris eum et tota ánima tua. Postquam in tribulatióne tua te invénerint ómnia, quæ prædícta sunt, novíssimo témpore revertéris ad Dóminum Deum tuum et áudies vocem eius; quia Deus miséricors Dóminus Deus tuus est; non dimíttet te, nec omníno delébit neque obliviscétur pacti, in quo iurávit pátribus tuis."
         },
@@ -17536,15 +17648,15 @@ export const brevierData = {
         "Terz": {
           "les_buch": "›Jes",
           "les_stelle": "55,6–7",
-          "les_text": "Sucht den Herrn, solange er sich finden lässt, ruft ihn an, solange er nahe ist! Der Ruchlose soll seinen Weg verlassen, der Frevler seine Pläne. Er kehre um zum Herrn, damit er Erbarmen hat mit ihm, und zu unserem Gott, denn er ist groß im Verzeihen.",
-          "les_text_neu": "Sucht den HERRN, er lässt sich finden, ruft ihn an, er ist nah! Der Frevler soll seinen Weg verlassen, der Übeltäter seine Pläne. Er kehre um zum HERRN, damit er Erbarmen hat mit ihm, und zu unserem Gott; denn er ist groß im Verzeihen.",
+          "les_text": "Sucht den Herrn, solange er sich finden lässt, ruft ihn an, solange er nahe ist! Der Ruchlose soll seinen Weg verlassen, der Frevler seine Pläne. Er°kehre um zum Herrn, damit er Erbarmen hat mit ihm, und zu unserem Gott, denn er ist groß im Verzeihen.",
+          "les_text_neu": "Sucht den HERRN, er lässt sich finden, ruft ihn an, er ist nah! Der Frevler soll seinen Weg verlassen, der Übeltäter seine Pläne. Er°kehre um zum HERRN, damit er Erbarmen hat mit ihm, und zu unserem Gott; denn er ist groß im Verzeihen.",
           "les_text_lat": "Quǽrite Dóminum, dum inveníri potest; invocáte eum, dum prope est. Derelínquat ímpius viam suam, et vir iníquus cogitatiónes suas; et revertátur ad Dóminum, et miserébitur eius, et ad Deum nostrum, quóniam multus est ad ignoscéndum."
         },
         "Sext": {
           "les_buch": "›Dtn",
           "les_stelle": "30,2–3a",
           "les_text": "Wenn du zum Herrn, deinem Gott, zurückkehrst und auf seine Stimme hörst in allem, wozu ich dich heute verpflichte, du und deine Kinder, mit ganzem Herzen und ganzer Seele, dann wird der Herr, dein Gott, dein Schicksal wenden, er wird sich deiner erbarmen, sich dir zukehren und dich aus allen Völkern zusammenführen, unter die der Herr, dein Gott, dich verstreut hat.",
-          "les_text_neu": "Wenn du zum HERRN, deinem Gott, zurückkehrst und auf seine Stimme hörst in allem, wozu ich dich heute verpflichte, du und deine Kinder, mit ganzem Herzen und mit ganzer Seele, dann wird der HERR, dein Gott, dein Schicksal wenden. Er wird sich deiner erbarmen, sich dir zukehren und dich aus allen Völkern zusammenführen, unter die der HERR, dein Gott, dich verstreut hat. ",
+          "les_text_neu": "Wenn du zum HERRN, deinem Gott, zurückkehrst und auf seine Stimme hörst in allem, wozu ich dich heute verpflichte, du und deine Kinder, mit ganzem Herzen und mit ganzer Seele, dann wird der HERR, dein Gott, dein Schicksal wenden. Er°wird sich deiner erbarmen, sich dir zukehren und dich aus allen Völkern zusammenführen, unter die der HERR, dein Gott, dich verstreut hat. ",
           "les_text_lat": "Cum revérsus fúeris ad Dóminum Deum tuum et obœdíeris eius impériis, secúndum ómnia quæ ego hódie præcípio tibi, cum fíliis tuis in toto corde tuo et in tota ánima tua, redúcet Dóminus Deus tuus captivitátem tuam ac miserébitur tui."
         },
         "Non": {
@@ -17679,7 +17791,7 @@ export const brevierData = {
         "Laudes": {
           "hymn_1": 3321.0,
           "hymn_kl": 0.0,
-          "resp1": "Er rettet mich aus der Schlinge des Jägers,",
+          "resp1": "Er°rettet mich aus der Schlinge des Jägers,",
           "resp2": "er°befreit mich aus allem Verderben.",
           "resp3": "Der Herr ist meine Zuflucht, zum Schutze hab’ ich mir erwählt den Höchsten.",
           "hymn_1_lat": 3321.1,
@@ -18035,8 +18147,8 @@ export const brevierData = {
           "ant2": "",
           "ant3": "",
           "mode0": "I",
-          "resp0": "Er ist auf Erden erschienen.",
-          "resp1": "Er hat mit den Menschen gelebt.",
+          "resp0": "Er°ist auf Erden erschienen.",
+          "resp1": "Er°hat mit den Menschen gelebt.",
           "hymn_1_lat": 4003.2,
           "hymn_2_lat": 0.0,
           "ant0_lat": "Mystérium, quod abscónditum fuit a sǽculis et generatiónibus, nunc manifestátum est.",
@@ -18238,7 +18350,7 @@ export const brevierData = {
           "psalm3": 66.2,
           "ant1": "Die Stimme des Herrn erschallt über den Wassern, die Stimme des Herrn voll Majestät.",
           "ant2": "Alle Welt bete dich an, o°Herr, und freue sich; denn als das neue Licht bist du erschienen für alle Zeiten.",
-          "ant3": "Gepriesen sei Gott: Er erhielt uns am Leben. Er hat uns in die Freiheit hinausgeführt.",
+          "ant3": "Gepriesen sei Gott: Er°erhielt uns am Leben. Er°hat uns in die Freiheit hinausgeführt.",
           "versikel0": "Dies ist mein geliebter Sohn.",
           "versikel1": "Ihn sollt ihr hören."
         },
@@ -18258,12 +18370,12 @@ export const brevierData = {
           "ant3": "Durch Geist und Feuer tilgst du die Sünde der Welt; dich rühmen wir als unsern Gott und Heiland.",
           "les_buch": "›Jes",
           "les_stelle": "61,1–2a",
-          "les_text": "Der Geist Gottes, des Herrn, ruht auf mir, denn der Herr hat mich gesalbt. Er hat mich gesandt, damit ich den Armen eine frohe Botschaft bringe und alle heile, deren Herz zerbrochen ist, damit ich die Entlassung der Gefangenen verkünde und die Befreiung der Gefesselten, damit ich ein Jahr der Gnade des Herrn ausrufe.",
+          "les_text": "Der Geist Gottes, des Herrn, ruht auf mir, denn der Herr hat mich gesalbt. Er°hat mich gesandt, damit ich den Armen eine frohe Botschaft bringe und alle heile, deren Herz zerbrochen ist, damit ich die Entlassung der Gefangenen verkünde und die Befreiung der Gefesselten, damit ich ein Jahr der Gnade des Herrn ausrufe.",
           "les_text_neu": "Der Geist GOTTES, des Herrn, ruht auf mir. Denn der HERR hat mich gesalbt; er hat mich gesandt, um den Armen frohe Botschaft zu bringen, um die zu heilen, die gebrochenen Herzens sind, um den Gefangenen Freilassung auszurufen und den Gefesselten Befreiung, um ein Gnadenjahr des HERRN auszurufen.",
           "resp1": "Christus, du Sohn des lebendigen Gottes,",
           "resp2": "erbarme°dich°unser.",
           "resp3": "In Herrlichkeit bist du heute erschienen.",
-          "antev": "Christus wird getauft, und die Welt wird geheiligt. Er schenkt uns Nachlass der Sünden; wir werden gereinigt durch Wasser und Geist.",
+          "antev": "Christus wird getauft, und die Welt wird geheiligt. Er°schenkt uns Nachlass der Sünden; wir werden gereinigt durch Wasser und Geist.",
           "bitten_e": "Gepriesen sei Jesus Christus, der am heutigen Tag von Johannes im Jordan getauft wurde:",
           "bitten_r": "Kyrie, eleison.",
           "bitten": "Bei der Taufe im Jordan wurde deine Herrlichkeit offenbar;^qlass sie aufstrahlen in unseren Herzen.^pVon deinem Knecht hast du dich taufen lassen;^qgib uns den Mut zum Dienst an den Menschen.^pDurch die Taufe im Jordan hast du die Schöpfung geheiligt;^qhilf uns, dass wir sie nicht missbrauchen.^pDurch das Sakrament der Taufe hast du alle Schuld von uns abgewaschen und uns zu Kindern Gottes gemacht;^qerneuere in uns den Geist der Gotteskindschaft."
@@ -18318,8 +18430,8 @@ export const brevierData = {
           "les_text_neu": "",
           "resp1": "Durch Wasser und Blut ist Christus gekommen,",
           "resp2": "unser°Heiland°und°Retter.",
-          "resp3": "Er ist der wahre Gott und das ewige Leben.",
-          "antev": "Christus hat uns geliebt und durch sein Blut von unseren Sünden erlöst. Er machte uns zu Königen und Priestern für Gott, seinen Vater. Ihm sei die Herrlichkeit und die Macht in alle Ewigkeit. Amen.",
+          "resp3": "Er°ist der wahre Gott und das ewige Leben.",
+          "antev": "Christus hat uns geliebt und durch sein Blut von unseren Sünden erlöst. Er°machte uns zu Königen und Priestern für Gott, seinen Vater. Ihm sei die Herrlichkeit und die Macht in alle Ewigkeit. Amen.",
           "bitten_e": "Lasst uns beten zu unserem Erlöser Jesus Christus, der am heutigen Tag von Johannes im Jordan getauft wurde:",
           "bitten_r": "Kyrie, eleison.",
           "bitten": "Du bist der geliebte Sohn, an dem der Vater sein Wohlgefallen hat;^qschenke denen, die auf dich hören, deinen Geist.^pDu zerbrichst das geknickte Rohr nicht und löschst den glimmenden Docht nicht aus;^qerbarme dich aller, die fern sind von dir.^pDer Vater hat dich zum Licht der Heiden gemacht;^qschenke den Katechumenen die Freude des Glaubens.^pDer Vater hat dich mit dem Heiligen Geist gesalbt zum Dienst an den Menschen;^qführe alle, die an dich glauben, zum Heil.^pDu bist die Hoffnung aller, die in Finsternis und Todesschatten sitzen;^qführe unsere Verstorbenen in dein ewiges Licht."
@@ -18350,8 +18462,8 @@ export const brevierData = {
           "mode3": "II",
           "les_buch": "›Eph",
           "les_stelle": "2,4–6",
-          "les_text": "Gott, der voll Erbarmen ist, hat uns, die wir durch unsere Sünden tot waren, in seiner großen Liebe, mit der er uns geliebt hat, zusammen mit Christus lebendig gemacht. Aus Gnade seid ihr gerettet. Er hat uns mit Christus auferweckt und uns zusammen mit ihm einen Platz im Himmel gegeben.",
-          "les_text_neu": "Gott, der reich ist an Erbarmen, hat uns, die wir infolge unserer Sünden tot waren, in seiner großen Liebe, mit der er uns geliebt hat, zusammen mit Christus lebendig gemacht. Aus Gnade seid ihr gerettet. Er hat uns mit Christus Jesus auferweckt und uns zusammen mit ihm einen Platz in den himmlischen Bereichen gegeben.",
+          "les_text": "Gott, der voll Erbarmen ist, hat uns, die wir durch unsere Sünden tot waren, in seiner großen Liebe, mit der er uns geliebt hat, zusammen mit Christus lebendig gemacht. Aus Gnade seid ihr gerettet. Er°hat uns mit Christus auferweckt und uns zusammen mit ihm einen Platz im Himmel gegeben.",
+          "les_text_neu": "Gott, der reich ist an Erbarmen, hat uns, die wir infolge unserer Sünden tot waren, in seiner großen Liebe, mit der er uns geliebt hat, zusammen mit Christus lebendig gemacht. Aus Gnade seid ihr gerettet. Er°hat uns mit Christus Jesus auferweckt und uns zusammen mit ihm einen Platz in den himmlischen Bereichen gegeben.",
           "resp1": "Gott steigt empor unter Jubel.",
           "resp2": "Halleluja,°halleluja.",
           "resp3": "Der Herr beim Schall der Posaunen.",
@@ -18442,8 +18554,8 @@ export const brevierData = {
           "ant0": "Mit Herrlichkeit und Ehre hast du ihn gekrönt und ihn als Herrscher eingesetzt über das Werk deiner Hände.^HALLo",
           "les_buch": "›Offb",
           "les_stelle": "1,17c–18",
-          "les_text": "Ich, Johannes, sah den Menschensohn. Er sprach zu mir: Fürchte dich nicht! Ich bin der Erste und der Letzte und der Lebendige. Ich war tot, doch nun lebe ich in alle Ewigkeit, und ich habe die Schlüssel des Todes und der Unterwelt.",
-          "les_text_neu": "Ich, Johannes, sah den Menschensohn. Er sprach zu mir: Fürchte dich nicht! Ich bin der Erste und der Letzte und der Lebendige. Ich war tot, doch siehe, ich lebe in alle Ewigkeit, und ich habe die Schlüssel des Todes und der Unterwelt.",
+          "les_text": "Ich, Johannes, sah den Menschensohn. Er°sprach zu mir: Fürchte dich nicht! Ich bin der Erste und der Letzte und der Lebendige. Ich war tot, doch nun lebe ich in alle Ewigkeit, und ich habe die Schlüssel des Todes und der Unterwelt.",
+          "les_text_neu": "Ich, Johannes, sah den Menschensohn. Er°sprach zu mir: Fürchte dich nicht! Ich bin der Erste und der Letzte und der Lebendige. Ich war tot, doch siehe, ich lebe in alle Ewigkeit, und ich habe die Schlüssel des Todes und der Unterwelt.",
           "resp0": "Euer Herz sei ohne Angst.^HALLo",
           "resp1": "Denn ich gehe zum Vater.^HALLo",
           "ant0_lat": "Eleváta est magnificéntia tua super cælos, Deus.^ALLo",
@@ -18494,8 +18606,8 @@ export const brevierData = {
           "mode3": "I",
           "les_buch": "›1°Petr",
           "les_stelle": "3,18.22",
-          "les_text": "Christus ist der Sünden wegen ein einziges Mal gestorben, er, der Gerechte, für die Ungerechten, um euch zu Gott hinzuführen; dem Fleisch nach wurde er getötet, dem Geist nach lebendig gemacht. Er ist in den Himmel gegangen; dort ist er zur Rechten Gottes, und Engel, Gewalten und Mächte sind ihm unterworfen.",
-          "les_text_neu": "Christus ist der Sünden wegen ein einziges Mal gestorben, ein Gerechter für Ungerechte, damit er euch zu Gott hinführe, nachdem er dem Fleisch nach zwar getötet, aber dem Geist nach lebendig gemacht wurde. Er ist in den Himmel gegangen; dort ist er zur Rechten Gottes, und Engel, Gewalten und Mächte sind ihm unterworfen.",
+          "les_text": "Christus ist der Sünden wegen ein einziges Mal gestorben, er, der Gerechte, für die Ungerechten, um euch zu Gott hinzuführen; dem Fleisch nach wurde er getötet, dem Geist nach lebendig gemacht. Er°ist in den Himmel gegangen; dort ist er zur Rechten Gottes, und Engel, Gewalten und Mächte sind ihm unterworfen.",
+          "les_text_neu": "Christus ist der Sünden wegen ein einziges Mal gestorben, ein Gerechter für Ungerechte, damit er euch zu Gott hinführe, nachdem er dem Fleisch nach zwar getötet, aber dem Geist nach lebendig gemacht wurde. Er°ist in den Himmel gegangen; dort ist er zur Rechten Gottes, und Engel, Gewalten und Mächte sind ihm unterworfen.",
           "resp1": "Ich steige auf zu meinem Vater und zu eurem Vater.",
           "resp2": "Halleluja,°halleluja.",
           "resp3": "Zu meinem Gott und zu eurem Gott.",
