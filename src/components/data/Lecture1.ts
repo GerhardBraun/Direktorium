@@ -47,7 +47,7 @@ interface Lecture1Data {
 export const lecture1Data = {
   "a": {
     "1": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "6,1-13",
@@ -63,7 +63,7 @@ export const lecture1Data = {
           "patr_resp3": "Seine Herrschaft ist ewige Herrschaft, die°nicht°vergeht."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "7,1-17",
@@ -87,7 +87,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 8,5-11"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "8,1-18",
@@ -111,7 +111,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 10,21-24"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "8,23b – 9,6",
@@ -135,7 +135,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 15,29-37"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "10,5-21",
@@ -159,7 +159,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 7,21.24-27"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "11,10-16",
@@ -183,7 +183,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 9,27-31"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "13,1-22",
@@ -209,7 +209,7 @@ export const lecture1Data = {
       }
     },
     "2": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "14,1-21",
@@ -225,7 +225,7 @@ export const lecture1Data = {
           "patr_resp3": "Das wahre Licht, das jeden Menschen erleuchtet, kam in die Welt."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "34,1-17",
@@ -249,7 +249,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 5,17-26"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "35,1-10",
@@ -273,7 +273,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 18,12-14"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Rut.",
           "les_stelle": "1,1-22",
@@ -297,7 +297,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 11,28-30"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Rut.",
           "les_stelle": "2,1-13",
@@ -321,7 +321,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 11,7b.11-15"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Rut.",
           "les_stelle": "2,14-23",
@@ -345,7 +345,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 11,16-19"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Rut.",
           "les_stelle": "3,1-18",
@@ -371,7 +371,7 @@ export const lecture1Data = {
       }
     },
     "3": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Rut.",
           "les_stelle": "4,1-22",
@@ -387,7 +387,7 @@ export const lecture1Data = {
           "patr_resp3": "Unser Erlöser wird kommen."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Chronik.",
           "les_stelle": "17,1-15",
@@ -411,7 +411,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 21,23-27"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Micha.",
           "les_stelle": "4,1-7",
@@ -435,7 +435,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 21,28-32"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Micha.",
           "les_stelle": "4,14 – 5,7",
@@ -459,7 +459,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 7,18b-23"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Micha.",
           "les_stelle": "7,7-13",
@@ -483,7 +483,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 7,24-30"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Micha.",
           "les_stelle": "7,14-20",
@@ -511,7 +511,7 @@ export const lecture1Data = {
   },
   "j": {
     "1": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "42,1–9; 49,1–9a",
@@ -527,7 +527,7 @@ export const lecture1Data = {
           "patr_resp3": "Was ist mit dir, du Meer, dass du fliehst, mit dir, Jordan, dass du zurückweichst?"
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "1,1-17",
@@ -551,7 +551,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 1,14-20"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "1,18-32",
@@ -575,7 +575,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 1,21-28"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "2,1-16",
@@ -599,7 +599,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 1,29-39"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "2,17-29",
@@ -623,7 +623,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 1,40-45"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "3,1-20",
@@ -647,7 +647,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 2,1-12"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "3,21-31",
@@ -673,7 +673,7 @@ export const lecture1Data = {
       }
     },
     "2": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "4,1-25",
@@ -689,7 +689,7 @@ export const lecture1Data = {
           "patr_resp3": "Er, der den Herrn Jesus erweckte, wird auch uns erwecken mit Jesus."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "5,1-11",
@@ -713,7 +713,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 2,18-22"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "5,12-21",
@@ -737,7 +737,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 2,23-28"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "6,1-11",
@@ -761,7 +761,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 3,1-6"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "6,12-23",
@@ -785,7 +785,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 3,7-12"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "7,1-13",
@@ -809,7 +809,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 3,13-19"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "7,14-25",
@@ -835,7 +835,7 @@ export const lecture1Data = {
       }
     },
     "3": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "8,1-17",
@@ -851,7 +851,7 @@ export const lecture1Data = {
           "patr_resp3": "Denen, die ihn aufnahmen, gab er Macht, Kinder Gottes zu werden."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "8,18-39",
@@ -875,7 +875,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 3,22-30"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "9,1-18",
@@ -899,7 +899,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 3,31-35"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "9,19-33",
@@ -923,7 +923,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 4,1-20"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "10,1-21",
@@ -947,7 +947,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 4,21-25"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "11,1-12",
@@ -971,7 +971,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 4,26-34"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "11,13-24",
@@ -997,7 +997,7 @@ export const lecture1Data = {
       }
     },
     "4": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "11,25-36",
@@ -1013,7 +1013,7 @@ export const lecture1Data = {
           "patr_resp3": "Seine Gerichte sind ein großer Abgrund."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "12,1-21",
@@ -1037,7 +1037,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 5,1-20"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "13,1-4",
@@ -1061,7 +1061,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 5,21-43"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "14,1-23",
@@ -1085,7 +1085,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 6,1b-6"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "15,1-13",
@@ -1109,7 +1109,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 6,7-13"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "15,14-33",
@@ -1133,7 +1133,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 6,14-29"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "16,1-27",
@@ -1159,7 +1159,7 @@ export const lecture1Data = {
       }
     },
     "5": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "1,1-17",
@@ -1175,7 +1175,7 @@ export const lecture1Data = {
           "patr_resp3": "Du hast uns geliebt und dich für uns geopfert."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "1,18-31",
@@ -1199,7 +1199,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 6,53-56"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "2,1-16",
@@ -1223,7 +1223,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 7,1-13"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "3,1-23",
@@ -1247,7 +1247,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 7,14-23"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "4,1-21",
@@ -1271,7 +1271,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 7,24-30"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "5,1-13",
@@ -1295,7 +1295,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 7,31-37"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "6,1-11",
@@ -1321,7 +1321,7 @@ export const lecture1Data = {
       }
     },
     "6": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "6,12-20",
@@ -1337,7 +1337,7 @@ export const lecture1Data = {
           "patr_resp3": "Wir sind losgekauft um einen teuren Preis; Christus gab für uns sein Leben dahin."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "7,1-24",
@@ -1361,7 +1361,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 8,11-13"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "7,25-40",
@@ -1385,7 +1385,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 8,14-21"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "8,1-13",
@@ -1409,7 +1409,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 8,22-26"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "9,1-18",
@@ -1433,7 +1433,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 8,27-33"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "9,19-27",
@@ -1457,7 +1457,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 8,34-9,1"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "10,1-14",
@@ -1483,7 +1483,7 @@ export const lecture1Data = {
       }
     },
     "7": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "10,14-11,1",
@@ -1499,7 +1499,7 @@ export const lecture1Data = {
           "patr_resp3": "Ich laufe nicht wie einer, der ins Ungewisse läuft."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "11,2-16",
@@ -1523,7 +1523,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 9,14-29"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "11,17-34",
@@ -1547,7 +1547,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 9,30-37"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "12,1-11",
@@ -1571,7 +1571,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 9,38-40"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "12,12-31a",
@@ -1595,7 +1595,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 9,41-50"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "12,31b-13,13",
@@ -1619,7 +1619,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 10,1-12"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "14,1-19",
@@ -1645,7 +1645,7 @@ export const lecture1Data = {
       }
     },
     "8": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "14,20-40",
@@ -1661,7 +1661,7 @@ export const lecture1Data = {
           "patr_resp3": "Dein Geist preise die Größe Gottes, und deine Seele frohlocke über Gott, deinen Retter."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "15,1-19",
@@ -1685,7 +1685,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 10,17-27"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "15,20-34",
@@ -1709,7 +1709,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 10,28-31"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "15,35-58",
@@ -1733,7 +1733,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 10,32-45"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Korinther.",
           "les_stelle": "16,1-24",
@@ -1757,7 +1757,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 10,46b-52"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Jakobusbrief.",
           "les_stelle": "1,1-18",
@@ -1781,7 +1781,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 11,11-25"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Jakobusbrief.",
           "les_stelle": "1,19-27",
@@ -1807,7 +1807,7 @@ export const lecture1Data = {
       }
     },
     "9": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Jakobusbrief.",
           "les_stelle": "2,1-13",
@@ -1823,7 +1823,7 @@ export const lecture1Data = {
           "patr_resp3": "Wir wollen nicht miteinander streiten und einander nichts nachtragen."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Jakobusbrief.",
           "les_stelle": "2,14-26",
@@ -1847,7 +1847,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 12,1-12"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Jakobusbrief.",
           "les_stelle": "3,1-12",
@@ -1871,7 +1871,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 12,13-17"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Jakobusbrief.",
           "les_stelle": "3,13-18",
@@ -1895,7 +1895,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 12,18-27"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Jakobusbrief.",
           "les_stelle": "4,1-12",
@@ -1919,7 +1919,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 12,28b-34"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Jakobusbrief.",
           "les_stelle": "4,13-5,11",
@@ -1943,7 +1943,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 12,35-37"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Jakobusbrief.",
           "les_stelle": "5,12-20",
@@ -1969,7 +1969,7 @@ export const lecture1Data = {
       }
     },
     "10": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "46,1-10",
@@ -1985,7 +1985,7 @@ export const lecture1Data = {
           "patr_resp3": "Durch das mir die Welt gekreuzigt ist und ich der Welt."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Josua.",
           "les_stelle": "1,1-18",
@@ -2009,7 +2009,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 5,1-12"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Josua.",
           "les_stelle": "2,1-24",
@@ -2033,7 +2033,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 5,13-16"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Josua.",
           "les_stelle": "3,1-17; 4,14-19; 5,10-12",
@@ -2057,7 +2057,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 5,17-19"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Josua.",
           "les_stelle": "5,13-6,21",
@@ -2081,7 +2081,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 5,20-26"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Josua.",
           "les_stelle": "7,4-26",
@@ -2105,7 +2105,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 5,27-32"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Josua.",
           "les_stelle": "10,1-14; 11,15-17",
@@ -2131,7 +2131,7 @@ export const lecture1Data = {
       }
     },
     "11": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Josua.",
           "les_stelle": "24,1-7.13-18",
@@ -2147,7 +2147,7 @@ export const lecture1Data = {
           "patr_resp3": "Zur Laute und zur Harfe und zum Klang der Zither."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Richter.",
           "les_stelle": "2,6-3,4",
@@ -2171,7 +2171,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 5,38-42"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_text": "j-11-2",
           "patr_autor": "Cyprian von Karthago (†°258)",
@@ -2190,7 +2190,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 5,43-48"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Richter.",
           "les_stelle": "6,1-6.11-24a",
@@ -2214,7 +2214,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 6,1-6.16-18"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Richter.",
           "les_stelle": "6,33-35;7,1-8.16-22a",
@@ -2238,7 +2238,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 6,7-15"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Richter.",
           "les_stelle": "8,22-23.30-32;9,1-15.19-20",
@@ -2262,7 +2262,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 6,19-23"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Richter.",
           "les_stelle": "11,1-10.29-32a",
@@ -2288,7 +2288,7 @@ export const lecture1Data = {
       }
     },
     "12": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Richter.",
           "les_stelle": "13,1-25",
@@ -2304,7 +2304,7 @@ export const lecture1Data = {
           "patr_resp3": "Gott ist treu; er lässt nicht zu, dass ihr über eure Kraft versucht werdet."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Richter.",
           "les_stelle": "16,4-6.16-31",
@@ -2328,7 +2328,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 7,1-5"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "1,1-20a",
@@ -2352,7 +2352,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 7,6.12-14"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "1,20b-28; 2,11.21",
@@ -2376,7 +2376,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 7,15-20"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "2,22-36",
@@ -2400,7 +2400,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 7,21-29"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "3,1-21",
@@ -2424,7 +2424,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 8,1-4"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "4,1-18",
@@ -2450,7 +2450,7 @@ export const lecture1Data = {
       }
     },
     "13": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "5,1.6-12; 6,1-4.10-12.19-7,1",
@@ -2466,7 +2466,7 @@ export const lecture1Data = {
           "patr_resp3": "Er°stürzt die Mächtigen vom Thron und erhöht die Niedrigen."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "7,15-8,22",
@@ -2490,7 +2490,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 8,18-22"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "9,1-6.14-10,1",
@@ -2514,7 +2514,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 8,23-27"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "11,1-15",
@@ -2538,7 +2538,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 8,28-34"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "12,1-25",
@@ -2562,7 +2562,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 9,1-8"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "15,1-23",
@@ -2586,7 +2586,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 9,9-13"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "16,1-13",
@@ -2612,7 +2612,7 @@ export const lecture1Data = {
       }
     },
     "14": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "17,1-10.23b-26.40-51",
@@ -2628,7 +2628,7 @@ export const lecture1Data = {
           "patr_resp3": "Herr, sie gehen im Licht deines Angesichts, sie freuen sich allezeit in deinem Namen."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "17,57-18,9.20-30",
@@ -2652,7 +2652,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 9,18-26"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "19,8-10;20,1-17",
@@ -2676,7 +2676,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 9,32-38"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "21,1-10; 22,1-5",
@@ -2700,7 +2700,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 10,1-7"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "25,14-44.28-39",
@@ -2724,7 +2724,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 10,7-15"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "26,2-25",
@@ -2748,7 +2748,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 10,16-23"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch Samuel.",
           "les_stelle": "28,3-25",
@@ -2774,7 +2774,7 @@ export const lecture1Data = {
       }
     },
     "15": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten und zweiten Buch Samuel.",
           "les_stelle": "1 Sam 31,1-4; 2 Sam 1,1-16",
@@ -2790,7 +2790,7 @@ export const lecture1Data = {
           "patr_resp3": "Ich selbst werde meine Schafe weiden, ich selbst lasse sie lagern."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch Samuel.",
           "les_stelle": "2,1-11; 3,1-5",
@@ -2814,7 +2814,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 10,34-11,1"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch Samuel.",
           "les_stelle": "4,2-5,7",
@@ -2838,7 +2838,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 11,20-24"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch Samuel.",
           "les_stelle": "6,1-23",
@@ -2862,7 +2862,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 11,25-27"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch Samuel.",
           "les_stelle": "7,1-25",
@@ -2886,7 +2886,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 11,28-30"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch Samuel.",
           "les_stelle": "11,1-17.26-27",
@@ -2910,7 +2910,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 12,1-8"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch Samuel.",
           "les_stelle": "12,1-25",
@@ -2936,7 +2936,7 @@ export const lecture1Data = {
       }
     },
     "16": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch Samuel.",
           "les_stelle": "15,7-14.24-30; 16,5-14",
@@ -2952,7 +2952,7 @@ export const lecture1Data = {
           "patr_resp3": "Auge war ich dem Blinden, dem Lahmen wurde ich zum Fuß; Vater war ich für die Armen."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch Samuel.",
           "les_stelle": "18,6-17.24-19,5",
@@ -2976,7 +2976,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 12,38-42"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch Samuel.",
           "les_stelle": "24,1-4.10-18.24b-25",
@@ -3000,7 +3000,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 12,46-50"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Chronik.",
           "les_stelle": "22,5-19",
@@ -3024,7 +3024,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 13,1-9"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "1,11-35; 2,10-12",
@@ -3047,7 +3047,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 13,10-17"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "3,5-28",
@@ -3071,7 +3071,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 13,18-23"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "8,1-21",
@@ -3097,7 +3097,7 @@ export const lecture1Data = {
       }
     },
     "17": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "8,22-34.54-61",
@@ -3113,7 +3113,7 @@ export const lecture1Data = {
           "patr_resp3": "Die Liebe, mit der du mich liebst, soll in ihnen sein und ich in ihnen."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "10,1-13",
@@ -3137,7 +3137,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 13,31-35"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "11,4-13.26-43",
@@ -3161,7 +3161,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 13,36-43"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "12,1-19",
@@ -3185,7 +3185,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 13,44-46"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "12,20-33",
@@ -3209,7 +3209,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 13,47-52"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "16,29-17,16",
@@ -3233,7 +3233,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 13,54-58"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "18,16b-40",
@@ -3259,7 +3259,7 @@ export const lecture1Data = {
       }
     },
     "18": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "19,1-9a.11-21",
@@ -3275,7 +3275,7 @@ export const lecture1Data = {
           "patr_resp3": "Er°ließ das Wasser fest stehen wie einen Damm."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "21,1-21.27-29",
@@ -3299,7 +3299,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 14,13-21"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Könige.",
           "les_stelle": "22,1-9.15-23.29.34-38",
@@ -3323,7 +3323,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 14,22-36"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Chronik.",
           "les_stelle": "20,1-9.13-24",
@@ -3347,7 +3347,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 15,21-28"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "2,1-15",
@@ -3371,7 +3371,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 16,13-23"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "3,1-27",
@@ -3395,7 +3395,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 16,24-28"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "4,8-37",
@@ -3421,7 +3421,7 @@ export const lecture1Data = {
       }
     },
     "19": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "4,38-44; 6,1-7",
@@ -3437,7 +3437,7 @@ export const lecture1Data = {
           "patr_resp3": "Das Brot, das ich geben werde, ist mein Fleisch für das Leben der Welt."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "5,1-19a",
@@ -3461,7 +3461,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 17,22-27"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "6,8-23",
@@ -3485,7 +3485,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 18,1-5.10.12-14"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "6,24-25.32-7,16",
@@ -3509,7 +3509,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 18,15-20"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "9,1-16.21-27",
@@ -3533,7 +3533,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 18,21-19,1"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "11,1-20",
@@ -3556,7 +3556,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 19,3-12"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "13,10-25",
@@ -3582,7 +3582,7 @@ export const lecture1Data = {
       }
     },
     "20": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "1,1-14",
@@ -3598,7 +3598,7 @@ export const lecture1Data = {
           "patr_resp3": "Durch die Gnade hat er uns mit aller Weisheit und Einsicht reich beschenkt."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "1,15-23",
@@ -3622,7 +3622,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 19,16-22"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "2,1-10",
@@ -3646,7 +3646,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 19,23-30"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "2,11-22",
@@ -3670,7 +3670,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 20,1-16a"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "3,1-13",
@@ -3694,7 +3694,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 22,1-14"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "3,14-21",
@@ -3718,7 +3718,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 22,34-40"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "4,1-16",
@@ -3744,7 +3744,7 @@ export const lecture1Data = {
       }
     },
     "21": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "4,17-24",
@@ -3760,7 +3760,7 @@ export const lecture1Data = {
           "patr_resp3": "Für Lösegeld wurdet ihr freigekauft."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "4,25 – 5,7",
@@ -3784,7 +3784,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 23,13-22"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "5,8-21",
@@ -3808,7 +3808,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 23,23-26"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "5,22-33",
@@ -3832,7 +3832,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 23,27-32"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "6,1-9",
@@ -3856,7 +3856,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 24,42-51"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "6,10-24",
@@ -3880,7 +3880,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 25,1-13"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Der Brief an Philemon.",
           "les_stelle": "1–25",
@@ -3906,7 +3906,7 @@ export const lecture1Data = {
       }
     },
     "22": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "14,1-27",
@@ -3922,7 +3922,7 @@ export const lecture1Data = {
           "patr_resp3": "Ein zerbrochenes und zerschlagenes Herz wird Gott nicht verschmähen."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Amos.",
           "les_stelle": "1,1-2,3",
@@ -3946,7 +3946,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 4,16-30"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Amos.",
           "les_stelle": "2,4-16",
@@ -3970,7 +3970,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 4,31-37"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Amos.",
           "les_stelle": "3,1-15",
@@ -3994,7 +3994,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 4,38-44"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Amos.",
           "les_stelle": "4,1-13",
@@ -4018,7 +4018,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 5,1-11"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Amos.",
           "les_stelle": "5,1-17",
@@ -4042,7 +4042,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 5,33-39"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Amos.",
           "les_stelle": "5,18-6,14",
@@ -4068,7 +4068,7 @@ export const lecture1Data = {
       }
     },
     "23": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Amos.",
           "les_stelle": "7,1-17",
@@ -4084,7 +4084,7 @@ export const lecture1Data = {
           "patr_resp3": "Die Liebe Gottes ist in unsere Herzen ausgegossen durch den Heiligen Geist, der uns geschenkt ist."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Amos.",
           "les_stelle": "8,1-14",
@@ -4108,7 +4108,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 6,6-11"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Amos.",
           "les_stelle": "9,1-15",
@@ -4132,7 +4132,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 6,12-19"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Hosea.",
           "les_stelle": "1,1-9;3,1-5",
@@ -4156,7 +4156,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 6,20-26"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Hosea.",
           "les_stelle": "2,4-24",
@@ -4180,7 +4180,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 6,27-38"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Hosea.",
           "les_stelle": "4,1-10",
@@ -4204,7 +4204,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 6,39-42"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Hosea.",
           "les_stelle": "6,1-7,2",
@@ -4230,7 +4230,7 @@ export const lecture1Data = {
       }
     },
     "24": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Hosea.",
           "les_stelle": "8,1-14",
@@ -4246,7 +4246,7 @@ export const lecture1Data = {
           "patr_resp3": "Alles, was ihr in Wort oder Werk, das tut im Namen des Herrn Jesus."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Hosea.",
           "les_stelle": "9,1-14",
@@ -4270,7 +4270,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 7,1-10"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Hosea.",
           "les_stelle": "10,1-15",
@@ -4294,7 +4294,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 7,11-17"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Hosea.",
           "les_stelle": "11,1-9",
@@ -4318,7 +4318,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 7,31-35"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Hosea.",
           "les_stelle": "13,1-14,1",
@@ -4342,7 +4342,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 7,36-50"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Hosea.",
           "les_stelle": "14,2-10",
@@ -4366,7 +4366,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 8,1-3"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "15,1-5.32-35; 16,1-8",
@@ -4392,7 +4392,7 @@ export const lecture1Data = {
       }
     },
     "25": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "6,1-13",
@@ -4408,7 +4408,7 @@ export const lecture1Data = {
           "patr_resp3": "Euer Licht soll vor den Menschen leuchten, damit sie euren Vater preisen, der im Himmel ist."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "3,1-15",
@@ -4432,7 +4432,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 8,16-18"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "5,8-13.18-24",
@@ -4456,7 +4456,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 8,19-21"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "7,1-17",
@@ -4480,7 +4480,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 9,1-6"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "9,7-10,4",
@@ -4504,7 +4504,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 9,7-9"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "28,1-6.14-22",
@@ -4528,7 +4528,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 9,18-22"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Micha.",
           "les_stelle": "1,1-9; 2,1-11",
@@ -4554,7 +4554,7 @@ export const lecture1Data = {
       }
     },
     "26": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Micha.",
           "les_stelle": "3,1-12",
@@ -4570,7 +4570,7 @@ export const lecture1Data = {
           "patr_resp3": "Mit seinem eigenen Leib hat er unsere Sünden am Holz des Kreuzes getragen, damit wir tot seien für die Sünde."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Micha.",
           "les_stelle": "6,1-15",
@@ -4594,7 +4594,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 9,46-50"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "17,1-18",
@@ -4618,7 +4618,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 9,51-56"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "17,23-41",
@@ -4642,7 +4642,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 9,57-62"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Chronik.",
           "les_stelle": "29,1-2; 30,1-16a",
@@ -4666,7 +4666,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 10,1-12"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "20,1-6",
@@ -4690,7 +4690,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 10,13-16"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "20,1-19",
@@ -4716,7 +4716,7 @@ export const lecture1Data = {
       }
     },
     "27": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "22,1-14",
@@ -4732,7 +4732,7 @@ export const lecture1Data = {
           "patr_resp3": "Heute, wenn ihr seine Stimme hört, verhärtet euer Herz nicht!"
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "30,1-18",
@@ -4756,7 +4756,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 10,25-37"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "18,17-36",
@@ -4780,7 +4780,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 10,38-42"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "18,37-19,19.35-37",
@@ -4804,7 +4804,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 11,1-4"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "37,21-35",
@@ -4828,7 +4828,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 11,5-13"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "21,1-18.23 - 22,1",
@@ -4852,7 +4852,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 11,14-26"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Zefanja.",
           "les_stelle": "1,1-7.14 – 2,3",
@@ -4878,7 +4878,7 @@ export const lecture1Data = {
       }
     },
     "28": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Zefanja.",
           "les_stelle": "3,8-20",
@@ -4894,7 +4894,7 @@ export const lecture1Data = {
           "patr_resp3": "Meine Schafe gehen niemals verloren, und niemand wird sie meiner Hand entreißen."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "1,1-19",
@@ -4918,7 +4918,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 11,29-32"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "2,1-13.20-25",
@@ -4942,7 +4942,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 11,37-41"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "3,1-5.19 – 4,4",
@@ -4966,7 +4966,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 11,42-46"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "4,5-8.13-28",
@@ -4990,7 +4990,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 11,47-54"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "7,1-20",
@@ -5014,7 +5014,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 12,1-7"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "9,1-11.16-21",
@@ -5040,7 +5040,7 @@ export const lecture1Data = {
       }
     },
     "29": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "22,8.10 – 23,4.21-23",
@@ -5056,7 +5056,7 @@ export const lecture1Data = {
           "patr_resp3": "Aus Liebe sind viele für diese Welt gestorben, um für Gott zu leben."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Nahum.",
           "les_stelle": "1,1-8; 3,1-7.12-15a",
@@ -5080,7 +5080,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 12,13-21"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Chronik.",
           "les_stelle": "35,20 – 36,12",
@@ -5104,7 +5104,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 12,35-38"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Habakuk.",
           "les_stelle": "1,1 – 2,4",
@@ -5128,7 +5128,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 12,39-48"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Habakuk.",
           "les_stelle": "2,5-20",
@@ -5152,7 +5152,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 12,49-53"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "22,10-30",
@@ -5176,7 +5176,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 12,54-59"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "19,1-5.10 – 20,6",
@@ -5202,7 +5202,7 @@ export const lecture1Data = {
       }
     },
     "30": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "23,9-17.21-29",
@@ -5218,7 +5218,7 @@ export const lecture1Data = {
           "patr_resp3": "Merk auf meine Weisheit, zu meinen Worten neige dein Ohr."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "25,15-16.27-38",
@@ -5242,7 +5242,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 13,10-17"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "36,1-10.21-32",
@@ -5266,7 +5266,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 13,18-21"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "24,1-10",
@@ -5290,7 +5290,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 13,22-30"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "27,1-15",
@@ -5314,7 +5314,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 13,31-35"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "28,1-17",
@@ -5338,7 +5338,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 14,1-6"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "29,1-14",
@@ -5364,7 +5364,7 @@ export const lecture1Data = {
       }
     },
     "31": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Könige.",
           "les_stelle": "25,1-13.18-21",
@@ -5380,7 +5380,7 @@ export const lecture1Data = {
           "patr_resp3": "Einen Demütigen und Zerknirschten sehe ich an, einen, der gewissenhaft mein Wort befolgt."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "37,21; 38,14-28",
@@ -5404,7 +5404,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 14,12-14"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "32,6-10.16-17a.24-40",
@@ -5428,7 +5428,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 14,15-24"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "30,18-31,9",
@@ -5452,7 +5452,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 14,25-33"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "31,15-22.27-34",
@@ -5476,7 +5476,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 15,1-10"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "42,1-16; 43,4-7",
@@ -5500,7 +5500,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 16,1-8"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "1,3-14.22-28",
@@ -5526,7 +5526,7 @@ export const lecture1Data = {
       }
     },
     "32": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "2,8 – 3,11.16-21",
@@ -5542,7 +5542,7 @@ export const lecture1Data = {
           "patr_resp3": "Die schwachen will ich kräftigen, die starken behüten."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "5,1-17",
@@ -5566,7 +5566,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 17,1-6"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "8,1-6.16 – 9,11",
@@ -5590,7 +5590,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 17,7-10"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "10,18-22; 11,14-25",
@@ -5614,7 +5614,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 17,11-19"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "12,1-16",
@@ -5638,7 +5638,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 17,20-25"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "13,1-16",
@@ -5662,7 +5662,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 17,26-37"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "14,12-23",
@@ -5688,7 +5688,7 @@ export const lecture1Data = {
       }
     },
     "33": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "16,1.3.5b-7a.8-15.35.37a.39a.40-43.59-63",
@@ -5704,7 +5704,7 @@ export const lecture1Data = {
           "patr_resp3": "Verkünde das Wort, tritt dafür ein, ob gelegen oder ungelegen."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "17,3-15.19-22",
@@ -5728,7 +5728,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 18,35-43"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "18,1-13.20-32",
@@ -5752,7 +5752,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 19,1-10"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "20,27-44",
@@ -5776,7 +5776,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 19,11-28"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "24,15-27",
@@ -5800,7 +5800,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 19,41-44"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "28,1-19",
@@ -5824,7 +5824,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 19,45-48"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "34,1-6.11-16.23-31",
@@ -5850,7 +5850,7 @@ export const lecture1Data = {
       }
     },
     "34": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "1,4-6.10.12-18; 2,26.28; 3,5.12.20-21",
@@ -5861,7 +5861,7 @@ export const lecture1Data = {
           "patr_text": "j-34-0"
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "36,16-36",
@@ -5884,7 +5884,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 21,1-4"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "37,1-14",
@@ -5907,7 +5907,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 21,5-11"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "37,15-28",
@@ -5930,7 +5930,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 21,12-19"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "38,14-39,10",
@@ -5953,7 +5953,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 21,20-28"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "40,1-4; 43,1-12; 44,6-9",
@@ -5976,7 +5976,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 21,29-33"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ezechiel.",
           "les_stelle": "47,1-12",
@@ -6003,10 +6003,10 @@ export const lecture1Data = {
   },
   "k": {
     "1": {
-      "1.0": {
+      "1": {
         "Lesehore": {}
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Kolosser.",
           "les_stelle": "2,16 – 3,4",
@@ -6030,7 +6030,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 1,19-28"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Kolosser.",
           "les_stelle": "3,5-16",
@@ -6054,7 +6054,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 1,29-34"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Kolosser.",
           "les_stelle": "3,17 – 4,1",
@@ -6078,7 +6078,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 1,35-42"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Kolosser.",
           "les_stelle": "4,2-18",
@@ -6134,7 +6134,7 @@ export const lecture1Data = {
           "patr_resp3": "Er vergibt uns die Sünden und reinigt uns von jedem Unrecht."
         }
       },
-      "7.0": {
+      "7": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "61,1-11",
@@ -6158,7 +6158,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 4,12-17.23-25"
         }
       },
-      "8.0": {
+      "8": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "62,1-12",
@@ -6182,7 +6182,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 6,34-44"
         }
       },
-      "9.0": {
+      "9": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "63,7-19",
@@ -6206,7 +6206,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 6,45-52"
         }
       },
-      "10.0": {
+      "10": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "63,19b – 64,11",
@@ -6230,7 +6230,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 4,14-22a"
         }
       },
-      "11.0": {
+      "11": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "65,13-25",
@@ -6254,7 +6254,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 5,12-16"
         }
       },
-      "12.0": {
+      "12": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "66,10-14.18-23",
@@ -6280,7 +6280,7 @@ export const lecture1Data = {
       }
     },
     "12": {
-      "17.0": {
+      "17": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "40,1-11",
@@ -6304,7 +6304,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 1,1-17"
         }
       },
-      "18.0": {
+      "18": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "40,12-18.21-31",
@@ -6328,7 +6328,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 1,18-24"
         }
       },
-      "19.0": {
+      "19": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "41,8-20",
@@ -6352,7 +6352,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 1,5-25"
         }
       },
-      "20.0": {
+      "20": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "41,21-29",
@@ -6376,7 +6376,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 1,26-38"
         }
       },
-      "21.0": {
+      "21": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "42,10-25",
@@ -6400,7 +6400,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 1,39-45"
         }
       },
-      "22.0": {
+      "22": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "43,1-3",
@@ -6424,7 +6424,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 1,46-56"
         }
       },
-      "23.0": {
+      "23": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "43,18-28",
@@ -6448,7 +6448,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 1,57-66"
         }
       },
-      "24.0": {
+      "24": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "44,1-8.21-23",
@@ -6471,7 +6471,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 1,67-79"
         }
       },
-      "29.0": {
+      "29": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Kolosser.",
           "les_stelle": "1,1-14",
@@ -6495,7 +6495,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 2,22-35"
         }
       },
-      "30.0": {
+      "30": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Kolosser.",
           "les_stelle": "1,15 – 2,3",
@@ -6519,7 +6519,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 2,36-40"
         }
       },
-      "31.0": {
+      "31": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Kolosser.",
           "les_stelle": "2,4-15",
@@ -6547,7 +6547,7 @@ export const lecture1Data = {
   },
   "o": {
     "1": {
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Petrusbrief.",
           "les_stelle": "1,1-21",
@@ -6571,7 +6571,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 24,13-35"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Petrusbrief.",
           "les_stelle": "1,22-2,10",
@@ -6595,7 +6595,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 28,8-15"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Petrusbrief.",
           "les_stelle": "2,11-25",
@@ -6619,7 +6619,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 20,11-18"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Petrusbrief.",
           "les_stelle": "3,1-17",
@@ -6643,7 +6643,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 24,35-48"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Petrusbrief.",
           "les_stelle": "3,18-4,11",
@@ -6667,7 +6667,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 21,1-14"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Petrusbrief.",
           "les_stelle": "4,12-5,14",
@@ -6693,7 +6693,7 @@ export const lecture1Data = {
       }
     },
     "2": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Kolosser.",
           "les_stelle": "3,1-17",
@@ -6709,7 +6709,7 @@ export const lecture1Data = {
           "patr_resp3": "Ihr seid tot für die Sünde, aber ihr lebt für Gott in Christus Jesus."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "1,1-20",
@@ -6733,7 +6733,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 3,1-8"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "2,1-11",
@@ -6757,7 +6757,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 3,7-15"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "2,12-29",
@@ -6781,7 +6781,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 3,16-21"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "3,1-22",
@@ -6805,7 +6805,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 3,31-36"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "4,1-11",
@@ -6829,7 +6829,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 6,1-15"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "5,1-14",
@@ -6855,7 +6855,7 @@ export const lecture1Data = {
       }
     },
     "3": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "6,1-17",
@@ -6871,7 +6871,7 @@ export const lecture1Data = {
           "patr_resp3": "Seinen Leib gab er zur Speise und sein Blut zum Trank und sprach: Tut dies zu meinem Gedächtnis."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "7,1-17",
@@ -6895,7 +6895,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 6,22-29"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "8,1-13",
@@ -6919,7 +6919,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 6,30-35"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "9,1-12",
@@ -6943,7 +6943,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 6,35-40"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "9,13-21",
@@ -6967,7 +6967,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 6,44-51"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "10,1-11",
@@ -6991,7 +6991,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 6,52-59"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "11,1-19",
@@ -7017,7 +7017,7 @@ export const lecture1Data = {
       }
     },
     "4": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "12,1-18",
@@ -7033,7 +7033,7 @@ export const lecture1Data = {
           "patr_resp3": "Als unser Paschalamm wurde Christus geopfert."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "13,1-18",
@@ -7057,7 +7057,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 10,1-10"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "14,1-13",
@@ -7081,7 +7081,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 10,22-30"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "14,14-15,4",
@@ -7105,7 +7105,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 12,44-50"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "15,5-16,21",
@@ -7129,7 +7129,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 13,16-20"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "17,1-18",
@@ -7153,7 +7153,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 14,1-6"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "18,1-20",
@@ -7179,7 +7179,7 @@ export const lecture1Data = {
       }
     },
     "5": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "18,21-19,10",
@@ -7195,7 +7195,7 @@ export const lecture1Data = {
           "patr_resp3": "Von der Höhe des Himmels geht er aus und kehrt zurück zur Höhe."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "19,11-21",
@@ -7219,7 +7219,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 14,21-26"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "20,1-15",
@@ -7243,7 +7243,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 14,27-31a"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "21,1-8",
@@ -7267,7 +7267,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 15,1-8"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "21,9-27",
@@ -7291,7 +7291,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 15,9-11"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "22,1-9",
@@ -7315,7 +7315,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 15,12-17"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "22,10-21",
@@ -7341,7 +7341,7 @@ export const lecture1Data = {
       }
     },
     "6": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Johannesbrief.",
           "les_stelle": "1,1-10",
@@ -7357,7 +7357,7 @@ export const lecture1Data = {
           "patr_resp3": "Denn Gott wollte mit seiner ganzen Fülle in ihm wohnen."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Johannesbrief.",
           "les_stelle": "2,1-11",
@@ -7381,7 +7381,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 15,26-16,4a"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Johannesbrief.",
           "les_stelle": "2,12-17",
@@ -7405,7 +7405,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 16,5-11"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Johannesbrief.",
           "les_stelle": "2,18-29",
@@ -7429,7 +7429,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 16,12-15"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "4,1-24",
@@ -7453,7 +7453,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 16,16-20"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Johannesbrief.",
           "les_stelle": "3,1-10",
@@ -7477,7 +7477,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 16,20-23a"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Johannesbrief.",
           "les_stelle": "3,11-17",
@@ -7503,7 +7503,7 @@ export const lecture1Data = {
       }
     },
     "7": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Johannesbrief.",
           "les_stelle": "3,18-24",
@@ -7519,7 +7519,7 @@ export const lecture1Data = {
           "patr_resp3": "Ihr seid meine Freunde, wenn ihr tut, was ich euch auftrage."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Johannesbrief.",
           "les_stelle": "4,1-10",
@@ -7543,7 +7543,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 16,29-33"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Johannesbrief.",
           "les_stelle": "4,11-21",
@@ -7567,7 +7567,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 17,1-11a"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Johannesbrief.",
           "les_stelle": "5,1-12",
@@ -7591,7 +7591,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 17,6a.11b-19"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Johannesbrief.",
           "les_stelle": "5,13-21",
@@ -7615,7 +7615,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 17,20-26"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Der zweite Johannesbrief.",
           "les_stelle": "1–13",
@@ -7639,7 +7639,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 21,1.15-19"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Der dritte Johannesbrief.",
           "les_stelle": "1–15",
@@ -7665,7 +7665,7 @@ export const lecture1Data = {
       }
     },
     "8": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "versikel0": "Der Geist des Herrn erfüllt den Erdkreis. Halleluja.",
           "versikel1": "Nichts bleibt verborgen vor ihm. Halleluja.",
@@ -7687,7 +7687,7 @@ export const lecture1Data = {
   },
   "q": {
     "0": {
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "58,1-12",
@@ -7711,7 +7711,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 6,1-6.16-18"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "1,1.6-18",
@@ -7735,7 +7735,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 9,22-25"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "4,1-8.32-40",
@@ -7759,7 +7759,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 9,14-15"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "5,1-22",
@@ -7785,7 +7785,7 @@ export const lecture1Data = {
       }
     },
     "1": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "versikel0": "Nicht nur vom Brot lebt der Mensch.",
           "versikel1": "Sondern von jedem Wort aus Gottes Mund.",
@@ -7803,7 +7803,7 @@ export const lecture1Data = {
           "patr_resp3": "Lasst uns einander lieben; denn die Liebe ist aus Gott."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "7,6-14;8,1-6",
@@ -7827,7 +7827,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 25,31-46"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "9,7-21.25-29",
@@ -7851,7 +7851,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 6,7-15"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "10,12-11,9.26-28",
@@ -7875,7 +7875,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 11,29-32"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "12,1-14",
@@ -7899,7 +7899,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 7,7-12"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "15,1-18",
@@ -7923,7 +7923,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 5,20-26"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "16,1-17",
@@ -7949,7 +7949,7 @@ export const lecture1Data = {
       }
     },
     "2": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "versikel0": "Die Stimme des Vaters kam aus der Wolke.",
           "versikel1": "Dieser ist mein geliebter Sohn.",
@@ -7967,7 +7967,7 @@ export const lecture1Data = {
           "patr_resp3": "Wenn wir im Gebet zu Gott sprechen, dürfen wir den Sohn nicht ausschließen."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "24,1-25,4",
@@ -7991,7 +7991,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 6,36-38"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "26,1-19",
@@ -8015,7 +8015,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 23,1-12"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "29,1-5.9-28",
@@ -8039,7 +8039,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 20,17-28"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "30,1-20",
@@ -8063,7 +8063,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 16,19-31"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "31,1-15.23",
@@ -8087,7 +8087,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 21,33-43.45-46"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Deuteronomium.",
           "les_stelle": "32,48-52;34,1-12",
@@ -8113,7 +8113,7 @@ export const lecture1Data = {
       }
     },
     "3": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "versikel0": "Er°hat sie gespeist mit dem Brot des Lebens und der Einsicht.",
           "versikel1": "Und sie getränkt mit dem Wasser der Weisheit und des Heils.",
@@ -8131,7 +8131,7 @@ export const lecture1Data = {
           "patr_resp3": "Glücklich das Volk, dessen Gott der Herr ist, die Nation, die er sich zum Erbe nahm."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "2,5-18",
@@ -8155,7 +8155,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 4,24-30"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "3,1-19",
@@ -8179,7 +8179,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 18,21-35"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "4,1-13",
@@ -8203,7 +8203,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 5,17-19"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "4,14-5,10",
@@ -8227,7 +8227,7 @@ export const lecture1Data = {
           "ms_ev_text": "Lk 11,14-23"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "5,11-6,8",
@@ -8251,7 +8251,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mk 12,28b-34"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "6,9-20",
@@ -8277,7 +8277,7 @@ export const lecture1Data = {
       }
     },
     "4": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "versikel0": "Deine Worte, Herr, sind Geist und Leben.",
           "versikel1": "Du hast Worte des ewigen Lebens.",
@@ -8290,7 +8290,7 @@ export const lecture1Data = {
           "patr_text": "q-4-0"
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "7,11-28",
@@ -8314,7 +8314,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 4,43-54"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "8,1-13",
@@ -8338,7 +8338,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 5,1-16"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "9,1-14",
@@ -8362,7 +8362,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 5,17-30"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "9,15-28",
@@ -8386,7 +8386,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 5,31-47"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "10,1-10",
@@ -8410,7 +8410,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 7,1-2.10.25-30"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "10,11-25",
@@ -8436,7 +8436,7 @@ export const lecture1Data = {
       }
     },
     "5": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "versikel0": "Wenn jemand an meinem Wort festhält.",
           "versikel1": "Wird er den Tod nicht schauen in Ewigkeit.",
@@ -8454,7 +8454,7 @@ export const lecture1Data = {
           "patr_resp3": "Alle, die an Christus glauben und wiedergeboren sind im Heiligen Geist, erwartet Gemeinschaft mit seinem Leiden und mit der Auferstehung zum ewigen Leben."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "11,1-19",
@@ -8478,7 +8478,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 8,1-11"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "11,20-31",
@@ -8502,7 +8502,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 8,21-30"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "11,32-40",
@@ -8525,7 +8525,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 8,31-42"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "12,1-13",
@@ -8549,7 +8549,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 8,51-59"
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "12,14-29",
@@ -8573,7 +8573,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 10,31-42"
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "les_buch": "Aus dem Hebräerbrief.",
           "les_stelle": "13,1-25",
@@ -8599,7 +8599,7 @@ export const lecture1Data = {
       }
     },
     "6": {
-      "0.0": {
+      "0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "50,4-51,3",
@@ -8615,7 +8615,7 @@ export const lecture1Data = {
           "patr_resp3": "Durch den Herrn ist dies geschehen, ein Wunder in unseren Augen."
         }
       },
-      "1.0": {
+      "1": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "52,13-53,12",
@@ -8639,7 +8639,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 12,1-11"
         }
       },
-      "2.0": {
+      "2": {
         "Lesehore": {
           "les_buch": "Aus den Klageliedern.",
           "les_stelle": "1,1-12.18-20",
@@ -8663,7 +8663,7 @@ export const lecture1Data = {
           "ms_ev_text": "Joh 13,21-33.36-38"
         }
       },
-      "3.0": {
+      "3": {
         "Lesehore": {
           "les_buch": "Aus den Klageliedern",
           "les_stelle": "2,1-9",
@@ -8687,7 +8687,7 @@ export const lecture1Data = {
           "ms_ev_text": "Mt 26,14-25"
         }
       },
-      "4.0": {
+      "4": {
         "Lesehore": {
           "les_buch": "Aus den Klageliedern",
           "les_stelle": "2,10-22",
@@ -8703,7 +8703,7 @@ export const lecture1Data = {
           "patr_resp3": "Seht das Lamm Gottes, das die Sünde der Welt hinwegnimmt."
         }
       },
-      "5.0": {
+      "5": {
         "Lesehore": {
           "versikel0": "Falsche Zeugen stehen gegen mich auf.",
           "versikel1": "Die Bosheit lügt gegen sich selbst.",
@@ -8721,7 +8721,7 @@ export const lecture1Data = {
           "patr_resp3": "Das Blut Jesu, des Sohnes Gottes, reinigt uns von der Sünde."
         }
       },
-      "6.0": {
+      "6": {
         "Lesehore": {
           "versikel0": "Herr, verschaffe mir Recht und erlöse mich.",
           "versikel1": "Nach deiner Weisung erhalte mein Leben.",
