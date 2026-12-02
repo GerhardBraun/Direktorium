@@ -387,10 +387,10 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
             if (useDateAndLast === 'christmasOctave')
                 addLayer('w', 'okt', 'each');
             // bei Verlegung von Epiphanie: Texte nach Wochentag statt nach Kalendertag;
-            // 6. und 7. Januar haben vor dem verschobenen Epiphanie-Sonntag eigene Texte: k-1-16 und k-1-17
+            // 6. und 7. Januar haben vor dem verschobenen Epiphanie-Sonntag eigene Texte: k-1-5.6 und k-1-5.7
             // nach dem verschobenen Epiphanie-Sonntag: Texte nach Wochentag statt nach Kalendertag;
             const dayToRead = !delaySolemnity.epiphany ? calendarDay
-                : (season === 'w' && week === 1 && calendarDay > 5) ? calendarDay + 10
+                : (season === 'w' && week === 1 && calendarDay > 5) ? 5 + calendarDay / 10
                     : (season === 'w' && week === 2 && dayOfWeek > 0) ? 6 + dayOfWeek
                         : calendarDay;
             addLayer('k', calendarMonth, dayToRead);

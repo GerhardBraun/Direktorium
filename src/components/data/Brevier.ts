@@ -6815,6 +6815,118 @@ export const brevierData = {
           "les_text_lat": ""
         }
       },
+      "5.6": {
+        "each": {
+          "oration": "Gütiger Gott, erleuchte deine Gläubigen und mach ihre Herzen hell durch den Glanz deiner Gnade. Gib, dass wir in diesem Licht Christus als unseren Erlöser allezeit erkennen und ihn wahrhaft aufnehmen,^ORR",
+          "oration_lat": "Fidéles tuos, qǽsumus, Dómine, benígnus illúmina, et splendóre glóriæ tuæ corda eórum semper accénde, ut Salvatórem suum et incessánter agnóscant, et veráciter apprehéndant.^ORlV"
+        },
+        "Lesehore": {
+          "versikel0": "Singt dem Herrn und preist seinen Namen.",
+          "versikel1": "Kündet sein Heil von Tag zu Tag.",
+          "versikel0_lat": "Cantáte Dómino, et benedícite nómini eius.",
+          "versikel1_lat": "Annuntiáte de die in diem salutáre eius."
+        },
+        "Laudes": {
+          "les_buch": "›Jes",
+          "les_stelle": "61,1–2a",
+          "les_text": "Der Geist Gottes, des Herrn, ruht auf mir, denn der Herr hat mich gesalbt. Er°hat mich gesandt, damit ich den Armen eine frohe Botschaft bringe und alle heile, deren Herz zerbrochen ist, damit ich die Entlassung der Gefangenen verkünde und die Befreiung der Gefesselten, damit ich ein Jahr der Gnade des Herrn ausrufe.",
+          "les_text_neu": "Der Geist GOTTES, des Herrn, ruht auf mir. Denn der HERR hat mich gesalbt; er hat mich gesandt, um den Armen frohe Botschaft zu bringen, um die zu heilen, die gebrochenen Herzens sind, um den Gefangenen Freilassung auszurufen und den Gefesselten Befreiung, um ein Gnadenjahr des HERRN auszurufen.",
+          "antev": "Dieser ist es, der durch Wasser und Blut gekommen ist, Jesus Christus, unser Herr.",
+          "bitten_e": "Lob und Preis und Ehre dem Worte Gottes! Es war bei Gott vor aller Zeit und wurde für uns Mensch in der Zeit. Zu ihm lasst uns rufen:",
+          "bitten_r": "Es jauchze die Erde, denn du bist gekommen.",
+          "bitten": "Christus, ewiges Wort, du bist Fleisch geworden und hast unter uns gewohnt;^qmach unser Herz froh über deine Geburt.^pDu, unser Heiland, in dir ist die Treue Gottes offenbar geworden,^qgib, dass wir Gott die Treue halten.^pKönig des Himmels und der Erde, durch die Engel hast du den Menschen Frieden verkündet;^qbewahre uns in deinem Frieden.^pDu Spross Davids, du wurdest in die Welt eingepflanzt als der wahre Weinstock;^qgib, dass wir in dir bleiben und du in uns.",
+          "antev_lat": "Hic est qui venit per aquam et sánguinem, Iesus Christus, Dóminus noster.",
+          "bitten_e_lat": "Dignis láudibus Verbum Dei celebrémus, ante sǽcula exsístens et in témpore nobis natum. Iucúnde acclamémus, dicéntes:",
+          "bitten_r_lat": "Exsúltet terra, quia venísti.",
+          "bitten_lat": "Christe, Verbum ætérnum, qui in terram descéndens, exsultatiónis rore eam perfudísti,^qlætífica cor nostrum grátiæ tuæ visitatióne contínua.^pSalvátor noster, qui in nativitáte tua, fidelitátem Dei nobis ostendísti,^qconcéde nos plena fide promissiónes baptismáles serváre.^pRex cæli et terræ, qui pacem homínibus ab ángelis nuntiári fecísti,^qvitam nostram in tua pace consérva.^pDómine, qui venísti ut esses vitis vera, nobis fructum vitæ prodúcens,^qfac nos iúgiter pálmites in te manéntes, ne simus infructuósi.",
+          "les_text_lat": "Spíritus Dómini Dei super me, eo quod únxerit Dóminus me; ad annuntiándum læta mansuétis misit me, ut medérer contrítis corde et prædicárem captívis liberatiónem et clausis apertiónem; ut prædicárem annum placábilem Dómino."
+        },
+        "Terz": {
+          "les_buch": "›Jes",
+          "les_stelle": "11,1–2",
+          "les_text": "Aus dem Baumstumpf Isais wächst ein Reis hervor, ein junger Trieb aus seinen Wurzeln bringt Frucht. Der Geist des Herrn lässt sich nieder auf ihm: der Geist der Weisheit und der Einsicht, der Geist des Rates und der Stärke, der Geist der Erkenntnis und der Gottesfurcht.",
+          "les_text_neu": "Aus dem Baumstumpf Isais wächst ein Reis hervor, ein junger Trieb aus seinen Wurzeln bringt Frucht. Der Geist des Herrn ruht auf ihm: der Geist der Weisheit und der Einsicht, der Geist des Rates und der Stärke, der Geist der Erkenntnis und der Furcht des HERRN.",
+          "les_text_lat": "Egrediétur virga de stirpe Iesse, et flos de radíce eius ascéndet; et requiéscet super eum spíritus Dómini: spíritus sapiéntiæ et intelléctus, spíritus consílii et fortitúdinis, spíritus sciéntiæ et timóris Dómini; et delíciæ eius in timóre Dómini."
+        },
+        "Sext": {
+          "les_buch": "›Jes",
+          "les_stelle": "42,1",
+          "les_text": "Seht, das ist mein Knecht, den ich stütze; das ist mein Erwählter, an ihm finde ich Gefallen. Ich habe meinen Geist auf ihn gelegt, er bringt den Völkern das Recht.",
+          "les_text_neu": "Siehe, das ist mein Knecht, den ich stütze; das ist mein Erwählter, an ihm finde ich Gefallen. Ich habe meinen Geist auf ihn gelegt, er bringt den Nationen das Recht.",
+          "les_text_lat": "Ecce servus meus, suscípiam eum; eléctus meus, cómplacet sibi in illo ánima mea; dedi spíritum meum super eum, iudícium géntibus próferet."
+        },
+        "Non": {
+          "les_buch": "›Jes",
+          "les_stelle": "49,6",
+          "les_text": "Der Herr sagte zu mir: Es°ist zu wenig, dass du mein Knecht bist, nur um die Stämme Jakobs wieder aufzurichten und die Verschonten Israels heimzuführen. Ich mache dich zum Licht für die Völker; damit mein Heil bis an das Ende der Erde reicht.",
+          "les_text_neu": "Der HERR sagte zu mir: Es ist zu wenig, dass du mein Knecht bist, nur um die Stämme Jakobs wieder aufzurichten und die Verschonten Israels heimzuführen. Ich mache dich zum Licht der Nationen, damit mein Heil bis an das Ende der Erde reicht.",
+          "les_text_lat": "Dixit mihi Dóminus: «Parum est ut sis mihi servus ad suscitándas tribus Iacob et relíquias Israel reducéndas: dabo te in lucem géntium, ut sit salus mea usque ad extrémum terræ»."
+        },
+        "Vesper": {
+          "les_buch": "›Apg",
+          "les_stelle": "10,37–38",
+          "les_text": "Ihr wisst, was im ganzen Land der Juden geschehen ist, angefangen in Galiläa, nach der Taufe, die Johannes verkündet hat: wie Gott Jesus von Nazaret gesalbt hat mit dem Heiligen Geist und mit Kraft, wie dieser umherzog, Gutes tat und alle heilte, die in der Gewalt des Teufels waren; denn Gott war mit ihm.",
+          "les_text_neu": "",
+          "antev": "Eine Stimme aus dem Himmel rief: Du bist mein geliebter Sohn, dich habe ich erwählt.",
+          "bitten_e": "Lasst uns beten zu unserem Heiland, bei dessen Geburt Engel der Welt den Frieden verkündeten:",
+          "bitten_r": "Deine Geburt bringe Frieden den Menschen.",
+          "bitten": "Herr, schenke der Kirche die Fülle deiner Gaben;^qmache sie froh durch die Feier deiner Geburt.^pDu bist unser Hirt und Bischof;^qmache den Papst und die Bischöfe zu treuen Dienern deiner Gnade.^pKönig vor aller Zeit und in Ewigkeit, du hast dich eingrenzen lassen in die kurze Spanne menschlichen Lebens;^qgib den sterblichen Menschen Anteil an deiner Ewigkeit.^pVon Urzeit her erwartet, bist du gekommen, als die Zeit erfüllt war;^qoffenbare deine Ankunft denen, die noch auf dich warten.^pDu hast den Menschen, der dem Tod verfallen ist, durch deine Menschwerdung erneuert;^qvollende an unseren Verstorbenen das Werk der Erlösung.",
+          "antev_lat": "Vox facta est de cælis: Tu es Fílius meus diléctus, in te complácui mihi.",
+          "bitten_e_lat": "Christum iubilántes celebrémus, in cuius nativitáte ángeli pacem mundo nuntiavérunt, et devótis ánimis exorémus:",
+          "bitten_r_lat": "Natívitas tua pacem cunctis áfferat.",
+          "bitten_lat": "Reple, Dómine, ómnibus bonis Ecclésiam tuam,^qquam nativitátis tuæ mystério consoláris.^pQui, princeps pastórum venísti, et nostrárum epíscopus animárum,^qpapam et epíscopos nostros fidéles redde dispensatóres multifórmis grátiæ tuæ.^pRex æternitátis, qui, nascens, brevi vitæ spátio circumscríbi et hóminum vicissitúdines experíri voluísti,^qnos cadúcos et mortáles æternitátis tuæ redde consórtes.^pQui, a sǽculis exspectátus, in plenitúdine témporis venísti,^qmanifésta præséntiam tuam iis, qui adhuc te exspéctant.^pQui, caro factus, humánam substántiam morte corrúptam restaurásti,^qdefúnctis tuam plenam restauratiónem concéde.",
+          "les_text_lat": "Vos scitis quod factum est verbum per univérsam Iudǽam incípiens a Galilǽa post baptísmum, quod prædicávit Ioánnes: Iesum a Názareth, quómodo unxit eum Deus Spíritu Sancto et virtúte, qui pertransívit benefaciéndo et sanándo omnes oppréssos a Diábolo, quóniam Deus erat cum illo."
+        }
+      },
+      "5.7": {
+        "each": {
+          "oration": "Allmächtiger, ewiger Gott, durch die Menschwerdung deines Sohnes erstrahlst du der Welt in einem neuen Licht. Da er durch die Geburt aus der Jungfrau einer von uns geworden ist, lass uns Anteil haben am Reich seiner Gnade. Darum bitten wir durch ihn,^ORR",
+          "oration_lat": "Corda nostra, quǽsumus, Dómine, tuæ maiestátis splendor illústret, quo per mundi huius ténebras transíre valeámus, et perveniámus ad pátriam claritátis ætérnæ.^ORlV"
+        },
+        "Lesehore": {
+          "versikel0": "In dieser Endzeit hat Gott zu uns gesprochen durch°seinen°Sohn.",
+          "versikel1": "Durch den er auch die Welt erschaffen°hat.",
+          "versikel0_lat": "Novíssime Deus locútus est nobis in Fílio.",
+          "versikel1_lat": "Per quem fecit et sǽcula."
+        },
+        "Laudes": {
+          "les_buch": "›Jes",
+          "les_stelle": "9,5",
+          "les_text": "Ein Kind ist uns geboren, ein Sohn ist uns geschenkt. Die Herrschaft liegt auf seiner Schulter; man nennt ihn Wunderbarer Ratgeber, Starker Gott, Vater in Ewigkeit, Fürst des Friedens.",
+          "les_text_neu": "Ein Kind wurde uns geboren, ein Sohn wurde uns geschenkt. Die Herrschaft wurde auf seine Schulter gelegt. Man rief seinen Namen aus: Wunderbarer Ratgeber, Starker Gott, Vater in Ewigkeit, Fürst des Friedens.",
+          "antev": "Er ist es, von dem die Schrift sagt: Der Messias wird in Israel geboren, und sein Reich wird ohne Ende sein.",
+          "modeev": "VIIIc",
+          "bitten_e": "Gepriesen sei Jesus Christus, der Heiland der Welt. Zu ihm lasst uns beten:",
+          "bitten_r": "Ehre sei dir, Christus.",
+          "bitten": "Du bist in unserer Mitte;^qhilf uns, dich heute zu erkennen.^pDu hast uns zu deinen Brüdern und Schwestern gemacht;^qmach uns offen füreinander.^pDu bist der ewige Sohn Gottes;^qzeig uns den Vater.^pDu bist gekommen, die Schöpfung zu erneueren;^qgib uns einen neuen Geist in allem, was wir denken und tun.",
+          "antev_lat": "Ecce de quo scriptum est: Christus natus est in Israel, et regni eius non erit finis.",
+          "bitten_e_lat": "Christo, salutári Dei, quod vidérunt omnes fines terræ, laudes exsolvámus et lætánter acclamémus:",
+          "bitten_r_lat": "Glória tibi, Christe Dómine.",
+          "bitten_lat": "Redémptor ómnium, qui véniens murum separatiónis Iudǽi et Gentílis destruxísti,^qdiscrímina, quæ humánam dignitátem dedéceant, fac ut deleántur in mundo.^pQui per incarnatiónem et nativitátem tuam inter nos præséntiam instaurásti,^qdoce nos multímodam præséntiam tuam in Ecclésia et in homínibus agnóscere.^pQui Deum homínibus pleníssime revelásti,^qíndica nobis quómodo verbo tuo íntegra fide consentiámus et ópere.^pEmmánuel, qui ómnia mirabíliter reformásti,^qtríbue nobis, ut nova sint ómnia, corda, voces et ópera.",
+          "les_text_lat": "Párvulus natus est nobis, fílius datus est nobis; et factus est principátus super úmerum eius; et vocábitur nomen eius admirábilis Consiliárius, Deus fortis, Pater æternitátis, Princeps pacis."
+        },
+        "Terz": {
+          "les_buch": "›Dtn",
+          "les_stelle": "4,7",
+          "les_text": "Welche große Nation hätte Götter, die ihr so nah sind, wie Jahwe, unser Gott, uns nah ist, wo immer wir ihn anrufen?",
+          "les_text_neu": "Welche große Nation hätte Götter, die ihr so nah sind, wie der HERR, unser Gott, uns nah ist, wo immer wir ihn anrufen?",
+          "les_text_lat": "Quæ est ália nátio tam grandis, quæ hábeat deos appropinquántes sibi, sicut Dóminus Deus noster adest cunctis obsecratiónibus nostris?"
+        },
+        "Sext": {
+          "les_buch": "›Jes",
+          "les_stelle": "12,5–6",
+          "les_text": "Preist den Herrn, denn herrliche Taten hat er vollbracht; auf der ganzen Erde soll man es wissen. Jauchzt und jubelt, ihr Bewohner von Zion; denn groß ist in eurer Mitte der Heilige Israels.",
+          "les_text_neu": "Singt dem HERRN, denn Überragendes hat er vollbracht; bekannt gemacht sei dies auf der ganzen Erde. Jauchzt und jubelt, ihr Bewohner Zions; denn groß ist in eurer Mitte der Heilige Israels.",
+          "les_text_lat": "Cantáte Dómino, quóniam magnífice fecit; notum sit hoc in univérsa terra. Exsúlta et lauda, quæ hábitas in Sion, quia magnus in médio tui Sanctus Israel."
+        },
+        "Non": {
+          "les_buch": "›Tob",
+          "les_stelle": "14,8–9°Vg",
+          "les_text": "Die Heiden werden ihre Götzen verlassen, nach Jerusalem kommen und dort wohnen. Alle Könige der Erde werden sich dort freuen und niederfallen vor dem König von Israel.",
+          "les_text_neu": "",
+          "les_text_lat": "Et omnes natiónes in tota terra converténtur et timébunt Deum vere et relínquent omnes idóla sua. Et benedícent Deo ætérno in iustítia. Omnes fílii Israel, qui liberabúntur in diébus illis, mémores Dei in veritáte, colligéntur et vénient in Ierúsalem. Et gaudébunt, qui díligunt Deum in veritáte."
+        }
+      },
       "7": {
         "each": {
           "oration": "Allmächtiger, ewiger Gott, du hast uns durch deinen Sohn neu geschaffen zum Lob deiner Herrlichkeit. Mache uns durch die Gnade deinem Sohn gleichförmig, in dem unsere menschliche Natur mit deinem göttlichen Wesen vereint ist,^ORR",
@@ -7193,118 +7305,6 @@ export const brevierData = {
           "les_text": "Ich werde ganz Jakob versammeln, den Rest von Israel will ich vereinen. Ich führe sie zusammen wie die Schafe im Pferch, wie die Herde mitten auf der Weide – eine wogende Menschenmenge.",
           "les_text_neu": "Sammeln, ja sammeln werde ich dich, Jakob, insgesamt. Zusammenbringen, ja zusammenbringen werde ich den Rest von Israel. Ich führe sie zusammen wie die Schafe im Pferch, wie die Herde mitten auf der Weide – eine tosende Menschenmenge.",
           "les_text_lat": "Congregatióne congregábo, Iacob, totum te; in unum condúcam relíquias Israel, páriter ponam illum quasi gregem in ovíli, quasi pecus in médio páscuæ."
-        }
-      },
-      "16": {
-        "each": {
-          "oration": "Gütiger Gott, erleuchte deine Gläubigen und mach ihre Herzen hell durch den Glanz deiner Gnade. Gib, dass wir in diesem Licht Christus als unseren Erlöser allezeit erkennen und ihn wahrhaft aufnehmen,^ORR",
-          "oration_lat": "Fidéles tuos, qǽsumus, Dómine, benígnus illúmina, et splendóre glóriæ tuæ corda eórum semper accénde, ut Salvatórem suum et incessánter agnóscant, et veráciter apprehéndant.^ORlV"
-        },
-        "Laudes": {
-          "les_buch": "›Jes",
-          "les_stelle": "61,1–2a",
-          "les_text": "Der Geist Gottes, des Herrn, ruht auf mir, denn der Herr hat mich gesalbt. Er°hat mich gesandt, damit ich den Armen eine frohe Botschaft bringe und alle heile, deren Herz zerbrochen ist, damit ich die Entlassung der Gefangenen verkünde und die Befreiung der Gefesselten, damit ich ein Jahr der Gnade des Herrn ausrufe.",
-          "les_text_neu": "Der Geist GOTTES, des Herrn, ruht auf mir. Denn der HERR hat mich gesalbt; er hat mich gesandt, um den Armen frohe Botschaft zu bringen, um die zu heilen, die gebrochenen Herzens sind, um den Gefangenen Freilassung auszurufen und den Gefesselten Befreiung, um ein Gnadenjahr des HERRN auszurufen.",
-          "antev": "Dieser ist es, der durch Wasser und Blut gekommen ist, Jesus Christus, unser Herr.",
-          "bitten_e": "Lob und Preis und Ehre dem Worte Gottes! Es war bei Gott vor aller Zeit und wurde für uns Mensch in der Zeit. Zu ihm lasst uns rufen:",
-          "bitten_r": "Es jauchze die Erde, denn du bist gekommen.",
-          "bitten": "Christus, ewiges Wort, du bist Fleisch geworden und hast unter uns gewohnt;^qmach unser Herz froh über deine Geburt.^pDu, unser Heiland, in dir ist die Treue Gottes offenbar geworden,^qgib, dass wir Gott die Treue halten.^pKönig des Himmels und der Erde, durch die Engel hast du den Menschen Frieden verkündet;^qbewahre uns in deinem Frieden.^pDu Spross Davids, du wurdest in die Welt eingepflanzt als der wahre Weinstock;^qgib, dass wir in dir bleiben und du in uns.",
-          "antev_lat": "Hic est qui venit per aquam et sánguinem, Iesus Christus, Dóminus noster.",
-          "bitten_e_lat": "Dignis láudibus Verbum Dei celebrémus, ante sǽcula exsístens et in témpore nobis natum. Iucúnde acclamémus, dicéntes:",
-          "bitten_r_lat": "Exsúltet terra, quia venísti.",
-          "bitten_lat": "Christe, Verbum ætérnum, qui in terram descéndens, exsultatiónis rore eam perfudísti,^qlætífica cor nostrum grátiæ tuæ visitatióne contínua.^pSalvátor noster, qui in nativitáte tua, fidelitátem Dei nobis ostendísti,^qconcéde nos plena fide promissiónes baptismáles serváre.^pRex cæli et terræ, qui pacem homínibus ab ángelis nuntiári fecísti,^qvitam nostram in tua pace consérva.^pDómine, qui venísti ut esses vitis vera, nobis fructum vitæ prodúcens,^qfac nos iúgiter pálmites in te manéntes, ne simus infructuósi.",
-          "les_text_lat": "Spíritus Dómini Dei super me, eo quod únxerit Dóminus me; ad annuntiándum læta mansuétis misit me, ut medérer contrítis corde et prædicárem captívis liberatiónem et clausis apertiónem; ut prædicárem annum placábilem Dómino."
-        },
-        "Terz": {
-          "les_buch": "›Jes",
-          "les_stelle": "11,1–2",
-          "les_text": "Aus dem Baumstumpf Isais wächst ein Reis hervor, ein junger Trieb aus seinen Wurzeln bringt Frucht. Der Geist des Herrn lässt sich nieder auf ihm: der Geist der Weisheit und der Einsicht, der Geist des Rates und der Stärke, der Geist der Erkenntnis und der Gottesfurcht.",
-          "les_text_neu": "Aus dem Baumstumpf Isais wächst ein Reis hervor, ein junger Trieb aus seinen Wurzeln bringt Frucht. Der Geist des Herrn ruht auf ihm: der Geist der Weisheit und der Einsicht, der Geist des Rates und der Stärke, der Geist der Erkenntnis und der Furcht des HERRN.",
-          "les_text_lat": "Egrediétur virga de stirpe Iesse, et flos de radíce eius ascéndet; et requiéscet super eum spíritus Dómini: spíritus sapiéntiæ et intelléctus, spíritus consílii et fortitúdinis, spíritus sciéntiæ et timóris Dómini; et delíciæ eius in timóre Dómini."
-        },
-        "Sext": {
-          "les_buch": "›Jes",
-          "les_stelle": "42,1",
-          "les_text": "Seht, das ist mein Knecht, den ich stütze; das ist mein Erwählter, an ihm finde ich Gefallen. Ich habe meinen Geist auf ihn gelegt, er bringt den Völkern das Recht.",
-          "les_text_neu": "Siehe, das ist mein Knecht, den ich stütze; das ist mein Erwählter, an ihm finde ich Gefallen. Ich habe meinen Geist auf ihn gelegt, er bringt den Nationen das Recht.",
-          "les_text_lat": "Ecce servus meus, suscípiam eum; eléctus meus, cómplacet sibi in illo ánima mea; dedi spíritum meum super eum, iudícium géntibus próferet."
-        },
-        "Non": {
-          "les_buch": "›Jes",
-          "les_stelle": "49,6",
-          "les_text": "Der Herr sagte zu mir: Es°ist zu wenig, dass du mein Knecht bist, nur um die Stämme Jakobs wieder aufzurichten und die Verschonten Israels heimzuführen. Ich mache dich zum Licht für die Völker; damit mein Heil bis an das Ende der Erde reicht.",
-          "les_text_neu": "Der HERR sagte zu mir: Es ist zu wenig, dass du mein Knecht bist, nur um die Stämme Jakobs wieder aufzurichten und die Verschonten Israels heimzuführen. Ich mache dich zum Licht der Nationen, damit mein Heil bis an das Ende der Erde reicht.",
-          "les_text_lat": "Dixit mihi Dóminus: «Parum est ut sis mihi servus ad suscitándas tribus Iacob et relíquias Israel reducéndas: dabo te in lucem géntium, ut sit salus mea usque ad extrémum terræ»."
-        },
-        "Vesper": {
-          "les_buch": "›Apg",
-          "les_stelle": "10,37–38",
-          "les_text": "Ihr wisst, was im ganzen Land der Juden geschehen ist, angefangen in Galiläa, nach der Taufe, die Johannes verkündet hat: wie Gott Jesus von Nazaret gesalbt hat mit dem Heiligen Geist und mit Kraft, wie dieser umherzog, Gutes tat und alle heilte, die in der Gewalt des Teufels waren; denn Gott war mit ihm.",
-          "les_text_neu": "",
-          "antev": "Eine Stimme aus dem Himmel rief: Du bist mein geliebter Sohn, dich habe ich erwählt.",
-          "bitten_e": "Lasst uns beten zu unserem Heiland, bei dessen Geburt Engel der Welt den Frieden verkündeten:",
-          "bitten_r": "Deine Geburt bringe Frieden den Menschen.",
-          "bitten": "Herr, schenke der Kirche die Fülle deiner Gaben;^qmache sie froh durch die Feier deiner Geburt.^pDu bist unser Hirt und Bischof;^qmache den Papst und die Bischöfe zu treuen Dienern deiner Gnade.^pKönig vor aller Zeit und in Ewigkeit, du hast dich eingrenzen lassen in die kurze Spanne menschlichen Lebens;^qgib den sterblichen Menschen Anteil an deiner Ewigkeit.^pVon Urzeit her erwartet, bist du gekommen, als die Zeit erfüllt war;^qoffenbare deine Ankunft denen, die noch auf dich warten.^pDu hast den Menschen, der dem Tod verfallen ist, durch deine Menschwerdung erneuert;^qvollende an unseren Verstorbenen das Werk der Erlösung.",
-          "antev_lat": "Vox facta est de cælis: Tu es Fílius meus diléctus, in te complácui mihi.",
-          "bitten_e_lat": "Christum iubilántes celebrémus, in cuius nativitáte ángeli pacem mundo nuntiavérunt, et devótis ánimis exorémus:",
-          "bitten_r_lat": "Natívitas tua pacem cunctis áfferat.",
-          "bitten_lat": "Reple, Dómine, ómnibus bonis Ecclésiam tuam,^qquam nativitátis tuæ mystério consoláris.^pQui, princeps pastórum venísti, et nostrárum epíscopus animárum,^qpapam et epíscopos nostros fidéles redde dispensatóres multifórmis grátiæ tuæ.^pRex æternitátis, qui, nascens, brevi vitæ spátio circumscríbi et hóminum vicissitúdines experíri voluísti,^qnos cadúcos et mortáles æternitátis tuæ redde consórtes.^pQui, a sǽculis exspectátus, in plenitúdine témporis venísti,^qmanifésta præséntiam tuam iis, qui adhuc te exspéctant.^pQui, caro factus, humánam substántiam morte corrúptam restaurásti,^qdefúnctis tuam plenam restauratiónem concéde.",
-          "les_text_lat": "Vos scitis quod factum est verbum per univérsam Iudǽam incípiens a Galilǽa post baptísmum, quod prædicávit Ioánnes: Iesum a Názareth, quómodo unxit eum Deus Spíritu Sancto et virtúte, qui pertransívit benefaciéndo et sanándo omnes oppréssos a Diábolo, quóniam Deus erat cum illo."
-        },
-        "Lesehore": {
-          "versikel0": "Singt dem Herrn und preist seinen Namen.",
-          "versikel1": "Kündet sein Heil von Tag zu Tag.",
-          "versikel0_lat": "Cantáte Dómino, et benedícite nómini eius.",
-          "versikel1_lat": "Annuntiáte de die in diem salutáre eius."
-        }
-      },
-      "17": {
-        "each": {
-          "oration": "Allmächtiger, ewiger Gott, durch die Menschwerdung deines Sohnes erstrahlst du der Welt in einem neuen Licht. Da er durch die Geburt aus der Jungfrau einer von uns geworden ist, lass uns Anteil haben am Reich seiner Gnade. Darum bitten wir durch ihn,^ORR",
-          "oration_lat": "Corda nostra, quǽsumus, Dómine, tuæ maiestátis splendor illústret, quo per mundi huius ténebras transíre valeámus, et perveniámus ad pátriam claritátis ætérnæ.^ORlV"
-        },
-        "Lesehore": {
-          "versikel0": "In dieser Endzeit hat Gott zu uns gesprochen durch°seinen°Sohn.",
-          "versikel1": "Durch den er auch die Welt erschaffen°hat.",
-          "versikel0_lat": "Novíssime Deus locútus est nobis in Fílio.",
-          "versikel1_lat": "Per quem fecit et sǽcula."
-        },
-        "Laudes": {
-          "les_buch": "›Jes",
-          "les_stelle": "9,5",
-          "les_text": "Ein Kind ist uns geboren, ein Sohn ist uns geschenkt. Die Herrschaft liegt auf seiner Schulter; man nennt ihn Wunderbarer Ratgeber, Starker Gott, Vater in Ewigkeit, Fürst des Friedens.",
-          "les_text_neu": "Ein Kind wurde uns geboren, ein Sohn wurde uns geschenkt. Die Herrschaft wurde auf seine Schulter gelegt. Man rief seinen Namen aus: Wunderbarer Ratgeber, Starker Gott, Vater in Ewigkeit, Fürst des Friedens.",
-          "antev": "Er ist es, von dem die Schrift sagt: Der Messias wird in Israel geboren, und sein Reich wird ohne Ende sein.",
-          "modeev": "VIIIc",
-          "bitten_e": "Gepriesen sei Jesus Christus, der Heiland der Welt. Zu ihm lasst uns beten:",
-          "bitten_r": "Ehre sei dir, Christus.",
-          "bitten": "Du bist in unserer Mitte;^qhilf uns, dich heute zu erkennen.^pDu hast uns zu deinen Brüdern und Schwestern gemacht;^qmach uns offen füreinander.^pDu bist der ewige Sohn Gottes;^qzeig uns den Vater.^pDu bist gekommen, die Schöpfung zu erneueren;^qgib uns einen neuen Geist in allem, was wir denken und tun.",
-          "antev_lat": "Ecce de quo scriptum est: Christus natus est in Israel, et regni eius non erit finis.",
-          "bitten_e_lat": "Christo, salutári Dei, quod vidérunt omnes fines terræ, laudes exsolvámus et lætánter acclamémus:",
-          "bitten_r_lat": "Glória tibi, Christe Dómine.",
-          "bitten_lat": "Redémptor ómnium, qui véniens murum separatiónis Iudǽi et Gentílis destruxísti,^qdiscrímina, quæ humánam dignitátem dedéceant, fac ut deleántur in mundo.^pQui per incarnatiónem et nativitátem tuam inter nos præséntiam instaurásti,^qdoce nos multímodam præséntiam tuam in Ecclésia et in homínibus agnóscere.^pQui Deum homínibus pleníssime revelásti,^qíndica nobis quómodo verbo tuo íntegra fide consentiámus et ópere.^pEmmánuel, qui ómnia mirabíliter reformásti,^qtríbue nobis, ut nova sint ómnia, corda, voces et ópera.",
-          "les_text_lat": "Párvulus natus est nobis, fílius datus est nobis; et factus est principátus super úmerum eius; et vocábitur nomen eius admirábilis Consiliárius, Deus fortis, Pater æternitátis, Princeps pacis."
-        },
-        "Terz": {
-          "les_buch": "›Dtn",
-          "les_stelle": "4,7",
-          "les_text": "Welche große Nation hätte Götter, die ihr so nah sind, wie Jahwe, unser Gott, uns nah ist, wo immer wir ihn anrufen?",
-          "les_text_neu": "Welche große Nation hätte Götter, die ihr so nah sind, wie der HERR, unser Gott, uns nah ist, wo immer wir ihn anrufen?",
-          "les_text_lat": "Quæ est ália nátio tam grandis, quæ hábeat deos appropinquántes sibi, sicut Dóminus Deus noster adest cunctis obsecratiónibus nostris?"
-        },
-        "Sext": {
-          "les_buch": "›Jes",
-          "les_stelle": "12,5–6",
-          "les_text": "Preist den Herrn, denn herrliche Taten hat er vollbracht; auf der ganzen Erde soll man es wissen. Jauchzt und jubelt, ihr Bewohner von Zion; denn groß ist in eurer Mitte der Heilige Israels.",
-          "les_text_neu": "Singt dem HERRN, denn Überragendes hat er vollbracht; bekannt gemacht sei dies auf der ganzen Erde. Jauchzt und jubelt, ihr Bewohner Zions; denn groß ist in eurer Mitte der Heilige Israels.",
-          "les_text_lat": "Cantáte Dómino, quóniam magnífice fecit; notum sit hoc in univérsa terra. Exsúlta et lauda, quæ hábitas in Sion, quia magnus in médio tui Sanctus Israel."
-        },
-        "Non": {
-          "les_buch": "›Tob",
-          "les_stelle": "14,8–9°Vg",
-          "les_text": "Die Heiden werden ihre Götzen verlassen, nach Jerusalem kommen und dort wohnen. Alle Könige der Erde werden sich dort freuen und niederfallen vor dem König von Israel.",
-          "les_text_neu": "",
-          "les_text_lat": "Et omnes natiónes in tota terra converténtur et timébunt Deum vere et relínquent omnes idóla sua. Et benedícent Deo ætérno in iustítia. Omnes fílii Israel, qui liberabúntur in diébus illis, mémores Dei in veritáte, colligéntur et vénient in Ierúsalem. Et gaudébunt, qui díligunt Deum in veritáte."
         }
       }
     },

@@ -1,7 +1,7 @@
 {
   "a": {
     "1": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "1,1-18",
@@ -15,7 +15,7 @@
           "patr_resp1": "LEER"
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "1,21-27; 2,1-5",
@@ -31,7 +31,7 @@
           "patr_resp3": "Meldet es, verkündet und ruft:"
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "2,6-21; 4,2-6",
@@ -47,7 +47,7 @@
           "patr_resp3": "In seiner großen Liebe, mit der er uns geliebt hat, sandte uns Gott seinen Sohn in der Gestalt des Fleisches, das der Macht der Sünde unterworfen ist."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "5,1-7",
@@ -63,7 +63,7 @@
           "patr_resp3": "Seht, der Herr kommt mit Macht."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "16,1-5; 17,4-8",
@@ -79,7 +79,7 @@
           "patr_resp3": "Seht, unser Herr wird kommen mit Macht."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "19,16-25",
@@ -95,7 +95,7 @@
           "patr_resp3": "Denk an uns, Herr, aus Liebe zu deinem Volk; suche uns auf mit deinem Heil."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "21,6-12",
@@ -113,7 +113,7 @@
       }
     },
     "2": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "22,8-23",
@@ -129,7 +129,7 @@
           "patr_resp3": "Denn dieser ist ein Prophet, ja mehr als ein Prophet, von dem der Erlöser sagt:"
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "24,1-18",
@@ -145,7 +145,7 @@
           "patr_resp3": "Lasst uns besonnen, gerecht und fromm in dieser Welt leben und warten auf das selige Erfüllung unserer Hoffnung: auf das Erscheinen der Herrlichkeit unseres großen Gottes."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "24,19-25,5",
@@ -161,7 +161,7 @@
           "patr_resp3": "Der Messias kommt, der Christus genannt wird; wenn er kommt, wird er uns alles verkünden."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "25,6-26,6",
@@ -177,7 +177,7 @@
           "patr_resp3": "Die Propheten bezeugen, dass alle, die an ihn glauben, durch seinen Namen Vergebung der Sünden erhalten."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "26,7-21",
@@ -193,7 +193,7 @@
           "patr_resp3": "In Zion spende ich Heil und in Jerusalem meine Herrlichkeit."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "27,1-13",
@@ -209,7 +209,7 @@
           "patr_resp3": "Gott der Herr wird ihm den Thron seines Vaters David geben, und er wird über das Haus Jakob herrschen in Ewigkeit."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "29,1-8",
@@ -227,7 +227,7 @@
       }
     },
     "3": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "29,13-24",
@@ -243,7 +243,7 @@
           "patr_resp3": "Ich taufe mit Wasser. Er°aber wird euch mit Heiligem Geist taufen."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "30,18-26",
@@ -259,7 +259,7 @@
           "patr_resp3": "Ich bin der Herr, dein Gott, der dich lehrt, was frommt, der dich auf den Weg führt, den du gehen sollst."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "30,27-33; 31,4-9",
@@ -275,7 +275,7 @@
           "patr_resp3": "Richtet gerecht! Ein jeder habe Erbarmen mit seinem Bruder."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "31,1-3; 32,1-8",
@@ -291,7 +291,7 @@
           "patr_resp3": "Ich will meinen geliebten Sohn senden. Dieser ist wahrhaft der Prophet, der in die Welt kommen soll."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "32,15-33,6",
@@ -307,7 +307,7 @@
           "patr_resp3": "Einen Propheten wie mich wird dir der Herr, dein Gott, mitten unter deinen Brüdern erwecken."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "33,7-24",
@@ -327,12 +327,12 @@
   },
   "j": {
     "1": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "patr_text": "j-1-0"
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "1,1–2,4a",
@@ -354,7 +354,7 @@
           "ms_aps_text": "Wie kann ich dem HERRN vergelten^*all das Gute, das er mir erwiesen?^pDen Becher des Heils will ich erheben.^*Ausrufen will ich den Namen des HERRN.^KV^PMeine Gelübde will ich dem HERRN erfüllen^*in Gegenwart seines ganzen Volkes.^pKostbar ist in den Augen des HERRN^*der Tod seiner Frommen.^KV^PMeine Gelübde will ich dem HERRN erfüllen^*in Gegenwart seines ganzen Volkes,^pin den Höfen des Hauses des HERRN,^*in deiner Mitte, Jerusalem."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "2,4b-9.15-25",
@@ -376,7 +376,7 @@
           "ms_aps_text": "Mein Herz ist voll Freude über den HERRN,^*erhöht ist meine Macht durch den HERRN.^pWeit öffnet sich mein Mund gegen meine Feinde;^*denn ich freue mich über deine Hilfe. – (R)^PDer Bogen der Helden wird zerbrochen,^*die Wankenden aber gürten sich mit Kraft.^pDie Satten verdingen sich um Brot^*und die Hungrigen gibt es nicht mehr. – (R)^PDer HERR macht tot und lebendig,^*er führt zum Totenreich hinab und führt auch herauf.^pDer HERR macht arm und macht reich,^*er erniedrigt und er erhöht. – (R)^PDen Schwachen hebt er empor aus dem Staub^*und erhöht den Armen, der im Schmutz liegt;^per gibt ihm einen Sitz bei den Edlen,^*einen Ehrenplatz weist er ihm zu. – R^p"
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "3,1-24",
@@ -398,7 +398,7 @@
           "ms_aps_text": "Ich hoffte, ja ich hoffte auf den HERRN.^*Da neigte er sich mir zu und hörte mein Schreien.^pEr°gab mir ein neues Lied in den Mund,^*einen Lobgesang auf unseren Gott.^KV^PAn Schlacht- und Speiseopfern hattest du kein Gefallen,^+doch Ohren hast du mir gegraben,^*Brand- und Sündopfer hast du nicht gefordert.^pDa habe ich gesagt: Siehe, ich komme.^*In der Buchrolle steht es über mich geschrieben.^KV^PDeinen Willen zu tun, mein Gott, war mein Gefallen^*und deine Weisung ist in meinem Innern.^pGerechtigkeit habe ich in großer Versammlung verkündet,^*meine Lippen verschließe ich nicht; HERR, du weißt es."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "4,1-24",
@@ -420,7 +420,7 @@
           "ms_aps_text": "Du hast uns verstoßen und mit Schmach bedeckt,^*du ziehst nicht mehr aus mit unseren Heeren.^pDu lässt uns vor unsern Bedrängern fliehen^*und die uns hassen, plünderten uns aus.^KV^PDu machst uns zum Hohn unseren Nachbarn,^*zu Spott und Schimpf denen, die rings um uns wohnen.^pDu machst uns zum Sprichwort unter den Völkern,^*die Nationen schütteln den Kopf.^KV^PWach auf! Warum schläfst du, Herr?^*Erwache, verstoß nicht für immer!^pWarum verbirgst du dein Angesicht,^*vergisst unser Elend und unsre Bedrückung?"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "6,5-22;7,17-24",
@@ -442,7 +442,7 @@
           "ms_aps_text": "Selig das Volk, das den Jubelruf kennt,^*HERR, sie gehen im Licht deines Angesichts.^pSie freuen sich allezeit über deinen Namen^*und sie jubeln über deine Gerechtigkeit.^KV^PDenn du bist ihre Schönheit und Stärke,^*du erhöhst unsre Kraft in deiner Güte.^pJa, dem HERRN gehört unser Schild,^*dem Heiligen Israels unser König."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "8,1-22",
@@ -466,7 +466,7 @@
       }
     },
     "2": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "9,1-17",
@@ -482,7 +482,7 @@
           "patr_resp3": "Noach und die Seinen wurden gerettet durch das Holz der Arche."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "11,1-20",
@@ -504,7 +504,7 @@
           "ms_aps_text": "„Nicht wegen deiner Opfer rüge ich dich,^*deine Brandopfer sind mir immer vor Augen.^pAus deinem Haus nehme ich keinen Stier an,^*keine Böcke aus deinen Hürden.^KV^PWas zählst du meine Gebote auf^*und führst meinen Bund in deinem Mund?^pDabei war Zucht dir verhasst,^*meine Worte warfst du hinter dich.^KV^PDas hast du getan und ich soll schweigen?^+Meinst du, ich bin wie du?^*Ich halte es dir vor Augen und rüge dich.^pWer Opfer des Dankes bringt, ehrt mich;^*wer den rechten Weg beachtet, den lasse ich das Heil Gottes schauen.“"
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "12,1-9; 13,2-18",
@@ -526,7 +526,7 @@
           "ms_aps_text": "Einst hast du in einer Vision zu deinen Frommen gesprochen:^+„Einem Helden habe ich Hilfe gewährt,^*einen jungen Mann aus dem Volk erhöht.^pIch habe David, meinen Knecht, gefunden^*und ihn mit meinem heiligen Öl gesalbt.^KV^PFest wird meine Hand ihn halten^*und mein Arm ihn stärken.^pAuf ewig werde ich ihm meine Huld bewahren,^*mein Bund mit ihm ist verlässlich.^KV^PEr°wird zu mir rufen: Mein Vater bist du,^*mein Gott, der Fels meiner Rettung.^pJa, zum Erstgeborenen mache ich ihn,^*zum Höchsten unter den Königen der Erde.“"
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "14,1-24",
@@ -548,7 +548,7 @@
           "ms_aps_text": "Gepriesen sei der HERR, mein Fels,^*der meine Hände den Kampf lehrt, meine Finger den Krieg!^pEr, meine Huld und meine Festung,^+meine Burg und mein Retter,^*mein Schild, dem ich vertraue.^KV^PGott, ein neues Lied will ich dir singen,^*auf der zehnsaitigen Harfe will ich dir spielen,^pdir, der den Königen Sieg verleiht,^*der David, seinen Knecht, vom Schwert des Unheils befreit."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "15,1-21",
@@ -570,7 +570,7 @@
           "ms_aps_text": "Sei mir gnädig, Gott, denn Menschen stellten mir nach,^*Tag für Tag bedrängen mich meine Feinde.^pDen ganzen Tag stellten meine Gegner mir nach,^*ja, es sind viele, die mich voll Hochmut bekämpften.^KV^PDie Wege meines Elends hast du gezählt.^+In deinem Schlauch sammle meine Tränen!^*Steht nicht alles in deinem Buche?^pDann weichen die Feinde zurück,^*am Tag, da ich rufe.^KV^PIch habe erkannt:^*Mir steht Gott zur Seite.^pAuf Gott, dessen Wort ich lobe,^+auf den HERRN, dessen Wort ich lobe,^*auf Gott setzte ich mein Vertrauen.^KV^PIch fürchte mich nicht.^*Was kann ein Mensch mir antun?^pIch schulde dir, Gott, was ich gelobte,^*Dankopfer will ich dir weihen."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "16,1-16",
@@ -592,7 +592,7 @@
           "ms_aps_text": "Sei mir gnädig, o°Gott, sei mir gnädig,^*denn ich habe mich bei dir geborgen,^pim Schatten deiner Flügel will ich mich bergen,^*bis das Unheil vorübergeht.^KV^PIch rufe zu Gott, dem Höchsten,^*zu Gott, der mir beisteht.^pEr°sende vom Himmel und rette mich,^+es höhnte, der mir nachstellt.^*Gott sende seine Huld und seine Treue.^KV^PErhebe dich über den Himmel, Gott!^*Deine Herrlichkeit sei über der ganzen Erde!^pDeine Liebe reicht, so weit der Himmel ist,^*deine Treue, so weit die Wolken ziehn."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "17,1-27",
@@ -616,7 +616,7 @@
       }
     },
     "3": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "18,1-33",
@@ -632,7 +632,7 @@
           "patr_resp3": "Der erste Adam stammt von der Erde und ist Staub; der zweite stammt vom Himmel."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "19,1-17.23-29",
@@ -654,7 +654,7 @@
           "ms_aps_text": "Einst hast du in einer Vision zu deinen Frommen gesprochen:^+„Einem Helden habe ich Hilfe gewährt,^*einen jungen Mann aus dem Volk erhöht.^pIch habe David, meinen Knecht, gefunden^*und ihn mit meinem heiligen Öl gesalbt.^KV^PFest wird meine Hand ihn halten^*und mein Arm ihn stärken.^pMeine Treue und meine Huld sind mit ihm^*und in meinem Namen erhebt er sein Haupt.^KV^PIch lege seine Hand auf das Meer^*und auf die Ströme seine Rechte.^pAuf ewig werde ich ihm meine Huld bewahren,^*mein Bund mit ihm ist verlässlich.“"
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "21,1-21",
@@ -676,7 +676,7 @@
           "ms_aps_text": "Ihr Tore, hebt eure Häupter,^+hebt euch, ihr uralten Pforten,^*denn es kommt der König der Herrlichkeit!^pWer ist dieser König der Herrlichkeit?^*Der HERR, stark und gewaltig, der HERR, im Kampf gewaltig.^KV^PIhr Tore, hebt eure Häupter,^+hebt euch, ihr uralten Pforten,^*denn es kommt der König der Herrlichkeit!^pWer ist er, dieser König der Herrlichkeit?^*Der HERR der Heerscharen: Er°ist der König der Herrlichkeit."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "22,1-19",
@@ -698,7 +698,7 @@
           "ms_aps_text": "„Ich habe einen Bund geschlossen mit meinem Erwählten^*und David, meinem Knecht, geschworen:^pAuf ewig gebe ich deinem Haus festen Bestand^*und von Geschlecht zu Geschlecht gründe ich deinen Thron.^KV^PEr°wird zu mir rufen: Mein Vater bist du,^*mein Gott, der Fels meiner Rettung.^pJa, zum Erstgeborenen mache ich ihn,^*zum Höchsten unter den Königen der Erde.^KV^PAuf ewig werde ich ihm meine Huld bewahren,^*mein Bund mit ihm ist verlässlich.^pSein Haus lasse ich dauern für immer^*und seinen Thron wie die Tage des Himmels.“"
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "24,1-27",
@@ -720,7 +720,7 @@
           "ms_aps_text": "Gedenke, HERR, zugunsten Davids^*all seiner Mühen,^pwie er dem HERRN geschworen,^*gelobt hat dem Starken Jakobs:^KV^P„Nicht will ich das Zelt meines Hauses betreten^*noch zum Ruhen mein Lager besteigen,^pbis ich für den HERRN eine Stätte finde,^*Wohnung für den Starken Jakobs.“^KV^PDer HERR hat David Treue geschworen,^*nicht wird er von ihr lassen:^p„Einen Spross deines Leibes^*will ich setzen auf deinen Thron.^KV^PWenn deine Söhne meinen Bund bewahren,^*mein Zeugnis, das ich sie lehre,^pdann sollen auch ihre Söhne^*auf deinem Thron sitzen für immer.“^KV^PDenn der HERR hat den Zion erwählt,^*ihn begehrt zu seinem Wohnsitz:^p„Das ist für immer der Ort meiner Ruhe,^*hier will ich wohnen, ich hab ihn begehrt.“"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "24,32-41.49-67",
@@ -742,7 +742,7 @@
           "ms_aps_text": "Gott, sei mir gnädig nach deiner Huld,^*tilge meine Frevel nach deinem reichen Erbarmen!^pWasch meine Schuld von mir ab^*und mach mich rein von meiner Sünde!^KV^PDenn ich erkenne meine bösen Taten,^*meine Sünde steht mir immer vor Augen.^pGegen dich allein habe ich gesündigt,^*ich habe getan, was böse ist in deinen Augen.^KV^PSo behältst du recht mit deinem Urteilsspruch,^*lauter stehst du da als Richter.^pSiehe, in Schuld bin ich geboren^*und in Sünde hat mich meine Mutter empfangen.^KV^PLass mich Entzücken und Freude hören!^*Jubeln sollen die Glieder, die du zerschlagen hast.^pVerbirg dein Angesicht vor meinen Sünden,^*tilge alle Schuld, mit der ich beladen bin!"
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "25,7-11.19-34",
@@ -766,7 +766,7 @@
       }
     },
     "4": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "27,1-29",
@@ -782,7 +782,7 @@
           "patr_resp3": "Das ist der Tag, an dem der Vater den Sohn als den Herrn bezeugt hat."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "27,30-45",
@@ -804,7 +804,7 @@
           "ms_aps_text": "HERR, wie viele sind meine Bedränger;^*viele stehen gegen mich auf.^pViele gibt es, die von mir sagen:^*„Er°findet keine Hilfe bei Gott.“^KV^PDu aber, HERR, bist ein Schild für mich,^*du bist meine Ehre und erhebst mein Haupt.^pIch habe laut zum HERRN gerufen;^*da gab er mir Antwort von seinem heiligen Berg.^KV^PIch legte mich nieder und schlief,^*ich erwachte, denn der HERR stützt mich.^pViele Tausende von Kriegern fürchte ich nicht,^*die mich ringsum belagern."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "28,10-29,14",
@@ -826,7 +826,7 @@
           "ms_aps_text": "Neige dein Ohr, HERR, und gib mir Antwort,^*denn elend und arm bin ich!^pBeschütze mich, denn ich bin dir ergeben!^*Rette, du mein Gott, deinen Knecht, der auf dich vertraut!^KV^PMein Herr, sei mir gnädig,^*denn zu dir rufe ich den ganzen Tag!^pErfreue die Seele deines Knechtes,^*denn zu dir, mein Herr, erhebe ich meine Seele!^KV^PDu, mein Herr, bist gut und bereit zu vergeben,^*reich an Liebe für alle, die zu dir rufen.^pVernimm, o°HERR, mein Bittgebet,^*achte auf mein lautes Flehen!"
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "31,1-18",
@@ -848,7 +848,7 @@
           "ms_aps_text": "Selig der, dessen Frevel vergeben^*und dessen Sünde bedeckt ist.^pSelig der Mensch, dem der HERR die Schuld nicht zur Last legt^*und in dessen Geist keine Falschheit ist.^KV^PIch bekannte dir meine Sünde^*und verbarg nicht länger meine Schuld vor dir.^pIch sagte: Meine Frevel will ich dem HERRN bekennen.^*Und du hast die Schuld meiner Sünde vergeben.^KV^PDarum soll jeder Fromme zu dir beten,^+solange du dich finden lässt.^*Fluten hohe Wasser heran, ihn werden sie nicht erreichen.^pDu bist mein Schutz, du bewahrst mich vor Not^*und rettest mich und hüllst mich in Jubel."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "32,4-31",
@@ -870,7 +870,7 @@
           "ms_aps_text": "Gepriesen bist du, HERR,^+Gott unseres Vaters Israel,^*von Ewigkeit zu Ewigkeit.^pDein, HERR, sind Größe und Kraft,^+Ruhm und Glanz und Hoheit;^*dein ist alles im Himmel und auf Erden. – (R)^PHERR, dein ist das Königtum.^*Du erhebst dich als Haupt über alles.^pReichtum und Ehre kommen von dir;^*du bist der Herrscher über das All. – (R)^PIn deiner Hand liegen Kraft und Stärke;^*es steht in deiner Hand, alles groß und stark zu machen.^pDarum danken wir dir, unser Gott,^*und rühmen deinen herrlichen Namen. – R^p"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "35,1-29",
@@ -892,7 +892,7 @@
           "ms_aps_text": "Gottes Weg ist lauter,^+das Wort des HERRN ist im Feuer geläutert.^*Ein Schild ist er für alle, die sich bei ihm bergen.^pEs°lebt der HERR, gepriesen sei mein Fels.^*Der Gott meiner Rettung sei hoch erhoben.^KV^PGott, der mir Vergeltung verschaffte,^*er unterwarf mir Völker.^pDu rettest mich vor meinen zornigen Feinden,^+du erhöhst mich über die, die gegen mich aufstehen,^*du entreißt mich dem Mann der Gewalt.^KV^PDarum will ich dir danken, HERR, inmitten der Nationen,^*ich will deinem Namen singen und spielen.^pSeinem König verleiht er große Hilfe,^+Huld erweist er seinem Gesalbten,^*David und seinem Stamm auf ewig."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "37,1.2b-36",
@@ -916,7 +916,7 @@
       }
     },
     "5": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "39,1-23",
@@ -932,7 +932,7 @@
           "patr_resp3": "Gepriesen sei der Herr, gelobt und verherrlicht sei sein Name in Ewigkeit!"
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "41,1-17a.25-43",
@@ -954,7 +954,7 @@
           "ms_aps_text": "Siehe, wir hörten von seiner Lade in Efrata,^*fanden sie im Gefilde von Jaar.^pLasst uns hingehen zu seiner Wohnung,^*uns niederwerfen am Schemel seiner Füße!^KV^PSteh auf, HERR, zum Ort deiner Ruhe,^*du und deine machtvolle Lade!^pDeine Priester sollen sich in Gerechtigkeit kleiden^*und deine Frommen sollen jubeln.^KV^PUm Davids willen, deines Knechtes,^*weise nicht ab das Angesicht deines Gesalbten!^pDenn der HERR hat den Zion erwählt,^*ihn begehrt zu seinem Wohnsitz."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "41,56-42,26",
@@ -976,7 +976,7 @@
           "ms_aps_text": "Meine Seele verzehrt sich in Sehnsucht^*nach den Höfen des HERRN.^pMein Herz und mein Fleisch,^*sie jubeln dem lebendigen Gott entgegen.^KV^PAuch der Sperling fand ein Haus^*und die Schwalbe ein Nest, wohin sie ihre Jungen gelegt hat –^pdeine Altäre, HERR der Heerscharen,^*mein Gott und mein König.^KV^PSelig, die wohnen in deinem Haus,^*die dich allezeit loben.^pGott, sieh her auf unseren Schild,^*schau auf das Angesicht deines Gesalbten!^KV^PJa, besser ist ein einziger Tag in deinen Höfen^*als tausend andere.^pLieber an der Schwelle stehen im Haus meines Gottes^*als wohnen in den Zelten der Frevler."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "43,1-10.13-17.26-34",
@@ -998,7 +998,7 @@
           "ms_aps_text": "Befiehl dem HERRN deinen Weg,^*vertrau ihm – er wird es fügen.^pEr°lässt deine Gerechtigkeit aufgehen wie das Licht,^*dein Recht wie die Helle des Mittags.^KV^PDer Mund des Gerechten bewegt Worte der Weisheit^*und seine Zunge redet, was recht ist.^pDie Weisung seines Gottes ist in seinem Herzen,^*seine Schritte werden nicht wanken.^KV^PDie Rettung der Gerechten kommt vom HERRN,^*ihre Zuflucht zur Zeit der Bedrängnis.^pDer HERR hat ihnen geholfen und sie gerettet,^*er wird sie vor den Frevlern retten."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "44,1-20.30-34",
@@ -1020,7 +1020,7 @@
           "ms_aps_text": "Selig, die das Recht bewahren,^*die Gerechtigkeit üben zu jeder Zeit.^pGedenke meiner, HERR,^+in Gnade für dein Volk,^*such mich heim mit deiner Hilfe.^KV^PSie vermischten sich mit den Völkern^*und lernten von ihren Taten.^pSie dienten deren Götzen,^*sie wurden ihnen zur Falle.^KV^PSie brachten ihre Söhne und Töchter dar^*als Opfer für die Dämonen.^pDer Zorn des HERRN entbrannte gegen sein Volk,^*Abscheu empfand er gegen sein Erbe."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "45,1-15.21-46,7",
@@ -1042,7 +1042,7 @@
           "ms_aps_text": "Kein fremder Gott soll bei dir sein,^*du sollst dich nicht niederwerfen vor einem fremden Gott.^pIch bin der HERR, dein Gott,^*der dich heraufgeführt hat aus Ägypten.^KV^PDoch mein Volk hat nicht auf meine Stimme gehört;^*Israel hat mich nicht gewollt.^pDa überließ ich sie ihrem verstockten Herzen:^*„Sollen sie gehen nach ihren eigenen Plänen.“^KV^PAch, dass mein Volk doch auf mich hörte,^*dass Israel gehen wollte auf meinen Wegen!^pWie bald würde ich seine Feinde beugen,^*meine Hand gegen seine Bedränger wenden."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Genesis.",
           "les_stelle": "49,1-33",
@@ -1066,7 +1066,7 @@
       }
     },
     "6": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Thessalonicher.",
           "les_stelle": "1,1 – 2,12",
@@ -1082,7 +1082,7 @@
           "patr_resp3": "Ich bin mit Christus gekreuzigt; so lebe nun nicht mehr ich. In mir lebt Christus,"
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Thessalonicher.",
           "les_stelle": "2,13 – 3,13",
@@ -1104,7 +1104,7 @@
           "ms_aps_text": "Ehe ich gedemütigt wurde, ging ich in die Irre,^*nun aber will ich deinen Spruch beachten.^pGut bist du und tust Gutes.^*Lehre mich deine Gesetze!^KV^PDass ich gedemütigt wurde, ist für mich gut,^*damit ich deine Gesetze lerne.^pGut ist für mich die Weisung deines Mundes,^*mehr als große Mengen von Gold und Silber.^KV^PIch habe erkannt, HERR, dass deine Entscheide gerecht sind^*und dass es Treue ist, wenn du mich beugst.^pTröste mich in deiner Liebe,^*nach dem Spruch für deinen Knecht!"
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Thessalonicher.",
           "les_stelle": "4,1-18",
@@ -1126,7 +1126,7 @@
           "ms_aps_text": "Selig der Mann, den du, HERR, erziehst,^*den du mit deiner Weisung belehrst,^pum ihm Ruhe zu schaffen vor bösen Tagen,^*bis dem Frevler die Grube gegraben ist.^KV^PDer HERR lässt sein Volk nicht im Stich^*und wird sein Erbe nicht verlassen.^pNun spricht man wieder Recht nach Gerechtigkeit;^*ihr folgen alle Menschen mit redlichem Herzen.^KV^PWenn ich sage:„Mein Fuß gleitet aus“,^*dann stützt mich, HERR, deine Huld.^pMehren sich die Sorgen in meinem Innern,^*so erquicken deine Tröstungen meine Seele."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an die Thessalonicher.",
           "les_stelle": "5,1-28",
@@ -1148,7 +1148,7 @@
           "ms_aps_text": "Der makellos lebt und das Rechte tut,^+der von Herzen die Wahrheit sagt,^*der mit seiner Zunge nicht verleumdet hat,^pder seinem Nächsten nichts Böses tat^*und keine Schmach auf seinen Nachbarn gehäuft hat.^KV^PDer Verworfene ist in seinen Augen verachtet,^*aber die den HERRN fürchten, hält er in Ehren.^pEr°wird nicht ändern,^*was er zum eigenen Schaden geschworen hat.^KV^PSein Geld hat er nicht auf Wucher verliehen^*und gegen den Schuldlosen nahm er keine Bestechung an.^pWer das tut,^*der wird niemals wanken."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Thessalonicher.",
           "les_stelle": "1,1-12",
@@ -1170,7 +1170,7 @@
           "ms_aps_text": "Ich will den HERRN allezeit preisen;^*immer sei sein Lob in meinem Mund.^pMeine Seele rühme sich des HERRN;^*die Armen sollen es hören und sich freuen.^KV^PPreist mit mir die Größe des HERRN,^*lasst uns gemeinsam seinen Namen erheben!^pIch suchte den HERRN und er gab mir Antwort,^*er hat mich all meinen Ängsten entrissen.^KV^PDie auf ihn blickten, werden strahlen,^*nie soll ihr Angesicht vor Scham erröten.^pDa rief ein Armer und der HERR erhörte ihn^*und half ihm aus all seinen Nöten."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Thessalonicher.",
           "les_stelle": "2,1-17",
@@ -1192,7 +1192,7 @@
           "ms_aps_text": "Selig der Mann, der den HERRN fürchtet^*und sich herzlich freut an seinen Geboten.^pSeine Nachkommen werden mächtig im Land,^*das Geschlecht der Redlichen wird gesegnet.^KV^PWohlstand und Reichtum füllen sein Haus,^*seine Gerechtigkeit hat Bestand für immer.^pIm Finstern erstrahlt er als Licht den Redlichen:^*Gnädig und barmherzig ist der Gerechte.^KV^PGlücklich ein Mann, der gnädig ist und leiht ohne Zinsen,^*der nach dem Recht das Seine ordnet.^pNiemals gerät er ins Wanken;^*ewig denkt man an den Gerechten.^KV^p"
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Thessalonicher.",
           "les_stelle": "3,1-18",
@@ -1216,7 +1216,7 @@
       }
     },
     "7": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "1,1-14",
@@ -1232,7 +1232,7 @@
           "patr_resp3": "Es°genügt nicht, Christ zu heißen, du musst es auch sein."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "1,15-2,11",
@@ -1254,7 +1254,7 @@
           "ms_aps_text": "Die Weisung des Herrn ist vollkommen,^*sie erquickt den Menschen.^PDas Gesetz des Herrn ist verlässlich,^*den Unwissenden macht es weise.^KV^PDie Befehle des Herrn sind richtig,^*sie erfreuen das Herz;^Pdas Gebot des Herrn ist lauter,^*es erleuchtet die Augen.^KV^PDie Furcht des Herrn ist rein,^*sie besteht für immer.^PDie Urteile des Herrn sind wahr,^*gerecht sind sie alle.^KV^PAuch dein Knecht lässt sich von ihnen warnen;^*wer sie beachtet, hat reichen Lohn.^PDie Worte meines Mundes mögen dir gefallen; +^pwas ich im Herzen erwäge, stehe dir vor Augen,^*Herr, mein Fels und mein Erlöser."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "2,12-3,6",
@@ -1276,7 +1276,7 @@
           "ms_aps_text": "Ich dachte: „Hätte ich doch Flügel wie eine Taube,^*dann flöge ich davon und käme zur Ruhe.“^pSiehe, weit fort möchte ich fliehen,^*die Nacht verbringen in der Wüste.^KV^PAn einen sicheren Ort möchte ich eilen^*vor dem Wetter, vor dem tobenden Sturm.^pEntzweie sie, Herr, verwirr ihre Sprache!^*Denn in der Stadt habe ich Gewalttat und Hader gesehen.^KV^PIch aber, zu Gott will ich rufen^*und der HERR wird mich retten.^pWirf deine Sorge auf den HERRN, er wird dich erhalten!^*Niemals lässt er den Gerechten wanken."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "3,7-4,4",
@@ -1298,7 +1298,7 @@
           "ms_aps_text": "Hört dies an, ihr Völker alle,^*vernehmt es, alle Bewohner der Welt,^pihr Leute aus dem Volk und vom Adel,^*Reiche und Arme zusammen!^KV^PWarum soll ich mich in bösen Tagen fürchten,^*wenn mich die Schuld meiner Tritte umgibt?^pSie verlassen sich ganz auf ihren Besitz^*und rühmen sich ihres großen Reichtums.^KV^PDoch kann keiner einen Bruder auslösen,^*an Gott für ihn ein Sühnegeld zahlen –^pfür ihr Leben ist jeder Kaufpreis zu hoch,^*für immer muss man davon abstehn.^KV^PDenn man sieht: Weise sterben;^*gemeinsam gehen Tor und Narr zugrunde^pund lassen andern ihren Reichtum.^*Doch der Mensch bleibt nicht in seiner Pracht."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "4,5-18",
@@ -1320,7 +1320,7 @@
           "ms_aps_text": "So geht es denen, die auf sich selbst vertrauen,^*und nach ihnen denen, die sich in großen Worten gefallen.^pSie sind in die Unterwelt gesetzt wie Schafe.^*Es°weidet sie der Tod.^KV^PEs°herrschten über sie Redliche am Morgen.^*Und ihr Fels ist da, um die Unterwelt schwinden zu lassen von seiner Wohnung.^pDoch Gott wird mich auslösen aus der Gewalt der Unterwelt,^*ja, er nimmt mich auf.^KV^PLass dich nicht beirren, wenn einer reich wird^*und die Herrlichkeit seines Hauses sich mehrt;^pdenn im Tod nimmt er das alles nicht mit,^*seine Herrlichkeit steigt nicht mit ihm hinab.^KV^PPreist er sich im Leben auch glücklich:^*„Man lobt dich, weil du es dir wohl sein lässt“,^pso muss er doch zur Schar seiner Väter hinab,^*die das Licht nicht mehr erblicken."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "5,1-21",
@@ -1342,7 +1342,7 @@
           "ms_aps_text": "Preise den HERRN, meine Seele,^*und alles in mir seinen heiligen Namen!^pPreise den HERRN, meine Seele,^*und vergiss nicht, was er dir Gutes getan hat!^KV^PDer dir all deine Schuld vergibt^*und all deine Gebrechen heilt,^pder dein Leben vor dem Untergang rettet^*und dich mit Huld und Erbarmen krönt.^KV^PDer HERR ist barmherzig und gnädig,^*langmütig und reich an Huld.^pEr°wird nicht immer rechten^*und nicht ewig trägt er nach.^KV^PDenn so hoch der Himmel über der Erde ist,^*so mächtig ist seine Huld über denen, die ihn fürchten.^pSo weit der Aufgang entfernt ist vom Untergang,^*so weit entfernt er von uns unsere Frevel."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "6,1-7,1",
@@ -1366,7 +1366,7 @@
       }
     },
     "8": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "7,2-16",
@@ -1382,7 +1382,7 @@
           "patr_resp3": "Jetzt seid ihr Gottes Volk, jetzt habt ihr Erbarmen gefunden."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "8,1-24",
@@ -1404,7 +1404,7 @@
           "ms_aps_text": "Dem HERRN will ich danken mit ganzem Herzen^*im Kreis der Redlichen, in der Gemeinde.^pGroß sind die Werke des HERRN,^*erforschenswert für alle, die sich an ihnen freuen.^KV^PSpeise gab er denen, die ihn fürchten,^*seines Bundes gedenkt er auf ewig.^pDie Macht seiner Werke hat er seinem Volk kundgetan,^*um ihm das Erbe der Völker zu geben.^KV^PErlösung hat er seinem Volk gesandt,^*seinen Bund bestimmt für ewige Zeiten.^pHeilig und Furcht gebietend ist sein Name.^*Sein Lob hat Bestand für immer."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "9,1-15",
@@ -1426,7 +1426,7 @@
           "ms_aps_text": "Singet dem HERRN ein neues Lied,^*denn er hat wunderbare Taten vollbracht!^pGeholfen hat ihm seine Rechte^*und sein heiliger Arm.^KV^PDer HERR hat sein Heil bekannt gemacht^*und sein gerechtes Wirken enthüllt vor den Augen der Völker.^pEr°gedachte seiner Huld^*und seiner Treue zum Hause Israel.^KV^PAlle Enden der Erde^*sahen das Heil unsres Gottes.^pJauchzet dem HERRN, alle Lande,^*freut euch, jubelt und singt!"
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "10,1-11,6",
@@ -1448,7 +1448,7 @@
           "ms_aps_text": "Jerusalem, rühme den HERRN!^*Zion, lobe deinen Gott!^pDenn er hat die Riegel deiner Tore festgemacht,^*die Kinder in deiner Mitte gesegnet.^KV^PEr°verschafft deinen Grenzen Frieden,^*er sättigt dich mit bestem Weizen.^pEr°sendet seinen Spruch zur Erde,^*in Eile läuft sein Wort dahin.^KV^PEr°verkündet Jakob sein Wort,^*Israel seine Gesetze und seine Entscheide.^pAn keinem anderen Volk hat er so gehandelt,^*sie kennen sein Recht nicht."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "11,7-29",
@@ -1470,7 +1470,7 @@
           "ms_aps_text": "Dient dem HERRN mit Freude!^*Kommt vor sein Angesicht mit Jubel!^pErkennt: Der HERR allein ist Gott.^+Er°hat uns gemacht, wir sind sein Eigentum,^*sein Volk und die Herde seiner Weide.^KV^PKommt mit Dank durch seine Tore,^+mit Lobgesang in seine Höfe!^*Dankt ihm, preist seinen Namen!^pDenn der HERR ist gut,^+ewig währt seine Huld^*und von Geschlecht zu Geschlecht seine Treue."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "11,30-12,13",
@@ -1492,7 +1492,7 @@
           "ms_aps_text": "Verkündet bei den Nationen: Der HERR ist König!^+Fest ist der Erdkreis gegründet, er wird nicht wanken.^*Er°richtet die Völker so, wie es recht ist.^pDer Himmel freue sich, die Erde frohlocke,^*es brause das Meer und seine Fülle.^KV^PEs°jauchze die Flur und was auf ihr wächst.^*Jubeln sollen alle Bäume des Waldes^pvor dem HERRN, denn er kommt,^*denn er kommt, um die Erde zu richten."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an die Korinther.",
           "les_stelle": "12,14-13,13",
@@ -1516,7 +1516,7 @@
       }
     },
     "9": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Galater.",
           "les_stelle": "1,1-12",
@@ -1532,7 +1532,7 @@
           "patr_resp3": "Nachdem der Glaube gekommen ist, stehen wir nicht mehr unter dem Gesetz."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Galater.",
           "les_stelle": "1,13-2,10",
@@ -1554,7 +1554,7 @@
           "ms_aps_text": "Wer im Schutz des Höchsten wohnt,^*der ruht im Schatten des Allmächtigen.^pIch sage zum HERRN: „Du meine Zuflucht und meine Burg,^*mein Gott, auf den ich vertraue.“^KV^P„Weil er an mir hängt, will ich ihn retten.^*Ich will ihn schützen, denn er kennt meinen Namen.^pRuft er zu mir,^*gebe ich ihm Antwort.^KV^PIn der Bedrängnis bin ich bei ihm,^*ich reiße ihn heraus und bring ihn zu Ehren.^pIch sättige ihn mit langem Leben,^*mein Heil lass ich ihn schauen.“"
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Galater.",
           "les_stelle": "2,11-3,14",
@@ -1576,7 +1576,7 @@
           "ms_aps_text": "O°Herr, du warst uns Wohnung^*von Geschlecht zu Geschlecht.^pEhe geboren wurden die Berge,^+ehe du unter Wehen hervorbrachtest Erde und Erdkreis,^*bist du Gott von Ewigkeit zu Ewigkeit.^KV^PZum Staub zurückkehren lässt du den Menschen,^*du sprichst: „Ihr Menschenkinder, kehrt zurück!“^pDenn tausend Jahre sind in deinen Augen^+wie der Tag, der gestern vergangen ist,^*wie eine Wache in der Nacht.^KV^PSättige uns am Morgen mit deiner Huld!^*Dann wollen wir jubeln und uns freuen all unsre Tage.^pDein Wirken werde sichtbar an deinen Knechten^*und deine Pracht an ihren Kindern."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Galater.",
           "les_stelle": "3,15-4,7",
@@ -1598,7 +1598,7 @@
           "ms_aps_text": "Siehe, wie die Augen der Knechte auf die Hand ihres Herrn,^*wie die Augen der Magd auf die Hand ihrer Herrin,^pso sind unsere Augen erhoben zum HERRN, unserem Gott,^*bis er uns gnädig ist."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Galater.",
           "les_stelle": "4,8-5,1",
@@ -1620,7 +1620,7 @@
           "ms_aps_text": "Zeige mir, HERR, deine Wege,^*lehre mich deine Pfade!^pFühre mich in deiner Treue und lehre mich;^+denn du bist der Gott meines Heiles.^*Auf dich hoffe ich den ganzen Tag.^KV^PDer HERR ist gut und redlich,^*darum weist er Sünder auf den rechten Weg.^pDie Armen leitet er nach seinem Recht,^*die Armen lehrt er seinen Weg.^KV^PAlle Pfade des HERRN sind Huld und Treue^*denen, die seinen Bund und seine Zeugnisse wahren.^pDer Rat des HERRN steht denen offen, die ihn fürchten,^*und sein Bund, um ihnen Erkenntnis zu schenken."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Galater.",
           "les_stelle": "5,1b-25",
@@ -1642,7 +1642,7 @@
           "ms_aps_text": "Groß ist die Zahl meiner Verfolger und Bedränger,^*doch ich bin nicht abgewichen von deinen Zeugnissen.^pDas Wesen deines Wortes ist Treue,^*jeder Entscheid deiner Gerechtigkeit hat Bestand auf ewig.^KV^PFürsten verfolgten mich grundlos,^*doch mein Herz erbebt nur vor deinem Wort.^pFrieden in Fülle empfangen, die deine Weisung lieben,^*für sie gibt es keinen Anstoß zum Straucheln.^KV^PHERR, ich hoffe auf die Rettung durch dich^*und ich erfülle deine Gebote.^pIch beachtete deine Befehle und deine Zeugnisse,^*denn alle meine Wege liegen offen vor dir."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Galater.",
           "les_stelle": "5,25-6,18",
@@ -1666,7 +1666,7 @@
       }
     },
     "10": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Philipper.",
           "les_stelle": "1,1-11",
@@ -1682,7 +1682,7 @@
           "patr_resp3": "Nicht uns, o°Herr, nicht uns, nein, deinem Namen gib die Ehre, in deiner Huld und Treue!"
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Philipper.",
           "les_stelle": "1,12-26",
@@ -1704,7 +1704,7 @@
           "ms_aps_text": "Ich erhebe meine Augen zu den Bergen:^*Woher kommt mir Hilfe?^pMeine Hilfe kommt vom HERRN,^*der Himmel und Erde erschaffen hat.^KV^PEr°lässt deinen Fuß nicht wanken;^*dein Hüter schlummert nicht ein.^pSiehe, der Hüter Israels,^*er schlummert nicht ein und schläft nicht.^KV^PDer HERR ist dein Hüter,^*der HERR gibt dir Schatten zu deiner Rechten.^pBei Tag wird dir die Sonne nicht schaden^*noch der Mond in der Nacht.^KV^PDer HERR behütet dich vor allem Bösen,^*er behütet dein Leben.^pDer HERR behütet dein Gehen und dein Kommen^*von nun an bis in Ewigkeit."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Philipper.",
           "les_stelle": "1,27-2,11",
@@ -1726,7 +1726,7 @@
           "ms_aps_text": "Wenn ich rufe, gib mir Antwort,^*Gott meiner Gerechtigkeit!^pDu hast mir weiten Raum geschaffen in meiner Bedrängnis.^*Sei mir gnädig und hör auf mein Flehen!^KV^PIhr Mächtigen, wie lange noch schmäht ihr meine Ehre,^*wie lange noch liebt ihr das Nichtige und sucht die Lüge?^pErkennt, dass der HERR sich seinen Frommen erwählt hat,^*der HERR hört, wenn ich zu ihm rufe.^KV^PViele sagen: „Wer lässt uns Gutes schauen?“^*HERR, lass dein Angesicht über uns leuchten!^pDu legst mir größere Freude ins Herz,^*als andere haben bei Korn und Wein in Fülle."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Philipper.",
           "les_stelle": "2,12-30",
@@ -1748,7 +1748,7 @@
           "ms_aps_text": "Behüte mich, Gott, denn bei dir habe ich mich geborgen!^+Ich sagte zum HERRN: Mein Herr bist du,^*mein ganzes Glück bist du allein.^pZahlreich sind die Schmerzen derer, die einem anderen Gott nacheilen.^+Ich will ihre Trankopfer von Blut nicht spenden,^*ich nehme ihre Namen nicht auf meine Lippen.^KV^PDer HERR ist mein Erbteil, er reicht mir den Becher,^*du bist es, der mein Los hält.^pIch habe mir den HERRN beständig vor Augen gestellt,^*weil er zu meiner Rechten ist, wanke ich nicht.^KV^PDarum freut sich mein Herz und jubelt meine Ehre,^*auch mein Fleisch wird wohnen in Sicherheit.^pDu lässt mich den Weg des Lebens erkennen.^+Freude in Fülle vor deinem Angesicht,^*Wonnen in deiner Rechten für alle Zeit."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Philipper.",
           "les_stelle": "3,1-16",
@@ -1770,7 +1770,7 @@
           "ms_aps_text": "Du hast für das Land gesorgt, es getränkt,^*es überschüttet mit Reichtum.^pDer Bach Gottes ist voller Wasser,^+gedeihen lässt du ihnen das Korn,^*so lässt du das Land gedeihen.^KV^PDu hast seine Furchen getränkt, seine Schollen geebnet,^*du machst es weich durch Regen, segnest seine Gewächse.^pDu hast das Jahr mit deiner Güte gekrönt,^*von Fett triefen deine Spuren.^KV^PIn der Steppe prangen Auen,^*es gürten sich die Höhen mit Jubel.^pDie Weiden bekleiden sich mit Herden,^+es hüllen sich die Täler in Korn.^*Sie jauchzen, ja, sie singen."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Philipper.",
           "les_stelle": "3,17-4,9",
@@ -1792,7 +1792,7 @@
           "ms_aps_text": "Höre, HERR, meine Stimme, wenn ich rufe;^*sei mir gnädig und gib mir Antwort!^pMein Herz denkt an dich: „Suchet mein Angesicht!“^*Dein Angesicht, HERR, will ich suchen.^KV^PVerbirg nicht dein Angesicht vor mir;^+weise deinen Knecht im Zorn nicht ab!^*Du wurdest meine Hilfe.^pVerstoß mich nicht, verlass mich nicht,^*du Gott meines Heiles!^KV^PIch bin gewiss, zu schauen^*die Güte des HERRN im Land der Lebenden.^pHoffe auf den HERRN,^+sei stark und fest sei dein Herz!^*Und hoffe auf den HERRN!"
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Philipper.",
           "les_stelle": "4,10-23",
@@ -1816,7 +1816,7 @@
       }
     },
     "11": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "44,21 - 45,3",
@@ -1832,7 +1832,7 @@
           "patr_resp3": "Das Törichte an Gott ist weiser als die Menschen, und das Schwache an Gott ist stärker als die Menschen."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Esra.",
           "les_stelle": "1,1-6; 2,68-3,8",
@@ -1854,7 +1854,7 @@
           "ms_aps_text": "Vernimm mein lautes Schreien, mein König und mein Gott,^*denn zu dir flehe ich.^pDenn du bist kein Gott, dem das Unrecht gefällt;^*ein Böser darf nicht bei dir weilen.^KV^PNicht bestehen die Stolzen vor deinen Augen;^*du hassest alle, die Unrecht tun.^pDu lässt die Lügner zugrunde gehn,^*Mörder und Betrüger sind dem HERRN ein Gräuel."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Esra.",
           "les_stelle": "4,1-5.24 - 5,5",
@@ -1876,7 +1876,7 @@
           "ms_aps_text": "Gott, sei mir gnädig nach deiner Huld,^*tilge meine Frevel nach deinem reichen Erbarmen!^pWasch meine Schuld von mir ab^*und mach mich rein von meiner Sünde!^KV^PDenn ich erkenne meine bösen Taten,^*meine Sünde steht mir immer vor Augen.^pGegen dich allein habe ich gesündigt,^*ich habe getan, was böse ist in deinen Augen.^KV^PVerbirg dein Angesicht vor meinen Sünden,^*tilge alle Schuld, mit der ich beladen bin!^pBefreie mich von Blutschuld, Gott, du Gott meines Heiles,^*dann wird meine Zunge jubeln über deine Gerechtigkeit!"
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Haggai.",
           "les_stelle": "1,1 - 2,9",
@@ -1898,7 +1898,7 @@
           "ms_aps_text": "Wie groß ist deine Güte, o°Herr,^*die du bewahrt hast für alle, die dich fürchten;^pdu hast sie denen erwiesen,^*die sich vor den Menschen bei dir bergen.^KV^PDu verbirgst sie im Schutz deines Angesichts^*vor den Verschwörungen der Leute.^pIn einer Hütte bewahrst du sie^*vor dem Gezänk der Zungen.^KV^PGepriesen sei der HERR,^+denn er hat seine Huld wunderbar an mir erwiesen^*in einer befestigten Stadt.^pLiebt den HERRN, all seine Frommen!^+Seine Getreuen behütet der HERR,^*doch reichlich vergilt er dem, der hochmütig handelt."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Haggai.",
           "les_stelle": "2,10-23",
@@ -1920,7 +1920,7 @@
           "ms_aps_text": "Der HERR ist König. Es°juble die Erde!^*Freuen sollen sich die vielen Inseln.^pRings um ihn her sind Wolken und Dunkel,^*Gerechtigkeit und Recht sind die Stützen seines Thrones.^KV^PFeuer geht vor ihm her,^*verzehrt seine Gegner ringsum.^pSeine Blitze erhellen den Erdkreis,^*die Erde sieht es und bebt.^KV^PBerge schmelzen wie Wachs vor dem HERRN,^*vor dem Angesicht des Herrn der ganzen Erde.^pSeine Gerechtigkeit verkünden die Himmel,^*seine Herrlichkeit schauen alle Völker.^KV^PAlle, die Bildern dienen, werden zuschanden,^+die sich der Götzen rühmen.^*Vor ihm werfen sich alle Götter nieder.^pZion hört es und freut sich,^*Judas Töchter jubeln, HERR, über deine Urteile."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Sacharja.",
           "les_stelle": "1,1 - 2,4",
@@ -1942,7 +1942,7 @@
           "ms_aps_text": "Der HERR hat David Treue geschworen,^*nicht wird er von ihr lassen:^p„Einen Spross deines Leibes^*will ich setzen auf deinen Thron.^KV^PWenn deine Söhne meinen Bund bewahren,^*mein Zeugnis, das ich sie lehre,^pdann sollen auch ihre Söhne^*auf deinem Thron sitzen für immer.“^KV^PDenn der HERR hat den Zion erwählt,^*ihn begehrt zu seinem Wohnsitz:^p„Das ist für immer der Ort meiner Ruhe,^*hier will ich wohnen, ich hab ihn begehrt.^KV^PDort bringe ich Davids Macht zum Sprießen^*und stelle eine Leuchte auf für meinen Gesalbten.^pIch kleide seine Feinde in Schande;^*doch auf ihm wird seine Krone erglänzen.“"
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Sacharja.",
           "les_stelle": "2,5-17",
@@ -1966,7 +1966,7 @@
       }
     },
     "12": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Sacharja.",
           "les_stelle": "3,1-4,14",
@@ -1977,7 +1977,7 @@
           "patr_text": "j-12-0"
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Sacharja.",
           "les_stelle": "8,1-17.20-23",
@@ -1999,7 +1999,7 @@
           "ms_aps_text": "Gott, du hast uns verstoßen, du hast eine Bresche in uns geschlagen,^*du hast uns gezürnt – wende dich uns wieder zu!^pErschüttert hast du das Land und gespalten.^*Heile seine Risse! Denn es kam ins Wanken.^KV^PHartes ließest du schauen dein Volk,^*du hast uns getränkt mit betäubendem Wein.^pBist nicht du es, Gott, der du uns verstoßen hast^*und nicht ausziehst, Gott, mit unseren Heeren?^KV^PBring uns doch Hilfe gegen den Feind,^*denn die Rettung durch Menschen ist nichtig!^pMit Gott werden wir Machtvolles tun.^*Er°selbst wird unsere Feinde zertreten."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Esra.",
           "les_stelle": "6,1-5.13-22",
@@ -2021,7 +2021,7 @@
           "ms_aps_text": "Groß ist der HERR und hoch zu loben^*in der Stadt unseres Gottes.^pSein heiliger Berg ragt herrlich empor;^*er ist die Freude der ganzen Erde.^KV^PDer Berg Zion liegt weit im Norden;^*er ist die Stadt des großen Königs.^pGott ist in ihren Palästen,^*als sichere Burg erwiesen.^KV^PWir haben, o°Gott, deine Huld bedacht^*inmitten deines Tempels.^pWie dein Name, Gott, so reicht dein Ruhm bis an die Enden der Erde;^*deine Rechte ist voll von Gerechtigkeit."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Esra.",
           "les_stelle": "7,6-28",
@@ -2043,7 +2043,7 @@
           "ms_aps_text": "Weise mir, HERR, den Weg deiner Gesetze!^*Ich will ihn bewahren bis ans Ende.^pGib mir Einsicht, damit ich deine Weisung bewahre,^*ich will sie beachten mit ganzem Herzen!^KV^PFühre mich auf dem Pfad deiner Gebote,^*denn an ihm hab ich Gefallen!^pNeige mein Herz zu deinen Zeugnissen^*und nicht zur Habgier!^KV^PWende meine Augen davon ab, nach Nichtigem zu schauen,^*auf deinen Wegen belebe mich!^pSiehe, nach deinen Befehlen hab ich Verlangen.^*Durch deine Gerechtigkeit belebe mich!"
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Esra.",
           "les_stelle": "9,1-9.15 – 10,5",
@@ -2065,7 +2065,7 @@
           "ms_aps_text": "O°Gott, Völker sind eingedrungen in dein Erbe,^+sie haben deinen heiligen Tempel entweiht,^*sie legten Jerusalem in Trümmer.^pDie Leichen deiner Knechte haben sie zum Fraß gegeben den Vögeln des Himmels,^*das Fleisch deiner Frommen den Tieren der Erde.^KV^PIhr Blut haben sie wie Wasser vergossen^*rings um Jerusalem und niemand hat sie begraben.^pWir sind zum Hohn geworden unseren Nachbarn,^*zu Spott und Schimpf denen, die rings um uns wohnen.^KV^PWie lange noch, HERR? Willst du für immer zürnen,^*wird brennen wie Feuer dein Eifer?^pRechne uns die Schuld der Vorfahren nicht an!^+Mit deinem Erbarmen komm uns eilends entgegen!^*Denn wir sind sehr erniedrigt.^KV^PHilf uns, Gott unsres Heiles,^*um der Herrlichkeit deines Namens willen!^pReiß uns heraus und vergib uns die Sünden^*um deines Namens willen!"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Nehemia.",
           "les_stelle": "1,1 – 2,8",
@@ -2087,7 +2087,7 @@
           "ms_aps_text": "An den Strömen von Babel,^+da saßen wir und wir weinten,^*wenn wir Zions gedachten.^pAn die Weiden in seiner Mitte^*hängten wir unsere Leiern.^KV^PDenn dort verlangten, die uns gefangen hielten, Lieder von uns,^+unsere Peiniger forderten Jubel:^*„Singt für uns eines der Lieder Zions!“^pWie hätten wir singen können die Lieder des HERRN,^*fern, auf fremder Erde?^KV^PWenn ich dich je vergesse, Jerusalem,^*dann soll meine rechte Hand mich vergessen.^pDie Zunge soll mir am Gaumen kleben,^+wenn ich deiner nicht mehr gedenke,^*wenn ich Jerusalem nicht mehr erhebe zum Gipfel meiner Freude."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Nehemia.",
           "les_stelle": "2,9-20",
@@ -2111,7 +2111,7 @@
       }
     },
     "13": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Nehemia.",
           "les_stelle": "3,33 - 4,17",
@@ -2127,7 +2127,7 @@
           "patr_resp3": "Ich will dich rühmen, Herr, meine Stärke!"
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Nehemia.",
           "les_stelle": "5,1-19",
@@ -2149,7 +2149,7 @@
           "ms_aps_text": "Zum Frevler spricht Gott:^+„Was zählst du meine Gebote auf^*und führst meinen Bund in deinem Mund?^pDabei war Zucht dir verhasst,^*meine Worte warfst du hinter dich.^KV^PSahst du einen Dieb, hattest du an ihm Gefallen,^*mit Ehebrechern hattest du Gemeinschaft.^pDein Mund redete böse Worte^*und mit Betrug verbindet sich deine Zunge.^KV^PDu setzt dich hin und redest gegen deinen Bruder,^*auf den Sohn deiner Mutter häufst du Verleumdung.^pDas hast du getan und ich soll schweigen?^+Meinst du, ich bin wie du?^*Ich halte es dir vor Augen und rüge dich.^KV^PIhr, die ihr Gott vergesst, begreift es doch!^*Sonst zerreiße ich euch und niemand kann euch retten.^pWer Opfer des Dankes bringt, ehrt mich;^*wer den rechten Weg beachtet, den lasse ich das Heil Gottes schauen.“"
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Nehemia.",
           "les_stelle": "8,1-18",
@@ -2171,7 +2171,7 @@
           "ms_aps_text": "Du bist kein Gott, dem das Unrecht gefällt;^*ein Böser darf nicht bei dir weilen.^pNicht bestehen die Stolzen vor deinen Augen;^*du hassest alle, die Unrecht tun.^KV^PDu lässt die Lügner zugrunde gehn,^*Mörder und Betrüger sind dem HERRN ein Gräuel.^pIch aber darf dein Haus betreten^*dank deiner großen Güte.^KV^PIch werfe mich nieder in Ehrfurcht^*vor deinem heiligen Tempel.^pHERR, leite mich in deiner Gerechtigkeit,^*ebne deinen Weg vor mir!"
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Nehemia.",
           "les_stelle": "9,1-2.5-21",
@@ -2193,7 +2193,7 @@
           "ms_aps_text": "„Israel, ich bin gegen dich Zeuge, Gott, dein Gott bin ich.^+Nicht wegen deiner Opfer rüge ich dich,^*deine Brandopfer sind mir immer vor Augen.^pAus deinem Haus nehme ich keinen Stier an,^*keine Böcke aus deinen Hürden.^KV^PDenn mir gehört alles Wild des Waldes,^*das Vieh auf den Bergen zu Tausenden.^pIch kenne alle Vögel der Berge,^*was sich regt auf dem Feld, ist mein Eigen.^KV^PHätte ich Hunger, ich brauchte es dir nicht zu sagen,^*denn mein ist der Erdkreis und seine ganze Fülle.^pSoll ich denn das Fleisch von Stieren essen^*und das Blut von Böcken trinken?^KV^PWas zählst du meine Gebote auf^*und führst meinen Bund in deinem Mund?^pDabei war Zucht dir verhasst,^*meine Worte warfst du hinter dich.“"
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Nehemia.",
           "les_stelle": "9,22-37",
@@ -2215,7 +2215,7 @@
           "ms_aps_text": "Die Weisung des HERRN ist vollkommen,^*sie erquickt den Menschen.^pDas Zeugnis des HERRN ist verlässlich,^*den Unwissenden macht es weise.^KV^PDie Befehle des HERRN sind gerade,^*sie erfüllen das Herz mit Freude.^pDas Gebot des HERRN ist rein,^*es erleuchtet die Augen.^KV^PDie Furcht des HERRN ist lauter,^*sie besteht für immer.^pDie Urteile des HERRN sind wahrhaftig,^*gerecht sind sie alle.^KV^PSie sind kostbarer als Gold, als Feingold in Menge.^*Sie sind süßer als Honig, als Honig aus Waben.^pAuch dein Knecht lässt sich von ihnen warnen;^*reichen Lohn hat, wer sie beachtet."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Nehemia.",
           "les_stelle": "12,27-47",
@@ -2237,7 +2237,7 @@
           "ms_aps_text": "Selig, die seine Zeugnisse bewahren,^*ihn suchen mit ganzem Herzen,^pIch suche dich mit ganzem Herzen.^*Lass mich nicht abirren von deinen Geboten!^KV^PMeine Seele verzehrt sich vor Verlangen^*nach deinen Entscheiden allezeit.^pIch wähle den Weg der Treue,^*deine Entscheide stelle ich mir vor Augen.^KV^PSiehe, nach deinen Befehlen hab ich Verlangen.^*Durch deine Gerechtigkeit belebe mich!^pMeinen Mund tat ich auf und lechzte,^*nach deinen Geboten habe ich Verlangen."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "59,1-14",
@@ -2261,7 +2261,7 @@
       }
     },
     "14": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Sprichwörter.",
           "les_stelle": "1,1-7.20-33",
@@ -2277,7 +2277,7 @@
           "patr_resp3": "Hier ist das Buch der Gebote Gottes, das Gesetz, das ewig besteht."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Sprichwörter.",
           "les_stelle": "3,1-20",
@@ -2299,7 +2299,7 @@
           "ms_aps_text": "Jeden Tag will ich dich preisen^*und deinen Namen loben auf immer und ewig.^pGroß ist der HERR und hoch zu loben,^*unerforschlich ist seine Größe.^KV^PGeschlecht um Geschlecht rühme deine Werke,^*deine machtvollen Taten sollen sie künden.^pDen herrlichen Glanz deiner Hoheit^*und deine Wundertaten will ich besingen.^KV^PVon der Macht deiner Furcht erregenden Taten sollen sie reden,^*von deinen Großtaten will ich erzählen.^pSie sollen die Erinnerung an deine große Güte wecken^*und über deine Gerechtigkeit jubeln.^KV^PDer HERR ist gnädig und barmherzig,^*langmütig und reich an Huld.^pDer HERR ist gut zu allen,^*sein Erbarmen waltet über all seinen Werken."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Sprichwörter.",
           "les_stelle": "8,1-5.12-36",
@@ -2321,7 +2321,7 @@
           "ms_aps_text": "Unser Gott, er ist im Himmel,^*alles, was ihm gefällt, vollbringt er.^pIhre Götzen sind nur Silber und Gold,^*ein Machwerk von Menschenhand.^KV^PSie haben einen Mund und reden nicht,^*sie haben Augen und sehen nicht,^psie haben Ohren und hören nicht,^*sie haben eine Nase und riechen nicht.^KV^PIhre Hände, sie greifen nicht,^*ihre Füße, sie gehen nicht.^pIhnen werden gleich, die sie machen,^*alle, die auf sie vertrauen.^KV^PIsrael, vertrau auf den HERRN!^*Er°ist ihr Schild und ihre Hilfe.^pHaus Aaron, vertraut auf den HERRN!^*Er°ist ihr Schild und ihre Hilfe."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Sprichwörter.",
           "les_stelle": "9,1-18",
@@ -2343,7 +2343,7 @@
           "ms_aps_text": "Singt dem Herrn und spielt ihm,^*sinnt nach über all seine Wunder!^pRühmt euch seines heiligen Namens!^*Die den HERRN suchen, sollen sich von Herzen freuen.^KV^PFragt nach dem HERRN und seiner Macht,^*sucht sein Angesicht allezeit!^pGedenkt der Wunder, die er getan hat,^*seiner Zeichen und der Beschlüsse seines Mundes!^KV^PIhr Nachkommen seines Knechtes Abraham,^*ihr Kinder Jakobs, die er erwählt hat.^pEr, der HERR, ist unser Gott.^*Auf der ganzen Erde gelten seine Entscheide."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Sprichwörter.",
           "les_stelle": "10,6-32",
@@ -2365,7 +2365,7 @@
           "ms_aps_text": "Du Hirte Israels, höre!^*Der du auf den Kerubim thronst, erscheine!^pWecke deine gewaltige Kraft^*und komm zu unserer Rettung!^KV^PGott der Heerscharen, kehre doch zurück,^+blicke vom Himmel herab und sieh,^*sorge für diesen Weinstock!^pBeschütze, was deine Rechte gepflanzt hat,^*und den Sohn, den du dir stark gemacht!"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Sprichwörter.",
           "les_stelle": "15,8-9.16-17.25-26.29.33; 16,1-9; 17,5",
@@ -2387,7 +2387,7 @@
           "ms_aps_text": "Gott, sei mir gnädig nach deiner Huld,^*tilge meine Frevel nach deinem reichen Erbarmen!^pWasch meine Schuld von mir ab^*und mach mich rein von meiner Sünde!^KV^PSiehe, an Treue im Innersten hast du Gefallen,^*im Verborgenen lehrst du mich Weisheit.^pEntsündige mich mit Ysop, dann werde ich rein;^*wasche mich und ich werde weißer als Schnee!^KV^PErschaffe mir, Gott, ein reines Herz^*und einen festen Geist erneuere in meinem Innern!^pVerwirf mich nicht vor deinem Angesicht,^*deinen heiligen Geist nimm nicht von mir!^KV^PGib mir wieder die Freude deines Heiles,^*rüste mich aus mit dem Geist der Großmut!^pHerr, öffne meine Lippen,^*damit mein Mund dein Lob verkünde!"
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Sprichwörter.",
           "les_stelle": "31,10-31",
@@ -2406,7 +2406,7 @@
       }
     },
     "15": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "1,1-22",
@@ -2422,7 +2422,7 @@
           "patr_resp3": "Er°öffne euer Herz für sein Gesetz und seine Gebote."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "2,1-13",
@@ -2444,7 +2444,7 @@
           "ms_aps_text": "„Nicht wegen deiner Opfer rüge ich dich,^*deine Brandopfer sind mir immer vor Augen.^pAus deinem Haus nehme ich keinen Stier an,^*keine Böcke aus deinen Hürden.^KV^PWas zählst du meine Gebote auf^*und führst meinen Bund in deinem Mund?^pDabei war Zucht dir verhasst,^*meine Worte warfst du hinter dich.^KV^PDas hast du getan und ich soll schweigen?^+Meinst du, ich bin wie du?^*Ich halte es dir vor Augen und rüge dich.^pWer Opfer des Dankes bringt, ehrt mich;^*wer den rechten Weg beachtet, den lasse ich das Heil Gottes schauen.“"
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "3,1-26",
@@ -2466,7 +2466,7 @@
           "ms_aps_text": "Groß ist der HERR und hoch zu loben^*in der Stadt unseres Gottes.^pSein heiliger Berg ragt herrlich empor;^*er ist die Freude der ganzen Erde.^KV^PDer Berg Zion liegt weit im Norden;^*er ist die Stadt des großen Königs.^pGott ist in ihren Palästen,^*als sichere Burg erwiesen.^KV^PDenn siehe: Könige traten zusammen,^*gemeinsam rückten sie näher.^pSie sahen auf, da erstarrten sie;^*sie waren bestürzt und flohen.^KV^PDort packte sie Zittern^*wie Wehen eine Gebärende.^pMit Sturm aus dem Osten^*zerbrichst du die Schiffe von Tarschisch."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "4,1-21",
@@ -2488,7 +2488,7 @@
           "ms_aps_text": "HERR, sie zertreten dein Volk,^*sie unterdrücken dein Erbteil.^pSie bringen die Witwen und Fremden um^*und morden die Waisen.^KV^PSie sagten: Der HERR sieht es nicht,^*der Gott Jakobs merkt es nicht.^pBegreift doch, ihr Toren im Volk!^*Ihr Unvernünftigen, wann werdet ihr klug?^KV^PSollte der nicht hören, der das Ohr gepflanzt hat,^*sollte der nicht sehen, der das Auge geformt hat?^pSollte der nicht zurechtweisen, der die Nationen erzieht,^*er, der die Menschen Erkenntnis lehrt?^KV^PDer HERR lässt sein Volk nicht im Stich^*und wird sein Erbe nicht verlassen.^pNun spricht man wieder Recht nach Gerechtigkeit;^*ihr folgen alle Menschen mit redlichem Herzen."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "5,1-27",
@@ -2510,7 +2510,7 @@
           "ms_aps_text": "Du, HERR, du thronst für immer und ewig^*und das Gedenken an dich dauert von Geschlecht zu Geschlecht.^pDu wirst dich erheben, dich über Zion erbarmen,^*denn es ist Zeit, ihm gnädig zu sein, die Stunde ist da.^KV^PAn seinen Steinen hängt das Herz deiner Knechte,^*ob seiner Trümmer tragen sie Leid.^pDann fürchten die Völker den Namen des HERRN^*und alle Könige der Erde deine Herrlichkeit.^KV^PDer HERR hat Zion dann wieder aufgebaut,^*er ist erschienen in seiner Herrlichkeit.^pEr°hat sich dem Bittgebet der verlassenen Stadt zugewandt,^*ihre Bittgebete hat er nicht verschmäht.^KV^PDies sei aufgeschrieben für das kommende Geschlecht,^*damit den HERRN lobe das Volk, das noch erschaffen wird.^pDenn herabgeschaut hat der HERR aus heiliger Höhe,^*vom Himmel hat er auf die Erde geblickt.^KV^PUm das Seufzen der Gefangenen zu hören,^*zu befreien, die dem Tod geweiht sind,^pdamit sie den Namen des HERRN auf dem Zion verkünden^*und sein Lob in Jerusalem."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "6,1-30",
@@ -2532,7 +2532,7 @@
           "ms_aps_text": "Ich sagte: In der Mitte meiner Tage +^pmuss ich hinab zu den Pforten der Unterwelt,^*man raubt mir den Rest meiner Jahre.^PIch darf den Herrn nicht mehr schauen im Land der Lebenden,^*keinen Menschen mehr sehen bei den Bewohnern der Erde.^KV^PMeine Hütte bricht man über mir ab,^*man schafft sie weg wie das Zelt eines Hirten.^PWie ein Weber hast du mein Leben zu Ende gewoben,^*du schneidest mich ab wie ein fertig gewobenes Tuch.^KV^PHerr, ich vertraue auf dich; du hast mich geprüft.^*Mach mich gesund und lass mich wieder genesen!^PDer Herr war bereit, mir zu helfen;^*wir wollen singen und spielen im Haus des Herrn, solange wir leben."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "7,1-21",
@@ -2556,7 +2556,7 @@
       }
     },
     "16": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "11,1-20",
@@ -2572,7 +2572,7 @@
           "patr_resp3": "Das ganze Gesetz ist in dem einen Wort erfüllt: Du sollst deinen Nächsten lieben wie dich selbst."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "12,1-25",
@@ -2594,7 +2594,7 @@
           "ms_aps_text": "„Versammelt mir all meine Frommen,^*die den Bund mit mir schließen beim Opfer!“^pDa taten die Himmel seine Gerechtigkeit kund;^*weil Gott selbst der Richter ist.^KV^P„Nicht wegen deiner Opfer rüge ich dich,^*deine Brandopfer sind mir immer vor Augen.^pAus deinem Haus nehme ich keinen Stier an,^*keine Böcke aus deinen Hürden.^KV^PWas zählst du meine Gebote auf^*und führst meinen Bund in deinem Mund?^pDabei war Zucht dir verhasst,^*meine Worte warfst du hinter dich.^KV^PDas hast du getan und ich soll schweigen?^+Meinst du, ich bin wie du?^*Ich halte es dir vor Augen und rüge dich.^pWer Opfer des Dankes bringt, ehrt mich;^*wer den rechten Weg beachtet, den lasse ich das Heil Gottes schauen.“"
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "13,13 – 14,6",
@@ -2616,7 +2616,7 @@
           "ms_aps_text": "Du hast wieder Gefallen gefunden, HERR, an deinem Land,^*du hast Jakobs Unglück gewendet.^pDu hast deinem Volk die Schuld vergeben,^*all seine Sünden zugedeckt.^KV^PWende dich uns zu, du Gott unsres Heiles,^*lass von deinem Unmut gegen uns ab!^pWillst du uns ewig zürnen,^*soll dein Zorn dauern von Geschlecht zu Geschlecht?^KV^PWillst du uns nicht wieder beleben,^*dass dein Volk an dir sich freue?^pLass uns schauen, HERR, deine Huld^*und schenke uns dein Heil!"
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "18,1-21",
@@ -2638,7 +2638,7 @@
           "ms_aps_text": "Bei dir, o°HERR, habe ich mich geborgen,^*lass mich nicht zuschanden werden in Ewigkeit!^pReiß mich heraus und rette mich in deiner Gerechtigkeit!^*Neige dein Ohr mir zu und hilf mir!^KV^PSei mir ein schützender Fels,^*zu dem ich allzeit kommen darf!^pDu hast geboten, mich zu retten,^*denn du bist mein Fels und meine Festung.^KV^PDu bist meine Hoffnung,^*Herr und GOTT, meine Zuversicht von Jugend auf.^pVom Mutterleib an habe ich mich auf dich gestützt,^+aus dem Schoß meiner Mutter hast du mich entbunden,^*dir gilt mein Lobpreis allezeit.^KV^PMein Mund soll von deiner Gerechtigkeit künden,^+den ganzen Tag von deinen rettenden Taten,^*denn ich kann sie nicht zählen.^pGott, du hast mich gelehrt von Jugend auf^*und bis heute verkünde ich deine Wunder."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "19,1-29",
@@ -2660,7 +2660,7 @@
           "ms_aps_text": "HERR, deine Liebe reicht, so weit der Himmel ist,^*deine Treue bis zu den Wolken.^pDeine Gerechtigkeit steht wie die Berge Gottes,^*deine Urteile sind tief wie die Urflut.^KV^PWie köstlich ist deine Liebe, o°Gott!^*Menschen bergen sich im Schatten deiner Flügel.^pSie laben sich am Reichtum deines Hauses;^*du tränkst sie mit dem Strom deiner Wonnen.^KV^PDenn bei dir ist die Quelle des Lebens,^*in deinem Licht schauen wir das Licht.^pErhalte denen, die dich kennen, deine Liebe^*und deine Gerechtigkeit den Menschen mit redlichem Herzen!"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "22,1-30",
@@ -2682,7 +2682,7 @@
           "ms_aps_text": "Hört, ihr Völker, das Wort des HERRN,^*verkündet es auf den Inseln in der Ferne und sagt:^pDer Israel zerstreut hat, wird es sammeln^*und hüten wie ein Hirt seine Herde! – (R)^PDenn der HERR hat Jakob losgekauft^*und ihn erlöst aus der Hand des Stärkeren.^pSie kommen und jubeln auf Zions Höhe,^*sie strahlen vor Freude über die Wohltaten des HERRN. – (R)^PDann freut sich die Jungfrau beim Reigentanz,^*ebenso Junge und Alte zusammen.^pIch verwandle ihre Trauer in Jubel,^*tröste sie und mache sie froh nach ihrem Kummer. – R^p"
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "23,1 – 24,12",
@@ -2706,7 +2706,7 @@
       }
     },
     "17": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "28,1-28",
@@ -2722,7 +2722,7 @@
           "patr_resp3": "Sage mir: Deine Hilfe bin ich."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "29,1-10; 30,1.9-23",
@@ -2744,7 +2744,7 @@
           "ms_aps_text": "An den Fels, der dich gezeugt hat, dachtest du nicht mehr,^*du vergaßest den Gott, der dich geboren hat.^pDer HERR sah es und verwarf^*im Zorn seine Söhne und Töchter. – (R)^PUnd er sagte: Ich will mein Gesicht vor ihnen verbergen^*und dann sehen, was in Zukunft mit ihnen geschieht.^pDenn sie sind eine Generation des Aufruhrs,^*Söhne, in denen die Untreue sitzt. – (R)^PSie haben meine Eifersucht geweckt durch einen Gott, der kein Gott ist,^*mich zum Zorn gereizt durch ihre Götter aus Luft –^pso wecke ich ihre Eifersucht durch ein Volk, das kein Volk ist,^*durch ein dummes Volk reize ich sie zum Zorn. – R^p"
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "31,1-8.13-23.35-37",
@@ -2766,7 +2766,7 @@
           "ms_aps_text": "Wie lange noch, HERR? Willst du für immer zürnen,^*wird brennen wie Feuer dein Eifer?^pRechne uns die Schuld der Vorfahren nicht an!^+Mit deinem Erbarmen komm uns eilends entgegen!^*Denn wir sind sehr erniedrigt.^KV^PHilf uns, Gott unsres Heils,^*um der Herrlichkeit deines Namens willen!^pReiß uns heraus und vergib uns die Sünden^*um deines Namens willen!^KV^PDas Stöhnen des Gefangenen komme vor dein Angesicht!^*Durch deinen mächtigen Arm erhalte die Kinder des Todes am Leben.^pWir, dein Volk und die Herde deiner Weide,^+wir wollen dir danken auf ewig,^*von Geschlecht zu Geschlecht dein Lob verkünden."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "32,1-6; 33,1-22",
@@ -2788,7 +2788,7 @@
           "ms_aps_text": "Entreiß mich meinen Feinden, mein Gott,^*beschütze mich vor meinen Gegnern!^pEntreiß mich denen, die Unrecht tun,^*vor blutgierigen Männern rette mich!^KV^PDenn siehe: Sie lauerten mir auf,^*Mächtige greifen mich an.^pAn mir, HERR, ist kein Frevel und keine Sünde.^*Ich bin ohne Schuld.^KV^PMeine Stärke, an dich will ich mich halten,^*denn Gott ist meine schützende Burg.^pMein huldreicher Gott kommt mir entgegen;^*Gott lässt mich herabsehen auf meine Gegner.^KV^PIch aber will deine Stärke besingen,^*über deine Huld jubeln am Morgen,^pdenn du wurdest mir zur schützenden Burg,^*eine Zuflucht am Tag meiner Bedrängnis."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "38,1-30; 40,1-5",
@@ -2810,7 +2810,7 @@
           "ms_aps_text": "Ich will den HERRN loben in meinem Leben,^*meinem Gott singen und spielen, solange ich da bin.^pVertraut nicht auf Fürsten,^*nicht auf den Menschen, durch den es keine Rettung gibt!^KV^PSchwindet sein Lebensgeist,^+kehrt er zurück zur Erde,^*an jenem Tag sind seine Pläne zunichte.^pSelig, wer den Gott Jakobs als Hilfe hat,^*wer seine Hoffnung auf den HERRN, seinen Gott, setzt.^KV^PDer HERR ist es, der Himmel und Erde erschafft,^+das Meer und alles, was in ihm ist.^*Er°hält die Treue auf ewig.^pDer HERR ist König auf ewig,^*dein Gott, Zion, durch alle Geschlechter."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "40,6-24; 42,1-6",
@@ -2832,7 +2832,7 @@
           "ms_aps_text": "Zahlreicher als auf meinem Kopf die Haare^*sind die, die mich grundlos hassen.^pMächtig sind, die mich verderben, meine verlogenen Feinde.^*Was ich nicht geraubt, das soll ich erstatten.^KV^PDenn deinetwegen erleide ich Hohn^*und Schande bedeckt mein Angesicht.^pEntfremdet bin ich meinen Brüdern,^*den Söhnen meiner Mutter wurde ich fremd.^KV^PDenn der Eifer für dein Haus hat mich verzehrt,^*die Verhöhnungen derer, die dich verhöhnen, sind auf mich gefallen.^pEs°reden über mich, die am Stadttor sitzen,^*Spottlieder singen die Zecher beim Wein.^KV^PIch aber komme zu dir mit meinem Bittgebet,^*HERR, zur Zeit der Gnade.^pGott, in deiner großen Huld erhöre mich,^*mit deiner rettenden Treue!"
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ijob.",
           "les_stelle": "42,7-17",
@@ -2856,7 +2856,7 @@
       }
     },
     "18": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Obadja.",
           "les_stelle": "1–21",
@@ -2872,7 +2872,7 @@
           "patr_resp3": "Preist, Sonne und Mond, den Herrn."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Joël.",
           "les_stelle": "1,1.13 – 2,11",
@@ -2894,7 +2894,7 @@
           "ms_aps_text": "Halte mich fern vom Weg der Lüge,^*begnade mich mit deiner Weisung!^pEntziehe niemals meinem Mund das Wort der Treue,^*denn auf deine Entscheide warte ich!^KV^PZuwenden sollen sich zu mir, die dich fürchten,^*die deine Zeugnisse kennen.^pUntadelig werde mein Herz durch deine Gesetze,^*so werde ich nicht zuschanden.^KV^PFrevler lauern mir auf, um mich zu vernichten,^*doch in deine Zeugnisse habe ich Einsicht.^pIch wich nicht ab von deinen Entscheiden,^*du selbst hast mich unterwiesen."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Joël.",
           "les_stelle": "2,12-27",
@@ -2916,7 +2916,7 @@
           "ms_aps_text": "Die Völker werden fürchten den Namen des HERRN^*und alle Könige der Erde deine Herrlichkeit.^pDenn der HERR hat Zion dann wieder aufgebaut,^*er ist erschienen in seiner Herrlichkeit.^KV^PEr°hat sich dem Bittgebet der verlassenen Stadt zugewandt,^*ihre Bittgebete hat er nicht verschmäht.^pDies sei aufgeschrieben für das kommende Geschlecht,^*damit den HERRN lobe das Volk, das noch erschaffen wird.^KV^PDenn herabgeschaut hat der HERR aus heiliger Höhe,^*vom Himmel hat er auf die Erde geblickt,^pum das Seufzen der Gefangenen zu hören,^*zu befreien, die dem Tod geweiht sind.^KV^PDie Kinder deiner Knechte werden in Sicherheit wohnen,^*ihre Nachkommen bestehen vor deinem Angesicht,^pdamit sie den Namen des HERRN auf dem Zion verkünden^*und sein Lob in Jerusalem."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Joël.",
           "les_stelle": "3,1 – 4,8",
@@ -2938,7 +2938,7 @@
           "ms_aps_text": "Ich denke an die Taten des HERRN,^*ja, ich will denken an deine früheren Wunder.^pIch erwäge all deine Taten^*und will nachsinnen über dein Tun.^KV^PGott, dein Weg ist heilig.^*Welche Gottheit ist groß wie Gott?^pDu bist die Gottheit, die Wunder tut,^*du hast deine Macht unter den Völkern kundgetan.^KV^PDu hast mit starkem Arm dein Volk erlöst,^*die Kinder Jakobs und Josefs.^pDu führtest dein Volk wie eine Herde^*durch die Hand von Mose und Aaron."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Joël.",
           "les_stelle": "4,9-21",
@@ -2960,7 +2960,7 @@
           "ms_aps_text": "Erschaffe mir, Gott, ein reines Herz^*und einen festen Geist erneuere in meinem Innern!^pVerwirf mich nicht vor deinem Angesicht,^*deinen heiligen Geist nimm nicht von mir!^KV^PGib mir wieder die Freude deines Heiles,^*rüste mich aus mit dem Geist der Großmut!^pIch will die Frevler deine Wege lehren^*und die Sünder kehren um zu dir.^KV^PSchlachtopfer willst du nicht, ich würde sie geben,^*an Brandopfern hast du kein Gefallen.^pSchlachtopfer für Gott ist ein zerbrochener Geist,^*ein zerbrochenes und zerschlagenes Herz wirst du, Gott, nicht verschmähen."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Maleachi.",
           "les_stelle": "1,1-14; 2,13-16",
@@ -2982,7 +2982,7 @@
           "ms_aps_text": "Der Tag ihres Verderbens ist nah^*und ihr Verhängnis kommt schnell.^pJa, der HERR wird seinem Volk Recht geben^*und mit seinen Dienern Mitleid haben. – (R)^PJetzt seht: Ich bin es, nur ich,^*und es gibt keinen Gott neben mir.^pIch bin es, der tötet und der lebendig macht.^*Ich habe verwundet; nur ich werde heilen. – (R)^PHabe ich erst die Klinge meines Schwertes geschliffen,^*um das Recht in meine Hand zu nehmen,^pdann zwinge ich meinen Gegnern die Strafe auf^*und denen, die mich hassen, die Vergeltung. – R^p"
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Maleachi.",
           "les_stelle": "3,1-21",
@@ -3006,7 +3006,7 @@
       }
     },
     "19": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jona.",
           "les_stelle": "1,1 – 2,1.11",
@@ -3022,7 +3022,7 @@
           "patr_resp3": "Die Huld des Herrn ist nicht erschöpft, sein Erbarmen kennt keine Grenze."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jona.",
           "les_stelle": "3,1 – 4,11",
@@ -3044,7 +3044,7 @@
           "ms_aps_text": "Lobt den Herrn vom Himmel her,^*lobt ihn in den Höhen:^pLobt ihn, all seine Engel,^*lobt ihn, all seine Scharen!^KV^PLobt ihn, ihr Könige der Erde und alle Völker,^*ihr Fürsten und alle Richter auf Erden,^pihr jungen Männer und auch ihr Mädchen,^*ihr Alten mit den Jungen!^KV^PLoben sollen sie den Namen des Herrn; +^pdenn sein Name allein ist erhaben,^*seine Hoheit strahlt über Erde und Himmel.^pSeinem Volk verleiht er Macht, +^pdas ist ein Ruhm für all seine Frommen,^*für Israels Kinder, das Volk, das ihm nahen darf."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Sacharja.",
           "les_stelle": "9,1 – 10,2",
@@ -3066,7 +3066,7 @@
           "ms_aps_text": "Am Weg deiner Zeugnisse habe ich Freude,^*wie an jeglichem Reichtum.^pDeine Zeugnisse sind mein Ergötzen,^*sie sind meine Berater.^KV^PGut ist für mich die Weisung deines Mundes,^*mehr als große Mengen von Gold und Silber.^pWie süß ist dein Spruch meinem Gaumen,^*meinem Mund ist er süßer als Honig.^KV^PDeine Zeugnisse sind auf ewig mein Erbland,^*denn sie sind das Entzücken meines Herzens.^pMeinen Mund tat ich auf und lechzte,^*nach deinen Geboten habe ich Verlangen."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Sacharja.",
           "les_stelle": "10,3 – 11,3",
@@ -3088,7 +3088,7 @@
           "ms_aps_text": "Lobet, ihr Knechte des HERRN,^*lobt den Namen des HERRN!^pDer Name des HERRN sei gepriesen^*von nun an bis in Ewigkeit.^KV^PVom Aufgang der Sonne bis zu ihrem Untergang^*sei gelobt der Name des HERRN.^pErhaben ist der HERR über alle Völker,^*über den Himmeln ist seine Herrlichkeit.^KV^PWer ist wie der HERR, unser Gott,^*der wohnt in der Höhe,^pder hinabschaut in die Tiefe,^*auf Himmel und Erde?"
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Sacharja.",
           "les_stelle": "11,4 – 12,8",
@@ -3110,7 +3110,7 @@
           "ms_aps_text": "Sie versuchten ihn und trotzten Gott, dem Höchsten;^*sie hielten sich nicht an seine Zeugnisse.^pWie ihre Väter fielen sie treulos von ihm ab,^*sie wandten sich ab wie ein Bogen, der versagt.^KV^PSie erbitterten ihn mit ihrem Kult auf den Höhen^*und reizten seine Eifersucht mit den Bildern ihrer Götter.^pGott hörte es und er ergrimmte,^*ganz und gar verwarf er Israel.^KV^PEr°gab seine Macht in Gefangenschaft,^*seine Zierde in die Hand des Feindes.^pEr°lieferte sein Volk dem Schwert aus^*und war voll Grimm über sein Eigentum."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Sacharja.",
           "les_stelle": "12,9-12a; 13,1-9",
@@ -3132,7 +3132,7 @@
           "ms_aps_text": "Siehe, Gott ist mein Heil;^*ich vertraue und erschrecke nicht.^pDenn meine Stärke und mein Lied ist Gott, der HERR.^*Er°wurde mir zum Heil.^KV^PIhr werdet Wasser freudig schöpfen^*aus den Quellen des Heiles.^pDankt dem HERRN! Ruft seinen Namen an!^+Macht unter den Völkern seine Taten bekannt,^*verkündet: Sein Name ist erhaben!^KV^PSinget dem HERRN, denn Überragendes hat er vollbracht;^*bekannt gemacht sei dies auf der ganzen Erde.^pJauchzt und jubelt, ihr Bewohner Zions;^*denn groß ist in eurer Mitte der Heilige Israels."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Sacharja.",
           "les_stelle": "14,1-21",
@@ -3156,7 +3156,7 @@
       }
     },
     "20": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Kohelet.",
           "les_stelle": "1,1 – 2,2",
@@ -3172,7 +3172,7 @@
           "patr_resp3": "Wenn wir seine Gebote halten, erkennen wir Christus."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Kohelet.",
           "les_stelle": "2,3.12-26",
@@ -3194,7 +3194,7 @@
           "ms_aps_text": "An den Fels, der dich gezeugt hat, dachtest du nicht mehr,^*du vergaßest den Gott, der dich geboren hat.^pDer HERR sah es und verwarf^*im Zorn seine Söhne und Töchter. – (R)^PUnd er sagte: Ich will mein Gesicht vor ihnen verbergen^*und dann sehen, was in Zukunft mit ihnen geschieht.^pDenn sie sind eine Generation des Aufruhrs,^*Söhne, in denen die Untreue sitzt. – (R)^PSie haben meine Eifersucht geweckt durch einen Gott, der kein Gott ist,^*mich zum Zorn gereizt durch ihre Götter aus Luft –^pso wecke ich ihre Eifersucht durch ein Volk, das kein Volk ist,^*durch ein dummes Volk reize ich sie zum Zorn. – R^p"
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Kohelet.",
           "les_stelle": "3,1-22",
@@ -3216,7 +3216,7 @@
           "ms_aps_text": "Ich könnte sagen: Das ist ihr Ende.^+Ihr Gedächtnis will ich unter den Menschen tilgen,^*scheute ich nicht die Kränkung durch ihren Feind.^pIhre Gegner sollen es nicht falsch verstehen,^+sollen nicht sagen: Unsere Hand ist erhoben, statt zu sagen:^*Der HERR hat das alles gewirkt. – (R)^PDoch diesem Volk fehlt es an Rat,^*ihm mangelt es an Verstand.^pWären sie klug, so begriffen sie alles^*und verstünden, was in Zukunft mit ihnen geschieht. – (R)^PWie kann ein Einziger hinter tausend herjagen^*und zwei zehntausend in die Flucht schlagen,^pes sei denn, ihr Fels hat sie verkauft,^*der HERR hat sie preisgegeben? – (R)^PDer Tag ihres Verderbens ist nah^*und ihr Verhängnis kommt schnell.^pJa, der HERR wird seinem Volk Recht geben^*und mit seinen Dienern Mitleid haben. – R^p"
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Kohelet.",
           "les_stelle": "5,9 – 6,8",
@@ -3238,7 +3238,7 @@
           "ms_aps_text": "Der HERR ist mein Hirt, nichts wird mir fehlen.^+Er°lässt mich lagern auf grünen Auen^*und führt mich zum Ruheplatz am Wasser.^pMeine Lebenskraft bringt er zurück.^*Er°führt mich auf Pfaden der Gerechtigkeit, getreu seinem Namen.^KV^PAuch wenn ich gehe im finsteren Tal,^*ich fürchte kein Unheil;^pdenn du bist bei mir,^*dein Stock und dein Stab, sie trösten mich.^KV^PDu deckst mir den Tisch^*vor den Augen meiner Feinde.^pDu hast mein Haupt mit Öl gesalbt,^*übervoll ist mein Becher.^KV^PJa, Güte und Huld^*werden mir folgen mein Leben lang^pund heimkehren werde ich ins Haus des HERRN^*für lange Zeiten."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Kohelet.",
           "les_stelle": "7,1-29",
@@ -3260,7 +3260,7 @@
           "ms_aps_text": "Erschaffe mir, Gott, ein reines Herz^*und einen festen Geist erneuere in meinem Innern!^pVerwirf mich nicht vor deinem Angesicht,^*deinen heiligen Geist nimm nicht von mir!^KV^PGib mir wieder die Freude deines Heiles,^*rüste mich aus mit dem Geist der Großmut!^pIch will die Frevler deine Wege lehren^*und die Sünder kehren um zu dir.^KV^PSchlachtopfer willst du nicht, ich würde sie geben,^*an Brandopfern hast du kein Gefallen.^pSchlachtopfer für Gott ist ein zerbrochener Geist,^*ein zerbrochenes und zerschlagenes Herz wirst du, Gott, nicht verschmähen."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Kohelet.",
           "les_stelle": "8,5 – 9,10",
@@ -3282,7 +3282,7 @@
           "ms_aps_text": "So sollen sprechen die vom HERRN Erlösten,^*die er erlöst hat aus der Hand des Bedrängers.^pEr°hat sie aus den Ländern gesammelt,^+vom Aufgang und vom Untergang,^*von Norden und vom Meer her.^KV^PSie, die umherirrten in der Wüste, im Ödland,^*und den Weg zur bewohnten Stadt nicht fanden,^pdie Hunger litten und Durst,^*denen das Leben dahinschwand.^KV^PSie schrien zum HERRN in ihrer Bedrängnis^*und er entriss sie ihren Nöten,^per führte sie auf geraden Wegen,^*sodass sie zur bewohnten Stadt gelangten.^KV^PSie sollen dem HERRN danken für seine Huld,^*für seine Wundertaten an den Menschen,^pdenn er hat gesättigt die lechzende Kehle^*und die hungernde Kehle hat er gefüllt mit Gutem."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Kohelet.",
           "les_stelle": "11,6 – 12,14",
@@ -3306,7 +3306,7 @@
       }
     },
     "21": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an Titus.",
           "les_stelle": "1,1-16",
@@ -3322,7 +3322,7 @@
           "patr_resp3": "Der Vater ordnet, der Sohn wirkt."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an Titus.",
           "les_stelle": "2,1 – 3,2",
@@ -3344,7 +3344,7 @@
           "ms_aps_text": "Singet dem HERRN ein neues Lied,^*singt dem HERRN, alle Lande,^psingt dem HERRN, preist seinen Namen!^*Verkündet sein Heil von Tag zu Tag!^KV^PErzählt bei den Nationen von seiner Herrlichkeit,^*bei allen Völkern von seinen Wundern!^pDenn groß ist der HERR und hoch zu loben,^*mehr zu fürchten als alle Götter.^KV^PAlle Götter der Völker sind Nichtse,^*aber der HERR ist es, der den Himmel gemacht hat.^pHoheit und Pracht sind vor seinem Angesicht,^*Macht und Glanz in seinem Heiligtum."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an Titus.",
           "les_stelle": "3,3-15",
@@ -3366,7 +3366,7 @@
           "ms_aps_text": "Verkündet bei den Nationen: Der HERR ist König!^+Fest ist der Erdkreis gegründet, er wird nicht wanken.^*Er°richtet die Völker so, wie es recht ist.^pDer Himmel freue sich, die Erde frohlocke,^*es brause das Meer und seine Fülle.^KV^PEs°jauchze die Flur und was auf ihr wächst.^*Jubeln sollen alle Bäume des Waldes^pvor dem HERRN, denn er kommt,^*denn er kommt, um die Erde zu richten."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an Timotheus.",
           "les_stelle": "1,1-20",
@@ -3388,7 +3388,7 @@
           "ms_aps_text": "Selig jeder, der den HERRN fürchtet,^*der auf seinen Wegen geht!^pWas deine Hände erarbeitet haben, wirst du genießen;^*selig bist du – es wird dir gut ergehn.^KV^PSiehe, so wird der Mann gesegnet,^*der den HERRN fürchtet.^pEs°segne dich der HERR vom Zion her.^*Du sollst schauen das Glück Jerusalems alle Tage deines Lebens."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an Timotheus.",
           "les_stelle": "2,1-15",
@@ -3410,7 +3410,7 @@
           "ms_aps_text": "Jeden Tag will ich dich preisen^*und deinen Namen loben auf immer und ewig.^pGroß ist der HERR und hoch zu loben,^*unerforschlich ist seine Größe.^KV^PGeschlecht um Geschlecht rühme deine Werke,^*deine machtvollen Taten sollen sie künden.^pDen herrlichen Glanz deiner Hoheit^*und deine Wundertaten will ich besingen.^KV^PVon der Macht deiner Furcht erregenden Taten sollen sie reden,^*von deinen Großtaten will ich erzählen.^pSie sollen die Erinnerung an deine große Güte wecken^*und über deine Gerechtigkeit jubeln."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an Timotheus.",
           "les_stelle": "3,1-16",
@@ -3432,7 +3432,7 @@
           "ms_aps_text": "Jubelt im HERRN, ihr Gerechten,^*den Redlichen ziemt der Lobgesang.^pPreist den HERRN auf der Leier,^*auf der zehnsaitigen Harfe spielt ihm!^KV^PDas Wort des HERRN ist redlich,^*all sein Tun ist verlässlich.^pEr°liebt Gerechtigkeit und Recht,^*erfüllt von der Huld des HERRN ist die Erde.^KV^PDer HERR vereitelte den Ratschluss der Nationen,^*er machte die Pläne der Völker zunichte.^pDer Ratschluss des HERRN bleibt ewig bestehen,^*die Pläne seines Herzens durch alle Geschlechter."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an Timotheus.",
           "les_stelle": "4,1 – 5,2",
@@ -3456,7 +3456,7 @@
       }
     },
     "22": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an Timotheus.",
           "les_stelle": "5,3-25",
@@ -3472,7 +3472,7 @@
           "patr_resp3": "Durch ihn wird der ganze Bau zusammengehalten und wächst zu einem heiligen Tempel im Herrn."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an Timotheus.",
           "les_stelle": "6,1-10",
@@ -3494,7 +3494,7 @@
           "ms_aps_text": "Wie sehr liebe ich deine Weisung,^*den ganzen Tag bestimmt sie mein Sinnen.^pDein Gebot macht mich weiser als meine Feinde,^*denn es ist mein auf ewig.^KV^PIch wurde klüger als all meine Lehrer,^*denn deine Zeugnisse bestimmen mein Sinnen.^pMehr Einsicht habe ich gewonnen als die Alten,^*denn deine Befehle bewahrte ich.^KV^PVon jedem bösen Pfad hielt ich meine Füße zurück,^*damit ich dein Wort beachte.^pIch wich nicht ab von deinen Entscheiden,^*du selbst hast mich unterwiesen."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Brief an Timotheus.",
           "les_stelle": "6,11b-21",
@@ -3516,7 +3516,7 @@
           "ms_aps_text": "Der HERR ist gnädig und barmherzig,^*langmütig und reich an Huld.^pDer HERR ist gut zu allen,^*sein Erbarmen waltet über all seinen Werken.^KV^PDanken sollen dir, HERR, all deine Werke,^*deine Frommen sollen dich preisen.^pVon der Herrlichkeit deines Königtums sollen sie reden,^*von deiner Macht sollen sie sprechen.^KV^PSie sollen den Menschen bekannt machen seine machtvollen Taten^*und die glanzvolle Herrlichkeit seines Königtums.^pDein Königtum ist ein Königtum aller Zeiten,^*von Geschlecht zu Geschlecht währt deine Herrschaft.^KV^PTreu ist der HERR in seinen Reden,^*und heilig in all seinen Werken.^pDer HERR stützt alle, die fallen,^*er richtet alle auf, die gebeugt sind."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an Timotheus.",
           "les_stelle": "1,1-18",
@@ -3533,7 +3533,7 @@
           "ms_aps_text": "Selig die Nation, deren Gott der HERR ist,^*das Volk, das er sich zum Erbteil erwählt hat.^pDer HERR blickt herab vom Himmel,^*er sieht alle Menschen.^KV^PVon seinem Thronsitz schaut er nieder^*auf alle Bewohner der Erde.^pDer ihre Herzen gebildet hat,^*er achtet auf all ihre Taten.^KV^PUnsre Seele hofft auf den HERRN;^*er ist unsre Hilfe und unser Schild.^pJa, an ihm freut sich unser Herz,^*wir haben vertraut auf seinen heiligen Namen."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an Timotheus.",
           "les_stelle": "2,1-21",
@@ -3555,7 +3555,7 @@
           "ms_aps_text": "Dem HERRN gehört die Erde und was sie erfüllt,^*der Erdkreis und seine Bewohner.^pDenn er hat ihn auf Meere gegründet,^*ihn über Strömen befestigt.^KV^PWer darf hinaufziehn zum Berg des HERRN,^*wer darf stehn an seiner heiligen Stätte?^pDer unschuldige Hände hat und ein reines Herz,^+der seine Seele nicht an Nichtiges hängt^*und keinen trügerischen Eid geschworen hat.^KV^PEr°wird Segen empfangen vom HERRN^*und Gerechtigkeit vom Gott seines Heils.^pDas ist das Geschlecht, das nach ihm fragt,^*die dein Angesicht suchen, Jakob."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an Timotheus.",
           "les_stelle": "2,22 – 3,17",
@@ -3577,7 +3577,7 @@
           "ms_aps_text": "Vertrau auf den HERRN und tue das Gute,^*wohne im Land und hüte die Treue!^pHabe deine Lust am HERRN!^*So wird er dir geben, was dein Herz begehrt.^KV^PDer HERR kennt die Tage der Bewährten,^*ihr Erbe hat ewig Bestand.^pSie werden nicht zuschanden in böser Zeit,^*in Tagen des Hungers werden sie satt.^KV^PMeide das Böse und tue das Gute,^*so bleibst du wohnen für immer.^pDenn der HERR liebt das Recht^*und wird seine Frommen nicht verlassen.^KV^PDie Rettung der Gerechten kommt vom HERRN,^*ihre Zuflucht zur Zeit der Bedrängnis.^pDer HERR hat ihnen geholfen und sie gerettet,^*er wird sie vor den Frevlern retten."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Brief an Timotheus.",
           "les_stelle": "4,1-22",
@@ -3601,7 +3601,7 @@
       }
     },
     "23": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Petrusbrief.",
           "les_stelle": "1,1-11",
@@ -3617,7 +3617,7 @@
           "patr_resp3": "Was der Mensch sät, wird er ernten."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Petrusbrief.",
           "les_stelle": "1,12-21",
@@ -3639,7 +3639,7 @@
           "ms_aps_text": "Du bist kein Gott, dem das Unrecht gefällt;^*ein Böser darf nicht bei dir weilen.^pNicht bestehen die Stolzen vor deinen Augen;^*du hassest alle, die Unrecht tun.^KV^PDu lässt die Lügner zugrunde gehn,^*Mörder und Betrüger sind dem HERRN ein Gräuel.^pIch aber darf dein Haus betreten^*dank deiner großen Güte.^KV^PAlle sollen sich freuen, die auf dich vertrauen,^*und sollen immerfort jubeln.^pBeschütze sie und sie werden jauchzen über dich,^*die deinen Namen lieben."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Petrusbrief.",
           "les_stelle": "2,1-9",
@@ -3661,7 +3661,7 @@
           "ms_aps_text": "Singet dem HERRN ein neues Lied,^*sein Lob in der Versammlung der Frommen!^pIsrael soll sich freuen über seinen Schöpfer,^*die Kinder Zions sollen jubeln über ihren König.^KV^PSeinen Namen sollen sie loben mit Reigentanz,^*mit Trommel und Leier ihm spielen.^pDenn der HERR hat an seinem Volk Gefallen,^*er krönt die Gebeugten mit Rettung.^KV^PIn Herrlichkeit sollen die Frommen frohlocken,^*sie sollen jauchzen auf ihren Lagern,^pHochgesänge auf Gott in ihrer Kehle,^*Lichtglanz ist das all seinen Frommen."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Petrusbrief.",
           "les_stelle": "2,9-22",
@@ -3683,7 +3683,7 @@
           "ms_aps_text": "Höre, Tochter, sieh her und neige dein Ohr,^*vergiss dein Volk und dein Vaterhaus!^pDer König verlangt nach deiner Schönheit;^*er ist ja dein Herr, wirf dich vor ihm nieder!^KV^PAlle Herrlichkeit ist drinnen die Tochter des Königs,^*golddurchwirkt ist ihr Gewand und reich gemustert.^pSie wird in bunt gestickten Kleidern zum König geleitet,^+Jungfrauen sind ihr Gefolge,^*ihre Freundinnen werden dir zugeführt.^KV^PSie werden geleitet mit Freude und Jubel,^*sie kommen in den Palast des Königs.^pAn die Stelle deiner Väter treten einst deine Söhne;^*über das ganze Land setzt du sie ein als Fürsten."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Petrusbrief.",
           "les_stelle": "3,1-10",
@@ -3705,7 +3705,7 @@
           "ms_aps_text": "HERR, du hast mich erforscht und kennst mich.^+Ob ich sitze oder stehe, du kennst es.^*Du durchschaust meine Gedanken von fern.^pOb ich gehe oder ruhe, du hast es gemessen.^*Du bist vertraut mit all meinen Wegen.^KV^PDu selbst hast mein Innerstes geschaffen,^*hast mich gewoben im Schoß meiner Mutter.^pIch danke dir, dass ich so staunenswert und wunderbar gestaltet bin.^*Ich weiß es genau: Wunderbar sind deine Werke.^KV^PErforsche mich, Gott, und erkenne mein Herz,^*prüfe mich und erkenne meine Gedanken!^pSieh doch, ob ich auf dem Weg der Götzen bin,^*leite mich auf dem Weg der Ewigkeit!"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Petrusbrief.",
           "les_stelle": "3,11-18",
@@ -3727,7 +3727,7 @@
           "ms_aps_text": "Meine Seele verzehrt sich in Sehnsucht^*nach den Höfen des HERRN.^pMein Herz und mein Fleisch,^*sie jubeln dem lebendigen Gott entgegen.^KV^PAuch der Sperling fand ein Haus^*und die Schwalbe ein Nest, wohin sie ihre Jungen gelegt hat –^pdeine Altäre, HERR der Heerscharen,^*mein Gott und mein König.^KV^PSelig, die wohnen in deinem Haus,^*die dich allezeit loben.^pSelig die Menschen, die Kraft finden in dir,^*die Pilgerwege im Herzen haben.^KV^PDenn Gott der HERR ist Sonne und Schild.^*Der HERR schenkt Gnade und Herrlichkeit.^pNicht versagt er Gutes denen, die rechtschaffen wandeln.^*HERR der Heerscharen, selig der Mensch, der auf dich sein Vertrauen setzt!"
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Judasbrief.",
           "les_stelle": "1-8.12-13.17-25",
@@ -3751,7 +3751,7 @@
       }
     },
     "24": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ester.",
           "les_stelle": "1,1-3.9-13.15-16.19; 2,5-10.16-17",
@@ -3767,7 +3767,7 @@
           "patr_resp3": "Ich kenne meine Pläne, Pläne des Heils und nicht des Unheils; denn ich will euch eine Zukunft und eine Hoffnung geben."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ester.",
           "les_stelle": "3,1-15",
@@ -3789,7 +3789,7 @@
           "ms_aps_text": "An Schlacht- und Speiseopfern hattest du kein Gefallen,^+doch Ohren hast du mir gegraben,^*Brand- und Sündopfer hast du nicht gefordert.^pDa habe ich gesagt: Siehe, ich komme.^*In der Buchrolle steht es über mich geschrieben.^KV^PDeinen Willen zu tun, mein Gott, war mein Gefallen^*und deine Weisung ist in meinem Innern.^pGerechtigkeit habe ich in großer Versammlung verkündet,^*meine Lippen verschließe ich nicht; HERR, du weißt es.^KV^PFrohlocken sollen und deiner sich freuen^*alle, die dich suchen.^pDie dein Heil lieben, sollen immer sagen:^*Groß ist der HERR."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ester.",
           "les_stelle": "4,1-2.5-17",
@@ -3811,7 +3811,7 @@
           "ms_aps_text": "Dient dem HERRN mit Freude!^*Kommt vor sein Angesicht mit Jubel!^pErkennt: Der HERR allein ist Gott.^+Er°hat uns gemacht, wir sind sein Eigentum,^*sein Volk und die Herde seiner Weide.^KV^PKommt mit Dank durch seine Tore,^+mit Lobgesang in seine Höfe!^*Dankt ihm, preist seinen Namen!^pDenn der HERR ist gut,^+ewig währt seine Huld^*und von Geschlecht zu Geschlecht seine Treue."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ester.",
           "les_stelle": "4,17k-17z",
@@ -3833,7 +3833,7 @@
           "ms_aps_text": "Preist den HERRN auf der Leier,^*auf der zehnsaitigen Harfe spielt ihm!^pSingt ihm ein neues Lied,^*spielt kunstvoll mit Jubelschall!^KV^PDenn das Wort des HERRN ist redlich,^*all sein Tun ist verlässlich.^pEr°liebt Gerechtigkeit und Recht,^*erfüllt von der Huld des HERRN ist die Erde.^KV^PSelig die Nation, deren Gott der HERR ist,^*das Volk, das er sich zum Erbteil erwählt hat.^pLass deine Huld über uns walten, o°HERR,^*wie wir auf dich hofften!"
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Ester.",
           "les_stelle": "5,1-5a; 7,1-10",
@@ -3855,7 +3855,7 @@
           "ms_aps_text": "So soll Israel sagen:^*Denn seine Huld währt ewig.^pSo sollen sagen, die den HERRN fürchten:^*Denn seine Huld währt ewig.^KV^PDie Rechte des HERRN, sie erhöht,^*die Rechte des HERRN, Taten der Macht vollbringt sie.^pIch werde nicht sterben, sondern leben,^*um die Taten des HERRN zu verkünden.^KV^PMein Gott bist du, dir will ich danken.^*Mein Gott bist du, dich will ich erheben.^pDanket dem HERRN, denn er ist gut,^*denn seine Huld währt ewig!"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Baruch.",
           "les_stelle": "1,14 – 2,5; 3,1-8",
@@ -3877,7 +3877,7 @@
           "ms_aps_text": "Höre, HERR, die gerechte Sache,^+achte auf mein Flehen,^*vernimm mein Bittgebet von Lippen ohne Falsch!^pVon deinem Angesicht ergehe mein Urteil,^*deine Augen schauen, was recht ist.^KV^PIch habe zu dir gerufen, denn du, Gott, gibst mir Antwort.^*Wende dein Ohr mir zu, vernimm meine Rede!^pWunderbar erweise deine Huld!^*Du rettest, die sich an deiner Rechten vor Empörern bergen.^KV^PBehüte mich wie den Augapfel, den Stern des Auges,^*birg mich im Schatten deiner Flügel.^pIch, in Gerechtigkeit werde ich dein Angesicht schauen,^*mich sattsehen an deiner Gestalt, wenn ich erwache."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Baruch.",
           "les_stelle": "3,9-15.24 – 4,4",
@@ -3901,7 +3901,7 @@
       }
     },
     "25": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Tobit.",
           "les_stelle": "1,1-22",
@@ -3917,7 +3917,7 @@
           "patr_resp3": "Niemand verliert seinen Freund, kein Feind ist zu fürchten."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Tobit.",
           "les_stelle": "2,1 – 3,6",
@@ -3939,7 +3939,7 @@
           "ms_aps_text": "Der makellos lebt und das Rechte tut,^+der von Herzen die Wahrheit sagt,^*der mit seiner Zunge nicht verleumdet hat,^pder seinem Nächsten nichts Böses tat^*und keine Schmach auf seinen Nachbarn gehäuft hat.^KV^PDer Verworfene ist in seinen Augen verachtet,^*aber die den HERRN fürchten, hält er in Ehren.^pEr°wird nicht ändern,^*was er zum eigenen Schaden geschworen hat.^KV^PSein Geld hat er nicht auf Wucher verliehen^*und gegen den Schuldlosen nahm er keine Bestechung an.^pWer das tut,^*der wird niemals wanken."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Tobit.",
           "les_stelle": "3,7-17",
@@ -3961,7 +3961,7 @@
           "ms_aps_text": "Selig, deren Weg ohne Tadel ist,^*die gehen nach der Weisung des HERRN.^pDen Weg deiner Befehle lass mich begreifen,^*ich will nachsinnen über deine Wunder!^KV^PIch wähle den Weg der Treue,^*deine Entscheide stelle ich mir vor Augen.^pGib mir Einsicht, damit ich deine Weisung bewahre,^*ich will sie beachten mit ganzem Herzen!^KV^PFühre mich auf dem Pfad deiner Gebote,^*denn an ihm hab ich Gefallen!^pIch will deine Weisung beständig beachten,^*auf immer und ewig."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Tobit.",
           "les_stelle": "4,1-6.16.20-21; 5,1-14.18-22a",
@@ -3983,7 +3983,7 @@
           "ms_aps_text": "Halte mich fern vom Weg der Lüge,^*begnade mich mit deiner Weisung!^pGut ist für mich die Weisung deines Mundes,^*mehr als große Mengen von Gold und Silber.^KV^PO HERR, in Ewigkeit^*steht aufrecht dein Wort am Himmel.^pVon jedem bösen Pfad hielt ich meine Füße zurück,^*damit ich dein Wort beachte.^KV^PAus deinen Befehlen gewinne ich Einsicht,^*darum hasse ich alle Pfade der Lüge.^pIch hasse die Lüge, sie ist mir ein Gräuel,^*doch deine Weisung liebe ich."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Tobit.",
           "les_stelle": "6,1-19",
@@ -4005,7 +4005,7 @@
           "ms_aps_text": "Du lässt die Menschen zurückkehren zum Staub^*und sprichst: «Kommt wieder, ihr Menschen!»^PDenn tausend Jahre sind für dich +^pwie der Tag, der gestern vergangen ist,^*wie eine Wache in der Nacht.^KV^PVon Jahr zu Jahr säst du die Menschen aus;^*sie gleichen dem sprossenden Gras.^PAm Morgen grünt es und blüht,^*am Abend wird es geschnitten und welkt.^KV^PUnsre Tage zu zählen, lehre uns!^*Dann gewinnen wir ein weises Herz.^PHerr, wende dich uns doch endlich zu!^*Hab Mitleid mit deinen Knechten!^KV^PSättige uns am Morgen mit deiner Huld!^*Dann wollen wir jubeln und uns freuen all unsre Tage.^PEs°komme über uns die Güte des Herrn, unsres Gottes. +^pLass das Werk unsrer Hände gedeihen,^*ja, lass gedeihen das Werk unsrer Hände!"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Tobit.",
           "les_stelle": "7,1.9-17; 8,4-16",
@@ -4027,7 +4027,7 @@
           "ms_aps_text": "Gepriesen sei der HERR, mein Fels.^*Er, meine Huld und meine Festung,^pmeine Burg und mein Retter,^*mein Schild, dem ich vertraue.^KV^PHERR, was ist der Mensch, dass du ihn wahrnimmst,^*des Menschen Kind, dass du es beachtest?^pDer Mensch gleicht einem Hauch,^*seine Tage sind wie ein flüchtiger Schatten."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Tobit.",
           "les_stelle": "10,8 – 11,17",
@@ -4051,7 +4051,7 @@
       }
     },
     "26": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Judit.",
           "les_stelle": "2,1-6; 3,7-8a; 4,1-2.9-15",
@@ -4067,7 +4067,7 @@
           "patr_resp3": "Ich bin die Straße aller ihrer Straßen."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Judit.",
           "les_stelle": "5,1-24",
@@ -4089,7 +4089,7 @@
           "ms_aps_text": "Höre, HERR, die gerechte Sache,^+achte auf mein Flehen,^*vernimm mein Bittgebet von Lippen ohne Falsch!^pVon deinem Angesicht ergehe mein Urteil,^*deine Augen schauen, was recht ist.^KV^PDu hast mein Herz geprüft, bei Nacht es heimgesucht,^*du hast mich erprobt, nichts vermagst du zu finden.^pFest blieben meine Schritte auf deinen Bahnen,^*meine Füße haben nicht gewankt.^KV^PIch habe zu dir gerufen, denn du, Gott, gibst mir Antwort.^*Wende dein Ohr mir zu, vernimm meine Rede!^pWunderbar erweise deine Huld!^*Du rettest, die sich an deiner Rechten vor Empörern bergen."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Judit.",
           "les_stelle": "6,1-8.10 – 7,1.4-5",
@@ -4111,7 +4111,7 @@
           "ms_aps_text": "HERR, du Gott meiner Rettung,^*am Tag und in der Nacht schrei ich vor dir.^pLass mein Bittgebet vor dein Angesicht kommen,^*neige dein Ohr meinem Rufen!^KV^PDenn mit Leid ist meine Seele gesättigt,^*mein Leben berührt die Totenwelt.^pSchon zähle ich zu denen, die hinabsteigen in die Grube,^*bin wie ein Mensch, in dem keine Kraft mehr ist.^KV^PAusgestoßen unter den Toten,^*wie Erschlagene, die im Grabe liegen,^pderer du nicht mehr gedenkst,^*abgeschnitten sind sie von deiner Hand.^KV^PDu brachtest mich in die unterste Grube,^*in Finsternisse, in Tiefen.^pAuf mir lastet dein Grimm,^*mit all deinen Wogen drückst du mich nieder."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Judit.",
           "les_stelle": "8,1a.9b-14.28-32; 9,1-6.11-14",
@@ -4133,7 +4133,7 @@
           "ms_aps_text": "Den ganzen Tag, HERR, ruf ich zu dir,^*ich strecke nach dir meine Hände aus.^pWirst du an den Toten Wunder tun,^*werden Schatten aufstehn, um dir zu danken?^KV^PErzählt man im Grab von deiner Huld,^*von deiner Treue im Totenreich?^pWerden deine Wunder in der Finsternis erkannt,^*deine Gerechtigkeit im Land des Vergessens?^KV^PIch aber, HERR, ich schreie zu dir um Hilfe,^*am Morgen komme zu dir mein Bittgebet.^pWarum, HERR, verstößt du mich,^*verbirgst vor mir dein Angesicht?"
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Judit.",
           "les_stelle": "10,1-6a.11-16; 11,1-6.18b-21",
@@ -4155,7 +4155,7 @@
           "ms_aps_text": "Vernimm, o°Herr, mein lautes Rufen;^*sei mir gnädig und erhöre mich!^PMein Herz denkt an dein Wort: «Sucht mein Angesicht!»^*Dein Angesicht, Herr, will ich suchen.^KV^PVerbirg nicht dein Gesicht vor mir; +^pweise deinen Knecht im Zorn nicht ab!^*Du wurdest meine Hilfe.^PVerstoß mich nicht, verlass mich nicht,^*du Gott meines Heiles!^PIch bin gewiss, zu schauen^*die Güte des Herrn im Land der Lebenden.^PHoffe auf den Herrn und sei stark!^*Hab festen Mut und hoffe auf den Herrn!"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Judit.",
           "les_stelle": "12,1 – 13,5",
@@ -4177,7 +4177,7 @@
           "ms_aps_text": "HERR, du hast mich erforscht und kennst mich.^+Ob ich sitze oder stehe, du kennst es.^*Du durchschaust meine Gedanken von fern.^pOb ich gehe oder ruhe, du hast es gemessen.^*Du bist vertraut mit all meinen Wegen.^KV^PWohin kann ich gehen vor deinem Geist,^*wohin vor deinem Angesicht fliehen?^pWenn ich hinaufstiege zum Himmel – dort bist du;^*wenn ich mich lagerte in der Unterwelt – siehe, da bist du.^KV^PNähme ich die Flügel des Morgenrots,^*ließe ich mich nieder am Ende des Meeres,^pauch dort würde deine Hand mich leiten^*und deine Rechte mich ergreifen.^KV^PDu selbst hast mein Innerstes geschaffen,^*hast mich gewoben im Schoß meiner Mutter.^pIch danke dir, dass ich so staunenswert und wunderbar gestaltet bin.^*Ich weiß es genau: Wunderbar sind deine Werke."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Judit.",
           "les_stelle": "13,6-20",
@@ -4201,7 +4201,7 @@
       }
     },
     "27": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "1,1-20",
@@ -4217,7 +4217,7 @@
           "patr_resp3": "Kundgetan hast du den Völkern deine Macht, mit starkem Arm dein Volk erlöst."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "2,1-18",
@@ -4239,7 +4239,7 @@
           "ms_aps_text": "Dem HERRN will ich danken mit ganzem Herzen^*im Kreis der Redlichen, in der Gemeinde.^pGroß sind die Werke des HERRN,^*erforschenswert für alle, die sich an ihnen freuen.^KV^PDie Werke seiner Hände sind Treue und Recht,^*verlässlich sind alle seine Gebote.^pSie stehen fest für immer und ewig,^*geschaffen in Treue und Redlichkeit.^KV^PErlösung hat er seinem Volk gesandt,^*seinen Bund bestimmt für ewige Zeiten.^pHeilig und Furcht gebietend ist sein Name.^*Sein Lob hat Bestand für immer."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "3,1-16",
@@ -4261,7 +4261,7 @@
           "ms_aps_text": "HERR, du hast mich erforscht und kennst mich.^+Ob ich sitze oder stehe, du kennst es.^*Du durchschaust meine Gedanken von fern.^pOb ich gehe oder ruhe, du hast es gemessen.^*Du bist vertraut mit all meinen Wegen.^KV^PDu selbst hast mein Innerstes geschaffen,^*hast mich gewoben im Schoß meiner Mutter.^pIch danke dir, dass ich so staunenswert und wunderbar gestaltet bin.^*Ich weiß es genau: Wunderbar sind deine Werke.^KV^PDir waren meine Glieder nicht verborgen,^+als ich gemacht wurde im Verborgenen,^*gewirkt in den Tiefen der Erde.^pAls ich noch gestaltlos war, sahen mich bereits deine Augen.^+In deinem Buch sind sie alle verzeichnet:^*die Tage, die schon geformt waren, als noch keiner von ihnen da war."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "3,17 – 4,10",
@@ -4283,7 +4283,7 @@
           "ms_aps_text": "Lobet den HERRN, alle Völker,^*rühmt ihn, alle Nationen!^KV^PDenn mächtig waltet über uns seine Huld,^*die Treue des HERRN währt in Ewigkeit."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "4,31 – 6,4",
@@ -4305,7 +4305,7 @@
           "ms_aps_text": "Gepriesen sei der Herr, der Gott Israels!^*Denn er hat sein Volk besucht und ihm Erlösung geschaffen;^per hat uns einen starken Retter erweckt^*im Hause seines Knechtes David. – (R)^PSo hat er verheißen von alters her^*durch den Mund seiner heiligen Propheten.^pEr°hat uns errettet vor unseren Feinden^*und aus der Hand aller, die uns hassen. – (R)^PEr°hat das Erbarmen mit den Vätern an uns vollendet^+und an seinen heiligen Bund gedacht,^*an den Eid, den er unserm Vater Abraham geschworen hat;^per hat uns geschenkt, dass wir, aus Feindeshand befreit,^+ihm furchtlos dienen in Heiligkeit und Gerechtigkeit^*vor seinem Angesicht all unsre Tage. – R^p"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "6,5-37",
@@ -4327,7 +4327,7 @@
           "ms_aps_text": "Dem HERRN will ich danken mit ganzem Herzen^*im Kreis der Redlichen, in der Gemeinde.^pGroß sind die Werke des HERRN,^*erforschenswert für alle, die sich an ihnen freuen.^KV^PHoheit und Pracht ist sein Walten,^*seine Gerechtigkeit hat Bestand für immer.^pEin Gedächtnis seiner Wunder hat er gestiftet,^*der HERR ist gnädig und barmherzig.^KV^PSpeise gab er denen, die ihn fürchten,^*seines Bundes gedenkt er auf ewig.^pDie Macht seiner Werke hat er seinem Volk kundgetan,^*um ihm das Erbe der Völker zu geben."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "7,23-36",
@@ -4351,7 +4351,7 @@
       }
     },
     "28": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "10,6-22",
@@ -4367,7 +4367,7 @@
           "patr_resp3": "Mein Gott, meine Feste, in der ich mich berge!"
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "11,10-28",
@@ -4389,7 +4389,7 @@
           "ms_aps_text": "Lobet, ihr Knechte des HERRN,^*lobt den Namen des HERRN!^pDer Name des HERRN sei gepriesen^*von nun an bis in Ewigkeit.^KV^PVom Aufgang der Sonne bis zu ihrem Untergang^*sei gelobt der Name des HERRN.^pErhaben ist der HERR über alle Völker,^*über den Himmeln ist seine Herrlichkeit.^KV^PWer ist wie der HERR, unser Gott,^+der hinabschaut in die Tiefe,^*auf Himmel und Erde?^pDen Geringen richtet er auf aus dem Staub,^*aus dem Schmutz erhebt er den Armen."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "14,20 – 15,10",
@@ -4411,7 +4411,7 @@
           "ms_aps_text": "Es°komme zu mir, HERR, deine Liebe,^*nach deinem Spruch die Rettung durch dich.^pEntziehe niemals meinem Mund das Wort der Treue,^*denn auf deine Entscheide warte ich!^KV^PIch will deine Weisung beständig beachten,^*auf immer und ewig.^pIch schreite hinaus ins Weite,^*denn deine Befehle suche ich.^KV^PIch ergötze mich an deinen Geboten,^*die ich liebe.^pIch erhebe meine Hände zu deinen Geboten, die ich liebe,^*ich will nachsinnen über deine Gesetze."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "15,11-20",
@@ -4433,7 +4433,7 @@
           "ms_aps_text": "Wohl dem Mann, der nicht dem Rat der Frevler folgt, +^pnicht auf dem Weg der Sünder geht,^*nicht im Kreis der Spötter sitzt,^Psondern Freude hat an der Weisung des Herrn,^*über seine Weisung nachsinnt bei Tag und bei Nacht.^KV^PEr°ist wie ein Baum, der an Wasserbächen gepflanzt ist, +^pder zur rechten Zeit seine Frucht bringt^*und dessen Blätter nicht welken.^PAlles, was er tut,^*wird ihm gut gelingen.^KV^PNicht so die Frevler:^*Sie sind wie Spreu, die der Wind verweht.^PDenn der Herr kennt den Weg der Gerechten,^*der Weg der Frevler aber führt in den Abgrund."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "16,24 – 17,10",
@@ -4455,7 +4455,7 @@
           "ms_aps_text": "Singt dem Herrn ein neues Lied;^*denn er hat wunderbare Taten vollbracht.^PEr°hat mit seiner Rechten geholfen^*und mit seinem heiligen Arm.^KV^PDer Herr hat sein Heil bekannt gemacht^*und sein gerechtes Wirken enthüllt vor den Augen der Völker.^PEr°dachte an seine Huld^*und an seine Treue zum Hause Israel.^KV^PAlle Enden der Erde^*sahen das Heil unsres Gottes.^PJauchzt vor dem Herrn, alle Länder der Erde,^*freut euch, jubelt und singt!^KV^PSpielt dem Herrn auf der Harfe,^*auf der Harfe zu lautem Gesang!^PZum Schall der Trompeten und Hörner^*jauchzt vor dem Herrn, dem König!"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "17,11-32",
@@ -4477,7 +4477,7 @@
           "ms_aps_text": "Jubelt im HERRN, ihr Gerechten,^*den Redlichen ziemt der Lobgesang.^pPreist den HERRN auf der Leier,^*auf der zehnsaitigen Harfe spielt ihm!^KV^PDas Wort des HERRN ist redlich,^*all sein Tun ist verlässlich.^pEr°liebt Gerechtigkeit und Recht,^*erfüllt von der Huld des HERRN ist die Erde.^KV^PSelig die Nation, deren Gott der HERR ist,^*das Volk, das er sich zum Erbteil erwählt hat.^pDer HERR blickt herab vom Himmel,^*er sieht alle Menschen."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "24,1-34",
@@ -4501,7 +4501,7 @@
       }
     },
     "29": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "26,1-4.13-23",
@@ -4512,7 +4512,7 @@
           "patr_text": "j-29-0"
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "27,25 – 28,9",
@@ -4534,7 +4534,7 @@
           "ms_aps_text": "Dient dem HERRN mit Freude!^*Kommt vor sein Angesicht mit Jubel!^pErkennt: Der HERR allein ist Gott.^+Er°hat uns gemacht, wir sind sein Eigentum,^*sein Volk und die Herde seiner Weide.^KV^PKommt mit Dank durch seine Tore,^+mit Lobgesang in seine Höfe!^*Dankt ihm, preist seinen Namen!^pDenn der HERR ist gut,^+ewig währt seine Huld^*und von Geschlecht zu Geschlecht seine Treue."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "29,1-17; 31,1-4",
@@ -4556,7 +4556,7 @@
           "ms_aps_text": "Ich will hören, was Gott redet:^+Frieden verkündet der HERR seinem Volk und seinen Frommen,^*sie sollen sich nicht zur Torheit wenden.^pFürwahr, sein Heil ist denen nahe, die ihn fürchten,^*seine Herrlichkeit wohne in unserm Land.^KV^PEs°begegnen einander Huld und Treue;^*Gerechtigkeit und Friede küssen sich.^pTreue sprosst aus der Erde hervor;^*Gerechtigkeit blickt vom Himmel hernieder.^KV^PJa, der HERR gibt Gutes^*und unser Land gibt seinen Ertrag.^pGerechtigkeit geht vor ihm her^*und bahnt den Weg seiner Schritte."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "35,1-22",
@@ -4578,7 +4578,7 @@
           "ms_aps_text": "Siehe, Gott ist mein Heil;^*ich vertraue und erschrecke nicht.^pDenn meine Stärke und mein Lied ist Gott, der HERR.^*Er°wurde mir zum Heil.^KV^PIhr werdet Wasser freudig schöpfen^*aus den Quellen des Heiles.^pDankt dem HERRN! Ruft seinen Namen an!^+Macht unter den Völkern seine Taten bekannt,^*verkündet: Sein Name ist erhaben!^KV^PSinget dem HERRN, denn Überragendes hat er vollbracht;^*bekannt gemacht sei dies auf der ganzen Erde.^pJauchzt und jubelt, ihr Bewohner Zions;^*denn groß ist in eurer Mitte der Heilige Israels."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "38,25.28 – 39,14",
@@ -4600,7 +4600,7 @@
           "ms_aps_text": "Jubelt im HERRN, ihr Gerechten,^*den Redlichen ziemt der Lobgesang.^pPreist den HERRN auf der Leier,^*auf der zehnsaitigen Harfe spielt ihm!^KV^PDenn das Wort des HERRN ist redlich,^*all sein Tun ist verlässlich.^pEr°liebt Gerechtigkeit und Recht,^*erfüllt von der Huld des HERRN ist die Erde.^KV^PDer Ratschluss des HERRN bleibt ewig bestehen,^*die Pläne seines Herzens durch alle Geschlechter.^pSelig die Nation, deren Gott der HERR ist,^*das Volk, das er sich zum Erbteil erwählt hat.^KV^PSiehe, das Auge des HERRN ruht auf denen, die ihn fürchten,^*die seine Huld erwarten,^pdass er ihre Seele dem Tod entreiße^*und, wenn sie hungern, sie am Leben erhalte."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "42,15-25; 43,29-33",
@@ -4622,7 +4622,7 @@
           "ms_aps_text": "Dem HERRN gehört die Erde und was sie erfüllt,^*der Erdkreis und seine Bewohner.^pDenn er hat ihn auf Meere gegründet,^*ihn über Strömen befestigt.^KV^PWer darf hinaufziehn zum Berg des HERRN,^*wer darf stehn an seiner heiligen Stätte?^pDer unschuldige Hände hat und ein reines Herz,^+der seine Seele nicht an Nichtiges hängt^*und keinen trügerischen Eid geschworen hat.^KV^PEr°wird Segen empfangen vom HERRN^*und Gerechtigkeit vom Gott seines Heils.^pDas ist das Geschlecht, das nach ihm fragt,^*die dein Angesicht suchen, Jakob."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "51,1-2",
@@ -4646,7 +4646,7 @@
       }
     },
     "30": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "1,1-15",
@@ -4662,7 +4662,7 @@
           "patr_resp3": "Herr, Gott, König des Himmels und der Erde, schau auf unsere Niedrigkeit."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "1,16 – 2,1a.10-24",
@@ -4684,7 +4684,7 @@
           "ms_aps_text": "Selig der Mann, der nicht nach dem Rat der Frevler geht,^+nicht auf dem Weg der Sünder steht,^*nicht im Kreis der Spötter sitzt,^psondern sein Gefallen hat an der Weisung des HERRN,^*bei Tag und bei Nacht über seine Weisung nachsinnt.^KV^PEr°ist wie ein Baum, gepflanzt an Bächen voll Wasser,^+der zur rechten Zeit seine Frucht bringt^*und dessen Blätter nicht welken.^pAlles, was er tut,^*es wird ihm gelingen.^KV^PNicht so die Frevler:^*Sie sind wie Spreu, die der Wind verweht.^pDenn der HERR kennt den Weg der Gerechten,^*der Weg der Frevler aber verliert sich."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "3,1-19",
@@ -4706,7 +4706,7 @@
           "ms_aps_text": "Wohl dem Mann, der den Herrn fürchtet und ehrt^*und der auf seinen Wegen geht!^PWas deine Hände erwarben, kannst du genießen;^*wohl dir, es wird dir gut ergehn.^KV^PWie ein fruchtbarer Weinstock ist deine Frau^*drinnen in deinem Haus.^PWie junge Ölbäume sind deine Kinder^*rings um deinen Tisch.^KV^PSo wird der Mann gesegnet,^*der den Herrn fürchtet und ehrt.^PEs°segne dich der Herr vom Zion her.^*Du sollst dein Leben lang das Glück Jerusalems schauen."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "4,1-20",
@@ -4728,7 +4728,7 @@
           "ms_aps_text": "Danken sollen dir, HERR, all deine Werke,^*deine Frommen sollen dich preisen.^pVon der Herrlichkeit deines Königtums sollen sie reden,^*von deiner Macht sollen sie sprechen.^KV^PSie sollen den Menschen bekannt machen seine machtvollen Taten^*und die glanzvolle Herrlichkeit seines Königtums.^pDein Königtum ist ein Königtum aller Zeiten,^*von Geschlecht zu Geschlecht währt deine Herrschaft.^KV^PTreu ist der HERR in seinen Reden,^*und heilig in all seinen Werken.^pDer HERR stützt alle, die fallen,^*er richtet alle auf, die gebeugt sind."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "5,1-23",
@@ -4750,7 +4750,7 @@
           "ms_aps_text": "Gepriesen sei der HERR, mein Fels,^*der meine Hände den Kampf lehrt, meine Finger den Krieg!^pEr, meine Huld und meine Festung,^+meine Burg und mein Retter,^*mein Schild, dem ich vertraue.^KV^PGott, ein neues Lied will ich dir singen,^*auf der zehnsaitigen Harfe will ich dir spielen,^pdir, der den Königen Sieg verleiht,^*der David, seinen Knecht, vom Schwert des Unheils befreit."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "6,1-25",
@@ -4772,7 +4772,7 @@
           "ms_aps_text": "Dem HERRN will ich danken mit ganzem Herzen^*im Kreis der Redlichen, in der Gemeinde.^pGroß sind die Werke des HERRN,^*erforschenswert für alle, die sich an ihnen freuen.^KV^PHoheit und Pracht ist sein Walten,^*seine Gerechtigkeit hat Bestand für immer.^pEin Gedächtnis seiner Wunder hat er gestiftet,^*der HERR ist gnädig und barmherzig.^KV^PSpeise gab er denen, die ihn fürchten,^*seines Bundes gedenkt er auf ewig.^pDie Macht seiner Werke hat er seinem Volk kundgetan,^*um ihm das Erbe der Völker zu geben."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "7,15-30",
@@ -4796,7 +4796,7 @@
       }
     },
     "31": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "8,1-21",
@@ -4812,7 +4812,7 @@
           "patr_resp3": "Die Gerechtigkeit blühe auf in seinen Tagen und großer Friede."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "9,1-19",
@@ -4834,7 +4834,7 @@
           "ms_aps_text": "HERR, mein Herz überhebt sich nicht,^*nicht hochmütig blicken meine Augen,^pich gehe nicht um mit großen Dingen,^*mit Dingen, die mir nicht begreiflich sind.^KV^PVielmehr habe ich besänftigt, habe zur Ruhe gebracht meine Seele.^+Wie ein gestilltes Kind bei seiner Mutter,^*wie das gestillte Kind, so ist meine Seele in mir.^pIsrael, warte auf den HERRN^*von nun an bis in Ewigkeit!"
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "10,1 – 11,4",
@@ -4856,7 +4856,7 @@
           "ms_aps_text": "Von dir kommt mein Lobpreis in großer Versammlung,^*ich erfülle mein Gelübde vor denen, die Gott fürchten.^pDie Armen sollen essen und sich sättigen;^+den HERRN sollen loben, die ihn suchen.^*Aufleben soll euer Herz für immer.^KV^PAlle Enden der Erde sollen daran denken^+und sich zum HERRN bekehren:^*Vor dir sollen sich niederwerfen alle Stämme der Nationen.^pDenn dem HERRN gehört das Königtum;^*er herrscht über die Nationen.^KV^PNachkommen werden ihm dienen.^*Vom Herrn wird man dem Geschlecht erzählen, das kommen wird.^pSeine Heilstat verkündet man einem Volk, das noch geboren wird:^*Ja, er hat es getan."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "11,20b – 12.2.11b-19",
@@ -4878,7 +4878,7 @@
           "ms_aps_text": "Der HERR ist mein Licht und mein Heil:^*Vor wem sollte ich mich fürchten?^pDer HERR ist die Zuflucht meines Lebens:^*Vor wem sollte mir bangen?^KV^PEines habe ich vom HERRN erfragt, dieses erbitte ich:^*im Haus des HERRN zu wohnen alle Tage meines Lebens;^pdie Freundlichkeit des HERRN zu schauen^*und nachzusinnen in seinem Tempel.^KV^PIch bin gewiss, zu schauen^*die Güte des HERRN im Land der Lebenden.^pHoffe auf den HERRN,^+sei stark und fest sei dein Herz!^*Und hoffe auf den HERRN!"
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "13,1-10; 14,15-21; 15,1-6",
@@ -4900,7 +4900,7 @@
           "ms_aps_text": "Singt dem Herrn und spielt ihm,^*sinnt nach über all seine Wunder!^pRühmt euch seines heiligen Namens!^*Die den HERRN suchen, sollen sich von Herzen freuen.^KV^PFragt nach dem HERRN und seiner Macht,^*sucht sein Angesicht allezeit!^pGedenkt der Wunder, die er getan hat,^*seiner Zeichen und der Beschlüsse seines Mundes!^KV^PIhr Nachkommen seines Knechtes Abraham,^*ihr Kinder Jakobs, die er erwählt hat.^pEr, der HERR, ist unser Gott.^*Auf der ganzen Erde gelten seine Entscheide."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "16,1-13.20-26",
@@ -4922,7 +4922,7 @@
           "ms_aps_text": "Ich freute mich, als man mir sagte:^*„Zum Haus des HERRN wollen wir gehen.“^pSchon stehen unsere Füße in deinen Toren, Jerusalem:^+Jerusalem, als Stadt erbaut,^*die fest in sich gefügt ist.^KV^PDorthin zogen die Stämme hinauf, die Stämme des HERRN,^+wie es Gebot ist für Israel,^*den Namen des HERRN zu preisen.^pDenn dort stehen Throne für das Gericht,^*die Throne des Hauses David."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "18,1-16; 19,4-9",
@@ -4946,7 +4946,7 @@
       }
     },
     "32": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Makkabäer.",
           "les_stelle": "1,1-25",
@@ -4962,7 +4962,7 @@
           "patr_resp3": "Gott, du Schöpfer des Alls, furchtbar und stark, gerecht und voll Erbarmen."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Makkabäer.",
           "les_stelle": "1,43-64",
@@ -4984,7 +4984,7 @@
           "ms_aps_text": "Dem HERRN gehört die Erde und was sie erfüllt,^*der Erdkreis und seine Bewohner.^pDenn er hat ihn auf Meere gegründet,^*ihn über Strömen befestigt.^KV^PWer darf hinaufziehn zum Berg des HERRN,^*wer darf stehn an seiner heiligen Stätte?^pDer unschuldige Hände hat und ein reines Herz,^+der seine Seele nicht an Nichtiges hängt^*und keinen trügerischen Eid geschworen hat.^KV^PEr°wird Segen empfangen vom HERRN^*und Gerechtigkeit vom Gott seines Heils.^pDas ist das Geschlecht, das nach ihm fragt,^*die dein Angesicht suchen, Jakob."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Makkabäer.",
           "les_stelle": "6,12-31",
@@ -5006,7 +5006,7 @@
           "ms_aps_text": "Vertrau auf den HERRN und tue das Gute,^*wohne im Land und hüte die Treue!^pHabe deine Lust am HERRN!^*So wird er dir geben, was dein Herz begehrt.^KV^PDer HERR kennt die Tage der Bewährten,^*ihr Erbe hat ewig Bestand.^pDer HERR festigt die Schritte des Menschen,^*an seinem Weg hat er Gefallen.^KV^PMeide das Böse und tue das Gute,^*so bleibst du wohnen für immer.^pDie Gerechten werden das Land besitzen^*und darin wohnen für alle Zeiten."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Makkabäer.",
           "les_stelle": "7,1-19",
@@ -5028,7 +5028,7 @@
           "ms_aps_text": "Der HERR ist mein Hirt, nichts wird mir fehlen.^+Er°lässt mich lagern auf grünen Auen^*und führt mich zum Ruheplatz am Wasser.^pMeine Lebenskraft bringt er zurück.^*Er°führt mich auf Pfaden der Gerechtigkeit, getreu seinem Namen.^KV^PAuch wenn ich gehe im finsteren Tal,^*ich fürchte kein Unheil;^pdenn du bist bei mir,^*dein Stock und dein Stab, sie trösten mich.^KV^PDu deckst mir den Tisch^*vor den Augen meiner Feinde.^pDu hast mein Haupt mit Öl gesalbt,^*übervoll ist mein Becher.^KV^PJa, Güte und Huld^*werden mir folgen mein Leben lang^pund heimkehren werde ich ins Haus des HERRN^*für lange Zeiten."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Makkabäer.",
           "les_stelle": "7,20-41",
@@ -5050,7 +5050,7 @@
           "ms_aps_text": "Der HERR ist es, der Himmel und Erde erschafft,^+das Meer und alles, was in ihm ist.^*Er°hält die Treue auf ewig.^pRecht schafft er den Unterdrückten,^+Brot gibt er den Hungernden,^*der HERR befreit die Gefangenen.^KV^PDer HERR öffnet die Augen der Blinden,^+der HERR richtet auf die Gebeugten,^*der HERR liebt die Gerechten.^pDer HERR beschützt die Fremden,^*er hilft auf den Waisen und Witwen.^KV^PDer HERR beschützt die Fremden,^*doch den Weg der Frevler krümmt er.^pDer HERR ist König auf ewig,^*dein Gott, Zion, durch alle Geschlechter."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Makkabäer.",
           "les_stelle": "2,1.15-28.42-50.65-70",
@@ -5072,7 +5072,7 @@
           "ms_aps_text": "Selig, deren Weg ohne Tadel ist,^*die gehen nach der Weisung des HERRN.^pSelig, die seine Zeugnisse bewahren,^*ihn suchen mit ganzem Herzen.^KV^PIch suche dich mit ganzem Herzen.^*Lass mich nicht abirren von deinen Geboten!^pIch barg deinen Spruch in meinem Herzen,^*damit ich gegen dich nicht sündige.^KV^PHandle an deinem Knecht, so werde ich leben.^*Ich will dein Wort beachten.^pÖffne mir die Augen, dass ich schaue^*die Wunder deiner Weisung!"
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Makkabäer.",
           "les_stelle": "3,1-26",
@@ -5096,7 +5096,7 @@
       }
     },
     "33": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Makkabäer.",
           "les_stelle": "4,36-59",
@@ -5112,7 +5112,7 @@
           "patr_resp3": "Achtet darauf, dass der Feind nicht jemand von euch erschlafft vorfindet und ihn seiner Rüstung beraubt."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem zweiten Buch der Makkabäer.",
           "les_stelle": "12,32-45",
@@ -5134,7 +5134,7 @@
           "ms_aps_text": "Selig der Mann, der nicht nach dem Rat der Frevler geht,^+nicht auf dem Weg der Sünder steht,^*nicht im Kreis der Spötter sitzt,^psondern sein Gefallen hat an der Weisung des HERRN,^*bei Tag und bei Nacht über seine Weisung nachsinnt.^KV^PEr°ist wie ein Baum, gepflanzt an Bächen voll Wasser,^+der zur rechten Zeit seine Frucht bringt^*und dessen Blätter nicht welken.^pAlles, was er tut,^*es wird ihm gelingen.^KV^PNicht so die Frevler:^*Sie sind wie Spreu, die der Wind verweht.^pDenn der HERR kennt den Weg der Gerechten,^*der Weg der Frevler aber verliert sich."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Makkabäer.",
           "les_stelle": "6,1-17",
@@ -5156,7 +5156,7 @@
           "ms_aps_text": "Der makellos lebt und das Rechte tut,^+der von Herzen die Wahrheit sagt,^*der mit seiner Zunge nicht verleumdet hat,^pder seinem Nächsten nichts Böses tat^*und keine Schmach auf seinen Nachbarn gehäuft hat.^KV^PDer Verworfene ist in seinen Augen verachtet,^*aber die den HERRN fürchten, hält er in Ehren.^pEr°wird nicht ändern,^*was er zum eigenen Schaden geschworen hat.^KV^PSein Geld hat er nicht auf Wucher verliehen^*und gegen den Schuldlosen nahm er keine Bestechung an.^pWer das tut,^*der wird niemals wanken."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem ersten Buch der Makkabäer.",
           "les_stelle": "9,1-22",
@@ -5178,7 +5178,7 @@
           "ms_aps_text": "Lobet Gott in seinem Heiligtum,^*lobt ihn in seiner mächtigen Feste!^pLobt ihn wegen seiner machtvollen Taten,^*lobt ihn nach der Fülle seiner Größe!^KV^PLobt ihn mit dem Schall des Widderhorns,^*lobt ihn mit Harfe und Leier!^pLobt ihn mit Trommel und Reigentanz,^*lobt ihn mit Saiten und Flöte!^KV^PLobt ihn mit tönenden Zimbeln,^*lobt ihn mit schallenden Zimbeln!^pAlles, was atmet,^*lobe den HERRN."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Daniel.",
           "les_stelle": "1,1-21",
@@ -5200,7 +5200,7 @@
           "ms_aps_text": "Singet dem HERRN ein neues Lied,^*sein Lob in der Versammlung der Frommen!^pIsrael soll sich freuen über seinen Schöpfer,^*die Kinder Zions sollen jubeln über ihren König.^KV^PSeinen Namen sollen sie loben mit Reigentanz,^*mit Trommel und Leier ihm spielen.^pDenn der HERR hat an seinem Volk Gefallen,^*er krönt die Gebeugten mit Rettung.^KV^PIn Herrlichkeit sollen die Frommen frohlocken,^*sie sollen jauchzen auf ihren Lagern,^pHochgesänge auf Gott in ihrer Kehle,^*Lichtglanz ist das all seinen Frommen."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Daniel.",
           "les_stelle": "2,26-47",
@@ -5222,7 +5222,7 @@
           "ms_aps_text": "Am Weg deiner Zeugnisse habe ich Freude,^*wie an jeglichem Reichtum.^pDeine Zeugnisse sind mein Ergötzen,^*sie sind meine Berater.^KV^PGut ist für mich die Weisung deines Mundes,^*mehr als große Mengen von Gold und Silber.^pWie süß ist dein Spruch meinem Gaumen,^*meinem Mund ist er süßer als Honig.^KV^PDeine Zeugnisse sind auf ewig mein Erbland,^*denn sie sind das Entzücken meines Herzens.^pMeinen Mund tat ich auf und lechzte,^*nach deinen Geboten habe ich Verlangen."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Daniel.",
           "les_stelle": "3,8-12.19-23.46.91-97",
@@ -5246,7 +5246,7 @@
       }
     },
     "34": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Daniel.",
           "les_stelle": "7,1-17.23-27",
@@ -5262,7 +5262,7 @@
           "patr_resp3": "Alle Völker werden vor ihm niederfallen."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Daniel.",
           "les_stelle": "5,1-2.5-9.13a.14-17.25-30",
@@ -5284,7 +5284,7 @@
           "ms_aps_text": "Dem HERRN gehört die Erde und was sie erfüllt,^*der Erdkreis und seine Bewohner.^pDenn er hat ihn auf Meere gegründet,^*ihn über Strömen befestigt.^KV^PWer darf hinaufziehn zum Berg des HERRN,^*wer darf stehn an seiner heiligen Stätte?^pDer unschuldige Hände hat und ein reines Herz,^+der seine Seele nicht an Nichtiges hängt^*und keinen trügerischen Eid geschworen hat.^KV^PEr°wird Segen empfangen vom HERRN^*und Gerechtigkeit vom Gott seines Heils.^pDas ist das Geschlecht, das nach ihm fragt,^*die dein Angesicht suchen, Jakob."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Daniel.",
           "les_stelle": "6,4-27",
@@ -5306,7 +5306,7 @@
           "ms_aps_text": "Verkündet bei den Nationen:^*Der HERR ist König!^pFest ist der Erdkreis gegründet, er wird nicht wanken.^*Er°richtet die Völker so, wie es recht ist.^KV^PDer Himmel freue sich, die Erde frohlocke,^*es brause das Meer und seine Fülle.^pEs°jauchze die Flur und was auf ihr wächst.^*Jubeln sollen alle Bäume des Waldes.^KV^PJubeln sollen alle vor dem HERRN, denn er kommt,^*denn er kommt, um die Erde zu richten.^pEr°richtet den Erdkreis in Gerechtigkeit^*und die Völker nach seiner Treue."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Daniel.",
           "les_stelle": "8,1-26",
@@ -5328,7 +5328,7 @@
           "ms_aps_text": "Singet dem HERRN ein neues Lied,^*denn er hat wunderbare Taten vollbracht!^pGeholfen hat ihm seine Rechte^*und sein heiliger Arm.^KV^PDer HERR hat sein Heil bekannt gemacht^*und sein gerechtes Wirken enthüllt vor den Augen der Völker.^pEr°gedachte seiner Huld^*und seiner Treue zum Hause Israel.^KV^PAlle Enden der Erde^*sahen das Heil unsres Gottes.^pJauchzet dem HERRN, alle Lande,^*freut euch, jubelt und singt!^KV^PEs°brause das Meer und seine Fülle,^*der Erdkreis und seine Bewohner.^pIn die Hände klatschen sollen die Ströme,^*die Berge sollen jubeln im Chor.^KV^PJubeln sollen alle vor dem HERRN, denn er kommt,^*um die Erde zu richten.^pEr°richtet den Erdkreis in Gerechtigkeit,^*die Völker so, wie es recht ist."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Daniel.",
           "les_stelle": "9,1-4.18-27",
@@ -5350,7 +5350,7 @@
           "ms_aps_text": "Dient dem HERRN mit Freude!^*Kommt vor sein Angesicht mit Jubel!^pErkennt: Der HERR allein ist Gott.^+Er°hat uns gemacht, wir sind sein Eigentum,^*sein Volk und die Herde seiner Weide.^KV^PKommt mit Dank durch seine Tore,^+mit Lobgesang in seine Höfe!^*Dankt ihm, preist seinen Namen!^pDenn der HERR ist gut,^+ewig währt seine Huld^*und von Geschlecht zu Geschlecht seine Treue."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Daniel.",
           "les_stelle": "10,1-21",
@@ -5372,7 +5372,7 @@
           "ms_aps_text": "Meine Seele verzehrt sich in Sehnsucht^*nach den Höfen des HERRN.^pMein Herz und mein Fleisch,^*sie jubeln dem lebendigen Gott entgegen.^KV^PAuch der Sperling fand ein Haus^*und die Schwalbe ein Nest, wohin sie ihre Jungen gelegt hat –^pdeine Altäre, HERR der Heerscharen,^*mein Gott und mein König.^KV^PSelig, die wohnen in deinem Haus,^*die dich allezeit loben.^pSelig die Menschen, die Kraft finden in dir;^*sie schreiten dahin mit wachsender Kraft."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Daniel.",
           "les_stelle": "12,1-13",
@@ -5398,12 +5398,12 @@
   },
   "k": {
     "1": {
-      "1": {
+      "1.0": {
         "Lesehore": {
           "patr_text": "k-1-1"
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Hohelied.",
           "les_stelle": "4,1a.8-5,1",
@@ -5419,7 +5419,7 @@
           "patr_resp3": "Du wirst einen Sohn gebären; dem sollst du den Namen Jesus geben."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Hohelied.",
           "les_stelle": "5,2.6-11a.15b-6,1",
@@ -5430,7 +5430,7 @@
           "patr_text": "k-1-3"
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Hohelied.",
           "les_stelle": "6,3-4.9-10;7,7",
@@ -5441,7 +5441,7 @@
           "patr_text": "k-1-4"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Hohelied.",
           "les_stelle": "7,11-14;8,4-7",
@@ -5452,7 +5452,23 @@
           "patr_text": "k-1-5"
         }
       },
-      "7": {
+      "5.6": {
+        "Lesehore": {
+          "les_buch": "Aus dem Buch Jesaja.",
+          "les_stelle": "49,1–9a",
+          "les_text": "^hDas zweite Lied vom Gottesknecht^pHört auf mich, ihr Inseln,^lmerkt auf, ihr Völker in der Ferne!^lDer Herr hat mich schon°im°Mutterleib°berufen;^lals ich noch im Schoß meiner Mutter war,^lhat er meinen Namen genannt.^lEr°machte meinen Mund zu°einem°scharfen°Schwert,^ler verbarg mich im Schatten seiner Hand.^lEr°machte mich zum spitzen Pfeil^lund steckte mich in seinen Köcher.^lEr°sagte zu mir:^lDu bist mein Knecht, Israel,^lan dem ich meine°Herrlichkeit°zeigen°will.^pIch aber sagte:^lVergeblich habe ich mich bemüht,^lhabe meine Kraft umsonst°und°nutzlos°vertan.^lAber mein Recht liegt beim Herrn^lund mein Lohn bei meinem Gott.^pJetzt aber hat der Herr gesprochen,^lder mich schon im Mutterleib zu°seinem°Knecht°gemacht°hat,^ldamit ich Jakob zu ihm heimführe^lund Israel bei ihm versammle.^lSo wurde ich in°den°Augen°des°Herrn°geehrt^lund mein Gott war meine Stärke.^pUnd er sagte:^lEs°ist zu wenig, dass°du°mein°Knecht°bist,^lnur um die Stämme Jakobs wieder°aufzurichten^lund die Verschonten Israels heimzuführen.^lIch mache dich zum Licht für die Völker;^ldamit mein Heil bis°an°das°Ende°der°Erde°reicht.^pSo spricht der Herr, der°Befreier°Israels, sein°Heiliger,^lzu dem tief verachteten Mann,^ldem Abscheu der Leute,^ldem Knecht der Tyrannen:^lKönige werden es sehen und°sich°erheben,^lFürsten werfen sich nieder,^lum des Herrn willen, der°treu°ist,^lum des Heiligen Israels willen, der°dich°erwählt°hat.^pSo spricht der Herr:^lZur Zeit der Gnade will°ich°dich°erhören,^lam Tag der Rettung dir helfen.^lIch habe dich geschaffen^lund dazu bestimmt, der°Bund°zu°sein°für°das°Volk,^laufzuhelfen dem Land^lund das verödete Erbe neu°zu°verteilen,^lden Gefangenen zu sagen: Kommt°heraus!,^lund denen, die in der Finsternis sind: Kommt°ans°Licht!",
+          "resp1": "Ich mache dich zum Licht für alle Völker;",
+          "resp2": "bis ans Ende der Erde soll man meine rettende Hilfe erfahren.",
+          "resp3": "Ich habe dich dazu bestimmt, den Gefangenen zu sagen: Kommt heraus!",
+          "patr_autor": "Matthias Joseph Scheeben (†°1888)",
+          "patr_werk": "Aus den „Mysterien des Christentums“.",
+          "patr_text": "^hMenschenwürde durch die Menschwerdung°Gottes^pAuch ohne die Inkarnation hätte Gott uns als seine Kinder annehmen und zu Brüdern seines natürlichen Sohnes der Gnade nach machen können. Denn Kinder Gottes sind wir allein schon dadurch, dass wir dem eingeborenen Sohne Gottes ähnlich sind durch die Teilnahme an seiner Natur.^pDurch die Inkarnation werden wir in Wahrheit der Person des Sohnes Gottes einverleibt und eingegliedert. Gott sieht uns nicht mehr bloß in der Würdigkeit unserer eigenen Person, sondern in seinem Sohne und seinen Sohn in uns; er sieht uns in einer wesenhaften Einheit und Verwandtschaft mit seinem Sohne; und dadurch sind wir vollkommen würdig, zu seinen Kindern angenommen zu werden.^pDie Kindschaft selbst ist daher auch durch Christus keine bloße Adoptivkindschaft mehr, da wir nicht als Fremde, sondern als Verwandte, als Glieder des eingeborenen Sohnes dieselbe erhalten und sie als ein Recht beanspruchen können.^pDie Gnade der Kindschaft in uns hat etwas von der natürlichen Sohnschaft Christi selbst, von der sie getragen wird. Weil wir nicht bloße Adoptivkinder, weil wir Glieder des natürlichen Sohnes sind, deshalb treten wir als solche auch wirklich mit in das persönliche Verhältnis ein, in welchem der Sohn Gottes zu seinem Vater steht.^pWir nennen in Wahrheit, nicht nur der Ähnlichkeit nach, den Vater des Wortes unsern Vater, und er ist es in der Tat durch ein und dasselbe Verhältnis, durch das er der Vater Christi ist. Er ist das auf ähnliche Weise, wie er auch durch dasselbe Verhältnis dem Gottmenschen in seiner Menschheit Vater ist, durch welches er Vater des ewigen Wortes ist.^pWir sind daher hier nicht bloße Brüder, angenommene Mitgenossen der Herrlichkeit und Hoheit, die dem ewigen Worte von Natur eignet, sondern auch gewissermaßen ein Sohn des Vaters mit ihm und in ihm, und gerade durch diese Einheit werden wir ihm auch ähnlich.",
+          "patr_resp1": "Das Wort ist Fleisch geworden;",
+          "patr_resp2": "wir haben seine Herrlichkeit gesehen.",
+          "patr_resp3": "Allen aber, die ihn aufnahmen, gab er Macht, Kinder Gottes zu werden."
+        }
+      },
+      "5.7": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "54,1-12",
@@ -5468,7 +5484,23 @@
           "patr_resp3": "Und das Wort ist Fleisch geworden."
         }
       },
-      "8": {
+      "7.0": {
+        "Lesehore": {
+          "les_buch": "Aus dem Buch Jesaja.",
+          "les_stelle": "54,1-12",
+          "les_text": "^hDer Segen Gottes für das Volk^pFreu dich, du Unfruchtbare, die°nie°gebar,^ldu, die nie in Wehen lag.^lBrich in Jubel aus, jauchze!^lDenn die Einsame hat°jetzt°viel°mehr°Söhne^lals°die°Vermählte, spricht°der°Herr.^lMach den Raum deines Zeltes weit,^lspann deine Zelttücher aus, ohne°zu°sparen.^lMach die Stricke lang und°die°Pflöcke°fest!^lDenn nach rechts und links breitest°du°dich°aus.^lDeine Nachkommen werden°Völker°beerben^lund verödete Städte besiedeln.^pFürchte dich nicht, du°wirst°nicht°beschämt;^lschäme dich nicht, du°wirst°nicht°enttäuscht.^lDenn die Schande in deiner Jugend wirst°du°vergessen,^lan die Schmach deiner Witwenschaft wirst°du°nicht°mehr°denken.^lDenn der Schöpfer ist dein Gemahl,^l„Herr der Heere“ ist sein Name.^lDer Heilige Israels ist dein Erlöser,^l„Gott der ganzen Erde“ wird er genannt.^lJa, der Herr hat dich gerufen^lals verlassene, bekümmerte Frau.^pKann man denn die Frau verstoßen,^ldie man in der Jugend geliebt hat?, spricht°dein°Gott.^lNur für eine kleine Weile habe°ich°dich°verlassen,^ldoch mit großem Erbarmen hole°ich°dich°heim.^lEinen Augenblick nur verbarg°ich°vor°dir°mein°Gesicht^lin aufwallendem Zorn;^laber mit ewiger Huld habe°ich°Erbarmen°mit°dir,^lspricht dein Erlöser, der Herr.^pWie in den Tagen Noachs soll°es°für°mich°sein:^lSo wie ich damals schwor,^ldass die Flut Noachs die°Erde°nie°mehr°überschwemmen°wird,^lso schwöre ich jetzt, dir°nie°mehr°zu°zürnen^lund dich nie mehr zu schelten.^lAuch wenn die Berge von°ihrem°Platz°weichen^lund die Hügel zu wanken beginnen –^lmeine Huld wird nie von dir weichen^lund der Bund meines Friedens nicht°wanken,^lspricht der Herr, der°Erbarmen°hat°mit°dir.^hDas neue Jerusalem^pDu Ärmste, vom Sturm Gepeitschte, die°ohne°Trost°ist,^lsieh her:^lIch selbst lege dir ein°Fundament°aus°Malachit^lund Grundmauern aus Saphir.^lAus Rubinen mache ich deine Zinnen,^laus Beryll deine Tore^lund alle deine Mauern aus°kostbaren°Steinen.^lAlle deine Söhne werden°Jünger°des°Herrn°sein^lund groß ist der Friede deiner Söhne.^lDu wirst auf Gerechtigkeit gegründet sein.^pDu bist fern von Bedrängnis,^ldenn du brauchst dich nicht mehr zu°fürchten^lund bist fern von Schrecken;^ler kommt an dich nicht heran.^lWenn dich jemand angreift, misslingt°es,^ldenn es geschieht ohne mich;^lwer dich angreift, fällt°im°Kampf°gegen°dich.^pIch habe den Schmied erschaffen,^lder das Kohlenfeuer entfacht und°Waffen°erzeugt,^lwie es seinem Handwerk entspricht.^lIch habe auch den, der vernichtet,^lerschaffen, damit er zerstört.^lKeine Waffe wird etwas ausrichten,^ldie man gegen dich schmiedet;^ljede Zunge, die°dich°vor°Gericht°verklagt,^lstrafst du Lügen.^lDas ist das Erbteil der Knechte des Herrn:^lVon mir kommt ihre Rettung – Spruch°des°Herrn.",
+          "resp1": "So spricht der Herr, der Erbarmen hat mit dir:",
+          "resp2": "meine Gnade wird nie von dir weichen.",
+          "resp3": "Auch wenn die Hügel zu wanken beginnen,",
+          "patr_autor": "Karl Adam (†°1966)",
+          "patr_werk": "Aus dem Buch „Christus°unser°Bruder“.",
+          "patr_text": "^hUnd das Wort ist Fleisch geworden^pGewiss ist Christus nach der Offenbarung wahrer Gott, als zweite Person der Gottheit Licht vom Lichte. Aber er ist auch wahrer Mensch, nicht bloß dem Vater und dem Heiligen Geist, sondern auch uns wesensgleich.^pJesus besitzt nicht nur das Wissen und Wollen Gottes, sondern auch ein rein menschliches Bewusstsein, einen rein menschlichen Willen, ein rein menschliches Gefühlsleben. Er°ist ganzer Mensch, wie er vollkommener Gott ist.^pSo ungeschmälert ist diese Menschennatur, dass ihre Vereinigung mit dem göttlichen „Wort“ nur in der Einheit der (göttlichen) Person gründet, das heißt: Im Geheimnis der Menschwerdung erfolgte nicht ohne weiteres auch eine Mitteilung des göttlichen Wesens und der göttlichen Eigenschaften an die Menschheit Christi. Diese Menschheit beharrt vielmehr auch nach ihrer Vereinigung mit dem göttlichen Wort in ihrer rein menschlichen Besonderheit.^pDarin liegt das Unfassbare, Überwältigende der Christusgestalt: Nicht dass die Menschheit in die Person des Wortes aufgenommen wurde, sondern genau gesprochen: dass Gott ganzer, voller Mensch wurde. Nicht der Aufstieg des Menschen zu Gott, sondern das Herabsteigen Gottes zum Menschen ist das Geheimnis. Nicht in der Gottwerdung eines Menschen, sondern in der Menschwerdung Gottes liegt das Wunder, das Ungeheuerliche. Das macht den Christen jubeln: „Und das Wort ist Fleisch geworden.“{1#Joh 1,14} „Er°entäußerte sich selbst, nahm die Natur des Knechtes an, ward den Menschen gleich und am Äußern wie ein Mensch erfunden.“{2#vgl.°Phil 2,7}^pWarum liegt in der Menschwerdung Gottes das Wesentliche, das Entscheidende? Weil erst in ihr der Wille Gottes, uns zu erlösen, leibhafte Gestalt angenommen hat. Es°ist keine Form der Erlösung denkbar, in der Gottes Liebeswille sich so anschaulich, so hinreißend, so wirksam hätte offenbaren können als in der Menschwerdung des ewigen Wortes.^lSo anschaulich – denn was gibt es Anschaulicheres als das Kind in der Krippe, als den Gekreuzigten, als den Auferstandenen?^lSo hinreißend – hätte Gott mehr tun können, als dass er seinen eingeborenen Sohn für uns dahingegeben hat?^lUnd so wirksam – denn indem Gott Mensch wurde, ist die Erlösung nicht bloß als Frohbotschaft angekündigt, sondern ist bereits zur frohen, leuchtenden Wirklichkeit geworden.^pWir haben wieder einen neuen Menschen unter uns, der mit reinem Herzen „Vater“ rufen kann und dem es vom Himmel entgegenruft: „Du bist mein geliebtes Kind.“ Indem er als „der Erstgeborene unter vielen Brüdern“{3#vgl.°Röm 8,29} sein Leben für uns hingab, erwarb er unser eigenes ewiges Leben.",
+          "patr_resp1": "Gott hat die Welt so geliebt, dass er seinen einzigen Sohn hingab,",
+          "patr_resp2": "damit jeder, der an ihn glaubt, nicht verlorengeht, sondern das ewige Leben hat.",
+          "patr_resp3": "Und das Wort ist Fleisch geworden."
+        }
+      },
+      "8.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "55,1-13",
@@ -5484,7 +5516,7 @@
           "patr_resp3": "Heiliger Vater, bewahre sie in deinem Namen, damit sie eins seien wie wir."
         }
       },
-      "9": {
+      "9.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "56,1-8",
@@ -5500,7 +5532,7 @@
           "patr_resp3": "Sie ist sein Leib und wird von ihm erfüllt, der das All ganz und gar beherrscht."
         }
       },
-      "10": {
+      "10.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "59,15-21",
@@ -5516,7 +5548,7 @@
           "patr_resp3": "Er°kommt nach mir, und ich bin nicht wert, die Riemen seiner Sandalen zu lösen."
         }
       },
-      "11": {
+      "11.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Baruch.",
           "les_stelle": "4,5-29",
@@ -5532,7 +5564,7 @@
           "patr_resp3": "Wenn dein Licht mir aufgeht, lebe ich wieder auf."
         }
       },
-      "12": {
+      "12.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Baruch.",
           "les_stelle": "4,30-5,9",
@@ -5547,36 +5579,10 @@
           "patr_resp2": "Wer in der Liebe bleibt, bleibt in Gott, und Gott bleibt in ihm.",
           "patr_resp3": "Die Liebe Gottes wurde unter uns dadurch offenbar, dass Gott seinen einzigen Sohn in die Welt gesandt hat, damit wir durch ihn leben."
         }
-      },
-      "16": {
-        "Lesehore": {
-          "les_buch": "Aus dem Buch Jesaja.",
-          "les_stelle": "49,1–9a",
-          "les_text": "^hDas zweite Lied vom Gottesknecht^pHört auf mich, ihr Inseln,^lmerkt auf, ihr Völker in der Ferne!^lDer Herr hat mich schon°im°Mutterleib°berufen;^lals ich noch im Schoß meiner Mutter war,^lhat er meinen Namen genannt.^lEr°machte meinen Mund zu°einem°scharfen°Schwert,^ler verbarg mich im Schatten seiner Hand.^lEr°machte mich zum spitzen Pfeil^lund steckte mich in seinen Köcher.^lEr°sagte zu mir:^lDu bist mein Knecht, Israel,^lan dem ich meine°Herrlichkeit°zeigen°will.^pIch aber sagte:^lVergeblich habe ich mich bemüht,^lhabe meine Kraft umsonst°und°nutzlos°vertan.^lAber mein Recht liegt beim Herrn^lund mein Lohn bei meinem Gott.^pJetzt aber hat der Herr gesprochen,^lder mich schon im Mutterleib zu°seinem°Knecht°gemacht°hat,^ldamit ich Jakob zu ihm heimführe^lund Israel bei ihm versammle.^lSo wurde ich in°den°Augen°des°Herrn°geehrt^lund mein Gott war meine Stärke.^pUnd er sagte:^lEs°ist zu wenig, dass°du°mein°Knecht°bist,^lnur um die Stämme Jakobs wieder°aufzurichten^lund die Verschonten Israels heimzuführen.^lIch mache dich zum Licht für die Völker;^ldamit mein Heil bis°an°das°Ende°der°Erde°reicht.^pSo spricht der Herr, der°Befreier°Israels, sein°Heiliger,^lzu dem tief verachteten Mann,^ldem Abscheu der Leute,^ldem Knecht der Tyrannen:^lKönige werden es sehen und°sich°erheben,^lFürsten werfen sich nieder,^lum des Herrn willen, der°treu°ist,^lum des Heiligen Israels willen, der°dich°erwählt°hat.^pSo spricht der Herr:^lZur Zeit der Gnade will°ich°dich°erhören,^lam Tag der Rettung dir helfen.^lIch habe dich geschaffen^lund dazu bestimmt, der°Bund°zu°sein°für°das°Volk,^laufzuhelfen dem Land^lund das verödete Erbe neu°zu°verteilen,^lden Gefangenen zu sagen: Kommt°heraus!,^lund denen, die in der Finsternis sind: Kommt°ans°Licht!",
-          "resp1": "Ich mache dich zum Licht für alle Völker;",
-          "resp2": "bis ans Ende der Erde soll man meine rettende Hilfe erfahren.",
-          "resp3": "Ich habe dich dazu bestimmt, den Gefangenen zu sagen: Kommt heraus!"
-        }
-      },
-      "17": {
-        "Lesehore": {
-          "les_buch": "Aus dem Buch Jesaja.",
-          "les_stelle": "54,1-12",
-          "les_text": "^hDer Segen Gottes für das Volk^pFreu dich, du Unfruchtbare, die°nie°gebar,^ldu, die nie in Wehen lag.^lBrich in Jubel aus, jauchze!^lDenn die Einsame hat°jetzt°viel°mehr°Söhne^lals°die°Vermählte, spricht°der°Herr.^lMach den Raum deines Zeltes weit,^lspann deine Zelttücher aus, ohne°zu°sparen.^lMach die Stricke lang und°die°Pflöcke°fest!^lDenn nach rechts und links breitest°du°dich°aus.^lDeine Nachkommen werden°Völker°beerben^lund verödete Städte besiedeln.^pFürchte dich nicht, du°wirst°nicht°beschämt;^lschäme dich nicht, du°wirst°nicht°enttäuscht.^lDenn die Schande in deiner Jugend wirst°du°vergessen,^lan die Schmach deiner Witwenschaft wirst°du°nicht°mehr°denken.^lDenn der Schöpfer ist dein Gemahl,^l„Herr der Heere“ ist sein Name.^lDer Heilige Israels ist dein Erlöser,^l„Gott der ganzen Erde“ wird er genannt.^lJa, der Herr hat dich gerufen^lals verlassene, bekümmerte Frau.^pKann man denn die Frau verstoßen,^ldie man in der Jugend geliebt hat?, spricht°dein°Gott.^lNur für eine kleine Weile habe°ich°dich°verlassen,^ldoch mit großem Erbarmen hole°ich°dich°heim.^lEinen Augenblick nur verbarg°ich°vor°dir°mein°Gesicht^lin aufwallendem Zorn;^laber mit ewiger Huld habe°ich°Erbarmen°mit°dir,^lspricht dein Erlöser, der Herr.^pWie in den Tagen Noachs soll°es°für°mich°sein:^lSo wie ich damals schwor,^ldass die Flut Noachs die°Erde°nie°mehr°überschwemmen°wird,^lso schwöre ich jetzt, dir°nie°mehr°zu°zürnen^lund dich nie mehr zu schelten.^lAuch wenn die Berge von°ihrem°Platz°weichen^lund die Hügel zu wanken beginnen –^lmeine Huld wird nie von dir weichen^lund der Bund meines Friedens nicht°wanken,^lspricht der Herr, der°Erbarmen°hat°mit°dir.^hDas neue Jerusalem^pDu Ärmste, vom Sturm Gepeitschte, die°ohne°Trost°ist,^lsieh her:^lIch selbst lege dir ein°Fundament°aus°Malachit^lund Grundmauern aus Saphir.^lAus Rubinen mache ich deine Zinnen,^laus Beryll deine Tore^lund alle deine Mauern aus°kostbaren°Steinen.^lAlle deine Söhne werden°Jünger°des°Herrn°sein^lund groß ist der Friede deiner Söhne.^lDu wirst auf Gerechtigkeit gegründet sein.^pDu bist fern von Bedrängnis,^ldenn du brauchst dich nicht mehr zu°fürchten^lund bist fern von Schrecken;^ler kommt an dich nicht heran.^lWenn dich jemand angreift, misslingt°es,^ldenn es geschieht ohne mich;^lwer dich angreift, fällt°im°Kampf°gegen°dich.^pIch habe den Schmied erschaffen,^lder das Kohlenfeuer entfacht und°Waffen°erzeugt,^lwie es seinem Handwerk entspricht.^lIch habe auch den, der vernichtet,^lerschaffen, damit er zerstört.^lKeine Waffe wird etwas ausrichten,^ldie man gegen dich schmiedet;^ljede Zunge, die°dich°vor°Gericht°verklagt,^lstrafst du Lügen.^lDas ist das Erbteil der Knechte des Herrn:^lVon mir kommt ihre Rettung – Spruch°des°Herrn.",
-          "resp1": "So spricht der Herr, der Erbarmen hat mit dir:",
-          "resp2": "meine Gnade wird nie von dir weichen.",
-          "resp3": "Auch wenn die Hügel zu wanken beginnen,",
-          "patr_autor": "Karl Adam (†°1966)",
-          "patr_werk": "Aus dem Buch „Christus°unser°Bruder“.",
-          "patr_text": "^hUnd das Wort ist Fleisch geworden^pGewiss ist Christus nach der Offenbarung wahrer Gott, als zweite Person der Gottheit Licht vom Lichte. Aber er ist auch wahrer Mensch, nicht bloß dem Vater und dem Heiligen Geist, sondern auch uns wesensgleich.^pJesus besitzt nicht nur das Wissen und Wollen Gottes, sondern auch ein rein menschliches Bewusstsein, einen rein menschlichen Willen, ein rein menschliches Gefühlsleben. Er°ist ganzer Mensch, wie er vollkommener Gott ist.^pSo ungeschmälert ist diese Menschennatur, dass ihre Vereinigung mit dem göttlichen „Wort“ nur in der Einheit der (göttlichen) Person gründet, das heißt: Im Geheimnis der Menschwerdung erfolgte nicht ohne weiteres auch eine Mitteilung des göttlichen Wesens und der göttlichen Eigenschaften an die Menschheit Christi. Diese Menschheit beharrt vielmehr auch nach ihrer Vereinigung mit dem göttlichen Wort in ihrer rein menschlichen Besonderheit.^pDarin liegt das Unfassbare, Überwältigende der Christusgestalt: Nicht dass die Menschheit in die Person des Wortes aufgenommen wurde, sondern genau gesprochen: dass Gott ganzer, voller Mensch wurde. Nicht der Aufstieg des Menschen zu Gott, sondern das Herabsteigen Gottes zum Menschen ist das Geheimnis. Nicht in der Gottwerdung eines Menschen, sondern in der Menschwerdung Gottes liegt das Wunder, das Ungeheuerliche. Das macht den Christen jubeln: „Und das Wort ist Fleisch geworden.“{1#Joh 1,14} „Er°entäußerte sich selbst, nahm die Natur des Knechtes an, ward den Menschen gleich und am Äußern wie ein Mensch erfunden.“{2#vgl.°Phil 2,7}^pWarum liegt in der Menschwerdung Gottes das Wesentliche, das Entscheidende? Weil erst in ihr der Wille Gottes, uns zu erlösen, leibhafte Gestalt angenommen hat. Es°ist keine Form der Erlösung denkbar, in der Gottes Liebeswille sich so anschaulich, so hinreißend, so wirksam hätte offenbaren können als in der Menschwerdung des ewigen Wortes.^lSo anschaulich – denn was gibt es Anschaulicheres als das Kind in der Krippe, als den Gekreuzigten, als den Auferstandenen?^lSo hinreißend – hätte Gott mehr tun können, als dass er seinen eingeborenen Sohn für uns dahingegeben hat?^lUnd so wirksam – denn indem Gott Mensch wurde, ist die Erlösung nicht bloß als Frohbotschaft angekündigt, sondern ist bereits zur frohen, leuchtenden Wirklichkeit geworden.^pWir haben wieder einen neuen Menschen unter uns, der mit reinem Herzen „Vater“ rufen kann und dem es vom Himmel entgegenruft: „Du bist mein geliebtes Kind.“ Indem er als „der Erstgeborene unter vielen Brüdern“{3#vgl.°Röm 8,29} sein Leben für uns hingab, erwarb er unser eigenes ewiges Leben.",
-          "patr_resp1": "Gott hat die Welt so geliebt, dass er seinen einzigen Sohn hingab,",
-          "patr_resp2": "damit jeder, der an ihn glaubt, nicht verlorengeht, sondern das ewige Leben hat.",
-          "patr_resp3": "Und das Wort ist Fleisch geworden."
-        }
       }
     },
     "12": {
-      "17": {
+      "17.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "45,1-13",
@@ -5592,7 +5598,7 @@
           "patr_resp3": "Der Herr wird ihm den Thron seines Vaters David geben, und er wird über das Haus Jakobs herrschen in Ewigkeit."
         }
       },
-      "18": {
+      "18.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "46,1-13",
@@ -5608,7 +5614,7 @@
           "patr_resp3": "Man gibt ihm den Namen: Wunderbarer Ratgeber, starker Gott, Friedensfürst und Vater der kommenden Welt."
         }
       },
-      "19": {
+      "19.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "47,1.3b-15",
@@ -5624,7 +5630,7 @@
           "patr_resp3": "Meldet es und bringt es zu Gehör, sprecht und ruft:"
         }
       },
-      "20": {
+      "20.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "48,1-11",
@@ -5640,7 +5646,7 @@
           "patr_resp3": "Du wirst einen Sohn gebären, aber deine Jungfräulichkeit wird nicht getrübt. Du wirst Mutter und bleibst doch unversehrt."
         }
       },
-      "21": {
+      "21.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "48,12-21; 49,9b-13",
@@ -5656,7 +5662,7 @@
           "patr_resp3": "Was kann uns scheiden von der Liebe Christi?"
         }
       },
-      "22": {
+      "22.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "49,14 – 50,1",
@@ -5667,7 +5673,7 @@
           "patr_text": "k-12-22"
         }
       },
-      "23": {
+      "23.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "51,1-11",
@@ -5678,7 +5684,7 @@
           "patr_text": "k-12-23"
         }
       },
-      "24": {
+      "24.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jesaja.",
           "les_stelle": "51,17 – 52,2.7-10",
@@ -5689,7 +5695,7 @@
           "patr_text": "k-12-24"
         }
       },
-      "29": {
+      "29.0": {
         "Lesehore": {
           "les_buch": "Aus dem Hohelied.",
           "les_stelle": "1,1-8",
@@ -5705,7 +5711,7 @@
           "patr_resp3": "Wer meine Gebote hat und sie hält, der ist es, der mich liebt."
         }
       },
-      "30": {
+      "30.0": {
         "Lesehore": {
           "les_buch": "Aus dem Hohelied.",
           "les_stelle": "1,12-2,7",
@@ -5721,7 +5727,7 @@
           "patr_resp3": "Die kinderlos war, lässt er im Hause wohnen als Mutter, froh ihrer Kinder."
         }
       },
-      "31": {
+      "31.0": {
         "Lesehore": {
           "les_buch": "Aus dem Hohelied.",
           "les_stelle": "2,8-3,5",
@@ -5736,10 +5742,10 @@
   },
   "o": {
     "1": {
-      "0": {
+      "0.0": {
         "Lesehore": {}
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "1,1-26",
@@ -5755,7 +5761,7 @@
           "patr_resp3": "Er°ist nicht hier, denn er ist auferstanden, wie er gesagt hat."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "2,1-21",
@@ -5771,7 +5777,7 @@
           "patr_resp3": "Er, den ich suchte, ist mir erschienen."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "2,22-41",
@@ -5787,7 +5793,7 @@
           "patr_resp3": "Er, der für uns am Kreuz gehangen, ist erstanden."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "2,42-3,10",
@@ -5803,7 +5809,7 @@
           "patr_resp3": "Die Jünger freuten sich, als sie den Herrn sahen."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "3,11-4,4",
@@ -5819,7 +5825,7 @@
           "patr_resp3": "So offenbarte sich Jesus das dritte Mal seinen Jüngern, seit er von den Toten auferstanden war."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "4,5-31",
@@ -5837,7 +5843,7 @@
       }
     },
     "2": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "patr_autor": "Johannes Chrysostomus (†°407)",
           "patr_werk": "Aus einer Osterpredigt.",
@@ -5847,7 +5853,7 @@
           "patr_resp3": "Ihr seid tot für die Sünde, aber ihr lebt für Gott in Christus Jesus."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "4,32-5,16",
@@ -5863,7 +5869,7 @@
           "patr_resp3": "Wegen unserer Verfehlungen wurde er hingegeben, wegen unserer Gerechtmachung wurde er auferweckt."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "5,17-42",
@@ -5879,7 +5885,7 @@
           "patr_resp3": "Darum hat ihn Gott über alle erhöht und ihm den Namen verliehen, der größer ist als alle Namen."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "6,1-15",
@@ -5895,7 +5901,7 @@
           "patr_resp3": "Selig sind, die nicht sehen und doch glauben."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "7,1-16",
@@ -5911,7 +5917,7 @@
           "patr_resp3": "Der Friede Gottes, der alles Verstehen übersteigt, wird eure Herzen und eure Gedanken in der Gemeinschaft mit Christus Jesus bewahren."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "7,17-43",
@@ -5927,7 +5933,7 @@
           "patr_resp3": "Der, der auf dem Thron sitzt, wird sein Zelt über ihnen aufschlagen."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "7,44-8,3",
@@ -5945,7 +5951,7 @@
       }
     },
     "3": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "8,4-25",
@@ -5961,7 +5967,7 @@
           "patr_resp3": "Selig, wer allzeit daran denkt, dass er aus dem Grab zum Leben gerufen ist."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "8,26-40",
@@ -5977,7 +5983,7 @@
           "patr_resp3": "Wenn ich über die Erde erhöht bin, werde ich alle zu mir ziehen."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "9,1-22",
@@ -5993,7 +5999,7 @@
           "patr_resp3": "Gott, der Vater Jesu, des Herrn, sei gepriesen in Ewigkeit."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "9,23-43",
@@ -6009,7 +6015,7 @@
           "patr_resp3": "Lehrer der Völker, Herold der Wahrheit."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "10,1-33",
@@ -6025,7 +6031,7 @@
           "patr_resp3": "Es°kommt nicht auf das Wollen und Streben des Menschen an, sondern auf das Erbarmen Gottes."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "10,34 - 11,4.18",
@@ -6041,7 +6047,7 @@
           "patr_resp3": "Nicht aufgrund von Werken, damit keiner sich rühmen kann."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "11,19-30",
@@ -6059,7 +6065,7 @@
       }
     },
     "4": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "12,1-23",
@@ -6075,7 +6081,7 @@
           "patr_resp3": "Er°geht euch voraus nach Galiläa; dort werdet ihr ihn sehen."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "12,24-13,14a",
@@ -6091,7 +6097,7 @@
           "patr_resp3": "Der Tod hat keine Macht mehr über ihn."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "13,14b-43",
@@ -6107,7 +6113,7 @@
           "patr_resp3": "Da gingen ihnen die Augen auf, und sie erkannten ihn."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "13,44-14,7",
@@ -6123,7 +6129,7 @@
           "patr_resp3": "Weder Tod noch Leben können uns scheiden von der Liebe Gottes, die in Christus Jesus ist."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "14,8 - 15,4",
@@ -6139,7 +6145,7 @@
           "patr_resp3": "Ich werde euch wiedersehen, dann wird euer Herz sich freuen."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "15,5-35",
@@ -6155,7 +6161,7 @@
           "patr_resp3": "Alle Völker, über denen mein Name ausgerufen ist."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "15,36-16,15",
@@ -6173,7 +6179,7 @@
       }
     },
     "5": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "16,16-40",
@@ -6189,7 +6195,7 @@
           "patr_resp3": "Alle, die zu ihm kommen und an ihn glauben, werden gerettet."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "17,1-18",
@@ -6205,7 +6211,7 @@
           "patr_resp3": "Auch wir werden nach dem Bild des Himmlischen gestaltet werden."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "17,19-34",
@@ -6221,7 +6227,7 @@
           "patr_resp3": "Das alles kommt von Gott, der uns durch Christus mit sich versöhnt hat."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "18,1-28",
@@ -6237,7 +6243,7 @@
           "patr_resp3": "Das habe ich zu euch gesagt, damit ihr in mir Frieden habt."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "19,1-20",
@@ -6253,7 +6259,7 @@
           "patr_resp3": "Euer Glaube geleitet euch hinauf, und die Liebe sei euer Weg zu Gott."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "19,21-40",
@@ -6269,7 +6275,7 @@
           "patr_resp3": "Wenn ich in meinen Gebeten an euch denke, höre ich nicht auf, für euch zu danken."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "20,1-16",
@@ -6287,7 +6293,7 @@
       }
     },
     "6": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "20,17-38",
@@ -6303,7 +6309,7 @@
           "patr_resp3": "Nicht wie ich will, sondern wie du willst."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "21,1-26",
@@ -6319,7 +6325,7 @@
           "patr_resp3": "Wer bittet, der empfängt; wer sucht, der findet; und wer anklopft, dem wird geöffnet."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "21,27-39",
@@ -6335,7 +6341,7 @@
           "patr_resp3": "Wir haben einen Beistand beim Vater: Jesus Christus, den Gerechten."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "21,40-22,21",
@@ -6351,7 +6357,7 @@
           "patr_resp3": "Denen, die bitten, wird der Vater im Himmel den Heiligen Geist geben."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "patr_autor": "Leo der Große (†°461)",
           "patr_werk": "Aus einer Predigt zum Fest Christi Himmelfahrt.",
@@ -6361,7 +6367,7 @@
           "patr_resp3": "Zu meinem Gott und zu eurem Gott."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "22,22-23,11",
@@ -6377,7 +6383,7 @@
           "patr_resp3": "Führt unter den Menschen ein rechtschaffenes Leben, damit sie durch eure guten Taten zur Einsicht kommen und Gott preisen."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "23,12-35",
@@ -6395,7 +6401,7 @@
       }
     },
     "7": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "24,1-27",
@@ -6411,7 +6417,7 @@
           "patr_resp3": "Wenn ich nicht fortgehe, wird der Beistand nicht zu euch kommen; gehe ich aber, so werde ich ihn zu euch senden."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "25,1-27",
@@ -6427,7 +6433,7 @@
           "patr_resp3": "Ich werde den Vater bitten, und er wird euch einen anderen Beistand geben."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "26,1-32",
@@ -6443,7 +6449,7 @@
           "patr_resp3": "Wer glaubt und sich taufen lässt, wird gerettet werden."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "27,1-20",
@@ -6459,7 +6465,7 @@
           "patr_resp3": "Gepriesen seist du, Herr, lehre mich deine Gebote."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "27,21-44",
@@ -6475,7 +6481,7 @@
           "patr_resp3": "Gott stieg empor unter Jubel, der Herr beim Schall der Hörner."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "28,1-14",
@@ -6491,7 +6497,7 @@
           "patr_resp3": "Lehrt sie, alles zu befolgen, was ich euch geboten habe."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus der Apostelgeschichte.",
           "les_stelle": "28,15-31",
@@ -6509,7 +6515,7 @@
       }
     },
     "8": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Brief an die Römer.",
           "les_stelle": "8,5-27",
@@ -6529,7 +6535,7 @@
   },
   "q": {
     "0": {
-      "3": {
+      "3.0": {
         "Lesehore": {
           "patr_autor": "Leo der Große (†°461)",
           "patr_werk": "Aus einer Fastenpredigt.",
@@ -6539,7 +6545,7 @@
           "patr_resp3": "Mögen wir uns in allem als Diener Gottes erweisen."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "1,1-22",
@@ -6555,7 +6561,7 @@
           "patr_resp3": "Heiliger Gott! Heiliger, starker Gott! Heiliger, starker, unsterblicher Gott, erbarme dich unser!"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "2,1-22",
@@ -6571,7 +6577,7 @@
           "patr_resp3": "Herr, rette uns, wir gehen zugrunde!"
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "3,1-20",
@@ -6589,7 +6595,7 @@
       }
     },
     "1": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "5,1-6,1",
@@ -6605,7 +6611,7 @@
           "patr_resp3": "Du wirst nicht fallen, sondern dein Leben erhalten."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "6,2-13",
@@ -6621,7 +6627,7 @@
           "patr_resp3": "Seid barmherzig, weil auch euer Vater barmherzig ist."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "6,29-7,25",
@@ -6637,7 +6643,7 @@
           "patr_resp3": "Alles, um was ihr in meinem Namen bittet, das werde ich tun, damit der Vater im Sohn verherrlicht wird."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "10,21-11,10",
@@ -6653,7 +6659,7 @@
           "patr_resp3": "Ich schreibe meine Gesetze nicht auf Tafeln von Stein, sondern in Herzen von Fleisch."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "12,1-20",
@@ -6669,7 +6675,7 @@
           "patr_resp3": "Sie werden mit Jesus den wahren Jordan durchschreiten."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "12,21-36",
@@ -6685,7 +6691,7 @@
           "patr_resp3": "Jesus sprach: Vater, vergib ihnen, denn sie wissen nicht, was sie tun."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "12,37-49; 13,11-16",
@@ -6703,7 +6709,7 @@
       }
     },
     "2": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "13,17 – 14,9",
@@ -6719,7 +6725,7 @@
           "patr_resp3": "Ach, würdet ihr doch heute auf seine Stimme hören! Verhärtet euer Herz nicht!"
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "14,10-31",
@@ -6735,7 +6741,7 @@
           "patr_resp3": "Er°hielt die Schmach seines Gesalbten für größeren Reichtum als die Schätze Ägyptens."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "16,1–18.35",
@@ -6751,7 +6757,7 @@
           "patr_resp3": "Ich lebe im Glauben an den Sohn Gottes, der mich liebt und sich für mich hingab."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "17,1–16",
@@ -6767,7 +6773,7 @@
           "patr_resp3": "Das Gesetz hielt sie in Zucht, bis Christus kam."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "18,5.13-27",
@@ -6783,7 +6789,7 @@
           "patr_resp3": "Er°erbarmt sich von Geschlecht zu Geschlecht über alle, die ihn fürchten."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "19,1-19; 20,18-21",
@@ -6799,7 +6805,7 @@
           "patr_resp3": "Mose stieg den Berg Sinai hinauf zum Herrn und verweilte vierzig Tage und vierzig Nächte vor Gottes Angesicht."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "20,1–17",
@@ -6817,7 +6823,7 @@
       }
     },
     "3": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "22,20 - 23,9",
@@ -6833,7 +6839,7 @@
           "patr_resp3": "Das sagte er von dem Geist, den alle empfangen sollten, die an ihn glauben."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "24,1-18",
@@ -6849,7 +6855,7 @@
           "patr_resp3": "Das ist das ewige Leben: dich, den einzigen und wahren Gott, erkennen und den du gesandt hast, Jesus Christus."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "32,1-20",
@@ -6865,7 +6871,7 @@
           "patr_resp3": "Wer barmherzig und gerecht ist, wird lange leben."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "33,7-11.12a.18-23; 34,4-9.29-35",
@@ -6881,7 +6887,7 @@
           "patr_resp3": "Aus Finsternis soll Licht aufleuchten durch den Geist des Herrn."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "34,10-28",
@@ -6897,7 +6903,7 @@
           "patr_resp3": "Gott ist Geist, und alle, die ihn anbeten, müssen im Geist und in der Wahrheit anbeten."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "35,30 - 36,1; 37,1-9",
@@ -6913,7 +6919,7 @@
           "patr_resp3": "Dies ist das Blut der Besprengung, das mächtiger ruft als das Blut Abels."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Exodus.",
           "les_stelle": "40,1.14-38",
@@ -6931,7 +6937,7 @@
       }
     },
     "4": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Levitikus.",
           "les_stelle": "8,1-17; 9,22-24",
@@ -6947,7 +6953,7 @@
           "patr_resp3": "Herr, zu wem sollen wir gehen? Du hast Worte des ewigen Lebens."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Levitikus.",
           "les_stelle": "16,2-28",
@@ -6963,7 +6969,7 @@
           "patr_resp3": "Er°ist der König der Gerechtigkeit, dessen Geschlecht kein Ende kennt."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Levitikus.",
           "les_stelle": "19,1-18.31-37",
@@ -6979,7 +6985,7 @@
           "patr_resp3": "Wie der Herr euch vergeben hat, so vergebt auch ihr!"
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Levitikus.",
           "les_stelle": "26,3-17.38-45",
@@ -6995,7 +7001,7 @@
           "patr_resp3": "Wir verkündigen Christus als den Gekreuzigten: für Juden ein Ärgernis, für Heiden eine Torheit."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Numeri.",
           "les_stelle": "3,1-13; 8,5-11",
@@ -7011,7 +7017,7 @@
           "patr_resp3": "Er°ist das Geheimnis der verborgenen Weisheit Gottes, von Gott vorausbestimmt vor allen Zeiten zu unserer Verherrlichung."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Numeri.",
           "les_stelle": "9,15 – 10,10.33-36",
@@ -7027,7 +7033,7 @@
           "patr_resp3": "Wir verkündigen Christus als den Gekreuzigten: für Juden ein Ärgernis, für Heiden eine Torheit."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Numeri.",
           "les_stelle": "11,4-6.10-30",
@@ -7045,7 +7051,7 @@
       }
     },
     "5": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Numeri.",
           "les_stelle": "12,1-16",
@@ -7061,7 +7067,7 @@
           "patr_resp3": "Wir verkündigen Christus als den Gekreuzigten: für Juden ein Ärgernis, für Heiden eine Torheit."
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Numeri.",
           "les_stelle": "13,1-3.17-33",
@@ -7077,7 +7083,7 @@
           "patr_resp3": "Ich habe Macht, mein Leben hinzugeben, und ich habe Macht, es wieder zu nehmen."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Numeri.",
           "les_stelle": "14,1-25",
@@ -7093,7 +7099,7 @@
           "patr_resp3": "Ihr seid jetzt nicht mehr Fremde ohne Bürgerrecht, sondern Mitbürger der Heiligen und Hausgenossen Gottes."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Numeri.",
           "les_stelle": "16,1-11.16-24.28-35",
@@ -7109,7 +7115,7 @@
           "patr_resp3": "Ich lebe im Glauben an den Sohn Gottes."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Numeri.",
           "les_stelle": "20,1-13; 21,4-9",
@@ -7125,7 +7131,7 @@
           "patr_resp3": "Der ist es, dem ich den Bissen Brot, den ich eintauche, geben werde."
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Numeri.",
           "les_stelle": "22,1-8.20-35",
@@ -7141,7 +7147,7 @@
           "patr_resp3": "Weh dem Menschen, durch den der Menschensohn verraten wird."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Numeri.",
           "les_stelle": "24,1-19",
@@ -7159,7 +7165,7 @@
       }
     },
     "6": {
-      "0": {
+      "0.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "22,1-9; 23,1-8",
@@ -7175,7 +7181,7 @@
           "patr_resp3": "Sie breiteten ihre Kleider auf den Weg und riefen:"
         }
       },
-      "1": {
+      "1.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "26,1-15",
@@ -7191,7 +7197,7 @@
           "patr_resp3": "Ihr gehört nicht euch selbst, denn um einen teuren Preis seid ihr erkauft worden."
         }
       },
-      "2": {
+      "2.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "8,13-9,8",
@@ -7207,7 +7213,7 @@
           "patr_resp3": "Du bist mein Gott, dir will ich danken, mein Gott, dich will ich rühmen."
         }
       },
-      "3": {
+      "3.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "11,18-20; 12,1-13",
@@ -7223,7 +7229,7 @@
           "patr_resp3": "Das ist mein Leib. Das ist mein Blut."
         }
       },
-      "4": {
+      "4.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "15,10-21",
@@ -7234,7 +7240,7 @@
           "patr_text": "q-6-4"
         }
       },
-      "5": {
+      "5.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "16,1-15",
@@ -7250,7 +7256,7 @@
           "patr_resp3": "Wie in Adam alle sterben, so werden in Christus alle lebendig gemacht."
         }
       },
-      "6": {
+      "6.0": {
         "Lesehore": {
           "les_buch": "Aus dem Buch Jeremia.",
           "les_stelle": "20,7-18",
