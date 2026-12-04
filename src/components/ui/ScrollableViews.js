@@ -1187,12 +1187,23 @@ const ScrollableViews = ({
         debugLog('isScrolling:', isScrolling, '=> Navigation')
         setIsScrolling('navigation'); // Scroll-Handler deaktivieren
 
-        // Mit scrollIntoView zum Element scrollen
+        // Zum Element scrollen: normalerweise in die Mitte des sichtbaren Bereichs;
+        // ist der Tag höher als der sichtbare Bereich, steht sein oberer Rand knapp unter der Oberkante
         if (bookmark) {
-            bookmark.scrollIntoView({
-                behavior: 'smooth',
-                block: 'center', // Element in der Mitte des Viewports positionieren
-            });
+            if (bookmark.offsetHeight > container.clientHeight) {
+                const topGap = 8; // Abstand zur Oberkante in px
+                const offset =
+                    bookmark.getBoundingClientRect().top - container.getBoundingClientRect().top;
+                container.scrollTo({
+                    top: container.scrollTop + offset - topGap,
+                    behavior: 'smooth',
+                });
+            } else {
+                bookmark.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'center', // Element in der Mitte des Viewports positionieren
+                });
+            }
         }
 
         // Cleanup

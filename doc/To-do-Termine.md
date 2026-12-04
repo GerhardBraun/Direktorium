@@ -2,10 +2,7 @@
 - Messlesungen
 - Hymnarium
 
-**12-12** `Calendar-Lesungen`: ab 13. Dezember
 **11-28** `Lesungen der Lesehore` ab 1. Adventswoche I
-**01-05** 6. und 7. Januar vor Erscheinung des Herrn (k-1-16 und k-1-17):
-- 2. Lesungen und Responsorium: 6. und 7. Januar I (Gregor von Nazianz, Augustinus), 6. Januar II (Scheeben)
 
 **Prüfung der CantMarker**
 Betonungen entscheiden: `report.txt` unter `Weitere Favoriten` in Edge
