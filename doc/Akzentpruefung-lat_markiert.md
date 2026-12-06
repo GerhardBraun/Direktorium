@@ -1,6 +1,6 @@
 # Akzentprüfung _lat-Felder
 
-Geprüft: Brevier.ts, Calendar.ts, Calendar1962.ts, Deceased.ts, Direktorium.ts, Direktorium_dev.ts, Evangelien.ts, Lecture1.ts, Lecture2.ts, LectureABC.ts, LectureAlternatives.ts, NamesOfBooks.ts, Perikopen.ts, Perikopen_Messe.ts, Personal.ts, PsHymn.ts, RufvdEv.ts, Sollemnities.ts
+Geprüft: Brevier.ts, Calendar.ts, Calendar1962.ts, Deceased.ts, Direktorium.ts, Direktorium_dev.ts, Evangelien.ts, Lecture1.ts, Lecture2.ts, LectureABC.ts, LectureAlternatives.ts, NamesOfBooks.ts, Perikopen.ts, Perikopen_Messe.ts, Personal.ts, PsHymn.ts, RufvdEv.ts, Solemnities.ts
 
 # Teil A: Liturgische Texte (alle _lat-Felder außer title_lat/quote_lat)
 
@@ -168,8 +168,8 @@ Geprüft: Brevier.ts, Calendar.ts, Calendar1962.ts, Deceased.ts, Direktorium.ts,
 - PsHymn.ts : 9119 : 101.0 (text_lat): **vitæque**, **adspicis**
 - PsHymn.ts : 9216 : 101.0 (text_lat): **litteris**, **imphrvias**, **cœtibus**
 - PsHymn.ts : 9216 : 102.0 (text_lat): **præsulum**, **æmulis**
-- Sollemnities.ts : kirchw : each : laudes (ant1_lat): **orationis**, **vocabitur**
-- Sollemnities.ts : verst : each : non (les_text_lat): **facie**
+- Solemnities.ts : kirchw : each : laudes (ant1_lat): **orationis**, **vocabitur**
+- Solemnities.ts : verst : each : non (les_text_lat): **facie**
 
 ## 2. Wörter ab 3 Silben ohne Akzent mit Großbuchstaben am Anfang
 
@@ -728,9 +728,9 @@ Geprüft: Brevier.ts, Calendar.ts, Calendar1962.ts, Deceased.ts, Direktorium.ts,
 - PsHymn.ts : 9101 : 1.0 (text_lat): **Omnium**
 - PsHymn.ts : 9201 : 1.0 (text_lat): **Ordinat**#
 - PsHymn.ts : 9228 : 2.0 (text_lat): **Israel**
-- Sollemnities.ts : kirchw : each : laudes (ant3_lat): **Laudate**
-- Sollemnities.ts : verst : each : each (oration_lat): **OmniumDefunctorum**
-- Sollemnities.ts : verst : each : lesehore : les_selector : [2] (resp3_lat): **Amplius**#
+- Solemnities.ts : kirchw : each : laudes (ant3_lat): **Laudate**
+- Solemnities.ts : verst : each : each (oration_lat): **OmniumDefunctorum**
+- Solemnities.ts : verst : each : lesehore : les_selector : [2] (resp3_lat): **Amplius**#
 
 ## 3. Unsichere Silbenzahl (2 oder 3)
 

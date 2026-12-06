@@ -1,4 +1,4 @@
-// Perikopen_Messe.ts - Automatisch generiert am 05.12.2026 11:46:54
+// Perikopen_Messe.ts - Automatisch generiert am 06.12.2026 03:48:35
 // Perikopen_Messe-Datenbank: ID -> { Buch?, Stelle, Motto?, Text }
 
 export const perikopenMesse = {

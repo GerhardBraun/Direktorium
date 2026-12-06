@@ -1,11 +1,11 @@
 import { getExcludedHours } from "./ExcludedHours.js";
-import { sollemnitiesData } from "../data/Sollemnities.ts";
+import { solemnitiesData } from "../data/Solemnities.ts";
 
 // LuV-Gedenktage (Eigentexte für Laudes und Vesper): Gilt das auch für die Psalmodie?
 // - mit eigenen Antiphonen: ja, dazu die Psalmen aus dem Commune;
 // - ohne eigene Antiphonen (11.06. Barnabas, 26.07. Joachim und Anna):
 //   nur in der Osterzeit Antiphonen und Psalmen aus dem Commune,
-//   sonst Psalmodie vom Wochentag (Commune nur über prefSollemnity='soll').
+//   sonst Psalmodie vom Wochentag (Commune nur über prefSolemnity='soll').
 // Wird auch in SectionHeader.js für den Psalmen-Schalter „Comm | Wt“ verwendet.
 export const hasLuVPsalmody = (texts, hour, selectedSource) => {
     const ownTexts = texts?.[hour]?.[selectedSource];
@@ -14,7 +14,7 @@ export const hasLuVPsalmody = (texts, hour, selectedSource) => {
 
 export const getValue = ({
     season, hour, texts, field,
-    selectedSource, prefSollemnity,
+    selectedSource, prefSolemnity,
     // userPrefs: Auswahl des Nutzers innerhalb der Hore (s. defaultUserPrefs in Direktorium.js);
     // hier gebraucht: comm, psalmsWt, ergPs, continuous, komplet, alternativePsalms
     userPrefs = {}, userPrefLanguage = '',
@@ -40,7 +40,7 @@ export const getValue = ({
 
         // Bestimme, ob Commune-Texte geprüft werden sollen
         const textsEig = texts.vesper?.[selectedSource] || {};
-        const textsCommune = (((prefSollemnity || (rank.date > 2 || rank.wt > 2))
+        const textsCommune = (((prefSolemnity || (rank.date > 2 || rank.wt > 2))
             && userPrefs.comm > 0) &&
             texts.vesper?.[selectedSource]?.[`com${userPrefs.comm}`])
             || {};
@@ -77,16 +77,16 @@ export const getValue = ({
     // Ergänzungspsalmodie über userPrefs.ergPs:
     // auch am Sonntag werden die Ergänzungspsalmen genommen
     // -> in const data entfällt der Vorzug von dayOfWeek vor each
-    // Steht vor dem Zweig für kirchw/verst, damit sie auch bei prefSollemnity=verst greift
+    // Steht vor dem Zweig für kirchw/verst, damit sie auch bei prefSolemnity=verst greift
     // (kirchw hat die ErgPs schon im Commune vorgesehen)
     if (userPrefs.ergPs && isTSN && isPsalmodie
-        && prefSollemnity !== 'kirchw'
+        && prefSolemnity !== 'kirchw'
         && !userPrefs.psalmsWt
         && !getExcludedHours(texts, userPrefs, 'PSALMODIE').includes(hour)
     ) {
-        if ((!hasObligPs && !hasAnt0) || allSouls || prefSollemnity === 'verst') {
-            const data = sollemnitiesData.soll.each?.[hour]?.[languageField]
-                || sollemnitiesData.soll.each?.[hour]?.[field]
+        if ((!hasObligPs && !hasAnt0) || allSouls || prefSolemnity === 'verst') {
+            const data = solemnitiesData.soll.each?.[hour]?.[languageField]
+                || solemnitiesData.soll.each?.[hour]?.[field]
             if (data) return replaceErgPs(data)
         }
     }
@@ -94,16 +94,16 @@ export const getValue = ({
     // Commune für die Verstorbenen (Ged der Verst oder Allerseelen):
     // in den Laudes wahlweise Ps 150 statt Ps 146;
     // steht vor dem Zweig für kirchw/verst und vor der Commune-Abfrage, die sonst vorher zurückkehren
-    if (userPrefs.alternativePsalms && hour === 'laudes' && (prefSollemnity === 'verst' || allSouls)) {
-        const altData = sollemnitiesData.verst?.alt?.laudes;
+    if (userPrefs.alternativePsalms && hour === 'laudes' && (prefSolemnity === 'verst' || allSouls)) {
+        const altData = solemnitiesData.verst?.alt?.laudes;
         const languageValue = altData?.[languageField];
         if (languageValue)
             return typeof languageValue === 'string' ? languageValue + userPrefLanguage : languageValue;
         if (altData?.[field]) return altData[field];
     }
 
-    if (['kirchw', 'verst'].includes(prefSollemnity)) {
-        const data = sollemnitiesData[prefSollemnity]
+    if (['kirchw', 'verst'].includes(prefSolemnity)) {
+        const data = solemnitiesData[prefSolemnity]
         const readValue = (field) => {
             const value = data?.[season]?.[hour]?.[field]
                 || data?.each?.[hour]?.[field]
@@ -169,8 +169,8 @@ export const getValue = ({
     //     console.log('isMemorialWithLuV/TSN: ', isMemorialWithLuV, isMemorialWithTSN, hour, field, texts?.laudes?.[selectedSource]?.farbe);
     // }
     // Feier wie ein Hochfest
-    const isSollemnity = (hour === 'vesper' && texts?.rank?.hasErsteVesper)
-        || prefSollemnity || rank.date === 5 ||
+    const isSolemnity = (hour === 'vesper' && texts?.rank?.hasErsteVesper)
+        || prefSolemnity || rank.date === 5 ||
         (rank.date === 4 && dayOfWeek === 0) ||
         (rank.wt === 5 &&
             swdCombined !== 'q-0-3' &&
@@ -178,15 +178,15 @@ export const getValue = ({
             !swdCombined.startsWith('o-1-') &&
             dayOfWeek !== 0);
 
-    // Bei lokaler Feier als Hochfest: Vespertexte aus prefSollemnity
-    if (hour === 'vesper' && prefSollemnity === 'soll')
-        hour = 'prefsollemnity';
+    // Bei lokaler Feier als Hochfest: Vespertexte aus prefSolemnity
+    if (hour === 'vesper' && prefSolemnity === 'soll')
+        hour = 'prefsolemnity';
 
     // Bei lokaler Feier als Hochfest: Oration immer aus den Laudes,
     // bei Fest-/Hochfest-Rang: in den Kleinen Horen Oration aus den Laudes
     // (Sicherung für den Fall, dass Gedenktagtage in einem Diözesankalender einen höheren Rang haben)
     if (field.startsWith('oration') &&
-        (prefSollemnity || (isTSN && rank.date > 2 && rank.date > rank.wt)))
+        (prefSolemnity || (isTSN && rank.date > 2 && rank.date > rank.wt)))
         return result(texts.laudes[selectedSource]);
 
     // Laudes-Festpsalmen und Ergänzungspsalmodie über rank;
@@ -194,13 +194,13 @@ export const getValue = ({
     if (isPsalmodie && !userPrefs.psalmsWt
         && ((hour === 'laudes' && rank?.useFeastPsalms)
             || (isTSN && rank?.useComplementaryPsalms)
-            || prefSollemnity || isMemorialWithLuVPsalmody
+            || prefSolemnity || isMemorialWithLuVPsalmody
         )) {
         if (!hasAnt0 && !hasObligPs) {
-            const data = sollemnitiesData.soll?.[dayOfWeek]?.[hour]?.[languageField]
-                || sollemnitiesData.soll?.[dayOfWeek]?.[hour]?.[field]
-                || sollemnitiesData.soll.each?.[hour]?.[languageField]
-                || sollemnitiesData.soll.each?.[hour]?.[field]
+            const data = solemnitiesData.soll?.[dayOfWeek]?.[hour]?.[languageField]
+                || solemnitiesData.soll?.[dayOfWeek]?.[hour]?.[field]
+                || solemnitiesData.soll.each?.[hour]?.[languageField]
+                || solemnitiesData.soll.each?.[hour]?.[field]
 
             if (data) return replaceErgPs(data)
         }
@@ -251,7 +251,7 @@ export const getValue = ({
         && !(allSouls && dayOfWeek > 0)
     ) skipCommune = true
     // an Hochfesten und bei Feier als Hochfest: nur Eigen- oder Commune-Texte, nicht vom Wt
-    if (isSollemnity) skipCommune = false
+    if (isSolemnity) skipCommune = false
     if (isPsalmodie) {
         // vorgesehene Commune-Psalmen und -Antiphonen können immer
         // zugunsten des Vierwochenpsalters überspielt werden (userPrefs.psalmsWt)
@@ -269,7 +269,7 @@ export const getValue = ({
     let prefCommTexts = '';
     if (!skipCommune) {
         if (userPrefs.comm === 1 ||
-            (userPrefs.comm === 0 && prefSollemnity))
+            (userPrefs.comm === 0 && prefSolemnity))
             prefCommTexts = prefTexts?.com1
         if (userPrefs.comm === 2)
             prefCommTexts = prefTexts?.com2
@@ -280,7 +280,7 @@ export const getValue = ({
     // (Ausnahme: Gedenktage mit eigenen TSN-Texten, die wie ein Fest gebetet werden)
     if ((!rank?.isCommemoration
         && !(rank.date < 3 && isTSN && !isMemorialWithTSN))
-        || isSollemnity) {
+        || isSolemnity) {
 
         // Sonderfall Psalmen aus dem Vierwochenpsalter (userPrefs.psalmsWt)
         if (userPrefs.psalmsWt && field.startsWith('psalm') &&
@@ -333,7 +333,7 @@ const getKompletValue = ({ texts, field, userPrefs = {}, userPrefLanguage = '' }
             if ([0, 6].includes(dayOfWeek) && swdCombined !== 'q-6-6')
                 return dataKomplet?.[dayOfWeek]?.[targetField];
             else if (!swdCombined.startsWith('o-1-') && swdCombined !== 'o-2-0')
-                return dataKomplet.sollemnity[targetField];
+                return dataKomplet.solemnity[targetField];
         }
 
         if (targetField.startsWith('resp1') &&
@@ -372,7 +372,7 @@ const dataKomplet = {
         "3": { "psalm2": 130, },
         "5": { "psalm1": 88, },
     },
-    "sollemnity": {
+    "solemnity": {
         "oration_komplet": "Herr und Gott, kehre ein in dieses Haus und halte alle Nachstellungen des Feindes von ihm fern. Deine heiligen Engel mögen darin wohnen und uns im Frieden bewahren. Und dein Segen sei über uns allezeit.^ORV",
         "oration_komplet_lat": "Vísita, quǽsumus, Dómine, habitatiónem istam, et omnes insídias inimíci ab ea longe repélle; ángeli tui sancti hábitent in ea, qui nos in pace custódiant; et benedíctio tua sit super nos semper.^ORlV"
     },

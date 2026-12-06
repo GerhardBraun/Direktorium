@@ -182,8 +182,8 @@ const PrayerMenu = ({
   selectedDate,
   selectedSource,
   setSelectedSource,
-  prefSollemnity,
-  setPrefSollemnity,
+  prefSolemnity,
+  setPrefSolemnity,
   useCommemoration,
   setUseCommemoration,
   prayedHours = [],
@@ -191,8 +191,8 @@ const PrayerMenu = ({
   // onResetPrayedHours,
 }) => {
   const rank = texts?.rank || { wt: 0, date: 0 };
-  const sollemnityErsteVesper = () =>
-    ["soll", "kirchw"].includes(prefSollemnity);
+  const solemnityErsteVesper = () =>
+    ["soll", "kirchw"].includes(prefSolemnity);
 
   const hourButtonClass = (hour, fullWidth = true) => {
     const prayed = isViewingToday && prayedHours.includes(hour);
@@ -215,10 +215,10 @@ const PrayerMenu = ({
       <SourceSelector
         texts={texts}
         selectedSource={selectedSource}
-        prefSollemnity={prefSollemnity}
+        prefSolemnity={prefSolemnity}
         useCommemoration={useCommemoration}
         setSelectedSource={setSelectedSource}
-        setPrefSollemnity={setPrefSollemnity}
+        setPrefSolemnity={setPrefSolemnity}
         setUseCommemoration={setUseCommemoration}
         onSelectHour={onSelectHour}
         viewMode={viewMode}
@@ -252,7 +252,7 @@ const PrayerMenu = ({
           }
 
           if (hour === "erstev") {
-            if (sollemnityErsteVesper()) {
+            if (solemnityErsteVesper()) {
               return (
                 <button
                   onClick={() => {
@@ -271,7 +271,7 @@ const PrayerMenu = ({
           if (hour === "vesper") {
             if (
               texts?.vesper?.oblig?.button &&
-              texts?.rank?.hasErsteVesper && prefSollemnity !== 'soll'
+              texts?.rank?.hasErsteVesper && prefSolemnity !== 'soll'
             ) {
               displayText = texts.vesper.oblig.button;
             } else if (texts?.vesper?.wt?.button) {
@@ -282,12 +282,12 @@ const PrayerMenu = ({
                 dayOfWeek === 6 &&
                 rank?.date < 4 &&
                 rank?.wt < 5 &&
-                !sollemnityErsteVesper()
+                !solemnityErsteVesper()
               ) {
                 // Samstag
                 displayText = "1. Vesper vom Sonntag";
               } else {
-                if (sollemnityErsteVesper() || texts?.rank?.hasZweiteVesper) {
+                if (solemnityErsteVesper() || texts?.rank?.hasZweiteVesper) {
                   displayText = "Zweite Vesper";
                 } else displayText = "Vesper";
               }
@@ -402,8 +402,8 @@ const PrayerTextDisplay = ({
   onUpdateTexts,
   selectedSource,
   setSelectedSource,
-  prefSollemnity,
-  setPrefSollemnity,
+  prefSolemnity,
+  setPrefSolemnity,
   useCommemoration,
   setUseCommemoration,
   userPrefLanguage,
@@ -451,13 +451,13 @@ const PrayerTextDisplay = ({
 
   const rank = texts?.rank || { wt: 0, date: 0 };
 
-  // Bei Feier als Hochfest (prefSollemnity) wird gerade das Commune statt des Wt gewählt:
+  // Bei Feier als Hochfest (prefSolemnity) wird gerade das Commune statt des Wt gewählt:
   // Eine vorher getroffene Wahl „Wt“ gilt dann nicht – comm = 0 wirkt wie Comm 1,
   // psalmsWt wie nicht gesetzt (nur Lesehore, Laudes, Vesper; in den Kleinen Horen steuert
   // psalmsWt „ErgPs | Wt“). Die gespeicherte Wahl bleibt erhalten und gilt wieder,
-  // sobald prefSollemnity abgeschaltet wird.
+  // sobald prefSolemnity abgeschaltet wird.
   // SectionHeader (Unterstreichung) und GetValue (Textauswahl) erhalten diese wirksamen Werte.
-  const effectivePrefs = prefSollemnity
+  const effectivePrefs = prefSolemnity
     ? {
       ...userPrefs,
       comm: userPrefs.comm || 1,
@@ -471,7 +471,7 @@ const PrayerTextDisplay = ({
       hour,
       season,
       selectedSource,
-      prefSollemnity,
+      prefSolemnity,
       userPrefs: effectivePrefs,
       userPrefLanguage,
       skipPersonal,
@@ -484,7 +484,7 @@ const PrayerTextDisplay = ({
   // ein neuer Komponententyp, und React würde alle Überschriften jedes Mal komplett neu aufbauen)
   const headerProps = {
     onSelectHour, texts, hour, addDebugLog,
-    selectedSource, prefSollemnity,
+    selectedSource, prefSolemnity,
     userPrefs: effectivePrefs, setPref,
     userPrefLatin, userPrefLanguage, ommitConfiteor, showCantMarkers,
     setUserPrefLatin, setUserPrefLanguage, setShowCantMarkers, setOmmitConfiteor,
@@ -674,7 +674,7 @@ const PrayerTextDisplay = ({
       </div>)
   }
 
-  const ordinariumTexts = ordinarium(texts, hour, userPrefLanguage, selectedSource, prefSollemnity, useCommemoration)
+  const ordinariumTexts = ordinarium(texts, hour, userPrefLanguage, selectedSource, prefSolemnity, useCommemoration)
   // erweitertes Responsorium nach der Zweiten Lesung der Lesehore am 1. Adventssonntag
   // deutsch: nur im Jahr II (durch patr_resp1 = LEER ermittelt), lateinisch: in jedem Jahr
   const { advResp = '', advVers = '' } =
@@ -705,7 +705,7 @@ const PrayerTextDisplay = ({
           onBack={onBack}
           onSelectHour={onSelectHour}
           texts={texts}
-          prefSollemnity={prefSollemnity}
+          prefSolemnity={prefSolemnity}
           onMarianAntClick={texts?.komplet?.prefKomplet === 'wt' && !texts?.komplet?.showKompletWt
             ? () => setShowMarAntInVesper(v => !v) : undefined}
         />
@@ -722,10 +722,10 @@ const PrayerTextDisplay = ({
             <SourceSelector
               texts={texts}
               selectedSource={selectedSource}
-              prefSollemnity={prefSollemnity}
+              prefSolemnity={prefSolemnity}
               useCommemoration={useCommemoration}
               setSelectedSource={setSelectedSource}
-              setPrefSollemnity={setPrefSollemnity}
+              setPrefSolemnity={setPrefSolemnity}
               setUseCommemoration={setUseCommemoration}
               onSelectHour={onSelectHour}
               viewMode={viewMode}
@@ -805,7 +805,7 @@ const PrayerTextDisplay = ({
               hour={hour}
               season={season}
               selectedSource={selectedSource}
-              prefSollemnity={prefSollemnity}
+              prefSolemnity={prefSolemnity}
               userPrefs={userPrefs}
               userPrefLanguage={userPrefLanguage}
               formatPrayerText={formatPrayerText}
@@ -873,7 +873,7 @@ const PrayerTextDisplay = ({
           texts={texts}
           hour={hour}
           selectedSource={selectedSource}
-          prefSollemnity={prefSollemnity}
+          prefSolemnity={prefSolemnity}
           userPrefLanguage={userPrefLanguage}
           formatPrayerText={formatPrayerText}
           getValue={getValue}
@@ -925,9 +925,9 @@ const PrayerTextDisplay = ({
           </div>
         )}
 
-        {(texts?.rank?.hasVigil || prefSollemnity) && hour === 'lesehore'
+        {(texts?.rank?.hasVigil || prefSolemnity) && hour === 'lesehore'
           //im Totenoffizium keine Vigil, z.B. Allerseelen am Sonntag
-          && prefSollemnity !== 'verst' && (
+          && prefSolemnity !== 'verst' && (
             <button
               id="scroll-to-TeDeum"
               onClick={() => {
@@ -1037,7 +1037,7 @@ const PrayerTextDisplay = ({
         )}
 
         {texts?.rank?.isCommemoration &&
-          !prefSollemnity &&
+          !prefSolemnity &&
           !(hour === "vesper" && texts?.rank?.hasErsteVesper) &&
           ["lesehore", "laudes", "vesper"].includes(hour) &&
           sourceKeys.some(key => texts?.laudes?.[key]?.oration) && (
@@ -1046,10 +1046,10 @@ const PrayerTextDisplay = ({
                 <SourceSelector
                   texts={texts}
                   selectedSource={selectedSource}
-                  prefSollemnity={prefSollemnity}
+                  prefSolemnity={prefSolemnity}
                   useCommemoration={useCommemoration}
                   setSelectedSource={setSelectedSource}
-                  setPrefSollemnity={setPrefSollemnity}
+                  setPrefSolemnity={setPrefSolemnity}
                   setUseCommemoration={setUseCommemoration}
                   onSelectHour={onSelectHour}
                   viewMode={viewMode}
@@ -1200,7 +1200,7 @@ export default function Stundenbuch() {
     return (localStorage.getItem("theme") === "light") ? "red" : "gold";
   });
   const [selectedSource, setSelectedSource] = useState("oblig");
-  const [prefSollemnity, setPrefSollemnity] = useState("");
+  const [prefSolemnity, setPrefSolemnity] = useState("");
   const [useCommemoration, setUseCommemoration] = useState(false);
   const [selectedHour, setSelectedHour] = useState(null);
   const [texts, setTexts] = useState(null);
@@ -1424,7 +1424,7 @@ export default function Stundenbuch() {
 
     if (savedDate !== currentDateFormatted) {
       setSelectedSource("oblig");
-      setPrefSollemnity("");
+      setPrefSolemnity("");
       setUseCommemoration(false);
     }
   }, [selectedDate, viewMode]);
@@ -2424,8 +2424,8 @@ export default function Stundenbuch() {
               texts={texts}
               selectedSource={selectedSource}
               setSelectedSource={setSelectedSource}
-              prefSollemnity={prefSollemnity}
-              setPrefSollemnity={setPrefSollemnity}
+              prefSolemnity={prefSolemnity}
+              setPrefSolemnity={setPrefSolemnity}
               useCommemoration={useCommemoration}
               setUseCommemoration={setUseCommemoration}
               onSelectHour={handleSelectHour}
@@ -2452,8 +2452,8 @@ export default function Stundenbuch() {
                 viewMode={viewMode}
                 selectedSource={selectedSource}
                 setSelectedSource={setSelectedSource}
-                prefSollemnity={prefSollemnity}
-                setPrefSollemnity={setPrefSollemnity}
+                prefSolemnity={prefSolemnity}
+                setPrefSolemnity={setPrefSolemnity}
                 useCommemoration={useCommemoration}
                 setUseCommemoration={setUseCommemoration}
                 userPrefLanguage={userPrefLanguage}
@@ -2485,8 +2485,8 @@ export default function Stundenbuch() {
                 season={texts?.season}
                 selectedSource={selectedSource}
                 setSelectedSource={setSelectedSource}
-                prefSollemnity={prefSollemnity}
-                setPrefSollemnity={setPrefSollemnity}
+                prefSolemnity={prefSolemnity}
+                setPrefSolemnity={setPrefSolemnity}
                 useCommemoration={useCommemoration}
                 setUseCommemoration={setUseCommemoration}
                 userPrefLanguage={userPrefLanguage}
@@ -2526,8 +2526,8 @@ export default function Stundenbuch() {
               viewMode={viewMode}
               selectedSource={selectedSource}
               setSelectedSource={setSelectedSource}
-              prefSollemnity={prefSollemnity}
-              setPrefSollemnity={setPrefSollemnity}
+              prefSolemnity={prefSolemnity}
+              setPrefSolemnity={setPrefSolemnity}
               useCommemoration={useCommemoration}
               setUseCommemoration={setUseCommemoration}
               userPrefLanguage={userPrefLanguage}

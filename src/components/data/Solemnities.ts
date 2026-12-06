@@ -1,4 +1,4 @@
-export const sollemnitiesData = {
+export const solemnitiesData = {
     "soll": {
         "0": {
             "terz": {

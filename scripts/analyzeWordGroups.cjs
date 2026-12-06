@@ -30,7 +30,7 @@ const LIMIT = process.argv[2] ? parseFloat(process.argv[2]) : width(REFERENCE);
 const SOURCES = [
     { file: 'PsHymn.ts', fields: /^text(_lat|_neu|_ben)?$/, cat: 'Psalmen/Hymnen', cant: true },
     ...['Brevier.ts', 'Calendar.ts', 'Lecture1.ts', 'Lecture2.ts', 'LectureABC.ts',
-        'LectureAlternatives.ts', 'Sollemnities.ts', 'Perikopen.ts'].flatMap(file => [
+        'LectureAlternatives.ts', 'Solemnities.ts', 'Perikopen.ts'].flatMap(file => [
         { file, fields: /^(les_text|patr_text)(_lat|_neu)?$/, cat: 'Lesungen', cant: false },
         { file, fields: /^resp2(_lat|_neu)?$/, cat: 'resp2', cant: false },
     ]),

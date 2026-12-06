@@ -20,7 +20,7 @@ const KompletSelector = ({
             setPref('komplet', value);
     };
 
-    // Hintergrund der Buttons wie bei den prefSollemnity-Buttons im SourceSelector:
+    // Hintergrund der Buttons wie bei den prefSolemnity-Buttons im SourceSelector:
     // steht die Box im Dunkelmodus auf dem Menü-Hintergrund (gray-900, s. SELECTOR_PANEL_LIKE_MENU),
     // haben die Buttons dieselbe Farbe, Hover mit gray-800; sonst wie bisher auf der Textbox (gray-800)
     const buttonBg = SELECTOR_PANEL_LIKE_MENU

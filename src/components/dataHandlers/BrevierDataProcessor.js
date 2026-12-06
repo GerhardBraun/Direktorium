@@ -13,7 +13,7 @@ import { brevierData } from '../data/Brevier.ts';
 import { lecture1Data } from '../data/Lecture1.ts';
 import { lecture2Data } from '../data/Lecture2.ts';
 import { lectureABCData } from '../data/LectureABC.ts';
-import { sollemnitiesData } from '../data/Sollemnities.ts';
+import { solemnitiesData } from '../data/Solemnities.ts';
 import { getLiturgicalInfo } from './LitCalendar.js';
 import { sourceKeys } from '../selectors/SourceSelector.js';
 import { calendarData } from '../data/Calendar.ts';
@@ -295,7 +295,7 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
         sext: { wt: {}, pers: {} },
         non: { wt: {}, pers: {} },
         vesper: { wt: {}, pers: {} },
-        prefsollemnity: { wt: {}, pers: {} },
+        prefsolemnity: { wt: {}, pers: {} },
         komplet: { wt: {}, pers: {} },
         messe: { wt: {}, pers: {} },
     };
@@ -502,12 +502,12 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
         else {
             // Heiligenfeiern, die vom Rang des Tages verdrängt werden (v.a. an Sonntagen),
             // werden trotzdem eingelesen, damit sie als lokale Feier im Rang eines Hochfestes
-            // (prefSollemnity='soll') gewählt werden können, z.B. als Kirchen- oder Namenspatron.
+            // (prefSolemnity='soll') gewählt werden können, z.B. als Kirchen- oder Namenspatron.
             // Liturgisch ist das nur an Sonntagen im Jahreskreis zulässig; an Sonntagen der
             // Geprägten Zeiten, Hochfesten des Kirchenjahres und in den Oktaven müsste die Feier
             // verlegt werden. Die Verlegung ist (vorerst) nicht umgesetzt: Die Feier wird am
             // eigenen Tag angeboten und kann ggf. durch Zurückblättern nachgeholt werden.
-            // Ohne prefSollemnity='soll' gelten nur die wt-Texte (blockNotWtSources).
+            // Ohne prefSolemnity='soll' gelten nur die wt-Texte (blockNotWtSources).
             blockNotWtSources = true;
             // Ein gebotener Gedenktag oder ein Fest wird nicht in 'oblig', sondern in
             // 'obligOnSunday' eingelesen: 'oblig' bleibt leer, sodass überall, wo
@@ -581,12 +581,12 @@ function processCommune(hours, season, targetSource) {
 
                 function addLayer(layerComm, layerSeason, mergeToParent = false) {
                     const communeData = ['Kirchw', 'Verst'].includes(layerComm)
-                        ? sollemnitiesData?.[layerComm.toLowerCase()]?.[layerSeason?.toLowerCase()]?.[readingHour?.toLowerCase()]
+                        ? solemnitiesData?.[layerComm.toLowerCase()]?.[layerSeason?.toLowerCase()]?.[readingHour?.toLowerCase()]
                         : brevierData?.com?.[layerComm]?.[layerSeason]?.[readingHour];
                     if (communeData) {
                         const target = mergeToParent ? hours[hour][targetSource] : hours[hour][targetSource][targetKey];
                         // Lesungs-Alternativen: Die spätere (spezifischere) Ebene gewinnt.
-                        // Bringt sie ein fertiges Selector-Array mit (z.B. sollemnitiesData.kirchw.each.vigil),
+                        // Bringt sie ein fertiges Selector-Array mit (z.B. solemnitiesData.kirchw.each.vigil),
                         // muss ein Lookup-Schlüssel einer früheren Ebene (z.B. les_text "vigil-Heilige"
                         // aus com.each.each) entfernt werden, sonst ersetzt resolveLectureSelectorsForSource
                         // das Array später durch die Alternativen dieses Schlüssels – und umgekehrt.
@@ -996,7 +996,7 @@ function resolveMassReadingsForSource(data) {
 function resolveLectureSelectors(finalData) {
     const hourNames = [
         'erstev', 'invitatorium', 'lesehore', 'vigil', 'laudes',
-        'terz', 'sext', 'non', 'vesper', 'prefsollemnity', 'komplet', 'messe',
+        'terz', 'sext', 'non', 'vesper', 'prefsolemnity', 'komplet', 'messe',
     ];
     hourNames.forEach(hour => {
         const hourData = finalData[hour];
@@ -1092,7 +1092,7 @@ export function processBrevierData(todayDate) {
     const isSacredHeart = [1, 2, 66].includes(todayInfo.aroundPentecost)
         ? todayInfo.aroundPentecost : 0;
 
-    const upcomingSollemnity = diff => {
+    const upcomingSolemnity = diff => {
         const checkDate = new Date(todayDate);
         checkDate.setDate(todayDate.getDate() + diff);
         const checkInfo = getLiturgicalInfo(checkDate);
@@ -1125,7 +1125,7 @@ export function processBrevierData(todayDate) {
         // wird auf den heutigen Montag nach dem Weißen Sonntag verlegt.
     } else if (todayInfo.swdCombined === 'o-2-1') {
         for (let diff = -15; diff <= -1; diff++) {
-            const feast = upcomingSollemnity(diff);
+            const feast = upcomingSolemnity(diff);
             // 19.03. (Josef) ausschließen: wird ggf. bereits auf q-5-6 vorgezogen
             if (feast && (feast.getMonth() > 2 || feast.getDate() > 19)) {
                 dateToRead = feast;
@@ -1140,7 +1140,7 @@ export function processBrevierData(todayDate) {
     } else if (todayInfo.swdCombined === 'o-2-2') {
         let feastCount = 0;
         for (let diff = -16; diff <= -2; diff++) {
-            const feast = upcomingSollemnity(diff);
+            const feast = upcomingSolemnity(diff);
             if (feast && (feast.getMonth() > 2 || feast.getDate() > 19)) {
                 feastCount++;
                 if (feastCount === 2) {
@@ -1155,17 +1155,17 @@ export function processBrevierData(todayDate) {
         // wird nicht auf den nächsten Tag verlegt (wegen Herz Mariae)
         // (s.o. allgemeiner Fall: isSacredHeart!==66),
         // sondern vorgezogen
-    } else if (isSacredHeart === 1 && upcomingSollemnity(1)) {
+    } else if (isSacredHeart === 1 && upcomingSolemnity(1)) {
         // Szenario: Heute ist Donnerstag vor Herz-Jesu-Fest,
         // morgen wäre ein Hochfest, das deshalb heute gefeiert wird
-        dateToRead = upcomingSollemnity(1);
+        dateToRead = upcomingSolemnity(1);
         console.log('Verschiebung: Morgiges Hochfest wird heute gefeiert wegen Herz-Jesu-Fest');
 
-    } else if (isSacredHeart === 2 && upcomingSollemnity(2)) {
+    } else if (isSacredHeart === 2 && upcomingSolemnity(2)) {
         // Szenario: Heute ist Mittwoch vor Herz-Jesu-Fest,
         // übermorgen wäre ein Hochfest, das deshalb schon morgen gefeiert wird
         // und für das heute die 1. Vesper gebraucht wird
-        nextDateToRead = upcomingSollemnity(2);
+        nextDateToRead = upcomingSolemnity(2);
         console.log('Verschiebung: Heute 1. Vesper zum Hochfest, das morgen gefeiert wird wegen Herz-Jesu-Fest');
     }
 
@@ -1214,7 +1214,7 @@ export function processBrevierData(todayDate) {
 
     // Sichere Vesper-Daten für etwaige Nutzung bei lokalem Hochfest
     // vor der etwaigen Überschreibung durch eine Erste Vesper
-    finalData.prefsollemnity = JSON.parse(JSON.stringify(finalData.vesper));
+    finalData.prefsolemnity = JSON.parse(JSON.stringify(finalData.vesper));
 
     // Ersetze Vesper-Daten wenn nötig
     if (hasErsteVesper_wt || hasErsteVesper_date) {
@@ -1233,7 +1233,7 @@ export function processBrevierData(todayDate) {
         // Vorhandene Einträge der Ersten Vesper haben Vorrang.
         if (!hasErsteVesper_wt) {
             const wtPsalmody = Object.fromEntries(
-                Object.entries(finalData.prefsollemnity?.wt || {})
+                Object.entries(finalData.prefsolemnity?.wt || {})
                     .filter(([key]) => /^(psalm[1-3]|ant[0-3]|mode[0-3])/.test(key))
             );
             finalData.vesper.wt = { ...wtPsalmody, ...finalData.vesper.wt };

@@ -39,7 +39,7 @@ der Ersten Vesper des folgenden Tages (am Vorabend eines Sonntages oder Hochfest
 der ranghöheren Feier hat Vorrang; bei Gleichrang die Zweite Vesper des
 laufenden Tages.
 
-*Relevanz für die App:* Der State `prefSollemnity` steuert, welche Feier
+*Relevanz für die App:* Der State `prefSolemnity` steuert, welche Feier
 bei Konkurrenz bevorzugt wird (`soll` = eine Feier, die eigentlich niedrigeren Rang hat, als Hochfest bevorzugen (z.B. bei der Feier des örtlichen Kirchenpatrons oder des eigenen Namenspatrons), mit Erster Vesper; `kirchw` = Kirchweihfest bevorzugen; `verst`= Gedächtnis eines Verstorbenen bevorzugen).
 
 ---
@@ -234,7 +234,7 @@ laufenden Tages, sondern bereits die des kommenden Hochfestes gebetet.
 Beispiel: Am Montagabend vor einem Hochfest wird die Erste Vesper des
 Hochfestes gebetet (nicht die normale Montagsvesper).
 
-*Relevanz für die App:* Der SourceSelector und `prefSollemnity` steuern,
+*Relevanz für die App:* Der SourceSelector und `prefSolemnity` steuern,
 ob die Erste Vesper angeboten wird. Die Angabe im Kalendarium „1. Vp"
 (Erste Vesper) bzw. „2. Vp" (Zweite Vesper) zeigt an, welche Vesper
 zu welchem Tag gehört.

@@ -3,7 +3,7 @@
 **Datei:** `src/components/dataHandlers/BrevierDataProcessor.js`
 **Exportiert:** `processBrevierData(todayDate)`
 **Abhängigkeiten:** `LitCalendar.js`, `TableOfRanks.js`, `CalendarMerge.js`, `SourceSelector.js`,
-diverse Datenbankmodule (`Brevier.ts`, `Lecture1.ts`, `Lecture2.ts`, `LectureABC.ts`, `Sollemnities.ts`)
+diverse Datenbankmodule (`Brevier.ts`, `Lecture1.ts`, `Lecture2.ts`, `LectureABC.ts`, `Solemnities.ts`)
 
 ---
 
@@ -30,7 +30,7 @@ Welcher Pfad Vorrang hat, wird über das Rangsystem aus `LitCalendar.js` entschi
 | `lecture1Data` | Schriftlesungen der Lesehore, Jahr I (ungerade Jahreszahlen) |
 | `lecture2Data` | Schriftlesungen der Lesehore, Jahr II (gerade Jahreszahlen) |
 | `lectureABCData` | Sonntagslesungen und Lesungen zu festen Kalendertagen nach Lesejahr A, B oder C |
-| `sollemnitiesData` | Tageszeitunabhängige Grundtexte für Kirchweih und Verstorbene (in `Sollemnities.ts` ausgelagert, da diese Texte unabhängig vom Tag immer gleich sind) |
+| `solemnitiesData` | Tageszeitunabhängige Grundtexte für Kirchweih und Verstorbene (in `Solemnities.ts` ausgelagert, da diese Texte unabhängig vom Tag immer gleich sind) |
 | `personalData` | Benutzerdefinierte Texte aus `localStorage` (Key `'personalData'`) |
 | `getCalendarData()` | Kalendereinträge: Heiligenfeste nach Monat/Tag, diözesan zusammengeführt |
 
@@ -68,7 +68,7 @@ Das interne `hours`-Objekt enthält alle Horen des Tages:
 | `sext` | Sext (kleine Hore um ca. 12 Uhr) |
 | `non` | Non (kleine Hore um ca. 15 Uhr) |
 | `vesper` | Vesper (Abendgebet) |
-| `prefsollemnity` | Kopie der Vesper vor etwaiger Überschreibung durch Erste Vesper (kommt zum Einsatz, wenn ein Gedenktag lokal als Hochfest gefeiert wird) |
+| `prefsolemnity` | Kopie der Vesper vor etwaiger Überschreibung durch Erste Vesper (kommt zum Einsatz, wenn ein Gedenktag lokal als Hochfest gefeiert wird) |
 | `komplet` | Komplet (Nachtgebet) |
 | `messe` | Messe |
 
@@ -318,7 +318,7 @@ Wenn `hasErsteVesper_wt` oder `hasErsteVesper_date` zutrifft:
 - `rank.hasErsteVesper = true` → `processKompletData` wählt `prefKomplet = 'k1'`.
 - Bei `hasErsteVesper_wt`: der `swdWritten`-Text in der Vesper wird auf den morgigen Tag gesetzt.
 
-Die heutige Vesper (vor der Überschreibung) ist als `prefsollemnity` gesichert – für den Fall, dass ein lokales Hochfest nachträglich doch die eigene Vesper braucht.
+Die heutige Vesper (vor der Überschreibung) ist als `prefsolemnity` gesichert – für den Fall, dass ein lokales Hochfest nachträglich doch die eigene Vesper braucht.
 
 ---
 
@@ -382,7 +382,7 @@ Das zurückgegebene Objekt enthält:
   erstev, invitatorium, lesehore, vigil,
   laudes, terz, sext, non,
   vesper,             // ggf. durch Erste Vesper ersetzt
-  prefsollemnity,     // Vesper-Kopie vor Überschreibung
+  prefsolemnity,     // Vesper-Kopie vor Überschreibung
   komplet: {
     wt, pers,
     showKompletWt,    // boolean

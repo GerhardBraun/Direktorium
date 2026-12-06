@@ -2,15 +2,15 @@ import React, { useState, useMemo, useEffect } from 'react';
 import { psalmsData } from '../data/PsHymn.ts'; // Import hinzufügen
 
 const HymnSelector = ({ texts, hour, season,
-    selectedSource, prefSollemnity,
+    selectedSource, prefSolemnity,
     userPrefs = {}, userPrefLanguage = '',
     formatPrayerText }) => {
     const [selectedHymn, setSelectedHymn] = useState(null);
 
     userPrefLanguage = ['_neu', '_ben'].includes(userPrefLanguage) ? '' : userPrefLanguage
-    if (hour === 'vesper' && prefSollemnity === 'soll')
-        hour = 'prefsollemnity';
-    const isErsteVesper = hour === 'vesper' && texts?.rank?.hasErsteVesper && !prefSollemnity
+    if (hour === 'vesper' && prefSolemnity === 'soll')
+        hour = 'prefsolemnity';
+    const isErsteVesper = hour === 'vesper' && texts?.rank?.hasErsteVesper && !prefSolemnity
 
     // Neue Hilfsfunktion zum Auflösen der Hymnen-Referenz
     const resolveHymnReference = (ref) => {
@@ -103,9 +103,9 @@ const HymnSelector = ({ texts, hour, season,
                 // Bei einer verdrängten Heiligenfeier, die als Hochfest gefeiert wird
                 // (z.B. Patron am Sonntag), dürfen die wt-Hymnen nicht vorangestellt werden
                 : rank_wt >= rank_date
-                && !(texts?.rank?.blockNotWtSources && prefSollemnity === 'soll')
+                && !(texts?.rank?.blockNotWtSources && prefSolemnity === 'soll')
 
-        let useWt = ((prefSollemnity || aroundPentecost)
+        let useWt = ((prefSolemnity || aroundPentecost)
             && !['terz', 'sext', 'non'].includes(hour))
             ? '' : 'wt'
 
@@ -124,7 +124,7 @@ const HymnSelector = ({ texts, hour, season,
 
         // Ermittle Commune-Sources nur wenn nötig
         const communeSources = (
-            (!texts?.rank?.isCommemoration || prefSollemnity === 'soll') &&
+            (!texts?.rank?.isCommemoration || prefSolemnity === 'soll') &&
             !hasEigenHymn(texts[hour]?.[selectedSource])
         )
             ? ['com1', 'com2']
@@ -143,11 +143,11 @@ const HymnSelector = ({ texts, hour, season,
         }
 
         if (hour === 'komplet' ||
-            (texts?.rank?.blockNotWtSources && prefSollemnity !== 'soll')
+            (texts?.rank?.blockNotWtSources && prefSolemnity !== 'soll')
         ) { sources = ['pers', 'wt'] }
 
         return sources;
-    }, [texts, hour, selectedSource, prefSollemnity]);
+    }, [texts, hour, selectedSource, prefSolemnity]);
 
     // Sammle alle verfügbaren Hymnen
     const availableHymns = useMemo(() => {
@@ -201,8 +201,8 @@ const HymnSelector = ({ texts, hour, season,
                 }
             }
 
-            const specialHymns = dataSpecialHymns?.[prefSollemnity]?.[userPrefLanguage]?.[hour]
-                || dataSpecialHymns?.[prefSollemnity]?.[hour];
+            const specialHymns = dataSpecialHymns?.[prefSolemnity]?.[userPrefLanguage]?.[hour]
+                || dataSpecialHymns?.[prefSolemnity]?.[hour];
             let hymnNumbers = Array.isArray(specialHymns) ? specialHymns : [specialHymns];
 
             // Allerseelen: aus N.1, N.2, N.3 (männl./weibl./Plural) nur die Pluralform N.3 übernehmen
@@ -215,15 +215,15 @@ const HymnSelector = ({ texts, hour, season,
             hymnNumbers?.forEach((specialHymn, index) => {
                 addNewHymn({
                     hymnNumber: specialHymn,
-                    id: `${prefSollemnity}_hymn_${index + 1}`,
-                    sourceLabel: prefSollemnity?.charAt(0).toUpperCase() + prefSollemnity?.slice(1),
+                    id: `${prefSolemnity}_hymn_${index + 1}`,
+                    sourceLabel: prefSolemnity?.charAt(0).toUpperCase() + prefSolemnity?.slice(1),
                     isNachtHymn: false
                 });
             });
 
             let hymnTypes = ['hymn_nacht', 'hymn_1', 'hymn_2', 'hymn_3',
                 'hymn_nacht_lat', 'hymn_1_lat', 'hymn_2_lat', 'hymn_3_lat', 'hymn_kl'];
-            if (prefSollemnity) {
+            if (prefSolemnity) {
                 hymnTypes = ['hymn_1', 'hymn_2', 'hymn_3',
                     'hymn_1_lat', 'hymn_2_lat', 'hymn_3_lat']
             }
@@ -245,8 +245,8 @@ const HymnSelector = ({ texts, hour, season,
                         let sourceLabel;
                         if (sourcePath === selectedSource) {
                             sourceLabel = 'eigen:';
-                        } else if (sourcePath === prefSollemnity) {
-                            sourceLabel = prefSollemnity.charAt(0).toUpperCase() + prefSollemnity.slice(1);
+                        } else if (sourcePath === prefSolemnity) {
+                            sourceLabel = prefSolemnity.charAt(0).toUpperCase() + prefSolemnity.slice(1);
                         } else if (sourcePath === 'pers') {
                             sourceLabel = 'pers:';
                         } else if (['wt', 'k1', 'k2'].includes(sourcePath)) {
@@ -291,9 +291,9 @@ const HymnSelector = ({ texts, hour, season,
             // Gesucht wird in der gewählten Feier (selectedSource, z. B. oblig, n1, d1)
             // und in deren Commune, soweit dieses für die Hymnen herangezogen wird (s. sourceOrder),
             // z. B. lat. Hymnus im Commune der Evangelisten (Lesehore).
-            // Nicht bei Kirchweih bzw. Verstorbenen (prefSollemnity 'kirchw'/'verst'):
+            // Nicht bei Kirchweih bzw. Verstorbenen (prefSolemnity 'kirchw'/'verst'):
             // dann sind die Hymnen der Tagesfeier nicht an der Reihe
-            if (!['kirchw', 'verst'].includes(prefSollemnity)) {
+            if (!['kirchw', 'verst'].includes(prefSolemnity)) {
                 const fallbackSources = [
                     selectedSource,
                     ...sourceOrder.filter(sourcePath => sourcePath.startsWith(`${selectedSource}.com`))
@@ -344,7 +344,7 @@ const HymnSelector = ({ texts, hour, season,
         // Fallback: Standard-Sprache (nur wenn erster Durchlauf leer war)
         return collectHymns('');
 
-    }, [texts, hour, selectedSource, prefSollemnity, sourceOrder, userPrefLanguage, userPrefs.komplet]);
+    }, [texts, hour, selectedSource, prefSolemnity, sourceOrder, userPrefLanguage, userPrefs.komplet]);
 
     // Setze den ersten gefundenen Hymnus als ausgewählt
     useEffect(() => {

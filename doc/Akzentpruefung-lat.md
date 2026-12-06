@@ -1,6 +1,6 @@
 # Akzentprüfung _lat-Felder
 
-Geprüft: Brevier.ts, Calendar.ts, Calendar1962.ts, Deceased.ts, Direktorium.ts, Direktorium_dev.ts, Evangelien.ts, Lecture1.ts, Lecture2.ts, LectureABC.ts, LectureAlternatives.ts, NamesOfBooks.ts, Perikopen.ts, Perikopen_Messe.ts, Personal.ts, PsHymn.ts, RufvdEv.ts, Sollemnities.ts
+Geprüft: Brevier.ts, Calendar.ts, Calendar1962.ts, Deceased.ts, Direktorium.ts, Direktorium_dev.ts, Evangelien.ts, Lecture1.ts, Lecture2.ts, LectureABC.ts, LectureAlternatives.ts, NamesOfBooks.ts, Perikopen.ts, Perikopen_Messe.ts, Personal.ts, PsHymn.ts, RufvdEv.ts, Solemnities.ts
 
 # Teil A: Liturgische Texte (alle _lat-Felder außer title_lat/quote_lat; Hymnen-Titel werden nicht geprüft)
 

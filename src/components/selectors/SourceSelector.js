@@ -23,7 +23,7 @@ const formatText = (text) => {
 const SourceSelector = ({
     texts,
     selectedSource, setSelectedSource,
-    prefSollemnity, setPrefSollemnity,
+    prefSolemnity, setPrefSolemnity,
     useCommemoration, setUseCommemoration,
     onSelectHour,
     viewMode,
@@ -41,13 +41,13 @@ const SourceSelector = ({
         const buttonEig = texts?.vesper?.oblig?.button ? 'oblig' : 'wt';
         if (viewMode === 'prayerText') {
             if (hour === 'erstev') return 'erstev'
-            if (hour === 'vesper' && texts?.rank?.hasErsteVesper && prefSollemnity !== 'soll') return buttonEig
+            if (hour === 'vesper' && texts?.rank?.hasErsteVesper && prefSolemnity !== 'soll') return buttonEig
         }
         return false
-    }, [viewMode, hour, prefSollemnity, texts]);
+    }, [viewMode, hour, prefSolemnity, texts]);
 
     // Verdrängte Heiligenfeiern (z.B. am Sonntag) sind nur bei Feier als Hochfest wählbar
-    const isBlocked = !!texts?.rank?.blockNotWtSources && prefSollemnity !== 'soll';
+    const isBlocked = !!texts?.rank?.blockNotWtSources && prefSolemnity !== 'soll';
 
     // wählbare Source
     const hasValidSource = (source) => {
@@ -76,7 +76,7 @@ const SourceSelector = ({
 
     useEffect(() => {
         if (!selectedSource) {
-            if (!['kirchw', 'verst'].includes(prefSollemnity)) {
+            if (!['kirchw', 'verst'].includes(prefSolemnity)) {
                 setSelectedSource(hasValidSource('oblig') ? 'oblig' : hasValidSource('any') ? 'any' : '')
             }
         }
@@ -120,42 +120,42 @@ const SourceSelector = ({
     };
 
     // Funktion zum Behandeln der Quellenauswahl
-    const handleSourceSelect = (source, setSollemnity = '') => {
-        let newPrefSollemnity = setSollemnity;
-        // Wenn der schon gewählte prefSollemnity-Button angeklickt wird, prefSollemnity zurücksetzen;
-        if (setSollemnity === prefSollemnity) { newPrefSollemnity = '' };
-        // Wenn ein Heiliger gewählt wird, bleibt prefSollemnity auf 'soll',
+    const handleSourceSelect = (source, setSolemnity = '') => {
+        let newPrefSolemnity = setSolemnity;
+        // Wenn der schon gewählte prefSolemnity-Button angeklickt wird, prefSolemnity zurücksetzen;
+        if (setSolemnity === prefSolemnity) { newPrefSolemnity = '' };
+        // Wenn ein Heiliger gewählt wird, bleibt prefSolemnity auf 'soll',
         // 'kirchw' und 'verst' werden aber zurückgesetzt
-        if (setSollemnity === '') {
-            newPrefSollemnity = (prefSollemnity === 'soll' || isErsteVesper) ? 'soll' : ''
+        if (setSolemnity === '') {
+            newPrefSolemnity = (prefSolemnity === 'soll' || isErsteVesper) ? 'soll' : ''
         };
-        // Wenn "Vom Wochentag" gewählt wird, prefSollemnity zurücksetzen,
-        if (source === 'wt') { newPrefSollemnity = '' };
+        // Wenn "Vom Wochentag" gewählt wird, prefSolemnity zurücksetzen,
+        if (source === 'wt') { newPrefSolemnity = '' };
 
         // Verhindert in der 1. Vesper die Wahl einer Source ohne 1. Vesper
         let blockToggle = false;
         if (isErsteVesper === 'erstev') {
             blockToggle = true;
             if (sourceKeys.includes(source) &&
-                (prefSollemnity === 'soll' || prefSollemnity === 'kirchw')
+                (prefSolemnity === 'soll' || prefSolemnity === 'kirchw')
             ) { blockToggle = false };
-            if (setSollemnity === 'kirchw'
+            if (setSolemnity === 'kirchw'
             ) {
-                if (prefSollemnity === 'kirchw') {
+                if (prefSolemnity === 'kirchw') {
                     source = 'lokal';
-                    newPrefSollemnity = 'soll';
+                    newPrefSolemnity = 'soll';
                     blockToggle = false
                 } else {
                     setStoredSource(selectedSource);
                     blockToggle = false
                 }
             };
-            if (source === 'lokal' && prefSollemnity === 'kirchw'
+            if (source === 'lokal' && prefSolemnity === 'kirchw'
             ) { blockToggle = false };
             if (source === 'wt') {
                 onSelectHour('vesper', texts);
                 setSelectedSource('oblig');
-                setPrefSollemnity('');
+                setPrefSolemnity('');
                 setStoredSource('');
             }
         }
@@ -169,25 +169,25 @@ const SourceSelector = ({
                 } else {
                     newSource = selectedSource;
                     // Vorauswahl: erste vorhandene Source gemäß sourceKeys
-                    // (auch verdrängte, die erst mit prefSollemnity='soll' wählbar werden)
+                    // (auch verdrängte, die erst mit prefSolemnity='soll' wählbar werden)
                     if (selectedSource === 'oblig' && !hasOblig) newSource = presentAdLib
                     if (!selectedSource) newSource = hasOblig ? 'oblig' : presentAdLib
-                    if (!newSource) newPrefSollemnity = ''
+                    if (!newSource) newPrefSolemnity = ''
                 }
             };
             // Abwahl von "lokale Feier als Hochfest" bei verdrängten Heiligenfeiern
             // oder in der Vesper, die Erste Vesper des Folgetages ist:
             // Rückkehr zur Feier des Tages
-            if (source === 'lokal' && newPrefSollemnity !== 'soll'
+            if (source === 'lokal' && newPrefSolemnity !== 'soll'
                 && (texts?.rank?.blockNotWtSources || isErsteVesperOfNextDay)
             ) { newSource = 'oblig' };
-            // verdrängte Heiligenfeier ist ohne prefSollemnity='soll' nicht wählbar
-            if (texts?.rank?.blockNotWtSources && newPrefSollemnity !== 'soll'
+            // verdrängte Heiligenfeier ist ohne prefSolemnity='soll' nicht wählbar
+            if (texts?.rank?.blockNotWtSources && newPrefSolemnity !== 'soll'
                 && newSource && newSource !== 'oblig'
             ) { newSource = 'oblig' };
-            if (!newPrefSollemnity && !newSource) { newSource = 'oblig' };
+            if (!newPrefSolemnity && !newSource) { newSource = 'oblig' };
             setSelectedSource(newSource);
-            setPrefSollemnity(newPrefSollemnity);
+            setPrefSolemnity(newPrefSolemnity);
             if (source === 'wt') { setUseCommemoration(false) }
             else { setUseCommemoration(isCommemoration) }
         }
@@ -212,9 +212,9 @@ const SourceSelector = ({
         && !texts?.rank?.blockNotWtSources && !isErsteVesperOfNextDay
 
     const disableButtons = {}
-    disableButtons.wt = isErsteVesper && !prefSollemnity;
-    disableButtons.sources = isErsteVesper && prefSollemnity !== 'soll';
-    disableButtons.oblig = isErsteVesper === 'oblig' && prefSollemnity === 'soll';
+    disableButtons.wt = isErsteVesper && !prefSolemnity;
+    disableButtons.sources = isErsteVesper && prefSolemnity !== 'soll';
+    disableButtons.oblig = isErsteVesper === 'oblig' && prefSolemnity === 'soll';
 
     let obligButton = {}
     const obligEntry = texts?.vesper?.oblig?.button
@@ -227,21 +227,21 @@ const SourceSelector = ({
 
     // Anzeige des Buttons für lokales Hochfest
     let useToggle = (!(showWt && selectedSource === 'oblig') || useCommemoration) &&
-        ((prefSollemnity !== 'kirchw' && prefSollemnity !== 'verst'))
+        ((prefSolemnity !== 'kirchw' && prefSolemnity !== 'verst'))
     if (isErsteVesper) useToggle = true
     // Verdrängte Heiligenfeier (z.B. am Sonntag): Sie wird erst durch "lokale Feier als Hochfest"
     // wählbar, deshalb muss der Schalter auch bei Kirchweihe/Ged der Verst wählbar bleiben
     // (an Werktagen wird dagegen zuerst die Heiligenfeier gewählt und dann hochgestuft)
     if (texts?.rank?.blockNotWtSources) useToggle = true
 
-    // Hintergrund der drei prefSollemnity-Buttons (Kirchweihe, lokale Feier als Hochfest, Ged der Verst):
+    // Hintergrund der drei prefSolemnity-Buttons (Kirchweihe, lokale Feier als Hochfest, Ged der Verst):
     // auf der Textbox gray-800, sonst wie die Seite gray-900 (s. isOnTextBox);
     // Hover jeweils mit der anderen Farbe
-    const sollemnityButtonBg = isOnTextBox
+    const solemnityButtonBg = isOnTextBox
         ? 'bg-gray-100 dark:bg-gray-800 hover:bg-gray-100 dark:hover:bg-gray-900'
         : 'bg-gray-100 dark:bg-gray-900 hover:bg-gray-100 dark:hover:bg-gray-800'
-    // abgeblendete Schrift nicht wählbarer prefSollemnity-Buttons: schwach sichtbar auf dem jeweiligen Hintergrund
-    const sollemnityButtonDisabledText = isOnTextBox
+    // abgeblendete Schrift nicht wählbarer prefSolemnity-Buttons: schwach sichtbar auf dem jeweiligen Hintergrund
+    const solemnityButtonDisabledText = isOnTextBox
         ? 'text-gray-200 dark:text-gray-700'
         : 'text-gray-200 dark:text-gray-800'
 
@@ -266,7 +266,7 @@ const SourceSelector = ({
                 >
                     Vom Wochentag
                 </button>
-                {isCommemoration && prefSollemnity !== 'soll' && (
+                {isCommemoration && prefSolemnity !== 'soll' && (
                     <div className='text-center text-xs text-yellow-600 dark:text-yellow-500'>
                         Für die Kommemoration:</div>)}
             </>
@@ -324,9 +324,9 @@ const SourceSelector = ({
                     <button
                         onClick={() => handleSourceSelect('', 'kirchw')}
                         className={`flex-1 py-2 text-center rounded-sm
-                            ${sollemnityButtonBg} text-xs
+                            ${solemnityButtonBg} text-xs
                             text-yellow-600 dark:text-yellow-500
-                            ${prefSollemnity === 'kirchw' ? 'ring-2 ring-[#b6a03a]' : ''}`}
+                            ${prefSolemnity === 'kirchw' ? 'ring-2 ring-[#b6a03a]' : ''}`}
                     >
                         Kirchweihe
                     </button>
@@ -335,9 +335,9 @@ const SourceSelector = ({
                         <button
                             onClick={() => handleSourceSelect('lokal', 'soll')}
                             className={`flex-1 py-2 text-center rounded-sm
-                            ${sollemnityButtonBg} text-xs
-                            ${useToggle ? 'text-yellow-600 dark:text-yellow-500' : sollemnityButtonDisabledText}
-                                ${prefSollemnity === 'soll' ? 'ring-2 ring-[#b6a03a]' : ''}`}
+                            ${solemnityButtonBg} text-xs
+                            ${useToggle ? 'text-yellow-600 dark:text-yellow-500' : solemnityButtonDisabledText}
+                                ${prefSolemnity === 'soll' ? 'ring-2 ring-[#b6a03a]' : ''}`}
                             disabled={!useToggle}
                         >
                             lokale Feier als Hochfest
@@ -347,9 +347,9 @@ const SourceSelector = ({
                     <button
                         onClick={() => handleSourceSelect('', 'verst')}
                         className={`flex-1 py-2 text-center rounded-sm
-                            ${sollemnityButtonBg} text-xs
-                            ${isErsteVesper !== 'erstev' ? 'text-yellow-600 dark:text-yellow-500' : sollemnityButtonDisabledText}
-                            ${prefSollemnity === 'verst' ? 'ring-2 ring-[#b6a03a]' : ''}`}
+                            ${solemnityButtonBg} text-xs
+                            ${isErsteVesper !== 'erstev' ? 'text-yellow-600 dark:text-yellow-500' : solemnityButtonDisabledText}
+                            ${prefSolemnity === 'verst' ? 'ring-2 ring-[#b6a03a]' : ''}`}
                         disabled={isErsteVesper === 'erstev'}
                     >
                         Ged der Verst

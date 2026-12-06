@@ -1781,7 +1781,7 @@ Gleiche Wortgruppen sind zusammengefasst. Fundstellen als Datei:Zeile (Feld).
 | 14 | und rufen deinen Namen an. | 2 | Brevier.ts:11825 (resp2), Brevier.ts:13768 (resp2) |
 | 14 | Doch der Herr steht mir bei. | 1 | Lecture2.ts:7285 (resp2) |
 | 13.8 | qui multum orat pro pópulo. | 1 | Brevier.ts:2449 (resp2_lat) |
-| 13.8 | Herr, tilge all meine Frevel. | 2 | LectureAlternatives.ts:1220 (resp2), Sollemnities.ts:429 (resp2) |
-| 13.7 | Non confúndar in ætérnum. | 2 | LectureAlternatives.ts:1265 (resp2_lat), Sollemnities.ts:598 (resp2_lat) |
+| 13.8 | Herr, tilge all meine Frevel. | 2 | LectureAlternatives.ts:1220 (resp2), Solemnities.ts:429 (resp2) |
+| 13.7 | Non confúndar in ætérnum. | 2 | LectureAlternatives.ts:1265 (resp2_lat), Solemnities.ts:598 (resp2_lat) |
 | 13.6 | denn auf dich vertraue ich. | 2 | Brevier.ts:11549 (resp2), Brevier.ts:13488 (resp2) |
 

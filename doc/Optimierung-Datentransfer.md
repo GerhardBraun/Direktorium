@@ -19,7 +19,7 @@ Komponenten inklusive der Datenbanken (~13 MB) auf das Endgerät des Nutzers gel
 | Perikopen.ts | 0,4 MB | LectureSelector |
 | Deceased.ts | 0,3 MB | Direktorium (App-Einstieg) |
 | LectureAlternatives.ts | 0,3 MB | LectureSelector |
-| Sollemnities.ts | 0,06 MB | BrevierDataProcessor, GetValue |
+| Solemnities.ts | 0,06 MB | BrevierDataProcessor, GetValue |
 | RufvdEv.ts | 0,03 MB | MassReadings |
 | **Gesamt** | **~14,5 MB** | |
 
@@ -110,7 +110,7 @@ import { brevierData }    from '../data/Brevier.ts';
 import { lecture1Data }   from '../data/Lecture1.ts';
 import { lecture2Data }   from '../data/Lecture2.ts';
 import { lectureABCData } from '../data/LectureABC.ts';
-import { sollemnitiesData } from '../data/Sollemnities.ts';  // klein, kann gebündelt bleiben
+import { solemnitiesData } from '../data/Solemnities.ts';  // klein, kann gebündelt bleiben
 import { getCalendarData } from '../data/CalendarMerge.js'; // entfällt (siehe Schritt 3)
 ```
 
@@ -274,7 +274,7 @@ Folgende Dateien bleiben gebündelt (klein, selten geändert, oder kein klarer G
 
 | Datei | Begründung |
 |---|---|
-| `Sollemnities.ts` (64 KB) | Klein, in zwei Dateien genutzt; Umstellung lohnt nicht |
+| `Solemnities.ts` (64 KB) | Klein, in zwei Dateien genutzt; Umstellung lohnt nicht |
 | `RufvdEv.ts` (32 KB) | Sehr klein |
 | `Direktorium.ts` (0,7 MB) | App-Einstieg, wird immer benötigt |
 | `Deceased.ts` (0,3 MB) | App-Einstieg |

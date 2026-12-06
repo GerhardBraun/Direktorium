@@ -69,7 +69,7 @@ const MassReadings = ({
     TitleBar,
     NavigationButtons,
     texts,
-    prefSollemnity,
+    prefSolemnity,
     formatPrayerText,
     onBack,
     onSelectHour,
@@ -169,7 +169,7 @@ const MassReadings = ({
                     onBack={onBack}
                     onSelectHour={onSelectHour}
                     texts={texts}
-                    prefSollemnity={prefSollemnity}
+                    prefSolemnity={prefSolemnity}
                 />
                 <div className="bg-white dark:bg-gray-800 rounded-sm shadow pl-2 pr-6 pb-1">
                     <MassReadingsSelector

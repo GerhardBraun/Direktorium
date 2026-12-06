@@ -6,7 +6,7 @@ import SectionHeader from './SectionHeader.js';
 const LectureSelector = ({
     hour,
     selectedSource,
-    prefSollemnity,
+    prefSolemnity,
     userPrefLanguage = '',
     formatPrayerText,
     getValue,
@@ -132,7 +132,7 @@ const LectureSelector = ({
                 const resultBezug = checkLanguageField('bezug', altData)
                 if (resultBezug) return formatPrayerText(resultBezug)
 
-                let resultExclusion = (excludeYear?.length === 1)
+                let resultExclusion = (['a', 'b', 'c'].includes(excludeYear))
                     ? 'vom Lesejahr ' + excludeYear?.toUpperCase() : ''
 
                 let evAbbr = longBookname(altData)

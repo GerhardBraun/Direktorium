@@ -13,7 +13,7 @@ const SectionHeader = ({
     hour,
     addDebugLog,
     selectedSource,
-    prefSollemnity,
+    prefSolemnity,
     userPrefs,   // Auswahl des Nutzers innerhalb der Hore (s. defaultUserPrefs in Direktorium.js)
     setPref,     // setPref('comm', 1) ändert einen einzelnen Wert in userPrefs
     userPrefLatin,
@@ -40,7 +40,7 @@ const SectionHeader = ({
                 season: texts?.season,
                 texts,
                 selectedSource,
-                prefSollemnity,
+                prefSolemnity,
                 userPrefs: { ...userPrefs, komplet: 'wt' }, // komplet nicht relevant für TSN
                 userPrefLanguage: ''
             })
@@ -55,7 +55,7 @@ const SectionHeader = ({
                 return false;
         }
         return true;
-    }, [isTSN, title, texts, selectedSource, prefSollemnity, userPrefs]);
+    }, [isTSN, title, texts, selectedSource, prefSolemnity, userPrefs]);
 
     // Prüfe, ob mindestens einer der für diese Psalmodie vorgesehenen Psalmen
     // (normalerweise 3, in Invitatorium und Komplet 1 bzw. ggf. 2)
@@ -78,7 +78,7 @@ const SectionHeader = ({
         const getValuePs = (field) => getValue({
             hour, field,
             season: texts?.season,
-            texts, selectedSource, prefSollemnity, userPrefs,
+            texts, selectedSource, prefSolemnity, userPrefs,
             userPrefLanguage: ''
         });
 
@@ -86,7 +86,7 @@ const SectionHeader = ({
             const psalmRef = getValuePs(`psalm${num}`);
             return psalmRef && psalmHasMarkers(psalmRef);
         });
-    }, [title, hour, texts, selectedSource, prefSollemnity, userPrefs, userPrefLanguage]);
+    }, [title, hour, texts, selectedSource, prefSolemnity, userPrefs, userPrefLanguage]);
 
     //  VERSIKEL-Header immer ohne Buttons
     if (title === 'VERSIKEL' ||
@@ -105,7 +105,7 @@ const SectionHeader = ({
         // Commune für die Verstorbenen (Ged der Verst oder Allerseelen):
         // in den Laudes wahlweise Ps 150 statt Ps 146
         if (hour === 'laudes' && provField === 'psalm3'
-            && (prefSollemnity === 'verst' || texts?.date?.mmdd === '11-02'))
+            && (prefSolemnity === 'verst' || texts?.date?.mmdd === '11-02'))
             psalmSelection = ['Ps 146', 'Ps 150'];
 
         if (!psalmSelection.length) return null;
@@ -257,26 +257,26 @@ const SectionHeader = ({
     // statt dieser kann man auch beim Vierwochenpsalter bleiben.
     // Eigene Psalmen können dagegen nicht durch den Wt ersetzt werden.
     // Nur Lesehore, Laudes und Vesper; in den Kleinen Horen gilt „ErgPs | Wt“ bzw. ganz vom Wt.
-    // Laudes: immer die Festpsalmen aus sollemnitiesData (Ps 63, Dan 3, Ps 149) –
+    // Laudes: immer die Festpsalmen aus solemnitiesData (Ps 63, Dan 3, Ps 149) –
     // für beide Commune gleich, daher nur „Comm | Wt“ ohne labelCommN;
     // die Wahl entfällt in den Sonntagslaudes (Ps 63 oder 118 als 1. Psalm):
     // bei Ps 63 wären es dieselben Psalmen, Ps 118 ist dann für die Kleinen Horen vorgesehen.
-    // Bei prefSollemnity wird gerade das Commune statt des Wt gewählt: kein Psalmen-Schalter
+    // Bei prefSolemnity wird gerade das Commune statt des Wt gewählt: kein Psalmen-Schalter
     // (bei zwei Commune bleibt die Wahl Comm 1 | Comm 2 über den allgemeinen Commune-Schalter).
     const isPsalmsCommLaudes = hour === 'laudes'
         && ![63, 118].includes(texts?.laudes?.wt?.psalm1);
-    const showPsalmsWt = isPsalmodie && hasWt && !hasEig && !prefSollemnity
+    const showPsalmsWt = isPsalmodie && hasWt && !hasEig && !prefSolemnity
         && ((rank.date > 2 && isSaintCelebrated)
             || isMemorialWithLuVPsalmody
             || (hour === 'vesper' && rank?.hasErsteVesper))
         && (isPsalmsCommLaudes
             || (['lesehore', 'vesper'].includes(hour) && labelComm1))
-    const showInclAnt = isPsalmodie && !prefSollemnity &&
+    const showInclAnt = isPsalmodie && !prefSolemnity &&
         !(texts[hour][selectedSource]?.ant0 || texts[hour][selectedSource]?.ant1);
     const showContinuous = askContinuous && hour === 'lesehore' && !isCommemoration
         && ((hasEig && hasWt)
             // Allerseelen:
-            || (texts?.date?.mmdd === '11-02' && !prefSollemnity)
+            || (texts?.date?.mmdd === '11-02' && !prefSolemnity)
             // Wochentagslesung, die an Hochfesten gesichert worden ist:
             || texts.lesehore?.continuous);
     const isErsteLesung = field.startsWith('les_text') && hour === 'lesehore';
@@ -284,7 +284,7 @@ const SectionHeader = ({
     const isContinuous = isLesung && userPrefs.continuous;
     const showErgPs = isTSN && isPsalmodie
         && !rank?.useComplementaryPsalms
-        && !(['kirchw', 'soll'].includes(prefSollemnity) || rank.date === 5);
+        && !(['kirchw', 'soll'].includes(prefSolemnity) || rank.date === 5);
     const showErgPsWt = isTSN && isPsalmodie
         && rank?.useComplementaryPsalms;
     const showTSN = isTSN && ['HYMNUS', 'PSALMODIE', 'KURZLESUNG'].includes(title)
@@ -343,14 +343,14 @@ const SectionHeader = ({
 
     if (isCommemoration) skipCommune = true
 
-    if (prefSollemnity === 'soll' ||   // Hochfeste und 1. Vesper: Comm, wenn nicht eigen, nicht vom Wt
+    if (prefSolemnity === 'soll' ||   // Hochfeste und 1. Vesper: Comm, wenn nicht eigen, nicht vom Wt
         (rank?.hasErsteVesper && hour === 'vesper'))
         skipCommune = false;
 
-    if (prefSollemnity && !showBothComm && !isErsteLesung)
+    if (prefSolemnity && !showBothComm && !isErsteLesung)
         skipCommune = true
 
-    if (prefSollemnity === 'kirchw' || prefSollemnity === 'verst' || allSouls)
+    if (prefSolemnity === 'kirchw' || prefSolemnity === 'verst' || allSouls)
         skipCommune = true
 
     if (["ERÖFFNUNG", "SCHULDBEKENNTNIS", "HYMNUS", "RESPONSORIUM", "ABSCHLUSS"].includes(title))
@@ -538,7 +538,7 @@ const SectionHeader = ({
                         onClick={() => setPref('ergPs', false)}
                         className={!userPrefs.ergPs ? 'underline' : ''}
                     >
-                        {`${allSouls || prefSollemnity === 'verst' ? 'Comm Verst' : 'vom Wt'}`}
+                        {`${allSouls || prefSolemnity === 'verst' ? 'Comm Verst' : 'vom Wt'}`}
                     </button>
                     {" | "}
                     <button
@@ -577,7 +577,7 @@ const SectionHeader = ({
                                 setPref('continuous', false)
                         }}
                         className={(!isPsalmsWt && !isContinuous &&
-                            (userPrefs.comm === 1 || (userPrefs.comm === 0 && prefSollemnity === 'soll'))
+                            (userPrefs.comm === 1 || (userPrefs.comm === 0 && prefSolemnity === 'soll'))
                         ) ? 'underline' : ''}
                     >
                         Comm {labelComm1}
@@ -601,9 +601,9 @@ const SectionHeader = ({
 
                         </>
                     )}
-                    {/* bei prefSollemnity wird gerade das Commune statt des Wt gewählt:
+                    {/* bei prefSolemnity wird gerade das Commune statt des Wt gewählt:
                         kein Wt-Knopf (Ausnahme: Bahnlesung bei der ersten Lesung der Lesehore) */}
-                    {(!prefSollemnity || isErsteLesung) && (
+                    {(!prefSolemnity || isErsteLesung) && (
                         <>
                             {" | "}
                             <button

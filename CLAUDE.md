@@ -95,7 +95,7 @@ Die Texte können aus verschiedenen Quellen stammen:
 | `wt`           | Wochentag – allgemeine Texte im Jahreskreis                                        |
 | `com1`, `com2` | Commune – Gemeinschaftstexte (z.B. Commune der Märtyrer)                           |
 
-### Präferenzen (`prefSollemnity`)
+### Präferenzen (`prefSolemnity`)
 
 | Wert     | Bedeutung                                   |
 |----------|---------------------------------------------|

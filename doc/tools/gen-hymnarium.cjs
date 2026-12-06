@@ -1,4 +1,4 @@
-// Erzeugt doc/Hymnarium.md aus Brevier.ts, Calendar.ts, Sollemnities.ts und PsHymn.ts.
+// Erzeugt doc/Hymnarium.md aus Brevier.ts, Calendar.ts, Solemnities.ts und PsHymn.ts.
 // Aufruf: node doc/tools/gen-hymnarium.cjs doc/Hymnarium.md
 //
 // Die Schichten werden feldweise überlagert wie in BrevierDataProcessor
@@ -14,7 +14,7 @@ function load(f, name) {
 const brev = load('Brevier.ts', 'brevierData');
 const ps = load('PsHymn.ts', 'psalmsData');
 const cal = load('Calendar.ts', 'calendarData');
-const sol = load('Sollemnities.ts', 'sollemnitiesData');
+const sol = load('Solemnities.ts', 'solemnitiesData');
 
 // ---------------------------------------------------------------- Konfiguration
 const HOURS = ['Lesehore', 'Laudes', 'Terz', 'Sext', 'Non', 'Vesper', 'Komplet'];
@@ -45,7 +45,7 @@ const J_SPECIAL = [[['j', '34', '0'], 'Christkönigssonntag'], [['j', '34', 'eac
 const EXTRA_J = { Terz: [2302, 2304], Sext: [2602, 2604], Non: [2902, 2904] };
 // Teil E – Preisungen und Gebete (Angabe des Fachexperten; 1306.1/.2 = Aufteilung von 1306)
 const PREISUNGEN = [1301, 1302, 1303, 1304, 1305, 1306, 1306.1, 1306.2, 1307, 3991, 2516, 1310, 1311, 1312];
-// Commune-Gruppen aus Sollemnities.ts
+// Commune-Gruppen aus Solemnities.ts
 const SOL_GROUPS = ['kirchw', 'verst'];
 
 // ---------------------------------------------------------------- Hilfen
@@ -120,7 +120,7 @@ function build(L) {
   const isBroken = ref => { const e = resolve(ref); return !e || (!e.text && !e.text_lat); };
   // Einträge ohne Text: in der Sprache des vorhandenen Titels aufführen (sonst deutsch), mit Warnung
   const brokenLang = ref => (resolve(ref)?.title_lat ? LANG.lat : LANG.de);
-  // 9999 = beabsichtigter Platzhalter in Sollemnities.ts (Kirchweihe, Kleine Horen): nicht aufführen
+  // 9999 = beabsichtigter Platzhalter in Solemnities.ts (Kirchweihe, Kleine Horen): nicht aufführen
   const take = ref => ref !== 9999 && (hasText(ref) || (isBroken(ref) && L === brokenLang(ref)));
   const addU = (G, h, ref, notes) => { if (!take(ref)) return; used.add(fmtRef(ref)); add(G, h, ref, notes); };
 
@@ -180,10 +180,10 @@ function build(L) {
     seasons[name] = G;
   }
 
-  // --- Commune (Brevier com + Sollemnities)
+  // --- Commune (Brevier com + Solemnities)
   const commune = [];
   for (const [typ, subs] of Object.entries(brev.com)) for (const sub of Object.keys(subs)) {
-    if (typ === 'kirchw') continue; // obsolet: Kirchweihe kommt aus Sollemnities.ts
+    if (typ === 'kirchw') continue; // obsolet: Kirchweihe kommt aus Solemnities.ts
     const xs = hymnsIn(brev.com[typ][sub], F);
     if (!xs.length) continue;
     const G = {};
@@ -195,7 +195,7 @@ function build(L) {
     if (!xs.length) continue;
     const G = {};
     for (const x of xs) addU(G, hourOf(x.h), x.ref, [fieldNote(x.f)]);
-    commune.push([`${grp}-${sub}`, G, 'Sollemnities.ts']);
+    commune.push([`${grp}-${sub}`, G, 'Solemnities.ts']);
   }
 
   // --- Herkunft für „auch: …“
@@ -392,7 +392,7 @@ function mergedHour(h) {
 }
 
 P('# Hymnarium – Verzeichnis der Hymnen'); P('');
-P('Stand: ' + new Date().toISOString().slice(0, 10) + ' · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs doc/Hymnarium.md` aus `Brevier.ts`, `Calendar.ts`, `Sollemnities.ts` und `PsHymn.ts`. **Nicht von Hand bearbeiten** – Änderungen gehören in die Daten oder in die Konfiguration am Anfang des Skripts.'); P('');
+P('Stand: ' + new Date().toISOString().slice(0, 10) + ' · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs doc/Hymnarium.md` aus `Brevier.ts`, `Calendar.ts`, `Solemnities.ts` und `PsHymn.ts`. **Nicht von Hand bearbeiten** – Änderungen gehören in die Daten oder in die Konfiguration am Anfang des Skripts.'); P('');
 P('**Konventionen**'); P('');
 P('- In jeder Liste stehen zuerst die deutschen, danach die lateinischen Hymnen. Maßgeblich ist wie im HymnSelector nicht der Feldname, sondern der vorhandene Text (`text` bzw. `text_lat`); daher erscheint z. B. ein lateinischer Eigenhymnus aus `hymn_1` auch bei Sprachwahl Latein.');
 P('- *lat.:* = dieselbe ID hat auch einen lateinischen Text (wird bei Sprachwahl Latein angezeigt).');
@@ -453,7 +453,7 @@ for (const [dio, feasts] of calendar) {
 P('---'); P('');
 
 P('# Teil D – Commune'); P('');
-P('Gruppen `com-…` aus `Brevier.ts` (ohne das überholte `com-kirchw`), `kirchw-…` (Kirchweihe) und `verst-…` (Totenoffizium) aus `Sollemnities.ts`.'); P('');
+P('Gruppen `com-…` aus `Brevier.ts` (ohne das überholte `com-kirchw`), `kirchw-…` (Kirchweihe) und `verst-…` (Totenoffizium) aus `Solemnities.ts`.'); P('');
 P('In Klammern: Hore(n), in denen der Hymnus genommen wird.'); P('');
 for (const [name, G] of commune) { const it = flatten(G); if (!it.length) continue; P(`### ${name}`); P(''); printItems(it); P(''); }
 P('---'); P('');
@@ -464,7 +464,7 @@ for (const x of R.de.preis) P(`- ${item({ ...x, lang: 'de' })}`);
 P(''); P('---'); P('');
 
 P('# Anhang – In keiner Gruppe zugeordnete Hymnen'); P('');
-P('Einträge in `PsHymn.ts` (ID ≥ 1000) mit deutschem bzw. lateinischem Text, die in der jeweiligen Sprache nirgends referenziert werden (Brevier.ts, Calendar.ts, Sollemnities.ts, fest verdrahtete Tabelle in HymnSelector.js, Teil E).'); P('');
+P('Einträge in `PsHymn.ts` (ID ≥ 1000) mit deutschem bzw. lateinischem Text, die in der jeweiligen Sprache nirgends referenziert werden (Brevier.ts, Calendar.ts, Solemnities.ts, fest verdrahtete Tabelle in HymnSelector.js, Teil E).'); P('');
 const un = [...R.de.un.map(r => ({ ref: r, lang: 'de' })), ...R.lat.un.map(r => ({ ref: r, lang: 'lat' }))];
 if (!un.length) P('*(keine)*');
 for (const x of un) P(`- ${item(x, [])}`);

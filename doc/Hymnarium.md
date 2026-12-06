@@ -1,6 +1,6 @@
 # Hymnarium – Verzeichnis der Hymnen
 
-Stand: 2026-11-28 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs doc/Hymnarium.md` aus `Brevier.ts`, `Calendar.ts`, `Sollemnities.ts` und `PsHymn.ts`. **Nicht von Hand bearbeiten** – Änderungen gehören in die Daten oder in die Konfiguration am Anfang des Skripts.
+Stand: 2026-11-28 · automatisch erzeugt mit `node doc/tools/gen-hymnarium.cjs doc/Hymnarium.md` aus `Brevier.ts`, `Calendar.ts`, `Solemnities.ts` und `PsHymn.ts`. **Nicht von Hand bearbeiten** – Änderungen gehören in die Daten oder in die Konfiguration am Anfang des Skripts.
 
 **Konventionen**
 
@@ -1289,7 +1289,7 @@ Einträge in eckigen Klammern [Monat/Tag] sind bewegliche Feiern bzw. Sonderkenn
 
 # Teil D – Commune
 
-Gruppen `com-…` aus `Brevier.ts` (ohne das überholte `com-kirchw`), `kirchw-…` (Kirchweihe) und `verst-…` (Totenoffizium) aus `Sollemnities.ts`.
+Gruppen `com-…` aus `Brevier.ts` (ohne das überholte `com-kirchw`), `kirchw-…` (Kirchweihe) und `verst-…` (Totenoffizium) aus `Solemnities.ts`.
 
 In Klammern: Hore(n), in denen der Hymnus genommen wird.
 
@@ -1523,7 +1523,7 @@ In Klammern: Hore(n), in denen der Hymnus genommen wird.
 
 # Anhang – In keiner Gruppe zugeordnete Hymnen
 
-Einträge in `PsHymn.ts` (ID ≥ 1000) mit deutschem bzw. lateinischem Text, die in der jeweiligen Sprache nirgends referenziert werden (Brevier.ts, Calendar.ts, Sollemnities.ts, fest verdrahtete Tabelle in HymnSelector.js, Teil E).
+Einträge in `PsHymn.ts` (ID ≥ 1000) mit deutschem bzw. lateinischem Text, die in der jeweiligen Sprache nirgends referenziert werden (Brevier.ts, Calendar.ts, Solemnities.ts, fest verdrahtete Tabelle in HymnSelector.js, Teil E).
 
 *(keine)*
 

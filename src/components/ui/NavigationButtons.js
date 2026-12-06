@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 
 export const NavigationButtons = ({
-    hour, onBack, onSelectHour, topButton = false, texts, prefSollemnity = '', onMarianAntClick,
+    hour, onBack, onSelectHour, topButton = false, texts, prefSolemnity = '', onMarianAntClick,
 }) => {
     // Zustand für das Fixieren
     const [isDocked, setIsDocked] = useState(false);
@@ -145,9 +145,9 @@ export const NavigationButtons = ({
 
     if (topButton) {
         const hourToDisplay =
-            (hour === 'erstev' || (hour === 'vesper' && texts?.rank?.hasErsteVesper && !prefSollemnity))
+            (hour === 'erstev' || (hour === 'vesper' && texts?.rank?.hasErsteVesper && !prefSolemnity))
                 ? 'Erste Vesper'
-                : (hour === 'vesper' && (texts?.rank?.hasZweiteVesper || ['kirchw', 'soll'].includes(prefSollemnity)))
+                : (hour === 'vesper' && (texts?.rank?.hasZweiteVesper || ['kirchw', 'soll'].includes(prefSolemnity)))
                     ? 'Zweite Vesper'
                     : hour.charAt(0).toUpperCase() + hour.slice(1)
 
