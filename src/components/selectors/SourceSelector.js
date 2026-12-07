@@ -87,6 +87,16 @@ const SourceSelector = ({
 
     if (!texts) return null;
 
+    // Liturgische Farbe (Feld farbe: r = rot, v = violett, m = marianisch/blau, sonst weiß) → Button-Klasse
+    const colorToButtonClass = (color) => {
+        switch (color?.charAt(0)?.toLowerCase()) {
+            case 'r': return 'btn-red'
+            case 'v': return 'btn-violet'
+            case 'm': return 'btn-blue'
+            default: return 'btn-white'
+        }
+    };
+
     // Hilfsfunktion für Button-Farben basierend auf der Quellenfarbe
     const getButtonColor = (source, disableButtons) => {
         if (source === 'oblig' && disableButtons?.oblig) return 'bg-gray-100 dark:bg-gray-800 text-gray-400 dark:text-gray-600';
@@ -96,17 +106,11 @@ const SourceSelector = ({
         if (disableButtons?.blocked) return isOnTextBox
             ? 'bg-white dark:bg-gray-800 text-gray-400 dark:text-gray-600'
             : 'bg-white dark:bg-gray-900 text-gray-400 dark:text-gray-600';
-        let color = 'w'
+        let color = texts?.laudes?.[source]?.farbe || 'w'
         if (source === 'erstev')
             color = texts?.vesper?.oblig?.farbe
-        else color = texts?.laudes?.[source]?.farbe
 
-        switch (color?.charAt(0)?.toLowerCase()) {
-            case 'r': return 'btn-red'
-            case 'v': return 'btn-violet'
-            case 'm': return 'btn-blue'
-            default: return 'btn-white'
-        }
+        return colorToButtonClass(color)
     };
 
     const getWeekdayButtonColor = (season, disableButtons) => {
@@ -275,8 +279,8 @@ const SourceSelector = ({
             {obligButton.button && (<>
                 <button
                     onClick={() => handleSourceSelect('wt')}
-                    className={`w-full p-1 mb-1 text-sm text-center rounded-sm
-                        ${obligButton.farbe?.startsWith('r') ? 'btn-red' : 'btn-white'}
+                    className={`w-full p-1 pt-2 mb-1 text-sm text-center rounded-sm
+                        ${colorToButtonClass(obligButton.farbe)}
                         ${(selectedSource === 'oblig' && !useCommemoration && !disableButtons.oblig)
                             ? 'ring-2 ring-[#b6a03a]' : ''}`}
                     disabled={disableButtons.oblig}
