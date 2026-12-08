@@ -73,15 +73,34 @@ export const PSALM_TONE_CADENCE = {
 // für die normale Lese-Darstellung wenn showCantMarkers=false bzw. der Psalm noch nicht
 // für den Gesang annotiert ist). Löst dieselben Text-/Buchstaben-Anpassungen auf, nur umgekehrt.
 // 0 wird nur entfernt, wenn sie nicht Teil eines schließenden Inline-Tags ist (^0r, ^0u, ^0RUBR usw.).
-export const stripCantMarkers = (text) => text
-    .replace(/\[([+-])([^\]]+)\]/g, (_, sign, content) => sign === '-' ? content : '')
-    .replace(/(?<!\^)\+e/g, '')
-    .replace(/(?<!\^)-e/g, 'e')
-    .replace(/(?<!\^)'e/g, 'e')
-    .replace(/\|{1,2}/g, '')
-    .replace(/[1-4]/g, '')
-    .replace(/~/g, '')
-    .replace(/(?<!\^)0/g, '');
+export const stripCantMarkers = (text) => withRubricsProtected(text,
+    (t) => t
+        .replace(/\[([+-])([^\]]+)\]/g, (_, sign, content) => sign === '-' ? content : '')
+        .replace(/(?<!\^)\+e/g, '')
+        .replace(/(?<!\^)-e/g, 'e')
+        .replace(/(?<!\^)'e/g, 'e')
+        .replace(/\|{1,2}/g, '')
+        .replace(/[1-4]/g, '')
+        .replace(/~/g, '')
+        .replace(/(?<!\^)0/g, ''));
+
+// Rubriken (^RUBR…^0RUBR, z.B. ein Hinweis vor dem Canticum) enthalten keine Gesangsmarker:
+// Ziffern wie in „Vers 2a“ dürfen weder entfernt noch als Zählmarker gedeutet werden.
+// Die Rubriken werden für die Verarbeitung durch Platzhalter (Zeichen aus dem Unicode-Privatbereich,
+// die kein Marker sind) ersetzt und danach unverändert wieder eingesetzt.
+// Auch die Klammerform [+…]/[-…] wirkt nur außerhalb der Rubriken.
+const RUBRIC_RE = /\^RUBR[\s\S]*?\^0RUBR/g;
+const RUBRIC_PLACEHOLDER = '';
+const withRubricsProtected = (text, transform) => {
+    const rubrics = [];
+    const masked = text.replace(RUBRIC_RE, (rubric) => {
+        rubrics.push(rubric);
+        return RUBRIC_PLACEHOLDER;
+    });
+    if (!rubrics.length) return transform(text);
+    let index = 0;
+    return transform(masked).replace(new RegExp(RUBRIC_PLACEHOLDER, 'g'), () => rubrics[index++] ?? '');
+};
 
 // Wandelt die abstrakten Gesangsmarker (|, ||, 1–4, ~, 0) in ^u/^b-Tags um.
 // Wird als Subroutine in formatPrayerText aufgerufen wenn marker === 'cant'.
@@ -89,6 +108,11 @@ export const formatCantMarkers = (text, mode) => {
     const cadence = PSALM_TONE_CADENCE[mode] || PSALM_TONE_CADENCE['II']; // Default auf II, falls kein Psalmton angegeben
     if (!cadence) return text;  // unbekannter Psalmton: Text unverändert lassen
 
+    // Rubriken von der Marker-Verarbeitung ausnehmen (siehe withRubricsProtected)
+    return withRubricsProtected(text, (t) => formatCantMarkersInText(t, cadence));
+};
+
+const formatCantMarkersInText = (text, cadence) => {
     // Textanpassungen für den Gesang: [+…]/[-…] = Zeichenfolge hinzufügen/weglassen (Klammerform);
     // +e/-e/\'e als Kurzform nur für den Buchstaben e.
     text = text.replace(/\[([+-])([^\]]+)\]/g, (_, sign, content) => sign === '+' ? content : '');
