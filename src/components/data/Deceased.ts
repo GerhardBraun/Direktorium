@@ -9863,6 +9863,14 @@ export const deceasedData =  {
         "birth": "29.°Juni°1933°in°Mainz",
         "grave": "Friedhof°des°Kapuzinerklosters°Münster",
         "age": 89
+      },
+      {
+        "year": 2026,
+        "birthdate": "2232-12-21",
+        "name": "Dr.°Heinz°Fischer, Pfr.i.R., Msgr., GR, Breitnau",
+        "birth": "21.°Dezember°1932°in°Witten (D¥-5845.)",
+        "grave": "",
+        "age": 93
       }
     ],
     "30": [
