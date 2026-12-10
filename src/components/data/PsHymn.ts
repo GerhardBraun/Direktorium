@@ -6243,6 +6243,11 @@ export const psalmsData = {
         "text_lat": "Quae laudum tibi cántica^lsero diéi fúndimus,^lrecépta cæli sédibus^laudi benígn>a, Elísabeth.^pExtórris erras pátria;^ltuére tu nos éxsules,^lut detúor olim límina^lcunctis beáta attíngere.^pPáupere fuísti; páuperes^ldonis supérnis súbleva;^lcorpus domásti; córpora^lconcéde sint ut íntegra.^pMundi simílque dæmónis^lvicísti fraudes ínclita,^lártes dolósas hóstium^lda corde firmo víncere.^pDeo Patri sit glória,^leiúsque soli Fílio,^lcum Spíritu Paráclito,^lnunc et per omne sǽculum. Amen."
       }
   },
+  9120: {
+    0.0: {
+        "text_lat": "Inclitus rector^/pater atque prudens,^lcuius insígnem^/cólimus triúmphum,^liste conféssor^/sine fine lætus^lregnat in astris.^pQui sacerdótis,^/ducis ac magístri^lmunus insúmpsit^/pópulis sacrátum,^lpræsul et vitæ^/sápiens parávit^ldona beatæ.^pNunc eum nisu^/rogitémus omnes,^lábluat nostrum^/pius ut reátum,^let sua ducat^/prece nos ad alta^lcúlmina cæli.^pSit Deo soli^/decus et potéstas,^llaus in excélsis,^/honor ac perénnis,^lqui suis totum^/móderans gubérnat^llégibus orbem."
+      }
+  },
   9121: {
     1.0: {
         "text_lat": "Salve, mater misericórdiæ,^lmater spei et mater véniæ,^lmater Dei et mater grátiæ,^lmater plena sanctæ lætítiæ.^l^(O María.^)^pVallis vernans virtútum líliis,^ltota fluens summis delíciis,^lmater sancta, tuis suffrágiis^lcondescénde nostris misériis.^l^(O María.^)^pTe creávit Pater ingénitus,^lobumbrávit te Unigénitus,^lfecundávit te Sanctus Spíritus;^lipsis honor ex corde pénitus.^l^(O María.^) Amen."

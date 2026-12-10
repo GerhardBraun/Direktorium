@@ -21,7 +21,7 @@ const AntSelector = ({ options = [], selectedIndex = 0, onSelect,
         );
 
     const rubric = userPrefLanguage === '_lat'
-        ? 'Dicitur una ex sequentibus antiphonis ad libitum selecta:'
+        ? 'Dicitur una ex sequentibus antiphonis ad°libitum°selecta:'
         : 'Man kann eine der folgenden Antiphonen wählen:';
 
     return (

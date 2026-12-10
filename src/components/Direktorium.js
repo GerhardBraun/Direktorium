@@ -531,7 +531,11 @@ const PrayerTextDisplay = ({
     // nach Sprach- oder Commune-Wechsel kann es weniger Alternativen geben
     const index = Math.min(userPrefs[field] || 0, Math.max(options.length - 1, 0));
     const mode = selectMode(getValue(field === 'antev' ? 'modeev' : 'mode0'), index);
-    return { options, index, selected: options[index] || '', mode };
+    // selected dient nur den Wiederholungen: eine einleitende Rubrik der Alternative
+    // (z. B. „Aus dem Gotteslob Nr. 222, Strophe 2:“) wird dort nicht wiederholt,
+    // sonst unterdrückte formatPrayerText außerdem das „Ant.“
+    const selected = (options[index] || '').replace(/^\^RUBR[\s\S]*?\^0RUBR(\^l)?/, '');
+    return { options, index, selected, mode };
   };
   const antInv = getAntiphons('ant0');
   const antEv = getAntiphons('antev');
