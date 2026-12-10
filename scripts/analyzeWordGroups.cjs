@@ -31,9 +31,9 @@ const SOURCES = [
     { file: 'PsHymn.ts', fields: /^text(_lat|_neu|_ben)?$/, cat: 'Psalmen/Hymnen', cant: true },
     ...['Brevier.ts', 'Calendar.ts', 'Lecture1.ts', 'Lecture2.ts', 'LectureABC.ts',
         'LectureAlternatives.ts', 'Solemnities.ts', 'Perikopen.ts'].flatMap(file => [
-        { file, fields: /^(les_text|patr_text)(_lat|_neu)?$/, cat: 'Lesungen', cant: false },
-        { file, fields: /^resp2(_lat|_neu)?$/, cat: 'resp2', cant: false },
-    ]),
+            { file, fields: /^(les_text|patr_text)(_lat|_neu)?$/, cat: 'Lesungen', cant: false },
+            { file, fields: /^resp2(_lat|_neu)?$/, cat: 'resp2', cant: false },
+        ]),
 ];
 
 // Entspricht stripCantMarkers in CantFormatter.js
@@ -60,8 +60,8 @@ const extractGroups = (raw, cant) => {
         // Asterisk/Flexa werden per   an das letzte Wort gebunden (formatPrayerText)
         .replace(/\^\*/g, '°* ')
         .replace(/\^\+/g, '°† ')
-        .replace(/\^[A-Z]{2,}[a-z]*/g, ' ')          // lange Tags (^HALLo, ^ODER …)
-        .replace(/\^0?./g, ' ');                     // übrige Tags (^l, ^p, ^/, ^ß …)
+        .replace(/\^[A-Z]{2,}[a-z]*/g, ' ')          // lange Marker (^HALLo, ^ODER …)
+        .replace(/\^0?./g, ' ');                     // übrige Marker (^l, ^p, ^/, ^ß …)
     return t.split(/\s+/)
         .filter(tok => /°/.test(tok.replace(/°[*†]$/, '')))  // nur echte Wortgruppen
         .map(tok => tok.replace(/^[„‚(»›]+/, ''));
@@ -78,8 +78,10 @@ for (const src of SOURCES) {
             try { val = JSON.parse(`"${m[2]}"`); } catch { val = m[2]; }
             const isLined = /\^l/.test(val);
             for (const g of extractGroups(val, src.cant)) {
-                results.push({ group: g.replace(/°/g, ' '), width: width(g), cat: src.cat,
-                    file: src.file, line: i + 1, field: m[1], isLined });
+                results.push({
+                    group: g.replace(/°/g, ' '), width: width(g), cat: src.cat,
+                    file: src.file, line: i + 1, field: m[1], isLined
+                });
             }
         }
     });
