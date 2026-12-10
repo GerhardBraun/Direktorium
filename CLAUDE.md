@@ -155,6 +155,7 @@ Die Texte können aus verschiedenen Quellen stammen:
 | `HymnSelector.js`      | Auswahl des Hymnus (mehrere Optionen möglich)                                    |
 | `KompletSelector.js`   | Auswahl der Komplet-Texte (Wochentag oder eine der beiden Sonntagskompleten)     |
 | `MarAntSelector.js`    | Auswahl der Marianischen Antiphon zum Abschluss der Komplet                      |
+| `AntSelector.js`       | Auswahl zwischen alternativen Antiphonen zum Invitatorium bzw. zu Benedictus/Magnificat |
 | `LectureSelector.js`   | Auswahl der Lesung                                                               |
 | `SectionHeader.js`     | Abschnittsüberschriften                                                          |
 | `PersonalSettings.js`  | Benutzereinstellungen-UI                                                         |
@@ -206,6 +207,7 @@ Geschrieben wird meist über `setLocalStorage(key, value)` aus `PersonalSettings
 | `languages`        | JSON-Liste der beiden Sprachen für den Schnellschalter (Standard `["", "_lat"]`) |
 | `showCantMarker`   | Psalmen mit Gesangsmarkern (Psalmtöne) anzeigen; State `showCantMarkers`         |
 | `prefLongform`     | Fürbitten mit wiederholtem Ruf nach jeder Bitte; Startwert für `userPrefs.longform` |
+| `prefInvRepeat`    | Invitatoriumspsalm mit Wiederholung der Antiphon (Standard: ein); Startwert für `userPrefs.invRepeat` |
 | `prefFootnotes`    | Fußnoten anzeigen (Standard `true`)                                              |
 | `skipPersonal`     | persönliche Texte (Feld `pers` aus `personalData`) ausblenden                    |
 | `ommitConfiteor`   | Schuldbekenntnis in der Komplet weglassen                                       |

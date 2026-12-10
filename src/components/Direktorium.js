@@ -17,6 +17,7 @@ import SectionHeader from "./selectors/SectionHeader.js";
 import KompletSelector from "./selectors/KompletSelector.js";
 import HymnSelector from "./selectors/HymnSelector.js";
 import MarAntSelector from "./selectors/MarAntSelector.js";
+import AntSelector from "./selectors/AntSelector.js";
 import LectureSelector from './selectors/LectureSelector.js';
 import { MatutinDisplay } from "./ui/MatutinDisplay.js";
 import { getValue as extGetValue } from "./dataHandlers/GetValue.js";
@@ -26,6 +27,9 @@ import {
   formatDirectoryText,
   formatPrayerText as extFormatPrayerText,
   measureVisibleWidth,
+  resolveDayContext,
+  splitAntiphons,
+  selectMode,
 } from "./dataHandlers/TextFormatter.js";
 import { NavigationButtons } from "./ui/NavigationButtons.js";
 import PersonalSettings from "./utils/PersonalSettings.js";
@@ -378,6 +382,9 @@ const PrayerMenu = ({
 //   komplet:           'wt' = Wochentag, 'k1'/'k2' = erste/zweite Sonntagskomplet
 //   longform:          Fürbitten mit wiederholter Antwort (in localStorage gespeichert)
 //   alternativePsalms: Index der gewählten Psalmen-Alternative (0 = Standard, 1 = erste Alternative …)
+//   ant0, antev:       Index der gewählten Antiphon, wenn es Alternativen gibt (AntSelector)
+//   invRepeat:         Invitatoriumspsalm mit Wiederholung der Antiphon an den ^INVANT-Stellen
+//                      (in localStorage gespeichert)
 const defaultUserPrefs = (texts) => ({
   comm: texts?.prefComm || 0,
   lastComm: texts?.prefComm || 1,
@@ -388,6 +395,9 @@ const defaultUserPrefs = (texts) => ({
   komplet: texts?.komplet?.prefKomplet || "wt",
   longform: localStorage.getItem('prefLongform') === 'true',
   alternativePsalms: texts?.rank?.useAlternativePsalms ? 1 : 0,
+  ant0: 0,
+  antev: 0,
+  invRepeat: localStorage.getItem('prefInvRepeat') !== 'false',
 });
 
 // Prayer Text Display Component
@@ -507,9 +517,24 @@ const PrayerTextDisplay = ({
     });
   };
 
-  const formatPsalm = (psalm, num = -1, modeOverride = null, antIsFirst = false) => {
-    return extFormatPsalm(psalm, num, userPrefLanguage, modeOverride, antIsFirst, showCantMarkers, availableTextWidth);
+  const formatPsalm = (psalm, num = -1, modeOverride = null, antIsFirst = false, repeatAnt = null) => {
+    return extFormatPsalm(psalm, num, userPrefLanguage, modeOverride, antIsFirst, showCantMarkers, availableTextWidth, repeatAnt);
   };
+
+  // Antiphon zum Invitatorium (ant0) bzw. zu Benedictus/Magnificat (antev), ggf. mit Alternativen:
+  // options = alle Antiphonen (ohne einleitendes „Ant.“ bzw. Nummer), selected = die gewählte,
+  // mode = Psalmton zur gewählten Antiphon (mode0 bzw. modeev, ggf. ebenfalls mit ^ODER^ANT getrennt).
+  // Die vom Tag abhängigen Marker (Halleluja, Namen, O-Antiphon) sind schon aufgelöst,
+  // damit die Antiphon auch in den Invitatoriumspsalm eingesetzt werden kann.
+  const getAntiphons = (field) => {
+    const options = splitAntiphons(resolveDayContext(getValue(field), texts, selectedSource));
+    // nach Sprach- oder Commune-Wechsel kann es weniger Alternativen geben
+    const index = Math.min(userPrefs[field] || 0, Math.max(options.length - 1, 0));
+    const mode = selectMode(getValue(field === 'antev' ? 'modeev' : 'mode0'), index);
+    return { options, index, selected: options[index] || '', mode };
+  };
+  const antInv = getAntiphons('ant0');
+  const antEv = getAntiphons('antev');
 
   const ResponsorialDisplay = (role, text) => (
     <div className="flex gap-0">
@@ -819,14 +844,18 @@ const PrayerTextDisplay = ({
               title={"PSALMODIE"}
               field="psalm1"
             />
-            {getValue("ant0") && (
-              <div className="mb-4">
-                {formatPrayerText(getValue("ant0"), "Ant.°°")}
-              </div>
-            )}
+            <AntSelector
+              options={antInv.options}
+              selectedIndex={antInv.index}
+              onSelect={(index) => setPref('ant0', index)}
+              userPrefLanguage={userPrefLanguage}
+              formatPrayerText={formatPrayerText}
+            />
             {hour === "invitatorium" &&
               texts?.invitatorium?.psalms?.includes(userPrefs.inv) &&
-              formatPsalm(userPrefs.inv, 0, getValue('mode0')
+              // Wiederholung der gewählten Antiphon an den ^INVANT-Stellen ('' = ausgeblendet)
+              formatPsalm(userPrefs.inv, 0, antInv.mode, false,
+                userPrefs.invRepeat ? antInv.selected : ''
               )}
             {hour !== "invitatorium" &&
               [1, 2, 3].map((num) => {
@@ -856,7 +885,7 @@ const PrayerTextDisplay = ({
                   </div>
                 );
               })}
-            {getValue("ant0") && formatPrayerText(getValue("ant0"), "Ant.°°")}
+            {antInv.selected && formatPrayerText(antInv.selected, "Ant.°°")}
           </div>
         )}
         {getValue("versikel0") && (
@@ -949,17 +978,19 @@ const PrayerTextDisplay = ({
               title={ordinariumTexts.titel}
               field="antev"
             />
-            {getValue("antev") && (
-              <div className="mb-4">
-                {formatPrayerText(getValue("antev"), "Ant.°°")}
-              </div>
-            )}
+            <AntSelector
+              options={antEv.options}
+              selectedIndex={antEv.index}
+              onSelect={(index) => setPref('antev', index)}
+              userPrefLanguage={userPrefLanguage}
+              formatPrayerText={formatPrayerText}
+            />
             <div className="mb-4">
-              {formatPsalm(ordinariumTexts, 'BuM', getValue('modeev'))}
+              {formatPsalm(ordinariumTexts, 'BuM', antEv.mode)}
             </div>
-            {getValue("antev") && (
+            {antEv.selected && (
               <div className="mb-0">
-                {formatPrayerText(getValue("antev"), "Ant.°°")}
+                {formatPrayerText(antEv.selected, "Ant.°°")}
               </div>
             )}
           </div>
@@ -1234,6 +1265,9 @@ export default function Stundenbuch() {
         psalmsWt: false,
         longform: localStorage.getItem('prefLongform') === 'true',
         alternativePsalms: texts?.rank?.useAlternativePsalms ? 1 : 0,
+        // gewählte Antiphon gilt nur für die Hore, in der sie gewählt wurde
+        ant0: 0,
+        antev: 0,
       };
     });
   }, [selectedHour, texts]);

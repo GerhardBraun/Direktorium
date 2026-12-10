@@ -167,27 +167,15 @@ const calculateMaxLineLength = (text) => {
 };
 
 
-const findOAntiphon = (data) => {
-    if (!data || !data.antev) return { "dt": '', "lat": '' };
-    // O-Antiphonen Enum für die Zuordnung von Laudes- zu Vesper-Antiphonen
-    // Verwendung vom 17. bis 23. Dezember
-    const OAntiphons = {
-        "Wisset, das Reich Gottes ist nahe; wahrlich, ich sage euch: Es wird nicht säumen.": "O Weisheit, hervorgegangen aus dem Munde des Höchsten – die Welt umspannst du von einem Ende zum andern, in Kraft und Milde ordnest du alles: o komm und offenbare uns den Weg der Weisheit und Einsicht!^ODER^ANTO Sapientia, quæ ex ore Altíssimi prodísti, attingens a fine usque ad finem, fórtiter suavitérque dispónens ómnia: veni ad docéndum nos viam prudéntiæ.",
-        "Euer Herz sei wach und bereit: ganz nahe schon ist der Herr, unser Gott.": "O Adonai, Herr und Führer des Hauses Israel – im flammenden Dornbusch bist du dem Mose erschienen und hast ihm auf dem Berg das Gesetz gegeben: o komm und befreie uns mit deinem starken Arm!^ODER^ANTO Adonái et Dux domus Israel, qui Móysi in igne flammæ rubi apparuísti, et ei in Sina legem dedísti: veni ad rediméndum nos in brácchio exténto.",
-        "Wie die Sonne aufgeht, so wird der Erlöser erscheinen; wie Tau auf das Gras kommt er herab in den Schoß der Jungfrau.": "O Spross aus Isais Wurzel, gesetzt zum Zeichen für die Völker – vor dir verstummen die Herrscher der Erde, dich flehen an die Völker: o komm und errette uns, erhebe dich, säume nicht länger!^ODER^ANTO radix Iesse, qui stas in signum populórum, super quem continébunt reges os suum, quem gentes deprecabúntur: veni ad liberándum nos, iam noli tardáre.",
-        "Der Engel Gabriel wurde zu Maria, der Jungfrau, gesandt, die mit Josef verlobt war.": "O Schlüssel Davids, Zepter des Hauses Israel – du öffnest, und niemand kann schließen, du schließt, und keine Macht vermag zu öffnen: o komm und öffne den Kerker der Finsternis und die Fessel des Todes!^ODER^ANTO clavis David, et sceptrum domus Israel; qui áperis, et nemo claudit; claudis, et nemo áperit: veni et educ vinctum de domo cárceris, sedéntem in ténebris et umbra mortis.",
-        "Fürchtet euch nicht: Am fünften Tag kommt unser Herr zu euch.": "O Morgenstern, Glanz des unversehrten Lichtes, der Gerechtigkeit strahlende Sonne: o komm und erleuchte, die da sitzen in Finsternis und im Schatten des Todes!^ODER^ANTO Oriens, splendor lucis ætérnæ et sol iustitiæ: veni, et illúmina sedéntes in ténebris et umbra mortis.",
-        "Als der Klang deines Grußes an mein Ohr drang, da regte sich vor Freude das Kind in meinem Schoß.^ö": "O König aller Völker, ihre Erwartung und Sehnsucht; Schlussstein, der den Bau zusammenhält: o komm und errette den Menschen, den du aus Erde gebildet!^ODER^ANTO Rex géntium et desiderátus eárum, lapísque anguláris, qui facis útraque unum: veni et salva hóminem, quem de limo formásti.",
-        "Seht, nun ist alles erfüllt, was der Engel von der Jungfrau gesagt hat.": "O Immanuel, unser König und Lehrer, du Hoffnung und Heiland der Völker: o komm, eile und schaffe uns Hilfe, du unser Herr und unser Gott!^ODER^ANTO Emmánuel, rex et légifer noster, exspectátio gentium et salvátor eárum: veni ad salvándum nos, Dómine Deus noster."
-    };
-    const antBenedictus = data?.antev || '';
-    const antMagnificat = antBenedictus
-        ? OAntiphons?.[antBenedictus] || '' : '';
-    const antMagnificat_lat = antMagnificat
-        ? antMagnificat.split('^ODER^ANT')[1] || '' : '';
-
-    return { "dt": antMagnificat, "lat": antMagnificat_lat };
-}
+// O-Antiphon für die Erste Vesper des 4. Advents (Platzhalter O-AntiphonVomTag / AntiphonaDiei):
+// die Magnificat-Antiphon der Samstagsvesper. Dieser Samstag fällt immer auf den 17.–23. Dezember
+// (4. Advent frühestens am 18.12.); seine Vesper (k.12.17 bis k.12.23) wird in BrevierDataProcessor
+// vor der Überschreibung durch die Erste Vesper des Sonntags in texts.prefsolemnity gesichert.
+// Die O-Antiphonen stehen damit nur noch in den Daten (Single Source of Truth).
+const findOAntiphon = (texts) => ({
+    dt: texts?.prefsolemnity?.wt?.antev || '',
+    lat: texts?.prefsolemnity?.wt?.antev_lat || '',
+});
 
 const psalmToneImageSrc = (mode) => `${process.env.PUBLIC_URL}/images/psalmtones/${mode}.png`;
 
@@ -205,8 +193,12 @@ const getDoxology = (userPrefLanguage, psalm, isBuM = false) => {
 };
 
 // Formatiert Psalmen mit Nummer, Versen, Titel und Text
-export const formatPsalm = (psalmRef, num = -1, userPrefLanguage = '', modeOverride = null, antIsFirst = false, showCantMarkers = false, widthForHymns = false) => {
+export const formatPsalm = (psalmRef, num = -1, userPrefLanguage = '', modeOverride = null, antIsFirst = false, showCantMarkers = false, widthForHymns = false, repeatAnt = null) => {
     // widthForHymns: verfügbare Textbreite in em (für die Auflösung zu langer °-Wortgruppen)
+    // repeatAnt: nur Invitatorium – die (gewählte) Antiphon, die an den ^INVANT-Stellen wiederholt wird
+    //   (Text nach dem einleitenden ^ANT bis zum nächsten ^p wird von CantFormatter geschützt),
+    //   mit schon aufgelösten Tagesmarkern (resolveDayContext); '' = Wiederholungen ausgeblendet;
+    //   null = bisherige Rubrik „(Die Antiphon wird wiederholt.)“
     // num=0 für Invitatorium: keine verses, title, quote;
     // num=1-3 für Vigil: Ordinalzahlen bei den Cantica
     // num=-1 bei regulären Psalmen
@@ -227,8 +219,14 @@ export const formatPsalm = (psalmRef, num = -1, userPrefLanguage = '', modeOverr
 
     let text = antIsFirst ? provText : provText.replace('^\(', '').replace('^\)', '');
     text = text
-        .replace(/\^INVANT/g, num ? '' : '^p^RUBR(Die Antiphon wird wiederholt.)^0RUBR')
-        .replace(/\^INVlANT/g, num ? '' : '^p^RUBR(Repetitur antiphona.)^0RUBR')
+        .replace(/\^INV(l?)ANT/g, (match, lat) => {
+            if (num) return '';
+            if (repeatAnt === null)
+                return lat ? '^p^RUBR(Repetitur antiphona.)^0RUBR' : '^p^RUBR(Die Antiphon wird wiederholt.)^0RUBR';
+            // „Ant.“ in Rubrikenfarbe, der Text der Antiphon in Textfarbe; ohne Klammern,
+            // weil sich die Wiederholungen im SectionHeader ausblenden lassen („Wdh. ein | aus“)
+            return repeatAnt ? `^p^ANT${repeatAnt}` : '';
+        })
     let doxology = getDoxology(userPrefLanguage, psalm, isBuM);
 
     // Cant-Fähigkeit sprachunabhängig aus dem bereits aufgelösten Text ablesen (statt aus einem
@@ -444,6 +442,120 @@ const PsalmCantDisplay = ({ text, doxology, userPrefLanguage, number, canonicalM
     );
 };
 
+// Namen der gefeierten Heiligen einsetzen (^NOM, ^GEN, ^VOK aus den Feldern nominativ, genitiv …
+// der gewählten Quelle)
+const replacePronomina = (text, names = {}, markUnresolved = true) => {
+    const { nominativ, genitiv, vokativ, genitiv_lat, vokativ_lat } = names || {};
+    if (nominativ)
+        text = text
+            .replace(/(Der|Die) heiligen? \^NOM/g, nominativ)
+
+    if (genitiv)
+        text = text
+            .replace(/(des|der) heiligen \^GEN/g, genitiv)
+            .replace(/auf seine Fürbitte/g, match =>
+                genitiv.startsWith('der') ? 'auf ihre Fürbitte' : match);
+
+    if (vokativ) {
+        text = text
+            .replace(/Heiliger? \^VOK/g, vokativ)
+        // weibliche Formen verwenden (Commune für Kirchenlehrer)
+        if (vokativ.startsWith('Heilige ')) {
+            text = text
+                .replace(/tat ihm den/g, 'tat ihr den')
+                .replace(/gab ihm Weisheit/g, 'gab ihr Weisheit')
+                .replace(/O Lehrer/g, 'O Lehrerin')
+        }
+    }
+
+    if (genitiv_lat) {
+        text = text
+            .replace(
+                /(sancti|sanctæ|sanctae)\s+([a-záéíóúýæǽœ\s]+)?\^GEN/gi,
+                function (match, sancti, apposition) {
+                    console.log('genitiv_lat match:', match, 'apposition:', apposition);
+                    if (apposition && apposition.trim()) {
+                        // Apposition gefunden - in genitiv_lat einfügen
+                        // genitiv_lat = "sancti Lauréntii" → "sancti mártyris Lauréntii"
+                        return genitiv_lat.replace(
+                            /^(sancti|sanctæ|sanctae)\s+/i,
+                            '$1 ' + apposition.trim() + ' '
+                        );
+                    } else {
+                        // Keine Apposition - genitiv_lat direkt verwenden
+                        return genitiv_lat;
+                    }
+                }
+            );
+    }
+
+    if (vokativ_lat) {
+        text = text
+            .replace(/(sancte|sancta) \^VOK/g, vokativ_lat)
+            .replace(/(beáte|beáta) \^VOK/g, vokativ_lat
+                .replace(/sancte/g, 'beáte')
+                .replace(/sancta/g, 'beáta'))
+        // weibliche Formen verwenden (Commune für Kirchenlehrer)
+        if (vokativ_lat.startsWith('sancta ')) {
+            text = text
+                .replace(/implévit eum/g, 'implévit eam')
+                .replace(/doctor óptime/g, 'doctrix óptime')
+                .replace(/amátor legis/g, 'amátrix legis')
+        }
+    }
+    // Wenn keine Namenseinträge vorhanden sind, wird N. in Rubrikenfarbe verwendet
+    // (nicht bei der Vorab-Auflösung durch resolveDayContext: dort bleiben die ^N-Marker für
+    // formatPrayerText stehen, damit z. B. ^NB und ^NP noch durch replaceNames ersetzt werden)
+    return markUnresolved ? text.replace(/\^(NOM|GEN|VOK|NH|N)\.?/g, '^rN.^0r') : text;
+}
+
+// Halleluja-Marker je nach Zeit im Kirchenjahr auflösen
+// ^Ö/^HALLo: nur in der Osterzeit; ^ö/^HALLxq: außer in der Fastenzeit (lateinisch ^LÖ/^ALLo, ^Lö/^ALLxq)
+const resolveSeasonMarkers = (text, season = '') => text
+    .replace(/\^Ö|\^HALLo/g, season === 'o' ? ' Halleluja.' : '')
+    .replace(/\^ö|\^HALLxq/g, season === 'q' ? '' : ' Halleluja.')
+    .replace(/\^LÖ|\^ALLo/g, season === 'o' ? ' Allelúia.' : '')
+    .replace(/\^Lö|\^ALLxq/g, season === 'q' ? '' : ' Allelúia.');
+
+// Löst die vom Tag abhängigen Marker einer Antiphon schon vor der Weitergabe auf
+// (O-Antiphon des Tages, Halleluja, Namen der Heiligen). Nötig für die Wiederholung der
+// Invitatoriumsantiphon im Psalmtext (^INVANT), weil formatPsalm den Tageskontext nicht kennt.
+export const resolveDayContext = (text, texts = {}, selectedSource = '') => {
+    if (!text) return text;
+    const OAntiphon = findOAntiphon(texts);
+    text = text
+        .replace('O-AntiphonVomTag', OAntiphon.dt)
+        .replace('AntiphonaDiei', OAntiphon.lat);
+    text = resolveSeasonMarkers(text, texts?.season || '');
+    return replacePronomina(text, texts?.laudes?.[selectedSource], false);
+};
+
+// Zerlegt eine Antiphon mit Alternativen in die einzelnen Antiphonen (für den AntSelector).
+// Trenner: ^ODER^ANT bzw. ^VEL^ANT; bei „Maria am Samstag“ die Nummerierung ^r1^0r … ^r6^0r
+// (die einleitende Rubrik der Daten entfällt, der AntSelector setzt eine eigene).
+// Ohne Alternativen: Liste mit einem Eintrag.
+export const splitAntiphons = (text) => {
+    if (!text) return [];
+    if (/\^(ODER|VEL)\^ANT/.test(text))
+        return text.split(/\^(?:ODER|VEL)\^ANT/).map(ant => ant.trim()).filter(Boolean);
+    if (/\^r\d+\^0r/.test(text))
+        return text
+            .replace(/^\^RUBR[\s\S]*?\^0RUBR(\^l)?/, '')
+            .split(/(?:\^[pl])?\^r\d+\^0r°*/)
+            .map(ant => ant.trim())
+            .filter(Boolean);
+    return [text];
+};
+
+// Wählt aus einem mode-Feld (mode0, modeev, künftig auch mode0_lat …) den Psalmton zur
+// gewählten Antiphon; Trenner wie bei splitAntiphons. Hat das mode-Feld weniger Einträge
+// als es Antiphonen gibt, gilt der erste Eintrag.
+export const selectMode = (mode, index = 0) => {
+    if (!mode) return mode;
+    const modes = mode.split(/\^(?:ODER|VEL)\^ANT/).map(m => m.trim());
+    return modes[index] || modes[0];
+};
+
 // Formatiert Gebetstext mit speziellen Tags und saisonalen Anpassungen
 export const formatPrayerText = ({ provText, userPrefLanguage = '', userPrefLatin = false,
     marker = '', hour = '', texts = {},
@@ -460,7 +572,6 @@ export const formatPrayerText = ({ provText, userPrefLanguage = '', userPrefLati
 
     const season = texts?.season || '';
     const swdCombined = texts?.swd?.combined || '';
-    const { nominativ, genitiv, vokativ, genitiv_lat, vokativ_lat } = texts?.laudes?.[selectedSource] || {};
 
     const useFootnoteList = localStorage.getItem('prefFootnotes') === 'true';
     const useCommemoration = marker === 'commemoration'
@@ -581,68 +692,6 @@ export const formatPrayerText = ({ provText, userPrefLanguage = '', userPrefLati
         });
     };
 
-    const replacePronomina = (text) => {
-        if (nominativ)
-            text = text
-                .replace(/(Der|Die) heiligen? \^NOM/g, nominativ)
-
-        if (genitiv)
-            text = text
-                .replace(/(des|der) heiligen \^GEN/g, genitiv)
-                .replace(/auf seine Fürbitte/g, match =>
-                    genitiv.startsWith('der') ? 'auf ihre Fürbitte' : match);
-
-        if (vokativ) {
-            text = text
-                .replace(/Heiliger? \^VOK/g, vokativ)
-            // weibliche Formen verwenden (Commune für Kirchenlehrer)
-            if (vokativ.startsWith('Heilige ')) {
-                text = text
-                    .replace(/tat ihm den/g, 'tat ihr den')
-                    .replace(/gab ihm Weisheit/g, 'gab ihr Weisheit')
-                    .replace(/O Lehrer/g, 'O Lehrerin')
-            }
-        }
-
-        if (genitiv_lat) {
-            text = text
-                .replace(
-                    /(sancti|sanctæ|sanctae)\s+([a-záéíóúýæǽœ\s]+)?\^GEN/gi,
-                    function (match, sancti, apposition) {
-                        console.log('genitiv_lat match:', match, 'apposition:', apposition);
-                        if (apposition && apposition.trim()) {
-                            // Apposition gefunden - in genitiv_lat einfügen
-                            // genitiv_lat = "sancti Lauréntii" → "sancti mártyris Lauréntii"
-                            return genitiv_lat.replace(
-                                /^(sancti|sanctæ|sanctae)\s+/i,
-                                '$1 ' + apposition.trim() + ' '
-                            );
-                        } else {
-                            // Keine Apposition - genitiv_lat direkt verwenden
-                            return genitiv_lat;
-                        }
-                    }
-                );
-        }
-
-        if (vokativ_lat) {
-            text = text
-                .replace(/(sancte|sancta) \^VOK/g, vokativ_lat)
-                .replace(/(beáte|beáta) \^VOK/g, vokativ_lat
-                    .replace(/sancte/g, 'beáte')
-                    .replace(/sancta/g, 'beáta'))
-            // weibliche Formen verwenden (Commune für Kirchenlehrer)
-            if (vokativ_lat.startsWith('sancta ')) {
-                text = text
-                    .replace(/implévit eum/g, 'implévit eam')
-                    .replace(/doctor óptime/g, 'doctrix óptime')
-                    .replace(/amátor legis/g, 'amátrix legis')
-            }
-        }
-        // Wenn keine Namenseinträge vorhanden sind, wird N. in Rubrikenfarbe verwendet
-        return text.replace(/\^(NOM|GEN|VOK|NH|N)\.?/g, '^rN.^0r');
-    }
-
     const replaceNames = (text) => {
         const bishopTitle = localStorage.getItem('bishopTitle') || 'Bischof';
         text = text
@@ -686,7 +735,7 @@ export const formatPrayerText = ({ provText, userPrefLanguage = '', userPrefLati
     marker = provText?.startsWith('^RUBR') ? '' : marker
     let text = marker ? `^r${marker}^0r${provText}` : provText;
     const maxLineLength = calculateMaxLineLength(text);
-    const OAntiphon = findOAntiphon(texts.laudes?.wt);
+    const OAntiphon = findOAntiphon(texts);
 
     // Zu breite °-Wortgruppen auflösen, bevor ° in geschützte Leerzeichen umgewandelt wird
     text = releaseOverlongWordGroups(text, widthForHymns);
@@ -722,7 +771,7 @@ export const formatPrayerText = ({ provText, userPrefLanguage = '', userPrefLati
         .replace(/ \^w/g, '^w ')
         .replace(/ \^0w/g, '^0w ')
         .replace(/^\^A:[^:]+:/, '')
-        .replace(/\^ANT/, '^rAnt.\u00A0\u00A0^0r')
+        .replace(/\^ANT/g, '^rAnt.\u00A0\u00A0^0r')
         .replace(/\^KV/g, '^r\u00A0–\u00A0(Kv)^0r')
         .replace(/\^(ODER|VEL)/g, (match, text) => '^l^RUBR' + firstCapital(text) + ':^0RUBR^l')
         .replace(/([.?!]|)([ \u00A0]|)(EINE?[RMN]?)/g, (match, punctuation, space, text) => {
@@ -730,15 +779,12 @@ export const formatPrayerText = ({ provText, userPrefLanguage = '', userPrefLati
             else return punctuation + space + '^w' + firstCapital(text) + '^0w';
         })
         .replace(/\^INVANT/g, hour === 'invitatorium' ? '^RUBR(Die Antiphon wird wiederholt.)^0RUBR' : '')
-        .replace(/\^Ö|\^HALLo/g, season === 'o' ? ' Halleluja.' : '')
-        .replace(/\^ö|\^HALLxq/g, season === 'q' ? '' : ' Halleluja.')
-        .replace(/\^LÖ|\^ALLo/g, season === 'o' ? ' Allelúia.' : '')
-        .replace(/\^Lö|\^ALLxq/g, season === 'q' ? '' : ' Allelúia.')
 
+    text = resolveSeasonMarkers(text, season);
     text = replaceNames(text)
     text = replaceRESP(text);
     text = replaceOR(text);
-    text = replacePronomina(text);
+    text = replacePronomina(text, texts?.laudes?.[selectedSource]);
 
     let footnoteCounter = 0;
     const footnoteMap = new Map();

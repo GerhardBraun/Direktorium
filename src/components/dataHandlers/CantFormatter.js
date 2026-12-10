@@ -89,7 +89,9 @@ export const stripCantMarkers = (text) => withRubricsProtected(text,
 // Die Rubriken werden für die Verarbeitung durch Platzhalter (Zeichen aus dem Unicode-Privatbereich,
 // die kein Marker sind) ersetzt und danach unverändert wieder eingesetzt.
 // Auch die Klammerform [+…]/[-…] wirkt nur außerhalb der Rubriken.
-const RUBRIC_RE = /\^RUBR[\s\S]*?\^0RUBR/g;
+// Ebenso geschützt: die im Invitatoriumspsalm wiederholte Antiphon ^ANT… bis zum nächsten ^p bzw. Textende
+// (s. formatPsalm, ^INVANT; die Psalmtexte selbst enthalten kein ^ANT).
+const RUBRIC_RE = /\^RUBR[\s\S]*?\^0RUBR|\^ANT[\s\S]*?(?=\^p|$)/g;
 const RUBRIC_PLACEHOLDER = '';
 const withRubricsProtected = (text, transform) => {
     const rubrics = [];

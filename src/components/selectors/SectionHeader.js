@@ -719,6 +719,30 @@ const SectionHeader = ({
                     })}
                 </ButtonGroup>
             )}
+            {invPsalms && (
+                // Wiederholung der Antiphon im Invitatoriumspsalm (^INVANT) ein- bzw. ausblenden
+                <ButtonGroup>
+                    <button
+                        onClick={() => {
+                            setPref('invRepeat', true);
+                            setLocalStorage('prefInvRepeat', 'true');
+                        }}
+                        className={userPrefs.invRepeat ? 'underline' : ''}
+                    >
+                        Wdh. ein
+                    </button>
+                    {" | "}
+                    <button
+                        onClick={() => {
+                            setPref('invRepeat', false);
+                            setLocalStorage('prefInvRepeat', 'false');
+                        }}
+                        className={!userPrefs.invRepeat ? 'underline' : ''}
+                    >
+                        aus
+                    </button>
+                </ButtonGroup>
+            )}
         </h2 >
     );
 };
