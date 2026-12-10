@@ -13897,7 +13897,7 @@ export const calendarData: CalendarData = {
         "n1": {
           "major": {
             "comm_1": "Maria",
-            "oration": "Herr, unser Gott, du hast die Verheißungen an die Väter erfüllt und die selige Jungfrau Maria auserwählt. Gib uns die Kraft, ihrem Beispiel zu folgen, denn ihre Demut hat dir gefallen und ihr Gehorsam war für uns der Anfang des Heils.^ORV",
+            "oration": "Herr, unser Gott, du hast die Verheißungen an die Väter erfüllt und die selige Jungfrau Maria auserwählt. Gib uns die Kraft, ihrem Beispiel zu folgen, denn ihre Demut hat dir gefallen, und ihr Gehorsam war für uns der Anfang des Heils.^ORV",
             "oration_lat": "Deus, qui promíssa Pátribus adímplens beátam Vírginem Maríam elegísti, ut matrem fíeret Salvatóris, concéde nobis illíus exémpla sectári, cuius humílitas tibi plácuit, et obœdiéntia nobis prófuit.^ORlV"
           },
           "Laudes": {
