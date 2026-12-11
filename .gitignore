@@ -21,3 +21,6 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Referenzdaten des Direktorium-Generators (aus Excel erzeugt, groß)
+/scripts/direktorium/reference/
