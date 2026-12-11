@@ -28,6 +28,8 @@ import {
   formatPrayerText as extFormatPrayerText,
   measureVisibleWidth,
   resolveDayContext,
+  isOAntiphonPlaceholder,
+  findOAntiphonMode,
   splitAntiphons,
   selectMode,
 } from "./dataHandlers/TextFormatter.js";
@@ -527,10 +529,15 @@ const PrayerTextDisplay = ({
   // Die vom Tag abhängigen Marker (Halleluja, Namen, O-Antiphon) sind schon aufgelöst,
   // damit die Antiphon auch in den Invitatoriumspsalm eingesetzt werden kann.
   const getAntiphons = (field) => {
-    const options = splitAntiphons(resolveDayContext(getValue(field), texts, selectedSource));
+    const raw = getValue(field);
+    const options = splitAntiphons(resolveDayContext(raw, texts, selectedSource));
     // nach Sprach- oder Commune-Wechsel kann es weniger Alternativen geben
     const index = Math.min(userPrefs[field] || 0, Math.max(options.length - 1, 0));
-    const mode = selectMode(getValue(field === 'antev' ? 'modeev' : 'mode0'), index);
+    // O-Antiphon in der Ersten Vesper des 4. Advents: Psalmton wie die Antiphon aus der Samstagsvesper
+    const modeSource = field === 'antev' && isOAntiphonPlaceholder(raw)
+      ? findOAntiphonMode(texts, userPrefLanguage)
+      : getValue(field === 'antev' ? 'modeev' : 'mode0');
+    const mode = selectMode(modeSource, index);
     // selected dient nur den Wiederholungen: eine einleitende Rubrik der Alternative
     // (z. B. „Aus dem Gotteslob Nr. 222, Strophe 2:“) wird dort nicht wiederholt,
     // sonst unterdrückte formatPrayerText außerdem das „Ant.“

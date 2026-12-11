@@ -25,7 +25,7 @@ const AntSelector = ({ options = [], selectedIndex = 0, onSelect,
         : 'Man kann eine der folgenden Antiphonen wählen:';
 
     return (
-        <div className="mb-4">
+        <div className="mt-1 mb-4">
             {formatPrayerText(`^RUBR${rubric}^0RUBR`)}
             {options.map((antiphon, index) => (
                 <button

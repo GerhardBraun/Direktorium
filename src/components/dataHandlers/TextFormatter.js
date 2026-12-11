@@ -177,6 +177,14 @@ const findOAntiphon = (texts) => ({
     lat: texts?.prefsolemnity?.wt?.antev_lat || '',
 });
 
+// Steht in antev der Platzhalter der O-Antiphon, gehört auch der Psalmton (modeev) zur
+// Samstagsvesper in texts.prefsolemnity; modeev_lat usw. wird bevorzugt, sobald besetzt.
+export const isOAntiphonPlaceholder = (text) => /O-AntiphonVomTag|AntiphonaDiei/.test(text || '');
+export const findOAntiphonMode = (texts, userPrefLanguage = '') => {
+    const wt = texts?.prefsolemnity?.wt || {};
+    return wt[`modeev${userPrefLanguage}`] || wt.modeev || '';
+};
+
 const psalmToneImageSrc = (mode) => `${process.env.PUBLIC_URL}/images/psalmtones/${mode}.png`;
 
 const getDoxology = (userPrefLanguage, psalm, isBuM = false) => {

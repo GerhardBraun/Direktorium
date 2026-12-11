@@ -1310,7 +1310,6 @@ export const brevierData = {
           "ant3_lat": "Ego autem ad Dóminum aspíciam, et exspectábo Deum, salvatórem meum."
         },
         "Vesper": {
-          "psalm3": 0.0,
           "ant1": "Vom Zion kommt der Herr, der herrschen soll. Immanuel ist sein erhabener Name.",
           "ant2": "Seid standhaft, und ihr werdet Gottes Hilfe erfahren.",
           "ant3": "Ich schaue aus nach dem Herrn, ich warte voll Vertrauen auf Gott, meinen Retter.",
@@ -1324,7 +1323,6 @@ export const brevierData = {
       },
       "6": {
         "Laudes": {
-          "psalm3": 0.0,
           "ant1": "Gott kommt vom Libanon, sein Glanz ist wie das Licht der Sonne.",
           "ant2": "Tauet, ihr Himmel, von oben; ihr Wolken, regnet herab den Gerechten. Tu dich auf, o°Erde, und sprosse den Heiland hervor.",
           "ant3": "Erhebe dich, Israel, mach dich bereit, deinem Herrn zu begegnen; denn siehe, er kommt.",
@@ -1340,11 +1338,9 @@ export const brevierData = {
         "ErsteV": {
           "hymn_1": 3141.0,
           "hymn_2": 3142.1,
-          "hymn_kl": 0.0,
-          "psalm3": 0.0
+          "hymn_kl": 0.0
         },
         "Invitatorium": {
-          "psalm3": 0.0,
           "ant0": "Der Herr ist nahe; kommt,°wir°beten°ihn°an!",
           "mode0": "V",
           "ant0_lat": "Prope est iam Dóminus: veníte, adorémus."
@@ -1353,7 +1349,6 @@ export const brevierData = {
           "hymn_1": 3141.0,
           "hymn_2": 3142.1,
           "hymn_kl": 0.0,
-          "psalm3": 0.0,
           "hymn_1_lat": 3144.0,
           "hymn_2_lat": 0.0
         },
