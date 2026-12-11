@@ -197,7 +197,9 @@ Das Stundengebet folgt einem **4-Wochen-Psalter**. Die Psalter-Woche wird zyklis
 weekOfPsalter = week % 4 || 4   // Ergebnis: 1, 2, 3 oder 4
 ```
 
-Ausnahme: Am Fest der **Taufe Jesu** (erster Tag des Jahreskreises) wird die Psalter-Woche nicht aus `week = 1` berechnet, sondern aus der laufenden Woche seit Weihnachten gezählt: Das Fest gilt zwar als 1. Sonntag im Jahreskreis, gehört aber noch zur Weihnachtszeit.
+Ausnahme: Am Fest der **Taufe Jesu** (erster Tag des Jahreskreises) wird die Psalter-Woche nicht aus `week = 1` berechnet, sondern aus der laufenden Woche seit Weihnachten gezählt: Das Fest gilt zwar als 1. Sonntag im Jahreskreis, gehört aber noch zur Weihnachtszeit. Normalerweise ergibt das die 3. Woche, wenn Weihnachten und Neujahr auf einen Montag fallen (Taufe am 7. Januar) die 2. Woche.
+
+Bezugspunkt für die Wochenzählung der Weihnachtszeit im Januar (und damit auch für die Taufe Jesu) ist `christmasSunday`, der **Sonntag am oder nach dem 25. Dezember** (`getNextSunday(24. Dezember)`, wie `WTab` in der Excel-Arbeitsmappe des Direktoriums). Fällt Weihnachten auf einen Sonntag (2022, 2033, 2039 …), ist das der Weihnachtstag selbst: Neujahr ist dann `w-2-0`, der 2.–7. Januar gehört zur 2. Woche (Psalterwoche 2).
 
 ---
 

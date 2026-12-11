@@ -9,7 +9,7 @@ const writeOut = (season, week, dayOfWeek, swdCombined, day, aroundEpiphany, aro
 
     // Spezielle Festtage basierend auf swdCombined bzw. aroundPentecost
     const specialFeastDays = {
-        'w-1-0': 'Fest der Heiligen Familie',
+        'holyFamily': 'Fest der Heiligen Familie',
         67: 'Fest der Taufe Jesu',
         'q-6-0': 'Palmsonntag',
         'q-6-4': 'Gründonnerstag',
@@ -93,7 +93,7 @@ function calculateRanks(date, season, week, dayOfWeek, swdCombined, aroundEpipha
     // Rank für Wochentag (rank_wt) bestimmen
     function calculateRankWt() {
         // Sonderfall: Christi Himmelfahrt und Feste nach Pfingsten
-        if (aroundEpiphany === 67) return 4
+        if (['holyFamily', 67].includes(aroundEpiphany)) return 4
         if ([40, 60, 64, 65].includes(aroundPentecost)) return 5
 
         // 1. Grundsätzlich sind alle Sonntage Rang 5
@@ -201,10 +201,13 @@ const calculateEaster = (year) => {
     return new Date(Date.UTC(year, month - 1, day));
 };
 
-// Get next Sunday after or on the given date
+// Nächster Sonntag NACH dem angegebenen Datum
+// (ist das Datum selbst ein Sonntag, dann der Sonntag eine Woche später).
+// Die Daten sind auf UTC-Mitternacht normalisiert, deshalb getUTCDay():
+// getDay() würde den Wochentag nach Ortszeit lesen (westlich von UTC der Vortag).
 const getNextSunday = (date) => {
     const d = new Date(date);
-    const dayToSunday = 7 - d.getDay();
+    const dayToSunday = 7 - d.getUTCDay();
     d.setUTCDate(d.getUTCDate() + dayToSunday);
     return d;
 };
@@ -227,8 +230,11 @@ const getLiturgicalInfo = (provDate) => {
     const stored = localStorage.getItem('delaySolemnity');
     const delaySolemnity = stored ? JSON.parse(stored) : { epiphany: false, ascension: 0, corpusXP: 0 };
 
-    const christmas = new Date(Date.UTC(year - 1, 11, 25));
-    const christmasSunday = getNextSunday(christmas);
+    // Bezugspunkt für die Wochenzählung der Weihnachtszeit im Januar:
+    // Sonntag AM ODER NACH Weihnachten, daher ab dem 24. Dezember gesucht.
+    // Fällt Weihnachten auf einen Sonntag, ist das der Weihnachtstag selbst
+    // (wie WTab in der Excel-Arbeitsmappe des Direktoriums).
+    const christmasSunday = getNextSunday(new Date(Date.UTC(year - 1, 11, 24)));
     const epiphanyDate = delaySolemnity.epiphany
         ? getNextSunday(new Date(Date.UTC(year, 0, 1)))
         : new Date(Date.UTC(year, 0, 6));
@@ -240,13 +246,20 @@ const getLiturgicalInfo = (provDate) => {
     const pentecost = new Date(easter.getTime() + daysToMilliseconds(49));
     const advent = new Date(Date.UTC(year, 11, 25));
     advent.setUTCDate(advent.getUTCDate() - (advent.getUTCDay() || 7) - 21);
+    // Fest der Heiligen Familie: Sonntag in der Weihnachtsoktav.
+    // Fällt Weihnachten selbst auf einen Sonntag, gibt es keinen Sonntag in der Oktav;
+    // das Fest wird dann am 30. Dezember gefeiert.
+    const holyFamily = new Date(Date.UTC(year, 11, 25)).getUTCDay() === 0
+        ? new Date(Date.UTC(year, 11, 30))
+        : getNextSunday(new Date(Date.UTC(year, 11, 25)));
 
     const daysSinceEaster = Math.floor((date - easter) / daysToMilliseconds(1));
 
     const aroundEpiphany =
-        date.getTime() === epiphanyDate.getTime() ? 66
-            : date.getTime() === baptism.getTime() ? 67
-                : null;
+        date.getTime() === holyFamily.getTime() ? 'holyFamily'
+            : date.getTime() === epiphanyDate.getTime() ? 66
+                : date.getTime() === baptism.getTime() ? 67
+                    : null;
 
     const aroundPentecost =
         daysSinceEaster === 39 + delaySolemnity.ascension ? 40
@@ -267,7 +280,13 @@ const getLiturgicalInfo = (provDate) => {
         season = 'w';
         week = weeksBetween(christmasSunday, date);
     }
-    else if (date === baptism) {
+    // Fest der Taufe des Herrn: gehört schon zum Jahreskreis (j-1),
+    // die Psalterwoche wird aber nach dem Abstand zu Weihnachten weitergezählt
+    // (wichtig für die Kleinen Horen): normalerweise die 3. Woche,
+    // wenn Weihnachten und Neujahr auf einen Montag fallen (Taufe am 7. Januar) die 2. Woche.
+    // Gezählt wird ab dem Sonntag am oder nach dem 25. Dezember (christmasSunday).
+    // Vergleich über getTime(): === würde nur prüfen, ob es dasselbe Date-Objekt ist.
+    else if (date.getTime() === baptism.getTime()) {
         season = 'j';
         week = 1
         weekOfPsalter = weeksBetween(christmasSunday, date);

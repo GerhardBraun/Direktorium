@@ -303,10 +303,10 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
     const getUseDateAndLast = () => {
         if (calendarMonth === 12 && calendarDay > 16) {
             return calendarDay < 25 ? 'adventLast' : 'christmasOctave';
+        } else if (calendarMonth === 1 && calendarDay === 1) {
+            return 'christmasOctave';
         } else if (delaySolemnity.epiphany && season === 'w') {
-            // bei Verlegung ist Epiphanie immer der 2. Sonntag nach Weihnachten,
-            // deshalb ist w-1 Weihnachtszeit, und w-2 'nach Epiphanie (christmasLast)
-            return week === 1 ? 'christmas' : 'christmasLast';
+            return calendarDay - dayOfWeek > 1 ? 'christmasLast' : 'christmas';
         } else if (season === 'w' && calendarDay < 13) {
             return calendarDay < 6 ? 'christmas' : 'christmasLast';
         } else if (season === 'o' &&
@@ -398,6 +398,7 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
             // (3. und 4. Advent, Hl. Familie, 2. Sonntag nach Weihnachten):
             // einzelne Texte für den Sonntag statt gemäß Kalendertag
             addLayer('kso', week, dayOfWeek);
+            if (aroundEpiphany === 'holyFamily') addLayer('kso', 1, 0);
         }
         // Ohne Verlegung von Christi Himmelfahrt auf den Sonntag:
         // eigene Bitten/Fürbitten und Orationen am Freitag und Samstag
@@ -439,7 +440,7 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
         // ZUSAMMENSTELLUNG DER oblig-, n- und d-SOURCES
         // sowie alt (alternative Psalmen an Aschermittwoch und Gründonnerstag)
         // und mar (Gedächtnis Mariens am Samstag)
-        if (aroundEpiphany) {
+        if ([66, 67].includes(aroundEpiphany)) {
             // Epiphanie: kann auf den Sonntag nach dem 1. Januar verlegt werden;
             // Texte sind deshalb mit fiktivem Datum '66. Januar' in den Datenbanken hinterlegt
             processCalendar(hours, yearABC, season, 1, aroundEpiphany,
