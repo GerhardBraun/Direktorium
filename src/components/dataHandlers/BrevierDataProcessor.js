@@ -15,6 +15,7 @@ import { lecture2Data } from '../data/Lecture2.ts';
 import { lectureABCData } from '../data/LectureABC.ts';
 import { solemnitiesData } from '../data/Solemnities.ts';
 import { getLiturgicalInfo } from './LitCalendar.js';
+import { getCelebrationDates, classifyDay, hasMarianMemorial } from './CelebrationRules.js';
 import { sourceKeys } from '../selectors/SourceSelector.js';
 import { calendarData } from '../data/Calendar.ts';
 import { calendar1962Data } from '../data/Calendar1962.ts';
@@ -398,6 +399,8 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
             // (3. und 4. Advent, Hl. Familie, 2. Sonntag nach Weihnachten):
             // einzelne Texte für den Sonntag statt gemäß Kalendertag
             addLayer('kso', week, dayOfWeek);
+            // Sonderfall: Fest der Heiligen Familie (Sonntag in der Weihnachtsoktav)
+            // wird am Freitag, dem 30. Dezember, gefeiert, wenn Weihnachten selbst auf einen Sonntag fällt.
             if (aroundEpiphany === 'holyFamily') addLayer('kso', 1, 0);
         }
         // Ohne Verlegung von Christi Himmelfahrt auf den Sonntag:
@@ -409,14 +412,14 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
         // Bei Verlegung von Christi Himmelfahrt auf den Sonntag:
         // Lesehore Do bis Sa der 6. Osterwoche erhalten jeweils die Lesungen des liturgisch folgenden Tages,
         // der 7. Sonntag der Osterzeit die von Christi Himmelfahrt.
-        // Ebenso erhält das Fest Taufe des Herrn immer die Lesungen von j-1-0,
-        // auch bei Verlegung auf j-1-1 (Montag nach dem So, auf den Epiphanie verlegt wurde).
         if (delaySolemnity.ascension !== 0 || aroundEpiphany === 67) {
             const lesehoreShift = {
                 'o-6-4': ['o', 6, 5],
                 'o-6-5': ['o', 6, 6],
                 'o-6-6': ['o', 7, 0],
                 'o-7-0': ['o', 6, 4],
+                // Ebenso erhält das Fest Taufe des Herrn immer die Lesungen von j-1-0,
+                // auch bei Verlegung auf j-1-1 (Montag nach dem So, auf den Epiphanie verlegt wurde).
                 'j-1-0': ['j', 1, 0],
                 'j-1-1': ['j', 1, 0],
             };
@@ -438,9 +441,13 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
         // Variable für den Fall, dass Gedenktage auf einen Sonntag fallen
         let blockNotWtSources = false;
         // ZUSAMMENSTELLUNG DER oblig-, n- und d-SOURCES
+        // (Zweige nach classifyDay, s. CelebrationRules.js)
+        const { branch, saintAsOptional, marianSaturday } = classifyDay(
+            { aroundEpiphany, aroundPentecost, swdCombined, isCommemoration, rank_wt, season, dayOfWeek }, rank_date,
+            { marianMemorial: hasMarianMemorial(getDayCalendarData(calendarMonth, calendarDay)) });
         // sowie alt (alternative Psalmen an Aschermittwoch und Gründonnerstag)
         // und mar (Gedächtnis Mariens am Samstag)
-        if ([66, 67].includes(aroundEpiphany)) {
+        if (branch === 'epiphany') {
             // Epiphanie: kann auf den Sonntag nach dem 1. Januar verlegt werden;
             // Texte sind deshalb mit fiktivem Datum '66. Januar' in den Datenbanken hinterlegt
             processCalendar(hours, yearABC, season, 1, aroundEpiphany,
@@ -448,12 +455,12 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
                 // Epiphanie hingegen in die oblig-Source
                 aroundEpiphany === 67 ? 'wt' : '');
         }
-        else if (swdCombined === 'q-0-3' || swdCombined === 'q-6-4') {
+        else if (branch === 'alt') {
             // alternative Psalmen und Antiphonen an Aschermittwoch (Laudes) und Gründonnerstag (Lesehore)
             // in den Datenbanken unter den fiktiven Daten '33. und 34. März' gespeichert (1er-Stelle entsprechend dem Wochentag)
             processCalendar(hours, yearABC, season, 3, 30 + dayOfWeek, 'alt');
         }
-        else if (aroundPentecost > 2) {
+        else if (branch === 'aroundPentecost') {
             // Christi Himmelfahrt ist als '40. Mai' gespeichert,
             // Feste nach Pfingsten als '60. bis 66. Mai';
             // (1er-Stelle gibt den Wochentag an, unabhängig von der tatsächlichen Reihenfolge):
@@ -468,10 +475,10 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
             // mit anderem gebotenen Gedenktag:
             // letzterer wird als nichtgebotener Gedenktag geladen (replaceSourceKey='n1'),;
             // nicht gebotene Gedenktage (rank_date=0) werden verdrängt und deshalb nicht geladen
-            if (rank_date === 2)
+            if (saintAsOptional)
                 processCalendar(hours, yearABC, season, calendarMonth, calendarDay, 'n1');
         }
-        else if (rank_date === 2 && isCommemoration) {
+        else if (branch === 'commemoration') {
             // bei Kommemoration:
             // gebotene Gedenktage werden als nichtgebotene Gedenktage geladen (replaceSourceKey='n1'),
             // nichtgebotene Gedenktage behalten ihre Source (nur 'oblig' wird ersetzt)
@@ -482,11 +489,11 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
                 // 2. Sonntag im August (8-2-0), vorletzter Sonntag im September (9-L2-0)
                 swdCombined, dateFormats);
         }
-        else if (rank_date > 1 && rank_date > rank_wt) {
+        else if (branch === 'oblig') {
             // gebotene Gedenktage, Feste und Hochfeste, wenn der wt-Rang geringer ist
             processCalendar(hours, yearABC, season, calendarMonth, calendarDay, '', swdCombined, dateFormats);
         }
-        else if (rank_wt < 2 || (rank_wt === 2 && isCommemoration)) {
+        else if (branch === 'optional') {
             // nichtgebotene Gedenktage werden an Sonntagen
             // sowie gebotenen Gedenktagen, Festen und Hochfesten des Kirchenjahres nicht geladen,
             // können aber neben gebotenen Gedenktagen und Festen der Heiligen stehen
@@ -497,7 +504,7 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
             // (mit fiktivem Datum: 6 für Samstag, 13. Monat: vom Monat unabhängig,
             // als zusätzliche 'mar'-Source geladen)
             // an jedem Samstag im Jahreskreis, wenn nichtgebotene Gedenktage möglich sind
-            if (rank_date < 2 && season === "j" && dayOfWeek === 6)
+            if (marianSaturday)
                 processCalendar(hours, yearABC, season, 13, 6)
         }
         else {
@@ -1076,99 +1083,27 @@ function processKompletData(data, dateToRead) {
 }
 
 // Hauptfunktion zur Verarbeitung der Brevier-Daten
+// Meldungen zu den Verlegungen aus getCelebrationDates
+const TRANSFER_LOG = {
+    nextDay: 'Gestriges Hochfest wird heute gefeiert',
+    josefBeforeHolyWeek: 'Josef am Samstag vor Palmsonntag',
+    afterEasterOctave: 'Hochfest auf Montag nach der Osteroktav verlegt',
+    afterEasterOctave2: 'Zweites Hochfest auf Dienstag nach der Osteroktav verlegt',
+    beforeSacredHeart: 'Morgiges Hochfest wird heute gefeiert wegen Herz-Jesu-Fest',
+    erstevBeforeSacredHeart: 'Heute 1. Vesper zum Hochfest, das morgen gefeiert wird wegen Herz-Jesu-Fest',
+};
+
 export function processBrevierData(todayDate) {
 
     // Berechne die verschiedenen relevanten Tage
-    const todayDay = todayDate.getDate();
-    const todayMonth = todayDate.getMonth() + 1;
     const todayInfo = getLiturgicalInfo(todayDate);
-
-    const yesterdayDate = new Date(todayDate);
-    yesterdayDate.setDate(yesterdayDate.getDate() - 1);
-    const yesterdayInfo = getLiturgicalInfo(yesterdayDate);
-
     const tomorrowDate = new Date(todayDate);
     tomorrowDate.setDate(tomorrowDate.getDate() + 1);
 
-    const isSacredHeart = [1, 2, 66].includes(todayInfo.aroundPentecost)
-        ? todayInfo.aroundPentecost : 0;
-
-    const upcomingSolemnity = diff => {
-        const checkDate = new Date(todayDate);
-        checkDate.setDate(todayDate.getDate() + diff);
-        const checkInfo = getLiturgicalInfo(checkDate);
-        return (checkInfo.rank_date === 5) ? checkDate : null
-    }
-
     // Bestimme die tatsächlich zu verwendenden Tage basierend auf den Rängen
-    let dateToRead = todayDate;
-    let nextDateToRead = tomorrowDate;
-
-    // allgemeiner Fall: Gestern trafen zwei Hochfeste aufeinander,
-    // das Heiligen-Hochfest wird deshalb heute nachgefeiert,
-    // wenn nicht auch heute ein Hochfest des Kirchenjahres oder Herz Mariae ist
-    if (yesterdayInfo.rank_wt === 5 && yesterdayInfo.rank_date === 5
-        && todayInfo.rank_wt < 5 && isSacredHeart !== 66) {
-        dateToRead = yesterdayDate;
-        console.log('Verschiebung: Gestriges Hochfest wird heute gefeiert');
-
-        // Josef: Hochfest wird auf den heutigen Samstag vor Palmsonntag vorgezogen,
-        // wenn der 19. März in die Karwoche fällt,
-        // also heute spätestens der 18. März ist
-    } else if (todayInfo.swdCombined === 'q-5-6' &&
-        (todayMonth === 3 && todayDay < 19)) {
-        const josefDate = new Date(todayDate.getFullYear(), 2, 19); // Monat ist 0-basiert
-        dateToRead = josefDate;
-        console.log('Verschiebung: Josef am Samstag vor Palmsonntag');
-
-        // Hochfest, das in die Zeit von Palmsonntag bis Weißem Sonntag fällt
-        // (z.B. Verkündigung des Herrn am 25.03., oder diözesane Hochfeste),
-        // wird auf den heutigen Montag nach dem Weißen Sonntag verlegt.
-    } else if (todayInfo.swdCombined === 'o-2-1') {
-        for (let diff = -15; diff <= -1; diff++) {
-            const feast = upcomingSolemnity(diff);
-            // 19.03. (Josef) ausschließen: wird ggf. bereits auf q-5-6 vorgezogen
-            if (feast && (feast.getMonth() > 2 || feast.getDate() > 19)) {
-                dateToRead = feast;
-                console.log('Verschiebung: Hochfest auf Montag nach der Osteroktav verlegt');
-                break;
-            }
-        }
-
-        // Wenn zwei Hochfeste in die Zeit von Palmsonntag bis Weißem Sonntag fielen
-        // (z.B. Verkündigung 25.03. + Liudger 26.03. in Münster),
-        // wird das zweite auf den heutigen Dienstag nach dem Weißen Sonntag verlegt.
-    } else if (todayInfo.swdCombined === 'o-2-2') {
-        let feastCount = 0;
-        for (let diff = -16; diff <= -2; diff++) {
-            const feast = upcomingSolemnity(diff);
-            if (feast && (feast.getMonth() > 2 || feast.getDate() > 19)) {
-                feastCount++;
-                if (feastCount === 2) {
-                    dateToRead = feast;
-                    console.log('Verschiebung: Zweites Hochfest auf Dienstag nach der Osteroktav verlegt');
-                    break;
-                }
-            }
-        }
-
-        // ein Heiligen-Hochfest, das mit Herz Jesu zusammenfällt,
-        // wird nicht auf den nächsten Tag verlegt (wegen Herz Mariae)
-        // (s.o. allgemeiner Fall: isSacredHeart!==66),
-        // sondern vorgezogen
-    } else if (isSacredHeart === 1 && upcomingSolemnity(1)) {
-        // Szenario: Heute ist Donnerstag vor Herz-Jesu-Fest,
-        // morgen wäre ein Hochfest, das deshalb heute gefeiert wird
-        dateToRead = upcomingSolemnity(1);
-        console.log('Verschiebung: Morgiges Hochfest wird heute gefeiert wegen Herz-Jesu-Fest');
-
-    } else if (isSacredHeart === 2 && upcomingSolemnity(2)) {
-        // Szenario: Heute ist Mittwoch vor Herz-Jesu-Fest,
-        // übermorgen wäre ein Hochfest, das deshalb schon morgen gefeiert wird
-        // und für das heute die 1. Vesper gebraucht wird
-        nextDateToRead = upcomingSolemnity(2);
-        console.log('Verschiebung: Heute 1. Vesper zum Hochfest, das morgen gefeiert wird wegen Herz-Jesu-Fest');
-    }
+    // (Verlegung von Hochfesten, s. CelebrationRules.js)
+    const { dateToRead, nextDateToRead, transfer } = getCelebrationDates(todayDate);
+    if (transfer) console.log(`Verschiebung: ${TRANSFER_LOG[transfer]}`);
 
     // Hole Stundendaten für den aktuellen und den morgigen Tag
     const todayData = getPrayerTexts(brevierData, personalData, todayDate, dateToRead);
@@ -1270,7 +1205,9 @@ export function processBrevierData(todayDate) {
 
     if (mmdd === '11-02') processAllerseelen(finalData);
 
-    if ([61, 66].includes(todayInfo?.aroundPentecost)) finalData.rank.aroundPentecost = 2
+    // Mutter der Kirche und Herz Mariae im Rang eines gebotenen Gedenktags,
+    // sofern kein Fest oder Hochfest des Datums Vorrang hat (s. classifyDay)
+    if ([61, 66].includes(todayInfo?.aroundPentecost) && rank_date <= 2) finalData.rank.aroundPentecost = 2
 
     const useFeastPsalms = (
         (rank_date > 2 || rank_wt > 2) // Hochfeste und Feste: Ps vom So der I. Woche

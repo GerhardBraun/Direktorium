@@ -77,7 +77,7 @@ const writeOut = (season, week, dayOfWeek, swdCombined, day, aroundEpiphany, aro
 };
 
 // Helper function to calculate rank for a specific date
-function calculateRanks(date, season, week, dayOfWeek, swdCombined, aroundEpiphany, aroundPentecost) {
+function calculateRanks(date, season, week, dayOfWeek, swdCombined, aroundEpiphany, aroundPentecost, diocese) {
 
     const month = date.getMonth() + 1;
     const day = date.getDate();
@@ -95,6 +95,8 @@ function calculateRanks(date, season, week, dayOfWeek, swdCombined, aroundEpipha
         // Sonderfall: Christi Himmelfahrt und Feste nach Pfingsten
         if (['holyFamily', 67].includes(aroundEpiphany)) return 4
         if ([40, 60, 64, 65].includes(aroundPentecost)) return 5
+        // Mutter der Kirche (61) und Herz Mariä (66): gebotene Gedenktage
+        //  if ([61, 66].includes(aroundPentecost)) return 2
 
         // 1. Grundsätzlich sind alle Sonntage Rang 5
         if (dayOfWeek === 0) {
@@ -121,7 +123,6 @@ function calculateRanks(date, season, week, dayOfWeek, swdCombined, aroundEpipha
 
     // Rank für Datum (rank_date) bestimmen
     function calculateRankDate() {
-        const diocese = localStorage.getItem('diocese') || 'Fulda';
 
         // Sonderfall: Epiphanie (6. Januar) kann in manchen Diözesen auf den Sonntag nach dem 1. Januar verlegt werden
         if (aroundEpiphany === 66) return 5; // 66 für Epiphanie, 67 für Taufe des Herrn
@@ -212,8 +213,15 @@ const getNextSunday = (date) => {
     return d;
 };
 
+// Einstellung aus dem localStorage der App lesen; außerhalb des Browsers
+// (z. B. im Direktorium-Generator unter Node) gibt es keinen localStorage
+const readSetting = (key) => (typeof localStorage !== 'undefined' ? localStorage.getItem(key) : null);
+
 // Get liturgical information for a given date
-const getLiturgicalInfo = (provDate) => {
+// options (optional, sonst aus dem localStorage):
+//   diocese         – z. B. 'Fulda'
+//   delaySolemnity  – { epiphany, ascension, corpusXP }: Verlegung auf den Sonntag
+const getLiturgicalInfo = (provDate, options = {}) => {
     // Normalisiere das Eingabedatum auf Mitternacht
     const date = new Date(Date.UTC(
         provDate.getFullYear(),
@@ -227,8 +235,10 @@ const getLiturgicalInfo = (provDate) => {
     const dayOfWeek = date.getUTCDay();
 
     // Berechne Schlüsseldaten und normalisiere sie
-    const stored = localStorage.getItem('delaySolemnity');
-    const delaySolemnity = stored ? JSON.parse(stored) : { epiphany: false, ascension: 0, corpusXP: 0 };
+    const stored = readSetting('delaySolemnity');
+    const delaySolemnity = options.delaySolemnity
+        ?? (stored ? JSON.parse(stored) : { epiphany: false, ascension: 0, corpusXP: 0 });
+    const diocese = options.diocese ?? readSetting('diocese') ?? 'Fulda';
 
     // Bezugspunkt für die Wochenzählung der Weihnachtszeit im Januar:
     // Sonntag AM ODER NACH Weihnachten, daher ab dem 24. Dezember gesucht.
@@ -255,6 +265,17 @@ const getLiturgicalInfo = (provDate) => {
 
     const daysSinceEaster = Math.floor((date - easter) / daysToMilliseconds(1));
 
+    // Gebetstage um den ersten Freitag im Monat, als Wochentag angegeben:
+    // 4 Priesterdonnerstag (Donnerstag vor dem Herz-Jesu-Freitag, ggf. noch im Vormonat),
+    // 5 Herz-Jesu-Freitag (erster Freitag im Monat),
+    // 6 Herz-Mariä-Samstag (Samstag danach, ggf. schon der 8.)
+    const tomorrowDay = new Date(date.getTime() + daysToMilliseconds(1)).getUTCDate();
+    const aroundFirstFriday =
+        (dayOfWeek === 4 && tomorrowDay <= 7)
+            || (dayOfWeek === 5 && day <= 7)
+            || (dayOfWeek === 6 && day >= 2 && day <= 8)
+            ? dayOfWeek : null;
+
     const aroundEpiphany =
         date.getTime() === holyFamily.getTime() ? 'holyFamily'
             : date.getTime() === epiphanyDate.getTime() ? 66
@@ -265,7 +286,8 @@ const getLiturgicalInfo = (provDate) => {
         daysSinceEaster === 39 + delaySolemnity.ascension ? 40
             : daysSinceEaster === 60 + delaySolemnity.corpusXP ? 64
                 : [50, 56, 68, 69].includes(daysSinceEaster) ? 60 + (daysSinceEaster % 7)
-                    : [66, 67].includes(daysSinceEaster) // Offset für Mi und Do vor Herz-Jesu-Fest
+                    // Offset für Mi und Do vor Herz-Jesu-Fest
+                    : [66, 67].includes(daysSinceEaster)
                         ? 68 - daysSinceEaster
                         : null;
 
@@ -334,7 +356,7 @@ const getLiturgicalInfo = (provDate) => {
     const swdCombined = `${season}-${week}-${dayOfWeek}`;
     const swdWritten = writeOut(season, week, dayOfWeek, swdCombined, day, aroundEpiphany, aroundPentecost);
     weekOfPsalter = weekOfPsalter ?? (week % 4 || 4)
-    const ranks = calculateRanks(date, season, week, dayOfWeek, swdCombined, aroundEpiphany, aroundPentecost);
+    const ranks = calculateRanks(date, season, week, dayOfWeek, swdCombined, aroundEpiphany, aroundPentecost, diocese);
     const isCommemoration = ranks.rank_date < 3 &&
         (season === 'q' || (month === 12 && day > 16));
 
@@ -352,6 +374,7 @@ const getLiturgicalInfo = (provDate) => {
         ...ranks,  // Fügt rank_wt und rank_date zum Return-Objekt hinzu
         aroundEpiphany,
         aroundPentecost,
+        aroundFirstFriday,
         isCommemoration,
     };
 };
