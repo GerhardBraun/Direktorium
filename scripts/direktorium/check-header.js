@@ -11,6 +11,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { getDayFrame, isoDate } from '../../src/components/directory/dayFrame.js';
 import { getChurchYearHeader, getHeader } from '../../src/components/directory/header.js';
+import { getOctaveCommemoration } from '../../src/components/directory/alternatives.js';
 import { excelSerialToDate } from './lib/outlookCsv.js';
 import { printView } from './lib/excelText.js';
 
@@ -25,8 +26,6 @@ const toIso = (serial) => {
 const DEFERRED = [
     // datumsgebunden (Sonntag nach Allerheiligen), Titel enthält schon Offizium und Messe
     { name: 'Allg. Kirchweihsonntag', test: (excel) => excel.includes('Kirchweih') },
-    // „Oder Bittmesse“ an den Bitttagen nur, wenn kein Eintrag im Heiligenkalender (→ Alternativen)
-    { name: 'Bittmesse', test: (excel) => excel.includes('Bittmesse') },
     // Fulda, 29.07.: Hochfest der Stadtpatrone, außerhalb der Stadt gilt der Tag
     { name: 'Fulda 29.07.', test: (excel) => excel.includes('Außerhalb der Stadt Fulda') },
 ];
@@ -55,7 +54,8 @@ for (const year of years) {
         checked++;
         // ohne ^a: die Applikationspflicht setzt getHeader nach Regel (geprüft in Teil 2)
         // Hinweis auf die Psalterwoche: im Generator bei den Angaben zum Stundengebet (office.js)
-        const excel = printView(row[COL.title]).replace(/^\^a/, '').replace(/ – Psalt:°[IV]+\.°Woche/, '');
+        // „Oder Bittmesse“ (in Kj am Ende des Titels): im Generator bei den Alternativen
+        const excel = printView(row[COL.title]).replace(/^\^a/, '').replace(/ – Psalt:°[IV]+\.°Woche/, '').replace(/\^pv\^tOder \^fBittmesse\^n$/, '');
         const frame = getDayFrame(date);
         const got = getChurchYearHeader(frame);
         if (got === excel) continue;
@@ -72,8 +72,6 @@ for (const year of years) {
 // 2. Res_Titel
 const DEFERRED_RES = [
     ...DEFERRED,
-    // Kommemoration (n. B. Komm …) gehört zum Baustein der Alternativen
-    { name: 'Kommemoration', test: (excel) => excel.includes('^ln. B. Komm') },
     // Titel-Zusatz (Kombi V–Y), den Excel hier schon in den Titel aufnimmt
     { name: 'Titel-Zusatz', test: (excel) => excel.includes('Priesterdonnerstag') },
 ];
@@ -89,9 +87,11 @@ for (const year of years) {
         const date = toIso(serial);
         if (!date.startsWith(year)) continue;
         checked++;
-        const excel = printView(row[20]).replace(/ – Psalt:°[IV]+\.°Woche/, '');
+        // „Oder Bittmesse“ am Ende des Titels (^o> … ^0o>): im Generator bei den Alternativen
+        const excel = printView(String(row[20]).replace(/\^o>\^pv\^tOder \^fBittmesse\^n\^0o>/, '')).replace(/ – Psalt:°[IV]+\.°Woche/, '');
         const frame = getDayFrame(date);
-        const got = getHeader(frame);
+        // Kommemoration in der Weihnachtsoktav: im Generator eigene Zeile nach dem Titel
+        const got = getHeader(frame) + printView(getOctaveCommemoration(frame));
         if (got === excel) continue;
         const reason = DEFERRED_RES.find((d) => d.test(excel, got, frame));
         if (reason) {

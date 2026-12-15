@@ -41,3 +41,26 @@ export function excelNotesMarkup(items) {
         return item.only === 'ics' ? `^o+^s${item.text}^h^0o+` : `^s${item.text}^h`;
     }).join('');
 }
+
+/**
+ * Ohne die Marginalie mit dem Tag (^!(Tag)^0!^#, in ^o-…^0o- oder schon in Druckansicht). Excel setzt
+ * sie nur bei der Vigil des 1. Adventssonntags; der Generator auch bei den anderen Vigilfeiern, der
+ * Messe vom Letzten Abendmahl und „Am Ostertag“ (Benutzer 14.12.2026).
+ */
+export const withoutDayMargin = (text) => text.replace(/(\^o-)?\^!\(\d+\)\^0!\^#(\^0o-)?/g, '');
+
+/**
+ * Nummerierung der Hinweise wie bisher die Word-Makros (Sequenzfelder): je ^ö neu ab 1 (^s → „1.^t“);
+ * steht nur ein Hinweis unter „Hinweis:“, entfällt die Nummer. Für den Vergleich mit dem Generator,
+ * der selbst nummeriert. sign: '^' (Excel-Schreibweise) oder '£' (Druckfassung nach convDruck)
+ */
+export function numberNotes(text, sign = '^') {
+    const close = sign === '^' ? '^n' : '¥f';
+    return text.split(`${sign}ö`).map((part, i) => {
+        if (i === 0) return part;
+        const single = `${sign}fHinweis:${close} `;
+        if (part.startsWith(single)) return part.replace(`${single}${sign}s`, `${sign}fHinweis:${close}°`);
+        let n = 0;
+        return part.split(`${sign}s`).map((piece, j) => (j === 0 ? piece : `${++n}.${sign}t${piece}`)).join('');
+    }).join('');
+}

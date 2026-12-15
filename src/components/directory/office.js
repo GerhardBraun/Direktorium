@@ -178,7 +178,8 @@ export function withPsalterHint(frame, text) {
     const psalt = psalterWeek(frame);
     if (!text) return `^l${psalt}`;
     if (text.startsWith(' – ')) return ` – ${psalt}°–°${text.slice(3)}`;
-    if (text.startsWith('^l')) return `^l${psalt} – ${text}`;
+    // folgt eine eigene Zeile, steht der Hinweis davor in eigener Zeile (bzw. am Titel, s. getOfficeParts)
+    if (text.startsWith('^l')) return `^l${psalt}${text}`;
     return `^l${psalt}${text}`;
 }
 
@@ -229,7 +230,10 @@ export function memorialOffice(frame, { calendar } = {}) {
  *             schließt er mit „ – “ an den Titel an, wenn der Titel länger als eine Zeile ist und
  *             der Hinweis noch in dessen letzte Zeile passt (entscheidet der Druck-Renderer;
  *             in App und ICS ohne Bedeutung)
- * @returns {{line: string, withMass: string, psalterHintOnly: boolean}}
+ *   psalterHintFirst  line beginnt mit dem Hinweis auf die Psalterwoche in eigener Zeile, danach folgt
+ *             eine weitere Zeile („^lPsalt: II. Woche^lOff: …“); für den Anschluss an den Titel
+ *             gilt dieselbe Regel wie bei psalterHintOnly (Excel: „… – Psalt: II. Woche^lOff: …“)
+ * @returns {{line: string, withMass: string, psalterHintOnly: boolean, psalterHintFirst: boolean}}
  */
 export function getOfficeParts(frame, options = {}) {
     let line = baseOffice(frame);
@@ -239,12 +243,13 @@ export function getOfficeParts(frame, options = {}) {
     if (memorial) {
         const { season, week, dayOfWeek } = frame.liturgicalInfo;
         const longMassLine = season === 'o' && (week === 7 || (week === 6 && dayOfWeek >= 5));
-        if (hint) return { line: `^l${psalterWeek(frame)} – ${memorial}`, withMass, psalterHintOnly: false };
+        if (hint) return { line: `^l${psalterWeek(frame)} – ${memorial}`, withMass, psalterHintOnly: false, psalterHintFirst: false };
         if (longMassLine) line = ` – ${memorial}`;
         else withMass = memorial;
     }
     if (hint) line = withPsalterHint(frame, line);
-    return { line, withMass, psalterHintOnly: line === `^l${psalterWeek(frame)}` };
+    const psalt = `^l${psalterWeek(frame)}`;
+    return { line, withMass, psalterHintOnly: line === psalt, psalterHintFirst: hint && line.startsWith(`${psalt}^l`) };
 }
 
 /** Angaben zum Stundengebet in eigener Zeile (Res_Offizium), s. getOfficeParts */

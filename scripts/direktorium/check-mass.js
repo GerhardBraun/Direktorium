@@ -14,7 +14,7 @@ import { fileURLToPath } from 'url';
 import { getDayFrame, isoDate } from '../../src/components/directory/dayFrame.js';
 import { getMassLine, getMassAddition } from '../../src/components/directory/mass.js';
 import { excelSerialToDate } from './lib/outlookCsv.js';
-import { printView, splitMassLineAlternatives, withoutMotherOfChurch } from './lib/excelText.js';
+import { printView, splitMassLineAlternatives, withoutMotherOfChurch, withoutDayMargin, numberNotes } from './lib/excelText.js';
 import { localCelebrationOn } from '../../src/components/directory/data/localCelebrations.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -42,7 +42,7 @@ const years = fs.readdirSync(refDir).filter((d) => /^\d{4}$/.test(d)).sort();
 console.log('Messe gegen Kombi AD (Res_Messe) und AE (Messe_Ergänzung)');
 for (const year of years) {
     const rows = JSON.parse(fs.readFileSync(path.join(refDir, year, 'Kombi.json'), 'utf8')).rows.slice(1);
-    let checked = 0, special = 0, placeholders = 0, known = 0, newRule = 0;
+    let checked = 0, special = 0, placeholders = 0, known = 0, newRule = 0, margin = 0;
     const open = new Set();
     const diffs = [];
     for (const row of rows) {
@@ -52,7 +52,7 @@ for (const year of years) {
         checked++;
         const frame = getDayFrame(date);
         const got = printView(getMassLine(frame, { calendar }) + getMassAddition(frame)).replace(/ +(?=\^p|$)/g, '').replace(/ +\^0w/g, '^0w').replace(/\^o2 +/g, '^o2');
-        const excel = printView(splitMassLineAlternatives(cell(row[29])).mass + cell(row[30])).replace(/\^z[\s\S]*?\^0z/g, "").replace(/ +(?=\^p|$)/g, "")
+        const excel = printView(numberNotes(splitMassLineAlternatives(cell(row[29])).mass + cell(row[30]))).replace(/\^z[\s\S]*?\^0z/g, "").replace(/ +(?=\^p|$)/g, "")
             // Schreibversehen in Kj (Wochentage im Jahreskreis): Leerzeichen vor ^0w, fehlender Doppelpunkt
             .replace(/ +\^0w/g, '^0w').replace(/z\.B\. Tg/g, 'z.B.:°Tg')
             // ICS-Fassung der Perikopen: Einzug am Anfang (in Excel teils ohne)
@@ -60,6 +60,7 @@ for (const year of years) {
             // 2. Vesper in eigener, eingerückter Zeile (in Excel teils ohne Einzug)
             .replace(/\^l\^f2\.°Vp/g, '^l^oe^f2.°Vp');
         if (got === excel) continue;
+        if (withoutDayMargin(got) === withoutDayMargin(excel)) { margin++; continue; }
         if (matches(got, excel)) { const m = got.match(/\{[\wÄÖÜäöüß]+\}/g); if (m) { placeholders++; m.forEach((x) => open.add(x)); } continue; }
         if (localCelebrationOn(date)) { special++; continue; }
         if (KNOWN_EXCEL(date, frame)) { known++; continue; }
@@ -68,7 +69,7 @@ for (const year of years) {
         failures++;
         diffs.push(`${date} ${frame.weekday} ${frame.code}\n      Excel: ${excel.slice(0, details ? 2000 : 300)}\n      neu:   ${got.slice(0, details ? 2000 : 300)}`);
     }
-    console.log(`  ${year}: ${checked} Tage, mit Platzhalter: ${placeholders} ${[...open].join(' ')}, abweichend: ${diffs.length}, Excel-Fehler: ${known}, Sonderfall: ${special}${newRule ? `, neue Regel Mutter der Kirche: ${newRule}` : ''}`);
+    console.log(`  ${year}: ${checked} Tage, mit Platzhalter: ${placeholders} ${[...open].join(' ')}, abweichend: ${diffs.length}, Excel-Fehler: ${known}, Sonderfall: ${special}${margin ? `, neue Marginalie: ${margin}` : ''}${newRule ? `, neue Regel Mutter der Kirche: ${newRule}` : ''}`);
     diffs.forEach((l) => console.log('    ' + l));
 }
 process.exit(failures ? 2 : 0);

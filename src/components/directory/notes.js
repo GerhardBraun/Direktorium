@@ -26,9 +26,9 @@
 //                   Freitagsopfer, Märtyrer-Gedenktagen in der Osterzeit, Bonifatiusfest,
 //                   Priestertag; Sonderfälle (localCelebrations.js) an Wochentagen
 //   (F) local       Sonderfälle am Sonntag (Excel: Kj_Hinweise, z. B. Kirchweihsonntag)
-//   K  ordinations  Weihen (Bistum)                                             – folgt
+//   K  ordinations  Weihen im Dom zu Fulda (Blatt Bistum), Daten in data/yearData.js
 //   L  firstFriday  Priesterdonnerstag, Herz-Jesu-Freitag, Herz-Mariä-Samstag (SC_Hinweise)
-//   M  jubilees     Jubiläen (Jubiläen)                                         – folgt
+//   M  jubilees     Jubiläen (Blatt Jubiläen), Daten in data/jubilees.js
 
 import { churchYearKey, getCelebratedSaint } from './header.js';
 import { alternativesKind, firstFridayNote, motherOfChurchPermission, resolveReferences, sundayCycle } from './alternatives.js';
@@ -39,7 +39,10 @@ import { saintNotes, holyFamilyNotes } from './data/saintNotes.js';
 import * as CY from './data/churchYearNotes.js';
 import { monthNotes } from './data/monthNotes.js';
 import { localCelebrationOn } from './data/localCelebrations.js';
-import { priestThursday, unityWeeks, priestDays, chrismMassDay, easterNightDarkness, vocationsMottos, worldDayOfPrayerMottos, christianJewishMottos } from './data/yearData.js';
+import { priestThursday, unityWeeks, priestDays, chrismMassDay, easterNightDarkness, vocationsMottos, worldDayOfPrayerMottos, christianJewishMottos, ordinations } from './data/yearData.js';
+import { hasVigil, vigilDayNotes } from './vigil.js';
+import { jubilees } from './data/jubilees.js';
+import { EASTER_DAY_NOTES } from './data/references.js';
 
 const MONTHS = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
 const WEEKDAYS = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
@@ -238,7 +241,8 @@ function saintDayNotes(frame, options) {
     if (celebrated && celebrated !== mmdd && frame.celebration.transfer) {
         celebration.push(TRANSFER_CELEBRATION_NOTES[frame.celebration.transfer] ?? [], dateNotes(celebrated, frame, ctx));
     }
-    if (celebrated && frame.celebration.rankDate >= 5 && ctx.dow === 5) celebration.push(FRIDAY_NOTE);
+    // Hochfest mit Vigil: der Hinweis steht bei der Vigil (am Vorabend, am Festtag in der ICS)
+    if (celebrated && frame.celebration.rankDate >= 5 && ctx.dow === 5 && !hasVigil(frame)) celebration.push(FRIDAY_NOTE);
     return { items: noteItems(items), celebration: noteItems(celebration) };
 }
 
@@ -384,7 +388,10 @@ function churchYearNotes(frame, options) {
             CY.EASTER_NIGHT_1,
             CY.EASTER_NIGHT_TIME
                 + (dark ? `^fIn diesem Jahr dauert die Dunkelheit ungefähr von ${dark[0]}°Uhr am Samstagabend bis Sonntag früh um ${dark[1]}°Uhr^n.` : ''),
-            CY.EASTER_NIGHT_2,
+            // ICS-Block mit den Hinweisen zum Ostertag (im Druck stehen sie bei der Messe des Ostertags)
+            CY.EASTER_NIGHT_2.map((item) => (item.raw?.includes('{EasterDayNotes}')
+                ? { raw: item.raw.replace('{EasterDayNotes}', renderNotes(EASTER_DAY_NOTES, 'ics')) }
+                : item)),
         );
     }
     if (frame.code === 'o-1-1') add(CY.EASTER_MONDAY);
@@ -431,6 +438,55 @@ function churchYearNotes(frame, options) {
 
     add(solemnityEveNote(frame, options));
     return noteItems(notes);
+}
+
+// --- K: Weihen, M: Jubiläen -----------------------------------------------------------------
+
+const ORDINATIONS = {
+    priests: {
+        name: 'Priesterweihe',
+        day: (sundayMasses) => `^fMorgen^n wird im Dom zu Fulda das ^fPontifikalamt mit Spendung der hl. Priesterweihe^n gefeiert. ^fIn den Fürbitten der ${sundayMasses}messen möge im ganzen Bistum auch für die Neupriester gebetet werden.^n Gläubige, besonders auch Jugendliche, sind zur Mitfeier der Priesterweihe nach Fulda eingeladen.`,
+    },
+    deacons: {
+        name: 'Diakonenweihe',
+        day: (sundayMasses) => `^fMorgen^n wird im Dom zu Fulda das ^fPontifikalamt mit Spendung der Diakonenweihe^n gefeiert. ^fIn den Fürbitten der ${sundayMasses}messen möge im ganzen Bistum auch für die neugeweihten Diakone gebetet werden.^n`,
+    },
+};
+
+/**
+ * K – Weihen im Dom zu Fulda (Blatt Bistum, WeiheP_Hinw … WeiheDEx_Hinw): am Tag der Weihe der
+ * Hinweis auf das Pontifikalamt und die Fürbitten am folgenden Sonntag („Pfingstmessen“, wenn er
+ * Pfingsten ist); am Sonntag davor (Excel: wtab(Weihe − 7, 0)) der Hinweis auf die
+ * Weiheexerzitien in der kommenden Woche.
+ */
+function ordinationNotes(frame) {
+    const year = Number(frame.date.slice(0, 4));
+    const notes = [];
+    for (const [kind, date] of Object.entries(ordinations[year] ?? {})) {
+        const { name, day } = ORDINATIONS[kind];
+        if (frame.date === sundayOnOrAfter(addDays(date, -7))) {
+            notes.push(`In der kommenden Woche möge in den ^fFürbitten auch für die Weihekandidaten während ihrer Weiheexerzitien^n zur Vorbereitung auf die ^f${name} am kommenden ${WEEKDAYS[dowOf(date)]}^n gebetet werden.`);
+        }
+        if (frame.date === date) {
+            const pentecost = getDayFrame(addDays(date, 1)).code === 'o-8-0';
+            notes.push(day(pentecost ? 'Pfingst' : 'Sonntags'));
+        }
+    }
+    return notes;
+}
+
+/**
+ * M – Jubiläen (Blatt Jubiläen): „Morgen ist der N. Geburtstag von …“ am Jahrestag, wenn die
+ * Zahl der Jahre durch den Rhythmus teilbar ist (nicht im Jahr des Ereignisses selbst)
+ */
+function jubileeNotes(frame) {
+    const year = Number(frame.date.slice(0, 4));
+    return jubilees
+        .filter(({ date, every }) => {
+            const years = year - Number(date.slice(0, 4));
+            return date.slice(5) === frame.date.slice(5) && years > 0 && years % every === 0;
+        })
+        .map(({ date, occasion, person, text }) => `Morgen ist der ${year - Number(date.slice(0, 4))}. ${occasion} ${person}${text ?? '.'}`);
 }
 
 // --- G: Hinweise nach der Stellung im Monat --------------------------------------------------
@@ -488,14 +544,21 @@ export function getNotes(frame, options = {}) {
         saint = [];
     }
     saint.push(...day.celebration);
+    // Hinweise der Vigil, am Festtag noch einmal (nur ICS): beim 1. Advent und Pfingsten mit den
+    // Hinweisen zum Kirchenjahr (Excel F), sonst mit denen zum Datum (J)
+    const vigilDay = vigilDayNotes(frame);
+    const vigilInChurchYear = ['a-1-0', 'o-8-0'].includes(frame.code);
+    if (!vigilInChurchYear) saint.unshift(...vigilDay);
     const notes = [
-        { source: 'churchYear', items: churchYearNotes(frame, options) },
+        { source: 'churchYear', items: [...(vigilInChurchYear ? vigilDay : []), ...churchYearNotes(frame, options)] },
         { source: 'local', items: sunday ? local : [] },
         { source: 'month', items: monthDayNotes(frame) },
         { source: 'sundayCancelled', items: sundayCancelled(frame) },
         { source: 'saintsCancelled', items: cancelItems },
         { source: 'saint', items: saint },
+        { source: 'ordinations', items: ordinationNotes(frame) },
         { source: 'firstFriday', items: firstFridayNote(frame, { priestThursday, ...options }) },
+        { source: 'jubilees', items: jubileeNotes(frame) },
     ];
     return notes
         .map((n) => ({ ...n, items: noteItems(n.items).map((item) => resolveNote(item, frame)) }))
@@ -522,15 +585,18 @@ function resolveNote(item, frame) {
  * Hinweise des Tages mit Überschrift und Nummerierung (wie bisher die Word- bzw. Outlook-Makros
  * mit den Sequenzfeldern): ein Hinweis „Hinweis:“ und der Text in derselben Zeile, mehrere
  * „Hinweise:“ in eigener Zeile und jeder Hinweis mit Nummer. Gezählt werden nur die Hinweise der
- * jeweiligen Ausgabe (Hinweise nur für die ICS nicht im Druck); Steuertexte { raw } stehen
- * unverändert an ihrer Stelle.
+ * jeweiligen Ausgabe ({ only: 'ics' } nur in der ICS, { except: 'ics' } nicht in der ICS – auch
+ * für Steuertexte); Steuertexte { raw } stehen unverändert an ihrer Stelle.
  * @param {object[]} notes   aus getNotes (oder Hinweise als Array)
  * @param {'print'|'ics'} output  Druck: „1.^t“ (Tabulator), Hinweis: geschütztes Leerzeichen;
  *   ICS: „1. “, nach „Hinweis:“ ein Zeilenwechsel
+ * @param {{heading?: string}} [options]  eigene Überschrift (z. B. bei der Vigil „Hinweise zum
+ *   Hochfest und zur Vigilmesse“), dann immer in eigener Zeile mit Nummern
  */
-export function renderNotes(notes, output = 'print') {
+export function renderNotes(notes, output = 'print', { heading } = {}) {
     const isRaw = (item) => typeof item !== 'string' && item.raw !== undefined;
-    const shown = (item) => typeof item === 'string' || isRaw(item) || item.only !== 'ics' || output === 'ics';
+    const shown = (item) => typeof item === 'string'
+        || ((item.only === undefined || item.only === output) && item.except !== output);
     const items = noteItems(notes.map((n) => n?.items ?? n)).filter(shown);
     const count = items.filter((item) => !isRaw(item)).length;
     // Steuertexte vor dem ersten Hinweis stehen vor der Überschrift
@@ -542,9 +608,9 @@ export function renderNotes(notes, output = 'print') {
         if (isRaw(item)) return item.raw;
         const text = typeof item === 'string' ? item : item.text;
         n++;
-        if (count === 1) return `${text}^h`;
+        if (count === 1 && !heading) return `${text}^h`;
         return `${n}.${output === 'print' ? '^t' : ' '}${text}^h`;
     }).join('');
-    if (count === 1) return `${before}^fHinweis:^n${output === 'print' ? '°' : '^l'}${body}`;
-    return `${before}^fHinweise:^n^h${body}`;
+    if (count === 1 && !heading) return `${before}^fHinweis:^n${output === 'print' ? '°' : '^l'}${body}`;
+    return `${before}^f${heading ?? 'Hinweise'}:^n^h${body}`;
 }

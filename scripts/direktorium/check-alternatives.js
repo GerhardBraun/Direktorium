@@ -56,8 +56,10 @@ for (const year of years) {
         const date = toIso(row[2]);
         if (!date.startsWith(year)) continue;
         checked++;
-        // dazu „Oder Bittmesse“ und „Maria am Samstag“, die Excel in die Messzeile (AD) stellt
-        const excel = deferredZ(printView(cell(row[26]) + splitMassLineAlternatives(cell(row[29])).alternatives)).replace(/\^o2 +/g, '^o2');
+        // dazu „Oder Bittmesse“ und „Maria am Samstag“, die Excel in die Messzeile (AD) stellt; ohne
+        // nichtgebotenen Gedenktag steht „Oder Bittmesse“ in Excel am Ende des Titels (U, ^o> … ^0o>)
+        const rogationInTitle = cell(row[20]).match(/\^o>(\^pv\^tOder \^fBittmesse\^n)\^0o>/)?.[1] ?? '';
+        const excel = deferredZ(printView(cell(row[26]) + rogationInTitle + splitMassLineAlternatives(cell(row[29])).alternatives)).replace(/\^o2 +/g, '^o2');
         const frame = getDayFrame(date);
         // ICS-Fassung der Perikopen: Einzug am Anfang (in Excel nicht einheitlich)
         const got = printView(getAlternatives(frame, { calendar }).join('')).replace(/\^o2 +/g, '^o2');

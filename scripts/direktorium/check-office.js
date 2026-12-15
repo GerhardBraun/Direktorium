@@ -92,6 +92,10 @@ for (const year of years) {
         }
 
         if (got === excel) continue;
+        // Hinweis auf die Psalterwoche vor einer eigenen Zeile: Excel „Psalt: IV. Woche – ^lTe Deum“
+        // (26.12.), der Generator ohne den Gedankenstrich am Zeilenende
+        const excelHint = excel.replace(/(Psalt:°[IV]+\.°Woche) – \^l/, '$1^l');
+        if (excelHint !== excel && (got === excelHint || onlyAddedNbsp(got, excelHint))) { spaces++; continue; }
         // Sonderfall (localCelebrations.js): Excel hat in Z die Angaben der einen oder der
         // anderen Feier (Behelfslösung)
         if (localCelebrationOn(date) && getDayEntry(date, { calendar }).celebrations

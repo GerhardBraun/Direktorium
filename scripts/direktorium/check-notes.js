@@ -11,7 +11,7 @@ import { fileURLToPath } from 'url';
 import { getDayFrame, isoDate } from '../../src/components/directory/dayFrame.js';
 import { getNotes } from '../../src/components/directory/notes.js';
 import { excelSerialToDate } from './lib/outlookCsv.js';
-import { printView, excelNotesMarkup } from './lib/excelText.js';
+import { printView, excelNotesMarkup, numberNotes } from './lib/excelText.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const refDir = path.join(here, 'reference');
@@ -33,8 +33,15 @@ const SOURCES = {
     H: [7, ['sundayCancelled']],
     I: [8, ['saintsCancelled']],
     J: [9, ['saint']],
+    K: [10, ['ordinations']],
     L: [11, ['firstFriday']],
+    M: [12, ['jubilees']],
 };
+// Excel K (Weihen): Hinweise ohne ^s … ^h (in Excel nicht nummeriert, Fehler) – für den Vergleich ergänzt
+// Hinweisblöcke nur für die ICS (^o2…^0o2, Ostertag): in Excel mit ^ö/^s für Word, im Generator
+// fertig nummeriert („1. …“)
+const numberIcsBlocks = (s) => s.replace(/\^o2([\s\S]*?)\^0o2/g, (m, inner) => `^o2${numberNotes(inner).replace(/(\d+)\.\^t/g, '$1. ')}^0o2`);
+const excelK = (s) => (s.trim() ? `^s${s.trim()}^h` : '');
 // Schreibweisen in Excel: „So. i. Jkr.“ (gekürzt) statt „Sonntag im Jkr.“
 const normalize = (s) => s.replace(/So\. i\. Jkr\./g, 'Sonntag im Jkr.').replace(/  +/g, ' ');
 
@@ -43,7 +50,8 @@ const normalize = (s) => s.replace(/So\. i\. Jkr\./g, 'Sonntag im Jkr.').replace
 // (Verkündigung verlegt, Excel rechnet den Tag noch zur Fastenzeit); dort fehlt in J auch
 // der Hinweis auf das verlegte Hochfest (von „entfällt“ unterdrückt)
 // F 9.11.2025: Hinweise zum Kirchweihsonntag fehlen (Kj!I377 „<9“ statt „<10“)
-const EXCEL_ERRORS = { F: ['2025-11-09'], L: ['2027-07-01', '2028-12-01', '2028-12-02', '2026-11-05', '2027-11-05'], I: ['2027-04-05'], J: ['2027-04-05'] };
+// M 8.5./18.5.2025: „0. Jahrestag“ (Wahl und Amtseinführung von Papst Leo im selben Jahr)
+const EXCEL_ERRORS = { M: ['2025-05-08', '2025-05-18'], F: ['2025-11-09'], L: ['2027-07-01', '2028-12-01', '2028-12-02', '2026-11-05', '2027-11-05'], I: ['2027-04-05'], J: ['2027-04-05'] };
 // Regeln, die genauer sind als Excel: F 31.12.2027 Freitag in der Weihnachtsoktav (Excel kennt
 // je Kürzel nur einen Tag); F 7.1.2029 Taufgedächtnis an Taufe des Herrn, wenn es keinen
 // 2. Sonntag nach Weihnachten gibt (Excel: Formel greift nicht); F 26.3.2030 „(außer am
@@ -51,7 +59,9 @@ const EXCEL_ERRORS = { F: ['2025-11-09'], L: ['2027-07-01', '2028-12-01', '2028-
 // 21.3.2028)
 // J 31.12.2026: Priesterdonnerstag nur noch nach der Regel (Hinweis zu den Gebetstagen, L), der
 // Behelfseintrag zum 31.12. entfällt (Benutzer 13.12.2026)
-const PRECISE = { F: ['2027-12-31', '2029-01-07', '2030-03-26'], J: ['2026-12-31'] };
+// K 7.6.2025: Priesterweihe am Samstag vor Pfingsten – „Pfingstmessen“ (Excel: Bedingung
+// RIGHT(lk(…),3)="o-7" trifft nie zu)
+const PRECISE = { F: ['2027-12-31', '2029-01-07', '2030-03-26'], J: ['2026-12-31'], K: ['2025-06-07'] };
 const MDK_DAYS = /(für |\^s\^fAm°)[^^]*?(?= an\^n| kann in unserem)/;
 const prevDay = (iso) => new Date(Date.parse(iso) - 86400000).toISOString().slice(0, 10);
 // Herz Mariä, verdrängt: „entfällt“ (in Excel fehlend), danach die Hinweise zum Datum
@@ -76,13 +86,24 @@ for (const year of years) {
             const source = col;
             const got = normalize(view(notes.filter((n) => sources.includes(n.source))
                 .map((n) => excelNotesMarkup(n.items)).join('')));
-            const excel = normalize(view(cell(row[idx])));
+            const excel = numberIcsBlocks(normalize(view(col === 'K' ? excelK(cell(row[idx])) : cell(row[idx]))));
             const ownI = view(notes.filter((n) => n.source === 'saintsCancelled').map((n) => excelNotesMarkup(n.items)).join(''));
             if (got || excel) stats[source].n++;
+            // Festtag einer Vigil: Excel hat hier nur die ICS-Fassung der Hinweise (^o2 … ^0o2, je
+            // Hinweis ^os+); verglichen wird die ICS-Fassung (vigil.js, vigilDayNotes)
+            const rawExcel = cell(row[idx]);
+            if (rawExcel.startsWith('^o2')) {
+                const icsGot = notes.filter((n) => sources.includes(n.source)).flatMap((n) => n.items)
+                    .map((i) => (typeof i === 'string' ? `^s${i}^h` : i.raw ?? `^s${i.text}^h`)).join('');
+                const icsExcel = rawExcel.replace(/\^0?o2/g, '').replace(/\^os\+/g, '^s');
+                if (normalize(icsGot.replace(/£l/g, '^l')) === normalize(icsExcel.replace(/£l/g, '^l'))) { stats[source].vigil = (stats[source].vigil ?? 0) + 1; continue; }
+                deviating = true;
+                failures++;
+                stats[source].diffs.push(`${col} ${date} (ICS)\n      Excel: ${icsExcel.slice(0, details ? 5000 : 300)}\n      neu:   ${icsGot.slice(0, details ? 5000 : 300)}`);
+                continue;
+            }
             if (got === excel || matches(got, excel)) continue;
             deviating = true;
-            // 1. Adventssonntag und Pfingsten: Block nur für die ICS (oplus_Advent, oplus_Pfingsten) – folgt
-            if (col === 'F' && excel.startsWith('^o2') && !got) { stats[source].ics = (stats[source].ics ?? 0) + 1; continue; }
             // neue Regeln (13.12.2026): Tage für die Votivmesse „Maria, Mutter der Kirche“ am
             // Pfingstmontag und am Dienstag danach; kein Hinweis zu Herz Mariä, wenn der
             // Gedenktag verdrängt ist
@@ -93,20 +114,17 @@ for (const year of years) {
             if (EXCEL_ERRORS[col]?.includes(date)) { stats[source].known = (stats[source].known ?? 0) + 1; continue; }
             // Herz Mariä, verdrängt von einem Fest oder Hochfest: in Excel fehlend (präziser als Excel)
             if (col === 'I' && got.includes('Unbefleckten Herzens Mariä^n entfällt') && withoutSaintNotes(got, excel)) { stats[source].precise = (stats[source].precise ?? 0) + 1; continue; }
-            // Hochfeste mit Vigil (24.6., 29.6., 15.8.): Excel hat hier nur die ICS-Fassung (oplus_…),
-            // im Druck stehen die Hinweise beim Vorabend – folgt mit den Vigilfeiern
-            if (col === 'J' && /-(06-24|06-29|08-15)$/.test(date) && excel.startsWith('^o2^os+')) { stats[source].vigil = (stats[source].vigil ?? 0) + 1; continue; }
             // Hinweise zum Datum nach dem „entfällt“ des Herz-Mariä-Gedenktags (in Excel in J)
             if (col === 'J' && !got && excel && ownI.includes(excel)) { stats[source].precise = (stats[source].precise ?? 0) + 1; continue; }
             if (col === 'I' && got && withoutSaintNotes(excel, got)) { stats[source].pending = (stats[source].pending ?? 0) + 1; continue; }
             failures++;
-            stats[source].diffs.push(`${col} ${date} ${frame.weekday} ${frame.code}\n      Excel: ${excel.slice(0, details ? 3000 : 220)}\n      neu:   ${got.slice(0, details ? 3000 : 220)}`);
+            stats[source].diffs.push(`${col} ${date} ${frame.weekday} ${frame.code}\n      Excel: ${excel.slice(0, details ? 20000 : 220)}\n      neu:   ${got.slice(0, details ? 20000 : 220)}`);
         }
-        // Überschrift: Einzahl/Mehrzahl wie in Excel (P), nur wenn Weihen (K) und Jubiläen (M) leer
-        // sind (noch nicht umgesetzt); Hinweise nur für die ICS zählen im Druck nicht
-        if (!deviating && !cell(row[10]) && !cell(row[12])) {
+        // Überschrift: Einzahl/Mehrzahl wie in Excel (P); Hinweise nur für die ICS zählen im Druck
+        // nicht; die Weihen (K) zählt Excel nicht mit (ohne ^s), hier als ein Hinweis
+        if (!deviating) {
             const q = cell(row[16]).replace(/\^z[\s\S]*?\^0z/g, '');
-            const excelCount = (q.match(/\^s/g) ?? []).length - (q.match(/\^o\+\^s/g) ?? []).length;
+            const excelCount = (q.match(/\^s/g) ?? []).length - (q.match(/\^o\+\^s/g) ?? []).length + (cell(row[10]).trim() ? 1 : 0);
             const ownCount = notes.flatMap((n) => n.items).filter((i) => typeof i === 'string' || (i.raw === undefined && i.only !== 'ics')).length;
             if (Math.min(excelCount, 2) !== Math.min(ownCount, 2)) {
                 headingDiffs++;
@@ -114,7 +132,7 @@ for (const year of years) {
             }
         }
     }
-    console.log(`  ${year}: ${Object.entries(stats).map(([s, v]) => `${s} ${v.n} Tage, abweichend ${v.diffs.length}${v.known ? `, Excel-Fehler ${v.known}` : ''}${v.pending ? `, mit Hinweisen zum Datum ${v.pending}` : ''}${v.precise ? `, präziser als Excel ${v.precise}` : ''}${v.vigil ? `, Vigil (folgt) ${v.vigil}` : ''}${v.ics ? `, ICS-Block (folgt) ${v.ics}` : ''}${v.newRule ? `, neue Regel ${v.newRule}` : ''}`).join('; ')}; Überschrift abweichend: ${headingDiffs}`);
+    console.log(`  ${year}: ${Object.entries(stats).map(([s, v]) => `${s} ${v.n} Tage, abweichend ${v.diffs.length}${v.known ? `, Excel-Fehler ${v.known}` : ''}${v.pending ? `, mit Hinweisen zum Datum ${v.pending}` : ''}${v.precise ? `, präziser als Excel ${v.precise}` : ''}${v.vigil ? `, Vigil (ICS) ${v.vigil}` : ''}${v.newRule ? `, neue Regel ${v.newRule}` : ''}`).join('; ')}; Überschrift abweichend: ${headingDiffs}`);
     Object.values(stats).forEach((v) => v.diffs.forEach((l) => console.log('    ' + l)));
 }
 process.exit(failures ? 2 : 0);

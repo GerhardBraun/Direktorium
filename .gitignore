@@ -25,3 +25,6 @@ yarn-error.log*
 # Referenzdaten des Direktorium-Generators (aus Excel erzeugt, groß)
 /scripts/direktorium/reference/
 /scripts/direktorium/out/
+/scripts/direktorium/work/*.json
+/scripts/direktorium/work/*.tsv
+/scripts/direktorium/work/*.txt

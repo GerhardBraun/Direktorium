@@ -133,7 +133,8 @@ export const EASTER_NIGHT_2 = [
     '^fEin vollkommener Ablass^n{Dir_Ablass} kann unter den üblichen Bedingungen (Beichte, entschlossene Abkehr von jeder Sünde, Kommunionempfang, Gebet in den Anliegen des Papstes) gewonnen werden, wenn man während der Feier der Osternacht sein ^fTaufbekenntnis^n nach einer rechtmäßig approbierten Formel erneuert.',
     '^fEin vollkommener Ablass^n ist ebenso verbunden mit dem ^fEmpfang des Apostolischen Segens^n, den der Bischof morgen Vormittag im Pontifikalamt im Dom zu Fulda spendet, und mit dem ^fEmpfang des Päpstlichen Segens „Urbi et orbi“ (auch über Fernsehen, Radio oder Internet)^n, den der Heilige Vater morgen Mittag in Rom spendet.',
     'Zur ^fOsterzeit^n kann eine ^fStatue des auferstandenen Christus^n an einem dafür geeigneten Platz im Altarraum oder in der Kirche aufgestellt werden.',
-    { raw: '^ol^o2{Hinw_Otag}^0o2' },
+    // {EasterDayNotes}: die Hinweise zum Ostertag (references.js EASTER_DAY_NOTES), in notes.js eingesetzt
+    { raw: '^ol^o2^bx^h{EasterDayNotes}^0o2' },
 ];
 
 // Ostermontag

@@ -4,22 +4,27 @@
 // Kirchen bzw. Orten (data/localCelebrations.js), hat er zwei, jeweils mit Überschrift (label).
 // Reihenfolge wie im Blatt Kombi: Hinweise, Tag/Wochentag, Feier(n) mit Titel, Titel-Zusätzen,
 // Stundengebet, Alternativen und Messe, Abend, Verstorbene.
-// Bisher umgesetzt: Hinweise (teilweise), Tag/Wochentag, Titel, Titel-Zusätze, Stundengebet,
-// Alternativen, Messe, Abend;
-// die übrigen Bausteine folgen. Der Abend gilt für den ganzen Tag (nach allen Feiern), auch der
+// Bisher umgesetzt: Hinweise, Tag/Wochentag, Titel, Titel-Zusätze, Stundengebet, Alternativen,
+// Messe, Abend, Verstorbene, Vigil am Vorabend eines Hochfestes. Der Abend gilt für den ganzen Tag (nach allen Feiern), auch der
 // Vorabend eines Sonderfalls am folgenden Tag.
 
 import { getDayFrame, renderDayAndWeekday } from './dayFrame.js';
 import { getHeader, withApplicationMarker } from './header.js';
 import { getHeaderAdditions } from './headerAdditions.js';
 import { getOfficeParts } from './office.js';
-import { getAlternatives } from './alternatives.js';
+import { getAlternatives, getOctaveCommemoration, resolveReferences } from './alternatives.js';
 import { getMassLine, getMassAddition } from './mass.js';
 import { getEvening } from './evening.js';
 import { getNotes, renderNotes } from './notes.js';
+import { deceasedOfDay } from './deceased.js';
+import { getVigil, renderVigil } from './vigil.js';
+import { getSeason, renderSeason, seasonTakesMonth } from './season.js';
 import { localCelebrationOn } from './data/localCelebrations.js';
 
 /** Wert nach Wochentag: Objekt { weekday, sunday } oder Text */
+const MONTHS = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September',
+    'Oktober', 'November', 'Dezember'];
+
 const byWeekday = (value, frame) => (value && typeof value === 'object'
     ? value[frame.liturgicalInfo.dayOfWeek === 0 ? 'sunday' : 'weekday']
     : value ?? '');
@@ -54,10 +59,12 @@ function colorOfMemorialWithOption(frame, calendar, diocese = 'Fulda') {
 /** Die Feier des gewöhnlichen Tages aus den Bausteinen */
 function regularCelebration(frame, options) {
     return {
+        regular: true,
         label: '',
         color: colorOfMemorialWithOption(frame, options.calendar),
+        // Kommemoration in der Weihnachtsoktav: eigene Zeile nach dem Titel und seinen Zusätzen
         header: getHeader(frame),
-        headerAdditions: getHeaderAdditions(frame),
+        headerAdditions: [...getHeaderAdditions(frame), getOctaveCommemoration(frame)].filter(Boolean),
         office: getOfficeParts(frame, options),
         alternatives: getAlternatives(frame, options),
         mass: getMassLine(frame, options),
@@ -73,9 +80,10 @@ function specialCelebration(frame, special) {
         notes: special.notes ? special.notes(frame.date) : [],
         header: withApplicationMarker(frame, byWeekday(special.header, frame)),
         headerAdditions: [],
-        office: { line: byWeekday(special.office, frame), withMass: '', psalterHintOnly: false },
+        office: { line: byWeekday(special.office, frame), withMass: '', psalterHintOnly: false, psalterHintFirst: false },
         alternatives: [],
-        mass: byWeekday(special.mass, frame) ?? '',
+        // Platzhalter (z. B. {Ms_11_05w}: Kasten mit Messbuch und Lektionar) auflösen
+        mass: resolveReferences(byWeekday(special.mass, frame) ?? '', frame),
         massAddition: '',
         localCelebration: special.id,
     };
@@ -86,7 +94,7 @@ function specialCelebration(frame, special) {
  * @param {string} date  JJJJ-MM-TT
  * @param {object} [options]  diocese, delaySolemnity (an getDayFrame); calendar (Inhalt von
  *   calendar.json, für die Zusätze zu „Off vom Ged“)
- * @returns {{date: string, frame: object, dayAndWeekday: string, celebrations: object[], evening: string, notes: object[]}}
+ * @returns {{date: string, frame: object, dayAndWeekday: string, celebrations: object[], evening: string, notes: object[], deceased: string, vigil: object|null, season: object|null}}
  */
 export function getDayEntry(date, options = {}) {
     const frame = getDayFrame(date, options);
@@ -98,7 +106,7 @@ export function getDayEntry(date, options = {}) {
         const other = specialCelebration(frame, special);
         celebrations = special.order === 'specialFirst' ? [other, labelled] : [labelled, other];
     }
-    return { date, frame, dayAndWeekday: renderDayAndWeekday(frame), celebrations, evening: getEvening(frame), notes: getNotes(frame, options) };
+    return { date, frame, dayAndWeekday: renderDayAndWeekday(frame), celebrations, evening: getEvening(frame), notes: getNotes(frame, options), deceased: deceasedOfDay(date), vigil: getVigil(frame), season: getSeason(frame) };
 }
 
 /**
@@ -110,6 +118,10 @@ export function getDayEntry(date, options = {}) {
  * ^a (Applikationspflicht): ^a steht deshalb mit zusätzlichem Einzug (fünf Leerzeichen) am
  * Anfang dieser Zeile, nicht hinter dem Wochentag. Hat die Feier eine liturgische Farbe für die
  * Titelzeile (colorOfMemorialWithOption), steht sie am Anfang des Absatzes.
+ * Nach dem Abend schließt ^p den liturgischen Teil ab (Kombi AG); dann die Verstorbenen (^+k).
+ * Am Vorabend eines Hochfestes folgt die Vigil (im Druck vor dem Festtag, Excel Kombi N des
+ * Festtags); am 1. eines Monats steht vor dem Tag der Monatsname (^m, Excel ebenfalls in N).
+ * Danach der Text zur Jahreszeit (Excel Kombi O), dann die Hinweise.
  */
 export function renderDayEntry(entry) {
     // Messe in eigenem Absatz (Kombi AC: ^p)
@@ -119,5 +131,14 @@ export function renderDayEntry(entry) {
         const margin = c.header.startsWith('^a') ? '     ' : (c.color ?? '');
         return `${i === 0 ? '^t' : '^l'}${c.label}^p${margin}${c.header}${c.headerAdditions.join('')}${c.office.line}${c.alternatives.join('')}${mass(c)}`;
     });
-    return renderNotes(entry.notes) + entry.dayAndWeekday + parts.join('^p') + entry.evening;
+    const month = entry.date.endsWith('-01') ? `${MONTHS[Number(entry.date.slice(5, 7)) - 1]}^m` : '';
+    const notes = renderNotes(entry.notes);
+    // Pfingstmontag am 1.6.: die Monatsüberschrift steht im Text zur Jahreszeit (nicht doppelt)
+    const inSeason = seasonTakesMonth(entry.season);
+    // Angaben zum Abend gehören zum gewöhnlichen Tag: bei zwei Feiern nach dessen Eintrag (am 29.7.
+    // also vor „B. In … der Stadt Fulda“, wo das Hochfest eigene Angaben zur 2. Vesper hat)
+    const regularIndex = entry.celebrations.findIndex((c) => c.regular);
+    const liturgy = parts.map((part, i) => (i === regularIndex ? part + entry.evening : part)).join('^p');
+    return (inSeason ? '' : month) + renderSeason(entry.season, notes !== '', month) + notes + entry.dayAndWeekday + liturgy + '^p' + entry.deceased
+        + renderVigil(entry.vigil);
 }

@@ -597,8 +597,127 @@ Schritt 9 (13.12.2026, in Arbeit): Hinweise – `src/components/directory/notes.
   13.12.2026 bestätigt).
 - Jahresdaten neu in `data/yearData.js`: chrismMassDays, easterNightDarkness, vocationsMottos,
   worldDayOfPrayerMottos, christianJewishMottos.
-- Folgt: K Weihen (Bistum), M Jubiläen; Vigilfeiern (oplus_…); ICS-Blöcke oplus_Advent und
-  oplus_Pfingsten.
+- K Weihen (14.12.2026): `ordinations` in data/yearData.js (Blatt Bistum WeiheP/WeiheD, je Jahr
+  Datum der Priester- bzw. Diakonenweihe). Am Weihetag „Morgen wird im Dom zu Fulda das
+  Pontifikalamt …“, am Sonntag davor (wtab(Weihe − 7, 0)) „In der kommenden Woche … Weiheexerzitien
+  … am kommenden <Wochentag der Weihe>“. Korrekturen gegenüber Excel: die Hinweise sind
+  nummeriert (Excel ohne ^s … ^h, fehlten in der Zählung der Überschrift); Wochentag und
+  Pfingst-Prüfung der Diakonenweihe nach ihrem eigenen Datum (Excel nahm $Q, das Datum der
+  Priesterweihe); „Pfingstmessen“, wenn der Tag nach der Weihe Pfingsten ist (Excel:
+  RIGHT(lk(…),3)="o-7" trifft nie zu, richtig wäre LINKS; bestätigt 14.12.2026; 7.6.2025).
+- M Jubiläen: data/jubilees.js (Blatt Jubiläen: Datum, Rhythmus, Anlass, Person, Text); nicht im
+  Jahr des Ereignisses selbst (Excel 2025: „0. Jahrestag der Wahl von Papst Leo“; ohne Belang,
+  weil das Direktorium für das Folgejahr erstellt wird).
+- Chrisammesse: nur noch `chrismMassDays` in yearData.js (dioceseDates.js entfernt, mass.js
+  nutzt chrismMassDay).
+- Folgt: Vigilfeiern (oplus_…); ICS-Blöcke oplus_Advent und oplus_Pfingsten.
+
+Schritt 10 (14.12.2026): Verstorbene – `src/components/directory/deceased.js`, Rohdaten in
+`data/deceased.js` (1426 Einträge, erzeugt von `scripts/direktorium/import-deceased.js` aus dem
+Export `reference/Verstorbene.json`; Feldnamen mit Excel-Spalte im Kopf der Datei). Übernommen
+werden nur die eingegebenen Spalten; die Hilfsspalten für Datenübernahme und -aufbereitung (H,
+AC, AD, AF, AG) entfallen (Benutzer 14.12.2026), bei Geburtsorten im Bistum Fulda auch heutiger
+Name und PLZ (dort nie ein Zusatz); fett (I) nur bei f (Bischöfe; ein „g“ bei Wolfgang Döring
+entfällt). Die Spalten, die Excel berechnet, bildet der Code nach:
+- E Lebensalter (`ageOf`), AE Zusatz zum Geburtsort, AI Namenszeile (`nameLine`), AJ Geburt
+  (`birthLine`), AQ/AR/AS App-Fassungen (`toAppMarkup` = convApp in `outputText.js`, dort auch
+  `toPrintMarkup` = convDruck).
+- AK Tagesblock im Direktorium (`deceasedOfDay`): Verstorbene des Tages, deren Todesjahr im Jahr
+  des Direktoriums oder den 30 Jahren davor liegt, dazu alle fett ausgezeichneten; je `^+k`.
+  Im Tageseintrag nach dem Abend und `^p` (Kombi AG). Kombi AH (Nachbemerkungen) ist in keinem
+  Jahr belegt.
+- AP alle Verstorbenen des Tages (App, ICS), AO Outlook-Block (neuester zuerst), AL Verzeichnis
+  nach Sterbejahr, AM alphabetisch, AN Totenverzeichnis nach Kalendertagen, `deceasedAppData` für
+  Deceased.ts (gleich mit der bisherigen Datei bis auf `birthdate`: jetzt das wirkliche Datum
+  statt des um 300 Jahre verschobenen; in der App nicht benutzt).
+- In Excel waren die Listen nur in der jeweiligen Sortierung des Blatts richtig (Überschriften nach
+  der Vorgängerzeile); der Generator sortiert für jede Liste selbst.
+- Geburtsdaten stehen als wirkliches Datum (Excel: +300 Jahre). Lebende (Excel: Sterbetag
+  31.12.2100) haben `living: true`, in Excel mit x Ausgeschlossene `excluded: true` (im Gedenkbuch
+  der App wie bisher enthalten).
+- Excel-Fehler: Nach eingefügten Zeilen verweisen die Kettenformeln AK/AP/AO in Zeile 1024 und 1077
+  auf die übernächste Zeile; dadurch fehlen Karl-Peter Klein († 22.10.2021) und Anton Münnich
+  († 6.11.2025) im Tagesblock. AE ohne Formel in fünf Zeilen (kein heutiger Name, keine PLZ):
+  der Generator setzt dann keinen Zusatz. AO fasst nach DAY(B) zusammen, deshalb fehlt dort in
+  Jahren ohne 29.2. der am 29.2. Verstorbene, der in AK und AP am 28.2. steht.
+- Prüfung: `npm run direktorium:check-deceased` (alle Spalten je Zeile, Ketten je Tag, Kombi AI
+  2025–2030).
+- Für die Ausgaben vorgemerkt: das Totenverzeichnis als vierte Ausgabe (Kalendarium AN und
+  alphabetisches Verzeichnis AM, bisher von Word-Makros aus der Rohausgabe formatiert); nach dem
+  Umzug die Erzeugung von Deceased.ts und ihre Verwendung in der App optimieren.
+
+Schritt 11 (14.12.2026): Vigilfeiern – `src/components/directory/vigil.js`, Daten in
+`data/vigils.js` (Excel: Blatt Verweise, Zeilen 111–129; Kombi N am Festtag, Ausgabe T/U am
+Vorabend). Fünf Vigilfeiern: 1. Adventssonntag, Pfingsten, Geburt Johannes des Täufers, Petrus und
+Paulus, Mariä Aufnahme in den Himmel. Je Vigil: Einleitung (Druck bzw. ICS), Überschrift,
+Hinweise, Liturgie.
+- Druck: zusätzlicher Eintrag am Ende des Vorabends (nach den Verstorbenen), mit „Hinweise:“ und
+  nummerierten Hinweisen, dann die Liturgie der Vigil (1. Vp, Vigilmesse, Komplet).
+- App: Hinweise und Liturgie der Vigil am Vorabend (Ausgabe T/U, convVigil = convApp ohne ¥°→°).
+- ICS: Am Festtag selbst stehen die Hinweise, die dort nur in der ICS erscheinen (Excel: oplus_…,
+  `^o2…^0o2`); am Vorabend wird der ganze Block an die Beschreibung angehängt (noch mit der
+  ICS-Ausgabe umzusetzen).
+- Regeln statt fester Texte: Lesejahre im Advent-Block nach dem Kirchenjahr; die Nummer des
+  Sonntags im Jahreskreis im Hinweis zum Samstag vor Pfingsten wird berechnet; Hinweise mit
+  Bedingung (Samstag, Freitag) erscheinen nur, wenn der Vorabend auf diesen Wochentag fällt.
+  An einem Festtag mit Vigil entfällt der Freitagshinweis des Tages (in Excel doppelt).
+- Verlegte Hochfeste: Die Vigil gehört zu dem Tag, an dem das Hochfest gefeiert wird
+  (`getCelebratedSaint`), z. B. Geburt Johannes des Täufers am 23.6.2022 → Vigil am 22.6.;
+  25.6.2038 → Vigil am 24.6.
+- Prüfung: `npm run direktorium:check-vigil` (Druck gegen Kombi N, App gegen Ausgabe T/U,
+  2025–2030; keine Abweichung); die ICS-Hinweise am Festtag prüft check-notes („Vigil (ICS)“).
+- Wiederholung in der ICS (Benutzer 14.12.2026): Die Hinweise stehen vor der Vigil, also am
+  Vortag. Im Druck und in der App sieht man sie auch beim Festtag; in der ICS muss man den Festtag
+  eigens öffnen. Deshalb stehen dort am Festtag die Hinweise noch einmal, soweit sie für den Tag
+  selbst gelten.
+- Marginalie `dayMargin` (outputText.js, Platzhalter `{Marg_Tag}`): `^o-^!(Tag)^0!^#^0o-`, nur im
+  Druck. Rutscht der Abschnitt nach umfangreichen Hinweisen auf eine neue Seite, fehlt dort sonst
+  der Tag aus dem Titel; ob sie nötig ist, entscheidet erst die Endredaktion in Word (deshalb ^!,
+  rot und fett). Excel nur bei der Vigil des 1. Adventssonntags; jetzt bei allen Vigilfeiern
+  (Tag des Vorabends), bei der Messe vom Letzten Abendmahl (Gründonnerstag) und bei „Am Ostertag“
+  (Benutzer 14.12.2026). Die Prüfskripte zählen sie als „neue Marginalie“.
+- Monatsüberschrift (Excel ebenfalls in Kombi N, nach dem Vigilblock): steht am 1. vor dem Tag,
+  also nach einer Vigil, die zum Vorabend (letzter Tag des Vormonats) gehört.
+
+Schritt 12 (14.12.2026): Texte zur Jahreszeit (Kombi O, Kj!H) – `src/components/directory/season.js`,
+Daten in `data/seasons.js` nach Kürzel (Pfingstmontag über aroundPentecost 61): Beginn der Zeit im
+Jahreskreis (Montag nach Taufe des Herrn, Pfingstmontag), Fastenzeit (Aschermittwoch), Karwoche,
+Osterzeit, Ende der Drei Österlichen Tage und die Wechsel der Bände (Lektionar zum StB 6–8,
+LitHor Band IV, ML VI). Jahr I/II nach `lectionaryYear` (Excel Lj_W). Advents- und Weihnachtszeit
+beginnen mit der Vigil des 1. Adventssonntags.
+- Druck: am Anfang des Tages, nach der Monatsüberschrift und vor den Hinweisen. Folgen Hinweise,
+  steht bei den meisten Texten ein weiterer Absatz dazwischen (`gap`; Excel bedingt über Kombi P).
+- `^!LektStB …^0!`: Prüfstelle für die Formatvorlage Fz_Lekt (Fußzeile), nur im Druck.
+- Prüfung: `npm run direktorium:check-season` (2025–2030 keine Abweichung, 11 Tage je Jahr).
+- Pfingstmontag am 1.6. (zuletzt 2020): Die Monatsüberschrift steht zwischen „Ende der Osterzeit“
+  und „ZEIT IM JAHRESKREIS“ (Stelle `{month}` in seasons.js) und entfällt am Anfang des Tages. In Excel
+  fehlte in der Vigilspalte (Kombi N) diese Absicherung (Benutzer 14.12.2026); dort stand der Monat
+  doppelt, im Text als `^mJuni^0m`. Der Generator setzt ihn in der gewöhnlichen Form `Juni^m`:
+  Die Word-Makros kennen ^m nur als Absatzformat (Kal_Monat, `AbsatzformatErsetzen`); ^0m wird nirgends
+  verarbeitet und wäre als „¥m“ im Text stehen geblieben (Überbleibsel aus der Zeit, als das Monatsformat
+  noch ein Zeichenformat war).
+
+Schritt 13 (14.12.2026): Prüfung des ganzen Tageseintrags gegen Ausgabe (Spalte Druck,
+`convDruck` aus Kombi N:AI) – `npm run direktorium:check-day` (scripts/direktorium/check-day.js).
+Verglichen wird `toPrintMarkup` des Tages; der Vigilblock steht im Generator am Ende des Vorabends,
+in Excel am Anfang des Festtags (Kombi N) und wird für den Vergleich dorthin gesetzt. Excel-Seite:
+Nummerierung der Hinweise wie in Word (^ö/^s → „1.^t…“), Marginalie ^!(Tag)^0!^# ausgeblendet,
+Leerzeichen/° vereinheitlicht. Gewollte Unterschiede (Liste INTENDED, z. B. „So der I. Woche“,
+„Sonntag im Jkr.“, ^p^p^t vor Überschriften) und bekannte Fälle (Liste KNOWN mit Begründung, z. B.
+Excel-Fehler, Regeln präziser als Excel) werden gezählt, nicht als Abweichung gemeldet;
+`--details` listet sie. Ergebnis 2025–2030: keine Abweichung (bekannt 10–16 Tage je Jahr).
+Dabei gefundene und behobene Lücken im Generator:
+- Oktav-Kommemoration am 29. und 31.12. („n. B. Komm des hl. Thomas Becket / Silvester …“) als
+  Titel-Zusatz des gewöhnlichen Tages (optionalMemorials `octave`, `getOctaveCommemoration`).
+- „Oder Bittmesse“ an jedem Bitttag als eigene Zeile bei den Alternativen (Excel: ohne wählbaren
+  Gedenktag behelfsmäßig am Ende des Titels, sonst in der Messzeile); entfällt ab gebotenem Gedenktag.
+- Hinweise zum Ostertag (EASTER_DAY_NOTES in references.js, Excel Hinw_Otag) vom Generator
+  nummeriert, im Druck bei der Messe des Ostertags, in der ICS im Block `^o2` bei den Hinweisen
+  zur Osternacht.
+- Angaben zum Abend nach dem gewöhnlichen Fall (bei zwei Fällen, z. B. 29.7. an einem Samstag).
+- Platzhalter in der Messe der Sonderfälle aufgelöst (`{Ms_11_05w}`).
+- Psalter-Hinweis vor einer Zeile mit `^l` ohne Gedankenstrich; `psalterHintFirst` für die
+  spätere Entscheidung im Druck (Anschluss an den Titel).
 
 Tageseintrag mit mehreren Feiern (12.12.2026): `src/components/directory/dayEntry.js`
 (`getDayEntry`, vorläufig `renderDayEntry`). Ein Tag hat `celebrations: [...]`, in der Regel eine
@@ -625,7 +744,7 @@ In Excel war das eine Behelfslösung (zweiter Fall am Ende der Messe bzw. bei de
   Heiligen als nichtgebotenem Gedenktag), braucht in der Titelzeile wie eine Alternative die
   liturgische Farbe (Bezug in der Messzeile „w/r“): `color` der Feier, im Druck sichtbar, wenn
   die Titelzeile einen eigenen Absatz beginnt.
-- Später nach demselben Muster: die Vigilfeiern als zusätzlicher Eintrag am Vorabend (`evening`).
+- Die Vigilfeiern folgen demselben Muster als zusätzlicher Eintrag am Vorabend (Schritt 11).
 
 ### 3.7 Renderer
 

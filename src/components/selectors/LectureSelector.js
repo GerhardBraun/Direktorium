@@ -228,6 +228,22 @@ const LectureSelector = ({
         const selectedIndex = selectedLecture[lectureType];
         const entry = selectorArray[selectedIndex] || selectorArray[0];
 
+        // Responsorium: Enthält der Selector überhaupt kein Responsorium (weder im
+        // gewählten Eintrag noch in Index 0) – z.B. Kurzlesungen im Advent/Weihnachten
+        // als Verweis auf LectureAlternatives (a-each-…, weihn-…) –, gilt das
+        // reguläre Responsorium der Quelle (z.B. texts.laudes.wt.resp1).
+        // Geprüft wird resp0–resp3 gemeinsam (Kleine Horen: resp0+resp1; sonst resp1–resp3),
+        // damit kein Mischresponsorium entsteht.
+        // Gilt ebenso für patr_resp1–3: bareField ist dann resp1–3, geprüft wird der
+        // patr_selector, der Rückgriff erfolgt über getValue('patr_resp…').
+        if (/^resp[0-3]$/.test(bareField)) {
+            const hasResp = (e) => !!e && ['resp0', 'resp1', 'resp2', 'resp3']
+                .some(f => e[f + userPrefLanguage] || e[f]);
+            if (!hasResp(entry) && !hasResp(selectorArray[0])) {
+                return getValue(field) || null;
+            }
+        }
+
         let value = entry?.[languageField] || entry?.[bareField];
         // Fehlt ein Feld im gewählten Eintrag (z.B. Lesungstext bei einer reinen
         // Responsorium-Alternative), auf Index 0 zurückfallen - wie zuvor der

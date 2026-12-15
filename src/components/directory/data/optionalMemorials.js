@@ -6,6 +6,8 @@
 //   alternatives    die wählbaren Feiern („^pw^tOder ^fhl. …^n, …, ^fGed^n“), je mit liturgischer
 //                   Farbe am Anfang des Absatzes (w, r …)
 //   commemoration   in der Fastenzeit: „^p^tn. B. Komm des …“
+//   octave          in der Weihnachtsoktav (29. und 31.12.): Kommemoration in einer eigenen Zeile
+//                   nach dem Titel („^ln. B. Komm des …“, Excel Kal → Res_Titel)
 // Platzhalter:
 //   {Dir_Komm} u. a.   Verweise auf die Hinweise im Direktorium (data/references.js)
 //   {Ms_MM_TT…}        Angaben zur Messe aus dem Blatt Anhang (Baustein mass, noch nicht umgesetzt)
@@ -345,4 +347,6 @@ export const optionalMemorials = {
     '12-12': { alternatives: '^pw^tOder ^fUnsere Liebe Frau in Guadalupe^n, ^fGed^n{Ms_12_12}' },
     '12-13': { alternatives: '^pw^tOder ^fhl. Odilia^n, Äbtissin, ^fGed^n°(RK)' },
     '12-23': { alternatives: '^ln.B. Komm des ^fhl. Johannes von Krakau^n, Pr{Dir_Komm}' },
+    '12-29': { octave: '^ln. B. Komm des ^fhl. Thomas Becket^n, Bi, Märt{Dir_Komm}' },
+    '12-31': { octave: '^ln. B. Komm des ^fhl. Silvester I.^n, Pp{Dir_Komm}' },
 };

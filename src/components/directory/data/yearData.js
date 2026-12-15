@@ -212,3 +212,14 @@ export const worldDayOfPrayerMottos = {
 export const christianJewishMottos = {
     2025: '„Füreinander streiten“',
 };
+
+/**
+ * Weihen im Dom zu Fulda (Blatt Bistum: WeiheP, WeiheD): Datum der Priester- bzw. Diakonenweihe,
+ * Schlüssel: Jahr. Daraus die Hinweise am Tag der Weihe und am Sonntag davor zu den
+ * Weiheexerzitien (s. notes.js, ordinationNotes).
+ */
+export const ordinations = {
+    2024: { deacons: '2024-06-08' },
+    2025: { priests: '2025-06-07' },
+    2027: { deacons: '2027-06-05' },
+};

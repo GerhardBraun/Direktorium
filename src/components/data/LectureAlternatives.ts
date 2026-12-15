@@ -89,6 +89,391 @@ export const lectureAlternatives = {
       }
     ]
   },
+  "a-each-0-erstev": {
+    "les_selector": [
+      {
+        "buch": "›1°Thess",
+        "stelle": "5,23–24",
+        "text": "Der Gott des Friedens heilige euch ganz und gar und bewahre euren Geist, eure Seele und euren Leib unversehrt, damit ihr ohne Tadel seid, wenn Jesus Christus, unser Herr, kommt. Gott, der euch beruft, ist treu; er wird es tun.",
+        "text_neu": "Der Gott des Friedens heilige euch ganz und gar und bewahre euren Geist, eure Seele und euren Leib unversehrt, damit ihr ohne Tadel seid bei der Ankunft unseres Herrn Jesus Christus. Gott, der euch beruft, ist treu; er wird es tun.",
+        "text_lat": "Ipse Deus pacis sanctíficet vos per ómnia, et ínteger spíritus vester et ánima et corpus sine queréla in advéntu Dómini nostri Iesu Christi servétur. Fidélis est, qui vocat vos, qui étiam fáciet."
+      }
+    ]
+  },
+  "a-each-0-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Röm",
+        "stelle": "13,11b–12",
+        "text": "Die Stunde ist gekommen, sich vom Schlaf zu erheben. Denn jetzt ist das Heil uns näher als zu der Zeit, da wir gläubig wurden. Die Nacht ist vorgerückt, der Tag ist nahe. Darum lasst uns ablegen die Werke der Finsternis und anlegen die Waffen des Lichts!",
+        "text_neu": "x",
+        "text_lat": "Hora est iam vos de somno súrgere, nunc enim própior est nobis salus quam cum credídimus. Nox procéssit, dies autem appropiávit. Abiciámus ergo ópera tenebrárum et induámur arma lucis."
+      }
+    ]
+  },
+  "a-each-0-non": {
+    "les_selector": [
+      {
+        "buch": "›vgl.°2°Thess",
+        "stelle": "1,6–7.10",
+        "text": "Es°entspricht der Gerechtigkeit Gottes, euch, den Bedrängten, zusammen mit uns Ruhe zu schenken, wenn Jesus, der Herr, sich vom Himmel her offenbart mit seinen mächtigen Engeln, wenn er kommt, um inmitten seiner Heiligen gefeiert und im Kreis aller derer bewundert zu werden, die den Glauben angenommen haben.",
+        "text_neu": "Es ist gerecht von Gott, euch, den Bedrängten, zusammen mit uns Ruhe zu schenken, wenn Jesus, der Herr, sich vom Himmel her offenbart mit seinen mächtigen Engeln, wenn er kommt, um inmitten seiner Heiligen verherrlicht und inmitten der Glaubenden bewundert zu werden.",
+        "text_lat": "Iustum est apud Deum retribúere vobis, qui tribulámini, réquiem nobíscum in revelatióne Dómini Iesu de cælo cum ángelis virtútis eius, cum vénerit glorificári in sanctis suis et admirábilis fíeri in ómnibus, qui credidérunt."
+      }
+    ]
+  },
+  "a-each-0-sext": {
+    "les_selector": [
+      {
+        "buch": "›1°Thess",
+        "stelle": "3,12–13",
+        "text": "Der Herr lasse euch wachsen und reich werden in der Liebe zueinander und zu allen, wie auch wir euch lieben, damit euer Herz gefestigt wird und ihr ohne Tadel seid, geheiligt vor Gott, unserem Vater, wenn Jesus, unser Herr, mit allen seinen Heiligen kommt.",
+        "text_neu": "Der Herr lasse euch wachsen und reich werden in der Liebe zueinander und zu allen, wie auch wir euch lieben, damit eure Herzen gestärkt werden und ihr ohne Tadel seid, geheiligt vor Gott, unserem Vater, bei der Ankunft Jesu, unseres Herrn, mit allen seinen Heiligen.",
+        "text_lat": "Abundáre vos fáciat Dóminus caritáte in ínvicem et in omnes, quæmádmodum et nos in vos, ad confirmánda corda vestra sine queréla in sanctitáte ante Deum et Patrem nostrum, in advéntu Dómini nostri Iesu cum ómnibus sanctis eius."
+      }
+    ]
+  },
+  "a-each-0-terz": {
+    "les_selector": [
+      {
+        "buch": "›Röm",
+        "stelle": "13,13–14a",
+        "text": "Lasst uns ehrenhaft leben wie am Tag, ohne maßloses Essen und Trinken, ohne Unzucht und Ausschweifung, ohne Streit und Eifersucht. Legt ^(als neues Gewand^) den Herrn Jesus Christus an.",
+        "text_neu": "Lasst uns ehrenhaft leben wie am Tag, ohne maßloses Essen und Trinken, ohne Unzucht und Ausschweifung, ohne Streit und Eifersucht! Vielmehr zieht den Herrn Jesus Christus an.",
+        "text_lat": "Sicut in die honéste ambulémus: non in comissatiónibus et ebrietátibus, non in cubílibus et impudicítiis, non in contentióne et æmulatióne; sed indúite Dóminum Iesum Christum."
+      }
+    ]
+  },
+  "a-each-0-vesper": {
+    "les_selector": [
+      {
+        "buch": "›Phil",
+        "stelle": "4,4–5",
+        "text": "Freut euch im Herrn zu jeder Zeit! Noch einmal sage ich: Freut euch! Eure Güte werde allen Menschen bekannt. Der Herr ist nahe!",
+        "text_neu": "x",
+        "text_lat": "Gaudéte in Dómino semper. Iterum dico: Gaudéte! Modéstia vestra nota sit ómnibus homínibus. Dóminus prope."
+      }
+    ]
+  },
+  "a-each-1-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "2,3",
+        "text": "Kommt, wir ziehen hinauf zum Berg des Herrn und zum Haus des Gottes Jakobs. Er°zeige uns seine Wege, auf seinen Pfaden wollen wir gehen. Denn von Zion kommt die Weisung des Herrn, aus Jerusalem kommt sein Wort.",
+        "text_neu": "Auf, wir ziehen hinauf zum Berg des HERRN und zum Haus des Gottes Jakobs. Er°unterweise uns in seinen Wegen, auf seinen Pfaden wollen wir gehen. Denn vom Zion zieht Weisung aus und das Wort des HERRN von Jerusalem.",
+        "text_lat": "Veníte et ascendámus ad montem Dómini, ad domum Dei Iacob, ut dóceat nos vias suas, et ambulémus in sémitis eius; quia de Sion exíbit lex et verbum Dómini de Ierúsalem."
+      }
+    ]
+  },
+  "a-each-1-non": {
+    "les_selector": [
+      {
+        "buch": "›vgl.°Jes",
+        "stelle": "13,22b–14,1a",
+        "text": "Seine Zeit steht nahe bevor, und sein Tag verzögert sich nicht. Der Herr wird mit Jakob Erbarmen haben und Israel von neuem erwählen.",
+        "text_neu": "Seine Zeit ist nahegekommen, und seine Tage verzögern sich nicht. Der HERR wird sich Jakobs erbarmen und Israel von Neuem erwählen.",
+        "text_lat": "Prope est ut véniat tempus eius, et dies eius non elongabúntur. Miserébitur enim Dóminus Iacob et Israel salvábitur."
+      }
+    ]
+  },
+  "a-each-1-sext": {
+    "les_selector": [
+      {
+        "buch": "›vgl.°Jes",
+        "stelle": "10,24.27",
+        "text": "So spricht Gott, der Herr der Heere: Fürchte dich nicht, mein Volk, das auf dem Berg Zion wohnt. An jenem Tag fällt die Last von deiner Schulter, und das Joch wird von deinem Nacken genommen.",
+        "text_neu": "So spricht der Herr, der GOTT der Heerscharen: Fürchte dich nicht, mein Volk, das auf dem Berg Zion wohnt. An jenem Tag weicht die Last von deiner Schulter und das Joch von deinem Hals, und weggerissen ist das Joch vom Nacken.",
+        "text_lat": "Hæc dicit Dóminus Deus exercítuum: „Noli timére, pópulus meus habitátor Sion. In die illa auferétur onus de úmero tuo et iugum de collo tuo.“"
+      }
+    ]
+  },
+  "a-each-1-terz": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "10,20–21",
+        "text": "An jenem Tag wird Israels Rest und wer vom Haus Jakob entkommen ist, sich nicht mehr auf den stützen, der ihn schlägt, sondern er stützt sich in beständiger Treue auf den Herrn, auf den Heiligen Israels. Ein Rest kehrt um zum starken Gott, ein Rest von Jakob.",
+        "text_neu": "An jenem Tag wird der Rest Israels – und wer vom Haus Jakob entronnen ist – sich nicht mehr auf den stützen, der ihn schlägt, sondern er stützt sich in Treue auf den HERRN, den Heiligen Israels. Ein Rest kehrt um zum starken Gott, der Rest Jakobs. ",
+        "text_lat": "Et erit in die illa: resíduum Israel et, qui effúgerint de domo Iacob, inniténtur super Dóminum Sanctum Israel in veritáte. Relíquiæ reverténtur, relíquiæ Iacob ad Deum fortem."
+      }
+    ]
+  },
+  "a-each-1-vesper": {
+    "les_selector": [
+      {
+        "buch": "›Phil",
+        "stelle": "3,20b–21",
+        "text": "Vom Himmel her erwarten wir Jesus Christus, den Herrn, als Retter, der unseren armseligen Leib verwandeln wird in die Gestalt seines verherrlichten Leibes, in der Kraft, mit der er sich alles unterwerfen kann.",
+        "text_neu": "x",
+        "text_lat": "Salvatórem exspectámus Dóminum Iesum Christum, qui transfigurábit corpus humilitátis nostræ confórme fíeri córpori glóriæ suæ secúndum operatiónem, qua possit étiam subícere sibi ómnia."
+      }
+    ]
+  },
+  "a-each-2-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Gen",
+        "stelle": "49,10",
+        "text": "Nie weicht von Juda das Zepter, der Herrscherstab von seinen Füßen, bis der kommt, dem er gehört, dem der Gehorsam der Völker gebührt.",
+        "text_neu": "Nie weicht von Juda das Zepter, der Herrscherstab von seinen Füßen, bis Schilo kommt, dem der Gehorsam der Völker gebührt.",
+        "text_lat": "Non auferétur sceptrum de Iuda et báculus ducis de pédibus eius, donec véniat ille, cuius est, et cui erit obœdiéntia géntium."
+      }
+    ]
+  },
+  "a-each-2-non": {
+    "les_selector": [
+      {
+        "buch": "›Ez",
+        "stelle": "34,15–16",
+        "text": "Ich werde meine Schafe auf die Weide führen, ich werde sie ruhen lassen – Spruch Gottes, des Herrn. Die verlorengegangenen Tiere will ich suchen, die vertriebenen zurückbringen, die verletzten verbinden, die schwachen kräftigen, die fetten und starken behüten. Ich will ihr Hirt sein und für sie sorgen, wie es recht ist.",
+        "text_neu": "Ich, ich selber werde meine Schafe weiden und ich, ich selber werde sie ruhen lassen – Spruch GOTTES, des Herrn. Das Verlorene werde ich suchen, das Vertriebene werde ich zurückbringen, das Verletzte werde ich verbinden, das Kranke werde ich kräftigen. Doch das Fette und Starke werde ich vertilgen. Ich werde sie weiden wie es recht ist.",
+        "text_lat": "Ego pascam oves meas et ego eas accubáre fáciam, dicit Dóminus Deus. Quod períerat, requíram et, quod confráctum fúerat, alligábo et, quod infírmum erat, consolidábo et pascam illas in iudício."
+      }
+    ]
+  },
+  "a-each-2-sext": {
+    "les_selector": [
+      {
+        "buch": "›Jer",
+        "stelle": "23,6",
+        "text": "In seinen Tagen wird Juda gerettet werden, Israel kann in Sicherheit wohnen. Man wird ihm den Namen geben: Der HERR ist unsere Gerechtigkeit.",
+        "text_neu": "x",
+        "text_lat": "In diébus illis salvábitur Iuda, et Israel habitábit confidénter; et hoc est nomen, quod vocábunt eum: Dóminus iustítia nostra."
+      }
+    ]
+  },
+  "a-each-2-terz": {
+    "les_selector": [
+      {
+        "buch": "›Jer",
+        "stelle": "23,5",
+        "text": "Es°kommen Tage – Spruch des Herrn –, da werde ich David einen gerechten Spross erwecken. Er°wird als König herrschen und weise handeln, für Recht und Gerechtigkeit wird er sorgen im Land.",
+        "text_neu": "Siehe, Tage kommen – Spruch des HERRN –, da werde ich für David einen gerechten Spross erwecken. Er°wird als König herrschen und weise handeln und Recht und Gerechtigkeit üben im Land.",
+        "text_lat": "Ecce dies véniunt, dicit Dóminus, et suscitábo David germen iustum; et regnábit rex et sápiens erit et fáciet iudícium et iustítiam in terra."
+      }
+    ]
+  },
+  "a-each-2-vesper": {
+    "les_selector": [
+      {
+        "buch": "›vgl.°1°Kor",
+        "stelle": "1,7b–9",
+        "text": "Wir warten auf die Offenbarung Jesu Christi, unseres Herrn. Er°wird uns festigen bis ans Ende, so dass wir schuldlos dastehen am Tag Jesu, unseres Herrn. Treu ist Gott, durch den wir berufen worden sind zur Gemeinschaft mit seinem Sohn, unserem Herrn Jesus Christus.",
+        "text_neu": "Wir warten auf die Offenbarung Jesu Christi, unseres Herrn. Er°wird uns festigen bis ans Ende, so dass wir schuldlos dastehen am Tag Jesu, unseres Herrn. Treu ist Gott, durch den wir berufen worden sind zur Gemeinschaft mit seinem Sohn Jesus Christus, unserem Herrn.",
+        "text_lat": "Exspectámus revelatiónem Dómini nostri Iesu Christi; qui confirmábit vos usque ad finem sine crímine in die Dómini nostri Iesu Christi. Fidélis Deus, per quem vocáti estis in communiónem Fílii eius."
+      }
+    ]
+  },
+  "a-each-3-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "7,14–15",
+        "text": "Seht, die Jungfrau wird ein Kind empfangen, sie wird einen Sohn gebären, und sie wird ihm den Namen Immanuel – Gott mit uns – geben. Er°wird Butter und Honig essen bis zu der Zeit, in der er versteht, das Böse zu verwerfen und das Gute zu wählen.",
+        "text_neu": "Siehe, die Jungfrau hat empfangen, sie gebiert einen Sohn und wird ihm den Namen Immanuel geben. Er°wird Butter und Honig essen bis zu der Zeit, in der er versteht, das Böse zu verwerfen und das Gute zu wählen.",
+        "text_lat": "Ecce, Virgo concípiet et páriet fílium et vocábit nomen eius Emmánuel; butýrum et mel cómedet, ut ipse sciat reprobáre malum et elígere bonum."
+      }
+    ]
+  },
+  "a-each-3-non": {
+    "les_selector": [
+      {
+        "buch": "›Dan",
+        "stelle": "9,19",
+        "text": "Herr, erhöre! Herr, verzeih! Herr, vernimm das Gebet und handle! Mein Gott, auch um deiner selbst willen zögere nicht! Dein Name ist doch ausgerufen über deiner Stadt und deinem Volk.",
+        "text_neu": "Herr, höre! Herr, vergib doch! Herr, achte auf uns und handle! Mein Gott, auch um deiner selbst willen zögere nicht! Dein Name ist doch über deiner Stadt und deinem Volk ausgerufen.",
+        "text_lat": "Exáudi, Dómine; placáre, Dómine, atténde et fac: ne moréris propter temetípsum, Deus meus, quia nomen tuum invocátum est super civitátem et super pópulum tuum."
+      }
+    ]
+  },
+  "a-each-3-sext": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "12,2",
+        "text": "Gott ist meine Rettung; ihm will ich vertrauen und niemals verzagen. Denn meine Stärke und mein Lied ist Gott, der Herr. Er°ist mir zum Retter geworden.",
+        "text_neu": "Siehe, Gott ist mein Heil; ich vertraue und erschrecke nicht. Denn meine Stärke und mein Lied ist Gott, der HERR. Er°wurde mir zum Heil.",
+        "text_lat": "Ecce Deus salútis meæ; fiduciáliter agam et non timébo, quia fortitúdo mea et laus mea Dóminus, et factus est mihi in salútem."
+      }
+    ]
+  },
+  "a-each-3-terz": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "2,11",
+        "text": "Die stolzen Augen der Menschen werden sich senken, die hochmütigen Männer müssen sich ducken; der Herr allein ist erhaben an jenem Tag.",
+        "text_neu": "x",
+        "text_lat": "Oculi sublímes hóminis humiliabúntur, et incurvábitur altitúdo virórum; exaltábitur autem Dóminus solus in die illa."
+      }
+    ]
+  },
+  "a-each-3-vesper": {
+    "les_selector": [
+      {
+        "buch": "›1°Kor",
+        "stelle": "4,5",
+        "text": "Richtet nicht vor der Zeit; wartet, bis der Herr kommt, der das im Dunkeln Verborgene ans Licht bringen und die Absichten der Herzen aufdecken wird. Dann wird jeder sein Lob von Gott erhalten.",
+        "text_neu": "x",
+        "text_lat": "Nolíte ante tempus quidquam iudicáre, quoadúsque véniat Dóminus, qui et illuminábit abscóndita tenebrárum et manifestábit consília córdium; et tunc laus erit unicuíque a Deo."
+      }
+    ]
+  },
+  "a-each-4-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "45,8",
+        "text": "Taut, ihr Himmel, von oben, ihr Wolken, lasst Gerechtigkeit regnen! Die Erde tue sich auf und bringe das Heil hervor, sie lasse Gerechtigkeit aufsprossen. Ich, der Herr, will es vollbringen.",
+        "text_neu": "Taut, ihr Himmel, von oben, ihr Wolken, lasst Gerechtigkeit regnen! Die Erde tue sich auf und bringe das Heil hervor, sie lasse Gerechtigkeit sprießen. Ich, der HERR, erschaffe es.",
+        "text_lat": "Roráte, cæli, désuper, et nubes pluant iustítiam; aperiátur terra, et gérminet salvatiónem; et iustítia oriátur simul."
+      }
+    ]
+  },
+  "a-each-4-non": {
+    "les_selector": [
+      {
+        "buch": "›Mal",
+        "stelle": "3,20",
+        "text": "Für euch, die ihr meinen Namen fürchtet, wird die Sonne der Gerechtigkeit aufgehen und ihre Flügel bringen Heilung. Ihr werdet hinausgehen und Freudensprünge machen, wie Jungstiere, die aus dem Stall kommen – Spruch Gottes, des Herrn.",
+        "text_neu": "x",
+        "text_lat": "Oriétur vobis timéntibus nomen meum sol iustítiæ et sánitas in pennis eius; et egrediémini et saliétis sicut vítuli sagináti, dicit Dóminus exercítuum."
+      }
+    ]
+  },
+  "a-each-4-sext": {
+    "les_selector": [
+      {
+        "buch": "›Hag",
+        "stelle": "2,6.9a",
+        "text": "So spricht der Herr der Heere: Nur noch kurze Zeit, dann lasse ich den Himmel und die Erde, das Meer und das Festland erbeben. Die künftige Herrlichkeit dieses Hauses wird größer sein als die frühere.",
+        "text_neu": "So spricht der HERR der Heerscharen: Nur noch kurze Zeit, dann lasse ich den Himmel und die Erde, das Meer und das Festland erbeben. Die künftige Herrlichkeit dieses Hauses wird größer sein als die frühere, spricht der HERR der Heerscharen.",
+        "text_lat": "Adhuc unum módicum est, et ego commovébo cælum et terram et mare et áridam. Maior erit glória domus istíus novíssima plus quam prima; et in loco isto dabo pacem, dicit Dóminus exercítuum."
+      }
+    ]
+  },
+  "a-each-4-terz": {
+    "les_selector": [
+      {
+        "buch": "›Mi",
+        "stelle": "5,3–4a",
+        "text": "Er°wird auftreten und ihr Hirt sein in der Kraft des Herrn, im hohen Namen Jahwes, seines Gottes. Sie werden in Sicherheit leben, denn nun reicht seine Macht bis an die Grenzen der Erde. Und er wird der Friede sein.",
+        "text_neu": "Er°wird auftreten und ihr Hirt sein in der Kraft des HERRN, in der Hoheit des Namens des HERRN, seines Gottes. Sie werden in Sicherheit wohnen; denn nun wird er groß sein bis an die Grenzen der Erde. Und er wird der Friede sein.",
+        "text_lat": "Dominátor in Israel stabit et pascet in fortitúdine Dómini, in sublimitáte nóminis Dómini Dei sui; et habitábunt secúre, quia nunc magnus erit usque ad términos terræ, et erit iste pax."
+      }
+    ]
+  },
+  "a-each-4-vesper": {
+    "les_selector": [
+      {
+        "buch": "›Jak",
+        "stelle": "5,7–8.9b",
+        "text": "Brüder, haltet geduldig aus bis zur Ankunft des Herrn! Auch der Bauer wartet auf die kostbare Frucht der Erde, er wartet geduldig, bis im Herbst und im Frühjahr der Regen fällt. Ebenso geduldig sollt auch ihr sein. Macht euer Herz stark, denn die Ankunft des Herrn steht nahe bevor. Seht, der Richter steht schon vor der Tür.",
+        "text_neu": "Brüder und Schwestern, haltet geduldig aus bis zur Ankunft des Herrn! Siehe, auch der Bauer wartet auf die kostbare Frucht der Erde, er wartet geduldig auf sie, bis Frühregen oder Spätregen fällt. Ebenso geduldig sollt auch ihr sein; macht eure Herzen stark, denn die Ankunft des Herrn steht nahe bevor. Seht, der Richter steht schon vor der Tür.",
+        "text_lat": "Patiéntes estóte, fratres, usque ad advéntum Dómini. Ecce agrícola exspéctat pretiósum fructum terræ, patiénter ferens, donec accípiat imbrem temporáneum et serótinum. Patiéntes estóte et vos, confirmáte corda vestra, quóniam advéntus Dómini appropinquávit. Ecce iudex ante iánuam assístit."
+      }
+    ]
+  },
+  "a-each-5-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Jer",
+        "stelle": "30,18a.21–22",
+        "text": "So spricht der Herr: Jakobs Machthaber wird ihm selbst entstammen, sein Herrscher aus seiner Mitte hervorgehen. Ich gewähre ihm Zutritt, so dass er mir nahen kann; denn wer sonst dürfte sein Leben wagen, um mir zu nahen! – Spruch des Herrn. Ihr werdet mein Volk sein, und ich werde euer Gott sein.",
+        "text_neu": "So spricht der HERR: Jakobs Machthaber wird ihm selbst entstammen, sein Herrscher aus seiner Mitte hervorgehen. Ich gewähre ihm Zutritt, sodass er mir nahen kann; denn wer sonst dürfte sein Leben wagen, um mir zu nahen? – Spruch des HERRN. Ihr werdet mein Volk sein und ich werde euer Gott sein. ",
+        "text_lat": "Hæc dicit Dóminus: Erit dux eius ex Iacob, et princeps de médio eius procédet; et applicábo eum, et accédet ad me. Et éritis mihi in pópulum, et ego ero vobis in Deum."
+      }
+    ]
+  },
+  "a-each-5-non": {
+    "les_selector": [
+      {
+        "buch": "›Bar",
+        "stelle": "3,5–6a",
+        "text": "Gedenke nicht mehr der schlechten Taten unserer Vorfahren, sondern gedenke jetzt deiner starken Hand und deines Namens! Du bist ja der Herr, unser Gott.",
+        "text_neu": "x",
+        "text_lat": "Noli memor esse iniquitátum patrum nostrórum, sed memor esto manus tuæ et nóminis tui in hoc témpore, quia tu es Dóminus Deus noster."
+      }
+    ]
+  },
+  "a-each-5-sext": {
+    "les_selector": [
+      {
+        "buch": "›Jer",
+        "stelle": "30,18",
+        "text": "So spricht der Herr: Seht, ich wende das Geschick der Zelte Jakobs, mit seiner Wohnung habe ich Erbarmen. Die Stadt soll auf ihrem Schutthügel aufgebaut werden, die Burg auf ihrem alten Platz stehen.",
+        "text_neu": "So spricht der HERR: Siehe, ich wende das Geschick der Zelte Jakobs, seiner Wohnstätten erbarme ich mich. Die Stadt soll auf ihrem Schutthügel aufgebaut werden, der Palast auf seinem rechten Platz stehen.",
+        "text_lat": "Hæc dicit Dóminus: Ecce ego convértam sortem tabernaculórum Iacob et tectis eius miserébor."
+      }
+    ]
+  },
+  "a-each-5-terz": {
+    "les_selector": [
+      {
+        "buch": "›Jer",
+        "stelle": "29,11.13–14a",
+        "text": "Ich kenne meine Pläne, die ich für euch habe – Spruch des Herrn –, Pläne des Heils und nicht des Unheils; denn ich will euch eine Zukunft und eine Hoffnung geben. Sucht ihr mich, so findet ihr mich. Wenn ihr von ganzem Herzen nach mir fragt, lasse ich mich von euch finden – Spruch des Herrn.",
+        "text_neu": "Denn ich, ich kenne die Gedanken, die ich für euch denke – Spruch des HERRN –, Gedanken des Heils und nicht des Unheils; denn ich will euch eine Zukunft und eine Hoffnung geben. Ihr werdet mich suchen und ihr werdet mich finden, wenn ihr nach mir fragt von ganzem Herzen. Und ich lasse mich von euch finden – Spruch des HERRN.",
+        "text_lat": "Ego scio cogitatiónes, quas ego cógito super vos, ait Dóminus, cogitatiónes pacis et non afflictiónis, ut dem vobis posteritátem et spem. Quærétis me et inveniétis, cum quæsiéritis me in toto corde vestro."
+      }
+    ]
+  },
+  "a-each-5-vesper": {
+    "les_selector": [
+      {
+        "buch": "›2°Petr",
+        "stelle": "3,8b–9",
+        "text": "Beim Herrn ist ein Tag wie tausend Jahre, und tausend Jahre sind wie ein Tag. Der Herr zögert nicht mit der Erfüllung der Verheißung, wie einige meinen, die von Verzögerung reden; er ist nur geduldig mit euch, weil er nicht will, dass jemand zugrunde geht, sondern dass alle sich bekehren.",
+        "text_neu": "Beim Herrn ist ein Tag wie tausend Jahre, und tausend Jahre sind wie ein Tag sind. Der Herr der Verheißung zögert nicht, wie einige meinen, die von Verzögerung reden, sondern er ist geduldig mit euch, weil er nicht will, dass jemand zugrunde geht, sondern dass alle zur Umkehr gelangen.",
+        "text_lat": "Unus dies apud Dóminum sicut mille anni, et mille anni sicut dies unus. Non tardat Dóminus promissiónem, sicut quidam tarditátem exístimant, sed patiénter agit in vos nolens áliquos períre, sed omnes ad pæniténtiam revérti."
+      }
+    ]
+  },
+  "a-each-6-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "11,1–2",
+        "text": "Aus dem Baumstumpf Isais wächst ein Reis hervor, ein junger Trieb aus seinen Wurzeln bringt Frucht. Der Geist des Herrn lässt sich nieder auf ihm: der Geist der Weisheit und der Einsicht, der Geist des Rates und der Stärke, der Geist der Erkenntnis und der Gottesfurcht.",
+        "text_neu": "Aus dem Baumstumpf Isais wächst ein Reis hervor, ein junger Trieb aus seinen Wurzeln bringt Frucht. Der Geist des Herrn ruht auf ihm: der Geist der Weisheit und der Einsicht, der Geist des Rates und der Stärke, der Geist der Erkenntnis und der Furcht des HERRN.",
+        "text_lat": "Egrediétur virga de stirpe Iesse, et flos de radíce eius ascéndet; et requiéscet super eum spíritus Dómini: spíritus sapiéntiæ et intelléctus, spíritus consílii et fortitúdinis, spíritus sciéntiæ et timóris Dómini; et delíciæ eius in timóre Dómini."
+      }
+    ]
+  },
+  "a-each-6-non": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "61,11",
+        "text": "Wie die Erde die Saat wachsen lässt und der Garten die Pflanzen hervorbringt, so bringt Gott, der Herr, Gerechtigkeit hervor und Ruhm vor allen Völkern.",
+        "text_neu": "Wie die Erde ihr Gewächs hervorbringt und der Garten seine Saat sprießen lässt, so lässt GOTT, der Herr, Gerechtigkeit sprießen und Ruhm vor allen Nationen.",
+        "text_lat": "Sicut terra profert germen suum et sicut hortus semen suum gérminat, sic Dóminus Deus germinábit iustítiam et laudem coram univérsis géntibus."
+      }
+    ]
+  },
+  "a-each-6-sext": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "4,3",
+        "text": "Der Rest von Zion und wer in Jerusalem noch übrig ist, wird heilig genannt werden, jeder, der in Jerusalem in das Verzeichnis derer, die am Leben bleiben sollen, eingetragen ist.",
+        "text_neu": "Dann wird der Rest in Zion, und wer in Jerusalem noch übrig ist, heilig genannt werden, jeder, der zum Leben eingeschrieben ist in Jerusalem.",
+        "text_lat": "Omnis qui relíctus fúerit in Sion et resíduus in Ierúsalem, sanctus vocábitur, omnis, qui scriptus est ad vitam in Ierúsalem."
+      }
+    ]
+  },
+  "a-each-6-terz": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "4,2",
+        "text": "An jenem Tag wird der Spross des Herrn für alle Israeliten, die entronnen sind, eine Zierde und Ehre sein; die Früchte des Landes sind ihr Stolz und Ruhm.",
+        "text_neu": "An jenem Tag wird der Spross des HERRN zur Zierde und zur Herrlichkeit sein und die Frucht des Landes zum Stolz und zum Schmuck für die Entronnenen Israels.",
+        "text_lat": "In die illa erit germen Dómini in splendórem et glóriam et fructus terræ sublímis et exsultátio his, qui salváti fúerint de Israel."
+      }
+    ]
+  },
   "Berlin-11-06": {
     "patr_selector": [
       {
@@ -637,10 +1022,7 @@ export const lectureAlternatives = {
   "MariaSaLd": {
     "les_selector": [
       {
-        "buch": "Gal",
-        "stelle": "4,4–5",
-        "text": "Als die Zeit erfüllt war, sandte Gott seinen Sohn, geboren von einer Frau und dem Gesetz unterstellt, damit er die freikaufte, die unter dem Gesetz stehen, und damit wir die Sohnschaft erlangten.",
-        "text_lat": "Ubi venit plenitúdo témporis, misit Deus Fílium suum, factum ex mulíere, factum sub lege, ut eos, qui sub lege erant, redímeret, ut adoptiónem filiórum reciperémus.",
+        "text": "Gal 4,4-5",
         "resp1": "Du bliebst unversehrt nach der Geburt,",
         "resp2": "heilige°Jungfrau°Maria.",
         "resp3": "Gottesgebärerin, bitte für uns.",
@@ -1937,6 +2319,446 @@ export const lectureAlternatives = {
       {
         "excludeYear": "!so",
         "text": "Mk 16,1-20"
+      }
+    ]
+  },
+  "weihn-0-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Hebr",
+        "stelle": "1,1–2",
+        "text": "Viele Male und auf vielerlei Weise hat Gott einst zu den Vätern gesprochen durch die Propheten; in dieser Endzeit aber hat er zu uns gesprochen durch den Sohn, den er zum Erben des Alls eingesetzt und durch den er auch die Welt erschaffen hat.",
+        "text_neu": "Vielfältig und auf vielerlei Weise hat Gott einst zu den Vätern gesprochen durch die Propheten; am Ende dieser Tage hat er zu uns gesprochen durch den Sohn, den er zum Erben von allem eingesetzt, durch den er auch die Welt erschaffen hat.",
+        "text_lat": "Multifáriam et multis modis olim Deus locútus pátribus in prophétis, in novíssimis his diébus locútus est nobis in Fílio, quem constítuit herédem universórum, per quem fecit et sǽcula."
+      }
+    ]
+  },
+  "weihn-0-non": {
+    "les_selector": [
+      {
+        "buch": "›Tit",
+        "stelle": "2,11–12",
+        "text": "Die Gnade Gottes ist erschienen, um alle Menschen zu retten. Sie erzieht uns dazu, uns von der Gottlosigkeit und den irdischen Begierden loszusagen und besonnen, gerecht und fromm in dieser Welt zu leben,",
+        "text_neu": "x",
+        "text_lat": "Appáruit grátia Dei salutáris ómnibus homínibus erúdiens nos, ut abnegántes impietátem et sæculária desidéria sóbrie et iuste et pie vivámus in hoc sǽculo."
+      }
+    ]
+  },
+  "weihn-0-sext": {
+    "les_selector": [
+      {
+        "buch": "›1°Joh",
+        "stelle": "4,9",
+        "text": "Die Liebe Gottes wurde unter uns dadurch offenbart, dass Gott seinen einzigen Sohn in die Welt gesandt hat, damit wir durch ihn leben.",
+        "text_neu": "Darin offenbarte sich die Liebe Gottes unter uns, dass Gott seinen einzigen Sohn in die Welt gesandt hat, damit wir durch ihn leben.",
+        "text_lat": "In hoc appáruit cáritas Dei in nobis quóniam Fílium suum unigénitum misit Deus in mundum, ut vivámus per eum."
+      }
+    ]
+  },
+  "weihn-0-terz": {
+    "les_selector": [
+      {
+        "buch": "›Apg",
+        "stelle": "10,36",
+        "text": "Gott hat das Wort den Israeliten gesandt, indem er den Frieden verkündete durch Jesus Christus; dieser ist der Herr aller.",
+        "text_neu": "Gott hat das Wort den Israeliten gesandt, indem er den Frieden verkündete durch Jesus Christus: dieser ist der Herr aller.",
+        "text_lat": "Verbum misit Deus fíliis Israel evangelízans pacem per Iesum Christum; hic est ómnium Dóminus."
+      }
+    ]
+  },
+  "weihn-0-vesper": {
+    "les_selector": [
+      {
+        "buch": "›1°Joh",
+        "stelle": "1,1–3",
+        "text": "Was von Anfang an war, was wir gehört haben, was wir mit unseren Augen gesehen, was wir geschaut und was unsere Hände angefasst haben, das verkünden wir, vom Wort des Lebens sprechen wir. Denn das Leben wurde offenbart; wir haben gesehen und bezeugen und verkünden euch das ewige Leben, das beim Vater war und uns offenbart wurde. Was wir gesehen und gehört haben, das verkünden wir auch euch, damit auch ihr Gemeinschaft mit uns habt. Wir aber haben Gemeinschaft mit dem Vater und mit seinem Sohn Jesus Christus.",
+        "text_neu": "Was von Anfang an war, was wir gehört, was wir mit unseren Augen gesehen, was wir geschaut und was unsere Hände angefasst haben vom Wort des Lebens – das Leben ist erschienen, und wir haben gesehen und bezeugen und verkünden euch das ewige Leben, das beim Vater war und uns erschienen ist –, was wir gesehen und gehört haben, das verkünden wir auch euch, damit auch ihr Gemeinschaft mit uns habt. Wir aber haben Gemeinschaft mit dem Vater und mit seinem Sohn Jesus Christus.",
+        "text_lat": "Quod fuit ab inítio, quod audívimus, quod vídimus óculis nostris, quod perspéximus et manus nostræ contrectavérunt, de verbo vitæ – et vita appáruit, et vídimus et testámur et annuntiámus vobis vitam ætérnam, quæ erat coram Patre et appáruit nobis – quod vídimus et audívimus, annuntiámus et vobis, ut et vos communiónem habeátis nobíscum. Commúnio autem nostra est cum Patre et cum Fílio eius Iesu Christo."
+      }
+    ]
+  },
+  "weihn-1-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "4,2–3",
+        "text": "An jenem Tag wird der Spross des Herrn für alle Israeliten, die entronnen sind, eine Zierde und Ehre sein; die Früchte des Landes sind ihr Stolz und Ruhm. Dann wird der Rest von Zion und wer in Jerusalem noch übrig ist, heilig genannt werden, jeder, der in Jerusalem in das Verzeichnis derer, die am Leben bleiben sollen, eingetragen ist.",
+        "text_neu": "An jenem Tag wird der Spross des HERRN zur Zierde und zur Herrlichkeit sein und die Frucht des Landes zum Stolz und zum Schmuck für die Entronnenen Israels. Dann wird der Rest in Zion, und wer in Jerusalem noch übrig ist, heilig genannt werden, jeder, der zum Leben eingeschrieben ist in Jerusalem.",
+        "text_lat": "In die illa erit germen Dómini in splendórem et glóriam et fructus terræ sublímis et exsultátio his, qui salváti fúerint de Israel. Et erit: omnis qui relíctus fúerit in Sion et resíduus in Ierúsalem, sanctus vocábitur, omnis, qui scriptus est ad vitam in Ierúsalem."
+      }
+    ]
+  },
+  "weihn-1-non": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "65,1",
+        "text": "Ich wäre zu erreichen gewesen für die, die nicht nach mir fragten, ich wäre zu finden gewesen für die, die nicht nach mir suchten. Ich sagte zu einem Volk, das meinen Namen nicht anrief: „Hier bin ich, hier bin ich!“",
+        "text_neu": "Ich wurde gesucht von denen, die nicht forschten, ich wurde gefunden von denen, die mich nicht suchten. Ich sagte zu einer Nation, die mich nicht anrief: „Hier bin ich, hier bin ich!“",
+        "text_lat": "Quæsítus sum ab his, qui non consulébant me, invéntus sum ab his, qui non quærébant me. Dixi: „Ecce ego, ecce ego!“ ad gentem, quæ non invocábat nomen meum."
+      }
+    ]
+  },
+  "weihn-1-sext": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "48,20bcd",
+        "text": "Verkündet es jauchzend, damit man es hört! Ruft es hinaus bis ans Ende der Erde! Ruft: Der Herr hat seinen Knecht Jakob ausgelöst.",
+        "text_neu": "Verkündet es jauchzend, lasst dies hören, tragt es hinaus bis ans Ende der Erde! Sagt: Der HERR hat seinen Knecht Jakob ausgelöst.",
+        "text_lat": "In voce exsultatiónis annuntiáte; audítum fácite hoc, efférte illud usque ad extréma terræ, dícite: „Redémit Dóminus servum suum Iacob.“"
+      }
+    ]
+  },
+  "weihn-1-terz": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "45,13",
+        "text": "Ich habe ihn aus Gerechtigkeit zum Aufbruch veranlasst. Alle Wege ebne ich ihm. Er°baut meine Stadt wieder auf, mein verschlepptes Volk lässt er frei, aber nicht für Lösegeld oder Geschenke. Der Herr der Heere hat gesprochen.",
+        "text_neu": "Ich habe ihn in Gerechtigkeit erweckt und all seine Wege ebne ich. Er°baut meine Stadt wieder auf, mein verschlepptes Volk lässt er frei, aber nicht für Lösegeld oder Geschenke. Der HERR der Heerscharen hat gesprochen.",
+        "text_lat": "Suscitávi eum in iustítia et omnes vias eius dírigam; ipse ædificábit civitátem meam et captivitátem meam dimíttet, non in prétio neque in munéribus, dicit Dóminus exercítuum."
+      }
+    ]
+  },
+  "weihn-1-vesper": {
+    "les_selector": [
+      {
+        "buch": "›Eph",
+        "stelle": "2,3b.5",
+        "text": "Wir waren von Natur aus Kinder des Zorns wie die anderen. Gott aber, der voll Erbarmen ist, hat uns, die wir infolge unserer Sünden tot waren, in seiner großen Liebe, mit der er uns geliebt hat, zusammen mit Christus wieder lebendig gemacht. Aus Gnade seid ihr gerettet.",
+        "text_neu": "Wir waren von Natur aus Kinder des Zorns wie auch die anderen. Gott aber, der reich ist an Erbarmen, hat uns, die wir infolge unserer Sünden tot waren, in seiner großen Liebe, mit der er uns geliebt hat, zusammen mit Christus lebendig gemacht. Aus Gnade seid ihr gerettet.",
+        "text_lat": "Erámus natúra fílii iræ sicut et céteri. Deus autem, qui dives est in misericórdia, propter nímiam caritátem suam, qua diléxit nos, et cum essémus mórtui peccátis, convivificávit nos Christo. Grátia estis salváti."
+      }
+    ]
+  },
+  "weihn-2-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "49,8b–9a",
+        "text": "Ich habe dich geschaffen und dazu bestimmt, der Bund zu sein für das Volk, aufzuhelfen dem Land und das verödete Erbe neu zu verteilen, den Gefangenen zu sagen: Kommt heraus!, und denen, die in der Finsternis sind: Kommt ans Licht!",
+        "text_neu": "Ich forme dich und mache dich zum Bund mit dem Volk, um das Land aufzurichten und das verödete Erbe zu verteilen, den Gefangenen zu sagen: Kommt heraus! und denen, die in der Finsternis sind: Zeigt euch!",
+        "text_lat": "Dedi te in fœdus pópuli, ut suscitáres terram et distribúeres hereditátes dissipátas; ut díceres his, qui vincti sunt: „Exíte!“, et his, qui in ténebris: „Revelámini!“"
+      }
+    ]
+  },
+  "weihn-2-non": {
+    "les_selector": [
+      {
+        "buch": "›1°Joh",
+        "stelle": "1,5",
+        "text": "Das ist die Botschaft, die wir von ihm gehört haben und euch verkünden: Gott ist Licht und keine Finsternis ist in ihm.",
+        "text_neu": "x",
+        "text_lat": "Hæc est annuntiátio, quam audívimus ab eo et annuntiámus vobis, quóniam Deus lux est et ténebræ in eo non sunt ullæ."
+      }
+    ]
+  },
+  "weihn-2-sext": {
+    "les_selector": [
+      {
+        "buch": "›Offb",
+        "stelle": "21,23–24",
+        "text": "Die Stadt braucht weder Sonne noch Mond, die ihr leuchten. Denn die Herrlichkeit Gottes erleuchtet sie und ihre Leuchte ist das Lamm. Die Völker werden in diesem Licht einhergehen und die Könige der Erde werden ihre Pracht in die Stadt bringen.",
+        "text_neu": "x",
+        "text_lat": "Cívitas non eget sole neque luna, ut lúceant ei, nam cláritas Dei illuminávit eam, et lucérna eius est Agnus. Et ambulábunt gentes per lumen eius, et reges terræ áfferunt glóriam suam in illam."
+      }
+    ]
+  },
+  "weihn-2-terz": {
+    "les_selector": [
+      {
+        "buch": "›1°Tim",
+        "stelle": "1,15",
+        "text": "Das Wort ist glaubwürdig und wert, dass man es beherzigt: Christus Jesus ist in die Welt gekommen, um die Sünder zu retten.",
+        "text_neu": "x",
+        "text_lat": "Fidélis sermo et omni acceptióne dignus: Christus Iesus venit in mundum peccatóres salvos fácere."
+      }
+    ]
+  },
+  "weihn-2-vesper": {
+    "les_selector": [
+      {
+        "buch": "›Kol",
+        "stelle": "1,13–15",
+        "text": "Gott hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes. Durch ihn haben wir die Erlösung, die Vergebung der Sünden. Er°ist das Ebenbild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung.",
+        "text_neu": "Gott hat uns der Macht der Finsternis entrissen und aufgenommen in das Reich seines geliebten Sohnes. Durch ihn haben wir die Erlösung, die Vergebung der Sünden. Er°ist das Bild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung.",
+        "text_lat": "Erípuit nos Deus de potestáte tenebrárum et tránstulit in regnum Fílii dilectiónis suæ, in quo habémus redemptiónem, remissiónem peccatórum; qui est imágo Dei invisíbilis, primogénitus omnis creatúræ."
+      }
+    ]
+  },
+  "weihn-3-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "62,11b–12a",
+        "text": "Sagt der Tochter Zion: Sieh her, jetzt kommt deine Rettung. Siehe, er bringt seinen Siegespreis mit: Alle, die er gewonnen hat, gehen vor ihm her. Dann nennt man sie „Das heilige Volk“, „Die Erlösten des Herrn“.",
+        "text_neu": "Sagt der Tochter Zion: Siehe, deine Rettung kommt. Siehe, sein Lohn ist mit ihm und sein Ertrag geht vor ihm her! Dann wird man sie nennen „Heiliges Volk“, „Erlöste des HERRN“.",
+        "text_lat": "Dícite fíliæ Sion: Ecce salus tua venit, ecce merces eius cum eo et prǽmium eius coram illa. Et vocábunt eos Pópulus sanctus, Redémpti a Dómino."
+      }
+    ]
+  },
+  "weihn-3-non": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "60,4b–5",
+        "text": "Deine Söhne, Jerusalem, kommen von fern, deine Töchter trägt man auf den Armen herbei. Du wirst es sehen, und du wirst strahlen, dein Herz bebt vor Freude und öffnet sich weit. Denn der Reichtum des Meeres strömt dir zu, die Schätze der Völker kommen zu dir.",
+        "text_neu": "Deine Söhne, Jerusalem, kommen von fern, deine Töchter werden auf der Hüfte sicher getragen. Da wirst du schauen und strahlen, dein Herz wird erbeben und sich weiten. Denn die Fülle des Meeres wendet sich dir zu, der Reichtum der Nationen kommt zu dir.",
+        "text_lat": "Fílii tui, Ierúsalem, de longe véniunt et fíliæ tuæ in ulnis gestántur. Tunc vidébis et illumináberis, et palpitábit et dilatábitur cor tuum, quia cónfluet ad te multitúdo maris, fortitúdo géntium véniet tibi."
+      }
+    ]
+  },
+  "weihn-3-sext": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "9,1",
+        "text": "Das Volk, das im Dunkel lebt, sieht ein helles Licht; über denen, die im Land der Finsternis wohnen, strahlt ein Licht auf.",
+        "text_neu": "Das Volk, das in der Finsternis ging, sah ein helles Licht; über denen, die im Land des Todesschattens wohnten, strahlte ein Licht auf.",
+        "text_lat": "Pópulus, qui ambulábat in ténebris, vidit lucem magnam; habitántibus in regióne umbræ mortis lux orta est eis."
+      }
+    ]
+  },
+  "weihn-3-terz": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "2,3b–4",
+        "text": "Von Zion kommt die Weisung des Herrn, aus Jerusalem sein Wort. Er°spricht Recht im Streit der Völker, er weist viele Nationen zurecht. Dann schmieden sie Pflugscharen aus ihren Schwertern und Winzermesser aus ihren Lanzen. Man zieht nicht mehr das Schwert, Volk gegen Volk, und übt nicht mehr für den Krieg.",
+        "text_neu": "Vom Zion zieht Weisung aus und das Wort des HERRN von Jerusalem. Er°wird Recht schaffen zwischen den Nationen und viele Völker zurechtweisen. Dann werden sie ihre Schwerter zu Pflugscharen umschmieden und ihre Lanzen zu Winzermessern. Sie erheben nicht das Schwert, Nation gegen Nation, und sie erlernen nicht mehr den Krieg.",
+        "text_lat": "De Sion exíbit lex et verbum Dómini de Ierúsalem. Et iudicábit gentes et árguet pópulos multos, et conflábunt gládios suos in vómeres et lánceas suas in falces; non levábit gens contra gentem gládium, nec exercebúntur ultra ad prœ́lium."
+      }
+    ]
+  },
+  "weihn-3-vesper": {
+    "les_selector": [
+      {
+        "buch": "›1°Joh",
+        "stelle": "1,5b.7",
+        "text": "Gott ist Licht, und keine Finsternis ist in ihm. Wenn wir aber im Licht leben, wie er im Licht ist, haben wir Gemeinschaft miteinander, und das Blut seines Sohnes Jesus reinigt uns von aller Sünde.",
+        "text_neu": "Gott ist Licht, und keine Finsternis ist in ihm. Wenn wir aber im Licht wandeln, wie er im Licht ist, haben wir Gemeinschaft miteinander, und das Blut seines Sohnes Jesus reinigt uns von aller Sünde.",
+        "text_lat": "Deus lux est et ténebræ in eo non sunt ullæ. Si in luce ambulémus, sicut ipse est in luce, communiónem habémus ad ínvicem, et sanguis Iesu Fílii eius mundat nos ab omni peccáto."
+      }
+    ]
+  },
+  "weihn-4-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "45,22–24",
+        "text": "Wendet euch mir zu und lasst euch erretten, ihr Menschen aus den fernsten Ländern der Erde; denn ich bin Gott, und sonst niemand. Ich habe bei mir selbst geschworen, und mein Mund hat die Wahrheit gesprochen, es ist ein unwiderrufliches Wort: Vor mir wird jedes Knie sich beugen, und jede Zunge wird bei mir schwören: Nur beim Herrn – sagt man von mir – gibt es Rettung und Schutz. Beschämt kommen alle zu ihm, die sich ihm widersetzten.",
+        "text_neu": "Wendet euch mir zu und lasst euch erretten, alle Enden der Erde, denn ich bin Gott und sonst niemand! Ich habe bei mir selbst geschworen: Aus meinem Mund ist Gerechtigkeit hervorgegangen, ein unwiderrufliches Wort: Vor mir wird jedes Knie sich beugen, und jede Zunge wird schwören: Nur beim HERRN – sagt man von mir – sind Heilstaten und Stärke. Beschämt kommen alle zu ihm, die gegen ihn entbrennen.",
+        "text_lat": "Convertímini ad me et salvi éritis, omnes fines terræ, quia ego Deus, et non est álius. In memetípso iurávi: Egréssa est de ore meo iustítia, verbum, quod non revertétur; quia mihi curvábitur omne genu, et iurábit omnis lingua."
+      }
+    ]
+  },
+  "weihn-4-non": {
+    "les_selector": [
+      {
+        "buch": "›Sach",
+        "stelle": "8,7b–8",
+        "text": "Seht, ich werde mein Volk befreien aus dem Land des Sonnenaufgangs und aus dem Land des Sonnenuntergangs. Ich werde sie heimbringen und sie werden in Jerusalem wohnen. Sie werden mein Volk sein und ich werde ihr Gott sein, unwandelbar und treu.",
+        "text_neu": "Seht, ich befreie mein Volk aus dem Land des Sonnenaufgangs und aus dem Land des Sonnenuntergangs. Ich werde sie heimbringen und sie werden in der Mitte Jerusalems wohnen. Sie werden mir Volk sein und ich werde ihnen Gott sein in Treue und in Gerechtigkeit.",
+        "text_lat": "Ecce ego salvábo pópulum meum de terra oriéntis et de terra occásus solis: et addúcam eos, et habitábunt in médio Ierúsalem; et erunt mihi in pópulum, et ego ero eis in Deum in veritáte et iustítia."
+      }
+    ]
+  },
+  "weihn-4-sext": {
+    "les_selector": [
+      {
+        "buch": "›Jer",
+        "stelle": "31,11–12",
+        "text": "Der Herr erlöst Jakob und befreit ihn aus der Hand des Stärkeren. Sie kommen und jubeln auf Zions Höhe, sie strahlen vor Freude über die Gaben des Herrn, über Korn, Wein und Öl, über Lämmer und Rinder. Sie werden wie ein bewässerter Garten sein und nie mehr verschmachten.",
+        "text_neu": "Der HERR hat Jakob losgekauft und ihn erlöst aus der Hand des Stärkeren. Sie kommen und jubeln auf Zions Höhe, sie strahlen vor Freude über die Wohltaten des HERRN, über Korn, Wein und Öl, über Lämmer und Rinder. Sie werden wie ein bewässerter Garten sein und nie mehr verschmachten.",
+        "text_lat": "Redémit Dóminus Iacob et liberávit eum de manu potentióris. Et vénient et laudábunt in monte Sion et cónfluent ad bona Dómini."
+      }
+    ]
+  },
+  "weihn-4-terz": {
+    "les_selector": [
+      {
+        "buch": "›Jer",
+        "stelle": "31,7b–8a",
+        "text": "Jubelt Jakob voll Freude zu und jauchzt über das Haupt der Völker! Verkündet, lobsingt und sagt: Der Herr hat sein Volk gerettet, den Rest Israels. Seht, ich bringe sie heim aus dem Nordland und sammle sie von den Enden der Erde.",
+        "text_neu": "Jubelt Jakob voll Freude zu und jauchzt über das Haupt der Völker! Verkündet, lobsingt und sagt: Rette, HERR, dein Volk, den Rest Israels! Siehe, ich bringe sie heim aus dem Nordland und sammle sie von den Enden der Erde.",
+        "text_lat": "Exsultáte in lætítia propter Iacob et hinníte cápiti géntium; personáte, cánite et dícite: „Salva, Dómine, pópulum tuum, relíquias Israel.“ Ecce ego addúcam eos de terra aquilónis et congregábo eos ab extrémis terræ."
+      }
+    ]
+  },
+  "weihn-4-vesper": {
+    "les_selector": [
+      {
+        "buch": "›Röm",
+        "stelle": "8,3b–4",
+        "text": "Gott sandte seinen Sohn in der Gestalt des Fleisches, das unter der Macht der Sünde steht, zur Sühne für die Sünde, um an diesem Fleisch die Sünde zu verurteilen; dies tat er, damit die Forderung des Gesetzes durch uns erfüllt werde, die wir nicht nach dem Fleisch, sondern nach dem Geist leben.",
+        "text_neu": "Gott sandte seinen Sohn in der Gestalt des Fleisches, das unter der Macht der Sünde steht, wegen der Sünde, um die Sünde im Fleisch zu verurteilen; dies tat er, damit die Forderung des Gesetzes durch uns erfüllt werde, die wir nicht nach dem Fleisch, sondern nach dem Geist leben.",
+        "text_lat": "Deus Fílium suum mittens in similitúdine carnis peccáti et pro peccáto, damnávit peccátum in carne, ut iustítia legis implerétur in nobis, qui non secúndum carnem ambulámus, sed secúndum Spíritum."
+      }
+    ]
+  },
+  "weihn-5-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Weish",
+        "stelle": "7,26–27",
+        "text": "Die Weisheit ist der Widerschein des ewigen Lichts, der ungetrübte Spiegel von Gottes Kraft, das Bild seiner Vollkommenheit. Sie ist nur eine, und vermag doch alles; ohne sich zu ändern, erneuert sie alles. Von Geschlecht zu Geschlecht tritt sie in heilige Seelen ein und schafft Freunde Gottes und Propheten.",
+        "text_neu": "Die Weisheit ist der Widerschein des ewigen Lichts, der ungetrübte Spiegel von Gottes Kraft, das Bild seiner Güte. Sie ist nur eine, und vermag doch alles; ohne sich zu ändern, erneuert sie alles. Von Geschlecht zu Geschlecht tritt sie in heilige Seelen ein und schafft Freunde Gottes und Propheten.",
+        "text_lat": "Candor lucis ætérnæ est Sapiéntia et spéculum sine mácula Dei poténtiæ et imágo bonitátis illíus. Et, cum sit una, ómnia potest; et in se pérmanens ómnia ínnovat, et per generatiónes in ánimas sanctas se tránsferens amícos Dei et prophétas constítuit."
+      }
+    ]
+  },
+  "weihn-5-non": {
+    "les_selector": [
+      {
+        "buch": "›Mi",
+        "stelle": "2,12",
+        "text": "Ich werde ganz Jakob versammeln, den Rest von Israel will ich vereinen. Ich führe sie zusammen wie die Schafe im Pferch, wie die Herde mitten auf der Weide – eine wogende Menschenmenge.",
+        "text_neu": "Sammeln, ja sammeln werde ich dich, Jakob, insgesamt. Zusammenbringen, ja zusammenbringen werde ich den Rest von Israel. Ich führe sie zusammen wie die Schafe im Pferch, wie die Herde mitten auf der Weide – eine tosende Menschenmenge.",
+        "text_lat": "Congregatióne congregábo, Iacob, totum te; in unum condúcam relíquias Israel, páriter ponam illum quasi gregem in ovíli, quasi pecus in médio páscuæ."
+      }
+    ]
+  },
+  "weihn-5-sext": {
+    "les_selector": [
+      {
+        "buch": "›Ez",
+        "stelle": "34,11–12",
+        "text": "Ich will meine Schafe selber suchen und mich selber um sie kümmern. Wie ein Hirt sich um die Tiere seiner Herde kümmert, die sich verirrt haben, so kümmere ich mich um meine Schafe und hole sie zurück von all den Orten, wohin sie sich am dunklen, düsteren Tag zerstreut haben.",
+        "text_neu": "Siehe, ich selbst bin es, ich will nach meinen Schafen fragen und mich um sie kümmern. Wie ein Hirt sich um seine Herde kümmert an dem Tag, an dem er inmitten seiner Schafe ist, die sich verirrt haben, so werde ich mich um meine Schafe kümmern, und ich werde sie retten aus all den Orten, wohin sie sich am Tag des Gewölks und des Wolkendunkels zerstreut haben.",
+        "text_lat": "Ecce ego ipse requíram oves meas et visitábo eas. Sicut vísitat pastor gregem suum in die, quando fúerit in médio óvium suárum dissipatárum, sic visitábo oves meas et liberábo eas de ómnibus locis, in quibus dispérsæ fúerant."
+      }
+    ]
+  },
+  "weihn-5-terz": {
+    "les_selector": [
+      {
+        "buch": "›Ez",
+        "stelle": "20,41–42a",
+        "text": "Beim Aufsteigen des Dufts eurer Opfer will ich euch gnädig annehmen. Wenn ich euch aus den Völkern herausführe und aus den Ländern sammle, in die ihr zerstreut seid, werde ich mich vor den Augen der Völker an euch als heilig erweisen. Ihr sollt erkennen, dass ich der Herr bin.",
+        "text_neu": "Beim beruhigenden Duft werde ich euch gnädig annehmen, wenn ich euch aus den Völkern herausführe. Ich werde euch aus den Ländern sammeln, in die ihr zerstreut seid, und ich werde mich vor den Augen der Völker durch euch als heilig erweisen. Ihr sollt erkennen, dass ich der HERR bin.",
+        "text_lat": "In odórem suavitátis suscípiam vos, cum edúxero vos de pópulis et congregávero vos de terris, in quas dispérsi estis, et sanctificábor in vobis in óculis natiónum. Et sciétis quia ego Dóminus."
+      }
+    ]
+  },
+  "weihn-5-vesper": {
+    "les_selector": [
+      {
+        "buch": "›1°Joh",
+        "stelle": "5,20",
+        "text": "Wir wissen: Der Sohn Gottes ist gekommen und er hat uns Einsicht geschenkt, damit wir den Wahren erkennen. Und wir sind in diesem Wahren, in seinem Sohn Jesus Christus. Er°ist der wahre Gott und ewiges Leben.",
+        "text_neu": "x",
+        "text_lat": "Scimus quóniam Fílius Dei venit, et dedit nobis sensum, ut cognoscámus eum, qui verus est; et sumus in eo qui verus est, in Fílio eius Iesu Christo. Hic est qui verus est, Deus et vita ætérna."
+      }
+    ]
+  },
+  "weihn-6-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "61,1–2a",
+        "text": "Der Geist Gottes, des Herrn, ruht auf mir, denn der Herr hat mich gesalbt. Er°hat mich gesandt, damit ich den Armen eine frohe Botschaft bringe und alle heile, deren Herz zerbrochen ist, damit ich die Entlassung der Gefangenen verkünde und die Befreiung der Gefesselten, damit ich ein Jahr der Gnade des Herrn ausrufe.",
+        "text_neu": "Der Geist GOTTES, des Herrn, ruht auf mir. Denn der HERR hat mich gesalbt; er hat mich gesandt, um den Armen frohe Botschaft zu bringen, um die zu heilen, die gebrochenen Herzens sind, um den Gefangenen Freilassung auszurufen und den Gefesselten Befreiung, um ein Gnadenjahr des HERRN auszurufen.",
+        "text_lat": "Spíritus Dómini Dei super me, eo quod únxerit Dóminus me; ad annuntiándum læta mansuétis misit me, ut medérer contrítis corde et prædicárem captívis liberatiónem et clausis apertiónem; ut prædicárem annum placábilem Dómino."
+      }
+    ]
+  },
+  "weihn-6-non": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "49,6",
+        "text": "Der Herr sagte zu mir: Es°ist zu wenig, dass du mein Knecht bist, nur um die Stämme Jakobs wieder aufzurichten und die Verschonten Israels heimzuführen. Ich mache dich zum Licht für die Völker; damit mein Heil bis an das Ende der Erde reicht.",
+        "text_neu": "Der HERR sagte zu mir: Es ist zu wenig, dass du mein Knecht bist, nur um die Stämme Jakobs wieder aufzurichten und die Verschonten Israels heimzuführen. Ich mache dich zum Licht der Nationen, damit mein Heil bis an das Ende der Erde reicht.",
+        "text_lat": "Dixit mihi Dóminus: «Parum est ut sis mihi servus ad suscitándas tribus Iacob et relíquias Israel reducéndas: dabo te in lucem géntium, ut sit salus mea usque ad extrémum terræ»."
+      }
+    ]
+  },
+  "weihn-6-sext": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "42,1",
+        "text": "Seht, das ist mein Knecht, den ich stütze; das ist mein Erwählter, an ihm finde ich Gefallen. Ich habe meinen Geist auf ihn gelegt, er bringt den Völkern das Recht.",
+        "text_neu": "Siehe, das ist mein Knecht, den ich stütze; das ist mein Erwählter, an ihm finde ich Gefallen. Ich habe meinen Geist auf ihn gelegt, er bringt den Nationen das Recht.",
+        "text_lat": "Ecce servus meus, suscípiam eum; eléctus meus, cómplacet sibi in illo ánima mea; dedi spíritum meum super eum, iudícium géntibus próferet."
+      }
+    ]
+  },
+  "weihn-6-terz": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "11,1–2",
+        "text": "Aus dem Baumstumpf Isais wächst ein Reis hervor, ein junger Trieb aus seinen Wurzeln bringt Frucht. Der Geist des Herrn lässt sich nieder auf ihm: der Geist der Weisheit und der Einsicht, der Geist des Rates und der Stärke, der Geist der Erkenntnis und der Gottesfurcht.",
+        "text_neu": "Aus dem Baumstumpf Isais wächst ein Reis hervor, ein junger Trieb aus seinen Wurzeln bringt Frucht. Der Geist des Herrn ruht auf ihm: der Geist der Weisheit und der Einsicht, der Geist des Rates und der Stärke, der Geist der Erkenntnis und der Furcht des HERRN.",
+        "text_lat": "Egrediétur virga de stirpe Iesse, et flos de radíce eius ascéndet; et requiéscet super eum spíritus Dómini: spíritus sapiéntiæ et intelléctus, spíritus consílii et fortitúdinis, spíritus sciéntiæ et timóris Dómini; et delíciæ eius in timóre Dómini."
+      }
+    ]
+  },
+  "weihn-6-vesper": {
+    "les_selector": [
+      {
+        "buch": "›Apg",
+        "stelle": "10,37–38",
+        "text": "Ihr wisst, was im ganzen Land der Juden geschehen ist, angefangen in Galiläa, nach der Taufe, die Johannes verkündet hat: wie Gott Jesus von Nazaret gesalbt hat mit dem Heiligen Geist und mit Kraft, wie dieser umherzog, Gutes tat und alle heilte, die in der Gewalt des Teufels waren; denn Gott war mit ihm.",
+        "text_neu": "x",
+        "text_lat": "Vos scitis quod factum est verbum per univérsam Iudǽam incípiens a Galilǽa post baptísmum, quod prædicávit Ioánnes: Iesum a Názareth, quómodo unxit eum Deus Spíritu Sancto et virtúte, qui pertransívit benefaciéndo et sanándo omnes oppréssos a Diábolo, quóniam Deus erat cum illo."
+      }
+    ]
+  },
+  "weihn-7-laudes": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "9,5",
+        "text": "Ein Kind ist uns geboren, ein Sohn ist uns geschenkt. Die Herrschaft liegt auf seiner Schulter; man nennt ihn Wunderbarer Ratgeber, Starker Gott, Vater in Ewigkeit, Fürst des Friedens.",
+        "text_neu": "Ein Kind wurde uns geboren, ein Sohn wurde uns geschenkt. Die Herrschaft wurde auf seine Schulter gelegt. Man rief seinen Namen aus: Wunderbarer Ratgeber, Starker Gott, Vater in Ewigkeit, Fürst des Friedens.",
+        "text_lat": "Párvulus natus est nobis, fílius datus est nobis; et factus est principátus super úmerum eius; et vocábitur nomen eius admirábilis Consiliárius, Deus fortis, Pater æternitátis, Princeps pacis."
+      }
+    ]
+  },
+  "weihn-7-non": {
+    "les_selector": [
+      {
+        "buch": "›Tob",
+        "stelle": "14,8–9°Vg",
+        "text": "Die Heiden werden ihre Götzen verlassen, nach Jerusalem kommen und dort wohnen. Alle Könige der Erde werden sich dort freuen und niederfallen vor dem König von Israel.",
+        "text_neu": "x",
+        "text_lat": "Et omnes natiónes in tota terra converténtur et timébunt Deum vere et relínquent omnes idóla sua. Et benedícent Deo ætérno in iustítia. Omnes fílii Israel, qui liberabúntur in diébus illis, mémores Dei in veritáte, colligéntur et vénient in Ierúsalem. Et gaudébunt, qui díligunt Deum in veritáte."
+      }
+    ]
+  },
+  "weihn-7-sext": {
+    "les_selector": [
+      {
+        "buch": "›Jes",
+        "stelle": "12,5–6",
+        "text": "Preist den Herrn, denn herrliche Taten hat er vollbracht; auf der ganzen Erde soll man es wissen. Jauchzt und jubelt, ihr Bewohner von Zion; denn groß ist in eurer Mitte der Heilige Israels.",
+        "text_neu": "Singt dem HERRN, denn Überragendes hat er vollbracht; bekannt gemacht sei dies auf der ganzen Erde. Jauchzt und jubelt, ihr Bewohner Zions; denn groß ist in eurer Mitte der Heilige Israels.",
+        "text_lat": "Cantáte Dómino, quóniam magnífice fecit; notum sit hoc in univérsa terra. Exsúlta et lauda, quæ hábitas in Sion, quia magnus in médio tui Sanctus Israel."
+      }
+    ]
+  },
+  "weihn-7-terz": {
+    "les_selector": [
+      {
+        "buch": "›Dtn",
+        "stelle": "4,7",
+        "text": "Welche große Nation hätte Götter, die ihr so nah sind, wie Jahwe, unser Gott, uns nah ist, wo immer wir ihn anrufen?",
+        "text_neu": "Welche große Nation hätte Götter, die ihr so nah sind, wie der HERR, unser Gott, uns nah ist, wo immer wir ihn anrufen?",
+        "text_lat": "Quæ est ália nátio tam grandis, quæ hábeat deos appropinquántes sibi, sicut Dóminus Deus noster adest cunctis obsecratiónibus nostris?"
+      }
+    ]
+  },
+  "weihn-7-vesper": {
+    "les_selector": [
+      {
+        "buch": "›2°Petr",
+        "stelle": "1,3–4",
+        "text": "Alles, was für unser Leben und unsere Frömmigkeit gut ist, hat Gottes Macht uns geschenkt; sie hat uns den erkennen lassen, der uns durch seine Herrlichkeit und Kraft berufen hat. Durch sie wurden uns die kostbaren und überaus großen Verheißungen geschenkt, damit ihr der verderblichen Begierde, die in der Welt herrscht, entflieht und an der göttlichen Natur Anteil erhaltet.",
+        "text_neu": "Alles, was für unser Leben und unsere Frömmigkeit gut ist, hat seine göttliche Macht uns geschenkt; sie hat uns den erkennen lassen, der uns durch seine Herrlichkeit und Kraft berufen hat. Durch sie sind uns die kostbaren und überaus großen Verheißungen geschenkt, damit ihr durch diese Anteil an der göttlichen Natur erhaltet und dem Verderben entflieht, das durch die Begierde in der Welt herrscht.",
+        "text_lat": "Christus ómnia nobis divínæ virtútis suæ ad vitam et pietátem donávit per cognitiónem eius, qui vocávit nos própria glória et virtúte, per quæ pretiósa et máxima nobis promíssa donáta sunt, ut per hæc efficiámini divínæ consórtes natúræ, fugiéntes eam, quæ in mundo est in concupiscéntia, corruptiónem."
       }
     ]
   }

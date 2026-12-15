@@ -19,8 +19,8 @@ import { references } from './data/references.js';
 import { lectionaryYear } from './office.js';
 import { getCelebratedSaint } from './header.js';
 import { localCelebrationOn } from './data/localCelebrations.js';
-import { calendarMasses } from './data/masses.js';
 import { missalBox } from './missalBox.js';
+import { dayMargin } from './outputText.js';
 
 /** Welche Angabe aus dem Kalender gilt: 'alternatives', 'commemoration' oder null */
 export function alternativesKind(frame) {
@@ -50,6 +50,8 @@ export function sundayCycle(frame) {
 export function resolveReferences(text, frame) {
     return text.replace(/\{([\wÄÖÜäöüß]+)\}/g, (all, name) => {
         if (name === 'Lj_So') return sundayCycle(frame);
+        // Marginalie mit dem Tag im Monat (Prüfstelle für die Endredaktion)
+        if (name === 'Marg_Tag') return dayMargin(frame);
         // Kasten mit Messbuch, Lektionar und Perikopen (missalBox.js)
         if (name.startsWith('Ms_')) {
             const box = missalBox(name.slice(3), frame);
@@ -200,6 +202,17 @@ export function getAlternatives(frame, options = {}) {
     return [calendarPart, motherOfChurchPermission(frame) === 2 ? motherOfChurchVotive(frame, false) : '', votive, rogationMass(frame), marianSaturday(frame, options)];
 }
 
+/**
+ * Kommemoration in der Weihnachtsoktav (29. und 31.12., nicht am Sonntag = Fest der Heiligen
+ * Familie): eigene Zeile nach dem Titel (in Excel im Titel, Res_Titel)
+ * @param {object} frame  Tagesgerüst
+ * @returns {string}
+ */
+export function getOctaveCommemoration(frame) {
+    const text = optionalMemorials[frame.date.slice(5)]?.octave;
+    return text && frame.liturgicalInfo.dayOfWeek !== 0 ? resolveReferences(text, frame) : '';
+}
+
 /** Bitttage: Montag bis Mittwoch vor Christi Himmelfahrt (Excel Kj_Rang B) */
 export const isRogationDay = ({ season, week, dayOfWeek }) => season === 'o' && week === 6 && dayOfWeek >= 1 && dayOfWeek <= 3;
 
@@ -209,15 +222,13 @@ const ROGATION_MASS = (ggf) => `^pv^tOder ${ggf}^fBittmesse^n`;
  * Bittmesse an den Bitttagen (Messe in besonderen Anliegen, wie die Votivmessen um den ersten
  * Freitag): von einer Feier ab gebotenem Gedenktag ausgeschlossen; am gebotenen Gedenktag bei
  * besonderer pastoraler Dringlichkeit „ggf.“ erlaubt (dann nach der Messzeile, s.
- * getVotiveAfterMass; Präzisierung gegenüber Excel). Als eigene Alternative steht sie, wenn auch
- * ein nichtgebotener Gedenktag wählbar ist; sonst in der Messzeile („Ms vom Tag oder vom Bitttag“).
- * In Excel stand die Zeile am Anfang der Messe (Kal Messe).
+ * getVotiveAfterMass; Präzisierung gegenüber Excel). Sonst steht sie an jedem Bitttag als eigene
+ * Alternative. In Excel stand die Zeile am Anfang der Messe (Kal Messe), wenn auch ein nichtgebotener
+ * Gedenktag wählbar ist, sonst am Ende des Titels (Kombi U, in ^o> … ^0o>).
  */
 function rogationMass(frame) {
     if (!isRogationDay(frame.liturgicalInfo) || celebratedRank(frame) >= 2) return '';
-    const entry = calendarMasses[frame.date.slice(5)];
-    const withOption = alternativesKind(frame) === 'alternatives' && (entry?.option || entry?.addition);
-    return withOption ? ROGATION_MASS('') : '';
+    return ROGATION_MASS('');
 }
 
 /**

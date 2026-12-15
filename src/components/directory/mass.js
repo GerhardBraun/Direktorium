@@ -18,11 +18,13 @@
 
 import { getDayFrame, daySources } from './dayFrame.js';
 import { churchYearMasses, weekdayChoices, calendarMasses } from './data/masses.js';
-import { chrismMassWeekday } from './data/dioceseDates.js';
+import { chrismMassDay } from './data/yearData.js';
 import { monthDays } from './data/monthDays.js';
 import { saints } from './data/saints.js';
 import { churchYearKey, getCelebratedSaint } from './header.js';
 import { sundayCycle, alternativesKind, votiveMassPermission, firstFridayExemption, resolveReferences, getVotiveAfterMass, getAlternatives, isRogationDay } from './alternatives.js';
+import { renderNotes } from './notes.js';
+import { EASTER_DAY_NOTES } from './data/references.js';
 import { getOfficeParts, memorialDetail } from './office.js';
 
 const addDays = (date, n) => {
@@ -149,7 +151,8 @@ const CHURCH_YEAR_RULES = {
     'q-6-0': 'r^t^fFeier des Einzugs Christi in Jerusalem^n, ^oePalmweihe, Evangelium ({Perik_Palm}) ^oeund Palmprozession oder feierl. oder einf. Einzug^pr^t^fMs eig^n°(nach Prozession oder feierlichem Einzug folgt das Tg), ^oePassion, Cr, eig°Präf, FSS:°^<MBO°14^_16,°^<MBI°226°bzw.°^<MBkl°540',
     'q-6-4': '{Messe_Gründ}',
     'q-6-5': '{Messe_Karfr}',
-    'o-1-0': '{Messe_ONacht}^o1{Hinw_Otag}^0o1{Messe_OTag}',
+    // Hinweise zum Ostertag (nur im Druck) zwischen Osternacht und Tagesmesse, nummeriert
+    'o-1-0': () => `{Messe_ONacht}^o1^bx^h${renderNotes(EASTER_DAY_NOTES, 'print', { heading: 'Hinweise^o+ zum Ostertag^0o+' })}^0o1{Messe_OTag}`,
     'o-7-0': 'w^tMs eig, Gl,°Cr, Oster- oder HifPräf, FSS:°^<MB°542 oder°544, Entlassungsruf:°^<MB°531',
     pentecostMonday: '{Messe_PfMo}',
     trinity: 'w^t^fMs eig^n (^<MB°250), Gl,°Cr, eig°Präf, FSS:°^<MB°552 – LL°und°Ev:°{ML_Dreif}^l^oe^f2.°Vp°vom°H^n°–°^f2.°Kp°vom°So^n',
@@ -183,7 +186,7 @@ function churchYearMass(frame, options) {
     }
     if (dayOfWeek === 0 && season === 'o') return 'w^t^fMs eig^n, Gl,°Cr, OsterPräf, FSS:°^<MB°542, Entlassungsruf:°^<MB°531';
     if (season === 'q' && week === 6 && dayOfWeek <= 3) {
-        return 'v^t^fMs eig^n, LeidPräf II oder KreuzPräf' + (dayOfWeek === chrismMassWeekday(frame.date.slice(0, 4)) ? '{Chrisam_Messe}' : '');
+        return 'v^t^fMs eig^n, LeidPräf II oder KreuzPräf' + (dayOfWeek === chrismMassDay(Number(frame.date.slice(0, 4))) ? '{Chrisam_Messe}' : '');
     }
     if (season === 'q') return week === 5 ? 'v^t^fMs eig^n, LeidPräf°I°oder°KreuzPräf' : 'v^t^fMs eig^n, FastPräf';
     if (season === 'a' || season === 'o') return weekdayMass(frame, options);
