@@ -2,85 +2,136 @@
 // Druckfassung (Feld Dir_Name in Kalender_BuM bzw. Kalender), z. B.
 //   „^fHl. Pontianus^n, Pp, ^fund hl.°Hippolyt^n, Pr, Märtt“
 // Die Druckfassung enthält Name(n) und Beschreibung unzerlegt; die fetten Teile sind die Namen.
+// Eckige Klammern markieren eine Abkürzung im Druck: „Ehrw[ürdige]“ steht im Druck als „Ehrw.“,
+// in den Ableitungen, in App und ICS ausgeschrieben („Ehrwürdige“).
 //
 // Abgeleitet werden:
-//   saintButton       Button der App („Hl. Pontianus und hl. Hippolyt“)
-//   saintGenitive     Name mit Artikel für Hinweise („des hl. Pontianus und hl. Hippolyt“)
-//   commemorationLine Kommemoration in der Fastenzeit („n. B. Komm des ^fhl. …^n, Pp, oder der …“)
+//   saintButton       Button der App („Hll. Pontianus und Hippolyt“)
+//   saintGenitive     Name mit Artikel für Hinweise („der hll. Pontianus und Hippolyt“)
+//   commemorationLine Kommemoration („n. B. Komm des ^fhl. Valentin^n, Bi, Märt, oder der …“)
 //   cancellationNote  Hinweis „… entfällt / entfallen in diesem Jahr“, auch für mehrere Feiern
 //
 // Eine Feier wird hier beschrieben als { dirName, genitive, dirGenitive, canonI, rank }:
 //   dirName   Druckfassung (Dir_Name)
 //   genitive  Genitiv aus Kalender_BuM/Kalender („des heiligen Valentin“): liefert den Artikel
 //   dirGenitive  Genitiv fürs Direktorium, nur wo er sich nicht ableiten lässt (Dir_Genitiv:
-//             „Unserer Lieben Frau in Lourdes“, „des hl. Josef des Arbeiters“)
+//             „des hl. Josef des Arbeiters“, „der Unschuldigen Kinder“)
 //   canonI    im Römischen Messkanon genannt (Hg_I: „n.B. Hg I“)
 //   rank      'Hochfest' | 'Fest' | 'Gedenktag'
 
 const lcfirst = (s) => s.charAt(0).toLowerCase() + s.slice(1);
 const ucfirst = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
+/** Abkürzungen ausschreiben: „Ehrw[ürdige]“ → „Ehrwürdige“ */
+export const expandAbbreviations = (s) => s.replace(/\[([^\]]*)\]/g, '$1');
+/** Abkürzungen für den Druck: „Ehrw[ürdige]“ → „Ehrw.“ */
+export const printAbbreviations = (s) => s.replace(/\[[^\]]*\]/g, '.');
+
+// Ehrentitel in Fettdruck („Patrone Europas“, „2. Apostel der Deutschen“) gehören nicht zum Namen
+const TITLE = /^(Haupt|Zweit)?[Pp]atron(in|e)?\b|^\d+\.\s*Apostel|^Apostel der|^Gründerabt\b/;
+// Herrscher-Beschreibung „Königin von Portugal“: bei einer einzelnen Feier wird daraus der
+// Namenszusatz „von Portugal“
+const RULER = /^,[ °]*(?:König(?:in)?|Kaiser(?:in)?|Markgraf|Markgräfin|Herzog(?:in)?|Fürst(?:in)?)[ °]+(von[ °][^,]+)/;
+
+/** fette Teile der Druckfassung (ohne Ehrentitel), mit dem Text jeweils danach */
+function nameMatches(dirName) {
+    return [...expandAbbreviations(dirName).replace(/\^q[fh]/g, '^f').matchAll(/\^f(.*?)\^n([^^]*)/g)]
+        .filter((m, i) => i === 0 || !TITLE.test(m[1].replace(/°/g, ' ')));
+}
+
+/** „hl. A und hl. B“, „hl. A, hl. B und hl. C“ → „hll. A und B“ bzw. „hll. A, B und C“ */
+const contractGroup = (name) => (/^hl\. .+(, | und )hl\. /.test(name)
+    ? `hll. ${name.slice(4).replace(/(, | und )hl\. /g, '$1')}` : name);
+
 /**
- * Die fetten Teile der Druckfassung (die Namen) mit den Verbindungen dazwischen: „und“, wenn
- * der Text zwischen zwei Namen ein „und“ enthält (bzw. der folgende Name mit „und“ beginnt),
- * sonst ein Komma. Klammern („(von Lisieux)“, „(Pater Pio)“) entfallen, ° wird Leerzeichen.
+ * Die Namen der Druckfassung mit den Verbindungen dazwischen: „und“, wenn der Text zwischen zwei
+ * Namen ein „und“ enthält (bzw. der folgende Name mit „und“ beginnt), ein Leerzeichen, wenn
+ * zwischen ihnen nur eine Klammer steht („Louis und Marie Zelie (…) Martin“), sonst ein Komma.
+ * Klammern („(von Lisieux)“, „(Pater Pio)“) entfallen, ° wird Leerzeichen, „u.“ wird „und“.
+ * Bei einem einzelnen Namen wird „Königin von Portugal“ zum Namenszusatz „von Portugal“.
  */
 export function saintNameParts(dirName) {
-    // ^qf/^qh (Fest/Hochfest-Auszeichnung) wie ^f
-    // Ehrentitel in Fettdruck („Patrone Europas“, „2. Apostel der Deutschen“) gehören nicht zum Namen
-    const TITLE = /^(Haupt|Zweit)?[Pp]atron(in|e)?\b|^\d+\.\s*Apostel|^Apostel der/;
-    const parts = [...dirName.replace(/\^q[fh]/g, '^f').matchAll(/\^f(.*?)\^n([^^]*)/g)]
-        .filter((m, i) => i === 0 || !TITLE.test(m[1].replace(/°/g, ' ')));
+    const parts = nameMatches(dirName);
+    const plain = (s) => s.replace(/°/g, ' ');
     let text = '';
     parts.forEach((m, i) => {
         const name = m[1];
         if (i > 0) {
-            const between = parts[i - 1][2];
-            if (/^und\b/.test(name.replace(/°/g, ' '))) text += ' ';
-            else text += /\bund\b/.test(between.replace(/°/g, ' ')) ? ' und ' : ', ';
+            const between = plain(parts[i - 1][2]).replace(/\([^)]*\)/g, '');
+            // enthält der folgende Name selbst „und“ („Paulus Chong Hasang und Gefährten“): Komma
+            if (/^und\b/.test(plain(name)) || !between.trim()) text += ' ';
+            else text += /\bund\b/.test(between) && !/\sund\s/.test(plain(name)) ? ' und ' : ', ';
         }
-        text += name;
+        text += name.replace(/,\s*$/, '');
     });
-    return text.replace(/°/g, ' ').replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+    if (parts.length === 1) {
+        const ruler = parts[0][2].match(RULER);
+        if (ruler) text += ` ${ruler[1]}`;
+    }
+    return plain(text).replace(/\bu\.\s/g, 'und ').replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
 }
 
-/** Button der App */
-export const saintButton = (dirName) => ucfirst(saintNameParts(dirName));
+/** Button der App; Gruppen zusammengefasst („Hll. Knud, Erich und Olaf“) */
+export const saintButton = (dirName) => ucfirst(contractGroup(lcfirst(saintNameParts(dirName))));
 
-/** Artikel aus dem Genitiv („des heiligen …“ → „des“); ohne Artikel z. B. bei Marienfeiern */
+/** Artikel aus dem Genitiv („des heiligen …“ → „des“) */
 export const genitiveArticle = (genitive = '') => genitive.match(/^(des|der)\b/)?.[1] ?? '';
 
 /**
- * Name mit Artikel für Hinweise, z. B. „des hl. Valentin“, „der hll. Timotheus und Titus“
- * (mehrere „hl.“ werden zu „hll.“ zusammengezogen; dann Artikel „der“). Namen ohne „hl./sel.“
- * („Unsere Liebe Frau in Lourdes“, „Bekehrung des hl. Apostels Paulus“) brauchen den Genitiv
- * aus den Daten; fehlt er, steht der Name ohne Artikel.
+ * Name mit Artikel für Hinweise und Kommemoration:
+ * - Heilige: „des hl. Valentin“, „der hl. Agnes“, „der hll. Timotheus und Titus“ (mehrere „hl.“
+ *   werden zu „hll.“ zusammengezogen, dann Artikel „der“); der Artikel kommt aus dem Genitiv der
+ *   Daten (des/der), sonst „des“.
+ * - andere Feiern: Artikel „der“ („der Bekehrung …“, „der Kathedra Petri“, „Weihetag“ → „der
+ *   Weihe …“, „Heilige Schutzengel“ → „der hll. Schutzengel“); kein Artikel, wo schon ein Attribut
+ *   oder Genitivattribut vorausgeht („Unserer Lieben Frau …“, „Mariä Geburt“, „Maria Königin“).
+ * Wo das nicht trägt (Deklination: „des hl. Josef des Arbeiters“), steht Dir_Genitiv in den Daten.
  */
 export function saintGenitive({ dirName, genitive, dirGenitive }) {
     if (dirGenitive) return dirGenitive;
-    let name = saintNameParts(dirName);
-    if (!/^(hl|hll|sel)\.\s/i.test(name)) return genitive || name;
-    name = lcfirst(name);
-    // „hl. A und hl. B“, „hl. A, hl. B und hl. C“ → „hll. A und B“ bzw. „hll. A, B und C“
-    if (/^hl\. .+(, | und )hl\. /.test(name)) name = `hll. ${name.slice(4).replace(/(, | und )hl\. /g, '$1')}`;
-    const article = name.startsWith('hll.') ? 'der' : genitiveArticle(genitive) || 'des';
-    return `${article} ${name}`;
+    const name = saintNameParts(dirName);
+    if (/^(hl|hll|sel|sll)\.\s/i.test(name)) {
+        let n = contractGroup(lcfirst(name));
+        const article = n.startsWith('hll.') ? 'der' : genitiveArticle(genitive) || 'des';
+        // Beiname im Genitiv: „Gregor der Große“ → „des hl. Gregor des Großen“, „Ephräm der Syrer“
+        // → „… des Syrers“ (Adjektiv auf -e: +n, sonst +s); nicht bei Beschreibungen nach Komma („Maria, Hilfe der Christen“)
+        if (article === 'des' && !n.includes(',')) n = n.replace(/ der ([A-ZÄÖÜ][a-zäöüß]+)$/, (m, w) => ` des ${w}${w.endsWith('e') ? 'n' : 's'}`);
+        return `${article} ${n}`;
+    }
+    if (/^Unsere Liebe Frau\b/.test(name)) return name.replace(/^Unsere Liebe Frau/, 'Unserer Lieben Frau');
+    if (/^(Mariä|Mariae|Maria|Allerheiligen)(?=\s|,|$)/.test(name)) return name;
+    if (/^Heilige\s/.test(name)) return `der hll. ${name.replace(/^Heilige\s+/, '')}`;
+    return `der ${name.replace(/^Die\s+/, '').replace(/^Weihetag\b/, 'Weihe')}`;
 }
 
 /**
- * Kommemoration in der Fastenzeit: „^p^tn. B. Komm des ^fhl. A^n, Bi, oder der ^fhl. B^n, Jgfr“
- * (Druckfassung mit kleinem Anfangsbuchstaben; mehrere Heilige mit „oder“ verbunden)
+ * Kommemoration: „^p^tn. B. Komm des ^fhl. A^n, Bi, oder der ^fhl. B^n, Jgfr“. Der Name in der
+ * Form von saintGenitive (fett), danach die Beschreibung aus der Druckfassung; mehrere Heilige mit
+ * „oder“ verbunden. Bei Druckfassungen mit mehreren Namen (Gruppen, deren Beschreibungen sich
+ * abwechseln) bleibt die Druckfassung stehen, nur mit Artikel und kleinem Anfangsbuchstaben.
  */
 export function commemorationLine(celebrations) {
-    const parts = celebrations.map(({ dirName, genitive }) => {
-        const article = /^\^f?hll\./i.test(dirName) ? 'der' : genitiveArticle(genitive);
-        return `${article ? `${article} ` : ''}^f${lcfirst(dirName.replace(/^\^f/, ''))}`;
+    const parts = celebrations.map((c) => {
+        const matches = nameMatches(c.dirName);
+        const g = saintGenitive(c);
+        const [, article, name] = g.match(/^(?:(des|der) )?(.*)$/);
+        const art = article ? `${article} ` : '';
+        if (matches.length === 1 || c.dirGenitive) {
+            // Beschreibung nach dem (ersten) Namen; Herrscher-Beschreibung steckt schon im Namen
+            const rest = printAbbreviations(c.dirName).replace(/\^q[fh]/g, '^f').replace(/^.*?\^n/, '');
+            return `${art}^f${name}^n${matches.length === 1 ? rest.replace(RULER, '') : ''}`;
+        }
+        return `${art}^f${lcfirst(printAbbreviations(c.dirName).replace(/^\^f/, ''))}`;
     });
     return `^p^tn. B. Komm ${parts.join(', oder ')}`;
 }
 
-/** „A“, „A und B“, „A, B und C“ */
-const joinList = (items) => (items.length < 3 ? items.join(' und ') : `${items.slice(0, -1).join(', ')} und ${items.at(-1)}`);
+/** „A“, „A und B“, „A, B und C“; „sowie“ statt „und“, wenn ein Glied schon „und“ enthält */
+const joinList = (items) => {
+    // kein doppeltes „sowie“: enthält ein Glied schon „sowie“, außen wieder „und“
+    const and = items.length > 1 && !items.some((s) => /\bsowie\b/.test(s)) && items.some((s) => /\bund\b/.test(s)) ? 'sowie' : 'und';
+    return items.length < 3 ? items.join(` ${and} `) : `${items.slice(0, -1).join(', ')} ${and} ${items.at(-1)}`;
+};
 
 const RANK_WORD = {
     Hochfest: ['das', 'Hochfest', 'die', 'Hochfeste'],

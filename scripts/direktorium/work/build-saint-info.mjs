@@ -20,6 +20,7 @@ import { fileURLToPath } from 'url';
 import { optionalMemorials } from '../../../src/components/directory/data/optionalMemorials.js';
 import { saints } from '../../../src/components/directory/data/saints.js';
 import { calendarMasses } from '../../../src/components/directory/data/masses.js';
+import { decisions } from './decisions.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const sheets = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
@@ -203,6 +204,13 @@ for (const [mmdd, e] of Object.entries(calendarMasses)) {
     const [m, d] = mmdd.split('-').map(Number);
     const rec = [...records.values()].find((r) => ['AAA', 'Fulda'].includes(r.diocese) && r.month === m && r.day === d && r.source === 'oblig');
     if (rec) rec.Hg_I = 'x'; else unmatched.push(`${mmdd} Hg I: keine gebotene Feier`);
+}
+
+// 4. Entscheidungen aus den Entscheidungslisten (decisions.js)
+for (const [key, d] of Object.entries(decisions)) {
+    const rec = records.get(key);
+    if (!rec) { unmatched.push(`${key} Entscheidung: keine Feier`); continue; }
+    Object.assign(rec, d);
 }
 
 const list = [...records.values()].sort((a, b) => (a.sheet === b.sheet ? a.row - b.row : a.sheet.localeCompare(b.sheet)));
