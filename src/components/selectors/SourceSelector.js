@@ -5,6 +5,10 @@ import { useMemo, useEffect, useState } from "react";
 // Mit d1, d2 können Eigenfeiern VOR den denen des Regionalkalenders sortiert werden,
 // mit d11, d12 NACH denen des Regionalkalenders
 // mar ist nur für das Gedächtnis Mariens am Samstag
+
+// oblig im Diözesankalender verdrängt n-Sources, neben oblig im Regionalkalender können aber d-Sources stehen;
+// dpar entspricht einer oblig-Source im Diözesankalender, neben der auch n-Sources stehen können.
+
 // obligOnSunday: gebotener Gedenktag oder Fest, der vom Rang des Tages verdrängt wird
 // (v.a. am Sonntag); nur wählbar bei Feier als Hochfest (s. blockNotWtSources)
 // Box des SourceSelectors (und KompletSelectors) in der Horen-Ansicht mit dem Hintergrund

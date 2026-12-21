@@ -6687,7 +6687,7 @@ export const calendarData: CalendarData = {
           },
           "Laudes": {
             "button": "Hl. Hemma von Gurk",
-            "genitiv": "des heiligen Hemma",
+            "genitiv": "der heiligen Hemma",
             "genitiv_lat": "sanctæ Emmæ"
           },
           "Messe": {
@@ -15558,7 +15558,7 @@ export const calendarData: CalendarData = {
             "ant3": "Die Einöde soll sich freuen und erblühen wie eine Lilie.",
             "les_buch": "Jes",
             "les_stelle": "62,6ab; 59,21",
-            "les_text": "Auf deine Mauern stellte ich Wächter. Weder bei Tag noch bei Nacht dürfen sie schweigen. – Das ist der Bund, den ich mit ihnen schließe: Mein Geist, der auf dir ruht, soll nicht von dir weichen, und meine Worte, die ich dir in den Mund gelegt habe, sollen immer in deinem Mund bleiben und im Mund deiner Kinder und im Mund deiner Enkel, jetzt und in Ewigkeit. – spricht der Herr.",
+            "les_text": "Auf deine Mauern stellte ich Wächter. Weder bei Tag noch bei Nacht dürfen sie schweigen. – Das ist der Bund, den ich mit ihnen schließe: Mein Geist, der auf dir ruht, soll nicht von dir weichen, und meine Worte, die ich dir in den Mund gelegt habe, sollen immer in deinem Mund bleiben und im Mund deiner Kinder und im Mund deiner Enkel, jetzt und in Ewigkeit – spricht der Herr.",
             "les_text_neu": "Auf deine Mauern, Jerusalem, habe ich Wächter gestellt. Den ganzen Tag und die ganze Nacht, niemals sollen sie schweigen. – Das ist der Bund, den ich mit ihnen schließe, spricht der HERR: Mein Geist, der auf dir ruht, und meine Worte, die ich in deinen Mund gelegt habe, sollen nicht weichen aus deinem Mund, aus dem Mund deiner Nachkommen und aus dem Mund der Nachkommen deiner Nachkommen, spricht der HERR, von jetzt an und auf ewig.",
             "resp1": "Wie schön ist es, wenn Brüder miteinander in Eintracht wohnen,",
             "resp2": "wie köstliches Salböl auf dem Haupt.",
