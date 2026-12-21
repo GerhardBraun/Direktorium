@@ -534,6 +534,7 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
         if (blockNotWtSources) passThrough.blockNotWtSources = true;
 
         // Finale Verarbeitungsschritte
+        processAdventLastLaudesAnt(hours, date, dayOfWeek, weekOfPsalter);
         const calendar1962 = processCalendar1962(calendarMonth, calendarDay, swdCombined, dateFormats);
 
         return {
@@ -561,6 +562,35 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
 // Paare aus Selector-Array und zugehörigem Textfeld (das auch Lookup-Schlüssel für
 // LectureAlternatives.ts sein kann), siehe processCommune
 const SELECTOR_TEXT_PAIRS = [['les_selector', 'les_text'], ['patr_selector', 'patr_text']];
+
+// Kompatibilität mit dem „Antiphonale zum Stundengebet“:
+// Vom 17. bis 23. Dezember haben Laudes und Vesper eigene Antiphonen zu den Psalmen (a-last).
+// Das Antiphonale sieht sie Mo–Fr nur für die Vesper vor; in den Laudes nimmt es
+// die Antiphonen aus dem Vierwochenpsalter. Diese werden deshalb in den Laudes
+// als Alternative an ant1–ant3 angehängt, die Psalmtöne entsprechend an mode1–mode3
+// (nur mit ^ODER^ANT, ohne Rubrik; ein fehlender Psalmton bleibt als leerer Eintrag stehen,
+// damit die Zuordnung zur Antiphon erhalten bleibt, s. selectMode in TextFormatter.js).
+// Die lateinischen Antiphonen bleiben unverändert: Das Antiphonale gilt nur für das deutsche Stundengebet.
+const ANTIPHONALE_ALT_MARKER = '^ODER^ANT^RUBRIm Antiphonale zum Stundengebet:^0RUBR^l';
+
+function processAdventLastLaudesAnt(hours, date, dayOfWeek, weekOfPsalter) {
+    const month = date.getMonth() + 1;
+    const day = date.getDate();
+    if (month !== 12 || day < 17 || day > 23 || dayOfWeek < 1 || dayOfWeek > 5) return;
+    const laudes = hours.laudes?.wt;
+    const psalterLaudes = brevierData?.p?.[weekOfPsalter]?.[dayOfWeek]?.Laudes;
+    if (!laudes || !psalterLaudes) return;
+    [1, 2, 3].forEach(num => {
+        const ownAnt = laudes[`ant${num}`];
+        const psalterAnt = psalterLaudes[`ant${num}`];
+        if (!ownAnt || !psalterAnt || ownAnt === psalterAnt) return;
+        laudes[`ant${num}`] = ownAnt + ANTIPHONALE_ALT_MARKER + psalterAnt;
+        const ownMode = laudes[`mode${num}`];
+        const psalterMode = psalterLaudes[`mode${num}`];
+        if (ownMode || psalterMode)
+            laudes[`mode${num}`] = (ownMode || '') + '^ODER^ANT' + (psalterMode || '');
+    });
+}
 
 function processCommune(hours, season, targetSource) {
     ['1', '2'].forEach(commNumber => {

@@ -385,6 +385,7 @@ const PrayerMenu = ({
 //   longform:          Fürbitten mit wiederholter Antwort (in localStorage gespeichert)
 //   alternativePsalms: Index der gewählten Psalmen-Alternative (0 = Standard, 1 = erste Alternative …)
 //   ant0, antev:       Index der gewählten Antiphon, wenn es Alternativen gibt (AntSelector)
+//   ant1:              ebenso für die Antiphonen zu den Psalmen (gemeinsame Wahl für ant1–ant3)
 //   invRepeat:         Invitatoriumspsalm mit Wiederholung der Antiphon an den ^INVANT-Stellen
 //                      (in localStorage gespeichert)
 const defaultUserPrefs = (texts) => ({
@@ -399,6 +400,7 @@ const defaultUserPrefs = (texts) => ({
   alternativePsalms: texts?.rank?.useAlternativePsalms ? 1 : 0,
   ant0: 0,
   antev: 0,
+  ant1: 0,
   invRepeat: localStorage.getItem('prefInvRepeat') !== 'false',
 });
 
@@ -528,15 +530,19 @@ const PrayerTextDisplay = ({
   // mode = Psalmton zur gewählten Antiphon (mode0 bzw. modeev, ggf. ebenfalls mit ^ODER^ANT getrennt).
   // Die vom Tag abhängigen Marker (Halleluja, Namen, O-Antiphon) sind schon aufgelöst,
   // damit die Antiphon auch in den Invitatoriumspsalm eingesetzt werden kann.
-  const getAntiphons = (field) => {
+  // Ebenso die Antiphonen zu den Psalmen (ant1–ant3 mit mode1–mode3), die Alternativen haben können:
+  // 17.–23. Dez. in den Laudes zusätzlich die Antiphonen des Psalters wie im Antiphonale zum
+  // Stundengebet (s. processAdventLastLaudesAnt in BrevierDataProcessor.js).
+  // prefKey: userPrefs-Eintrag mit der gewählten Alternative; für ant1–ant3 gemeinsam 'ant1'.
+  const getAntiphons = (field, modeField = field === 'antev' ? 'modeev' : 'mode0', prefKey = field) => {
     const raw = getValue(field);
     const options = splitAntiphons(resolveDayContext(raw, texts, selectedSource));
     // nach Sprach- oder Commune-Wechsel kann es weniger Alternativen geben
-    const index = Math.min(userPrefs[field] || 0, Math.max(options.length - 1, 0));
+    const index = Math.min(userPrefs[prefKey] || 0, Math.max(options.length - 1, 0));
     // O-Antiphon in der Ersten Vesper des 4. Advents: Psalmton wie die Antiphon aus der Samstagsvesper
     const modeSource = field === 'antev' && isOAntiphonPlaceholder(raw)
       ? findOAntiphonMode(texts, userPrefLanguage)
-      : getValue(field === 'antev' ? 'modeev' : 'mode0');
+      : getValue(modeField);
     const mode = selectMode(modeSource, index);
     // selected dient nur den Wiederholungen: eine einleitende Rubrik der Alternative
     // (z. B. „Aus dem Gotteslob Nr. 222, Strophe 2:“) wird dort nicht wiederholt,
@@ -874,7 +880,12 @@ const PrayerTextDisplay = ({
                 const ant = getValue(`ant${num}`);
                 if (!psalm && !ant) return null;
 
-                const mode = getValue(`mode${num}`) || getValue('mode0');
+                // Antiphon mit Alternativen: Auswahl nur vor dem 1. Psalm (ohne Rubrik),
+                // die Wahl gilt für alle drei Antiphonen (userPrefs.ant1);
+                // vor dem 2. und 3. Psalm sowie in den Wiederholungen steht nur die gewählte Antiphon
+                const antPs = getAntiphons(`ant${num}`, `mode${num}`, 'ant1');
+                const hasAlternatives = antPs.options.length > 1;
+                const mode = (hasAlternatives ? antPs.mode : getValue(`mode${num}`)) || getValue('mode0');
                 const ant0 = getValue(`ant0`);
                 const antIsFirst = ant0 ? ant0.includes('^FIRST')
                   : ant?.includes('^FIRST')
@@ -886,13 +897,29 @@ const PrayerTextDisplay = ({
                       title="psalmSelector"
                       field={`psalm${num}`}
                     />
-                    {ant && (
+                    {ant && !hasAlternatives && (
                       <div className={`mb-3 ${num > 1 ? 'mt-6' : ''}`}>
                         {formatPrayerText(ant, `${num}. Ant.°°`)}
                       </div>
                     )}
+                    {hasAlternatives && num === 1 && (
+                      <AntSelector
+                        options={antPs.options}
+                        selectedIndex={antPs.index}
+                        onSelect={(index) => setPref('ant1', index)}
+                        userPrefLanguage={userPrefLanguage}
+                        formatPrayerText={formatPrayerText}
+                        showRubric={false}
+                      />
+                    )}
+                    {hasAlternatives && num > 1 && antPs.selected && (
+                      <div className="mb-3 mt-6">
+                        {formatPrayerText(antPs.selected, `${num}. Ant.°°`)}
+                      </div>
+                    )}
                     {psalm && formatPsalm(psalm, hour === 'vigil' ? num : -1, mode, antIsFirst)}
-                    {ant && formatPrayerText(ant, `Ant.°°`)}
+                    {ant && !hasAlternatives && formatPrayerText(ant, `Ant.°°`)}
+                    {hasAlternatives && antPs.selected && formatPrayerText(antPs.selected, `Ant.°°`)}
                   </div>
                 );
               })}
@@ -1279,6 +1306,7 @@ export default function Stundenbuch() {
         // gewählte Antiphon gilt nur für die Hore, in der sie gewählt wurde
         ant0: 0,
         antev: 0,
+        ant1: 0,
       };
     });
   }, [selectedHour, texts]);

@@ -557,11 +557,12 @@ export const splitAntiphons = (text) => {
 
 // Wählt aus einem mode-Feld (mode0, modeev, künftig auch mode0_lat …) den Psalmton zur
 // gewählten Antiphon; Trenner wie bei splitAntiphons. Hat das mode-Feld weniger Einträge
-// als es Antiphonen gibt, gilt der erste Eintrag.
+// als es Antiphonen gibt, gilt der erste Eintrag. Ein leerer Eintrag (z. B. „V^ODER^ANT“)
+// bedeutet dagegen: zu dieser Antiphon ist kein Psalmton hinterlegt.
 export const selectMode = (mode, index = 0) => {
     if (!mode) return mode;
     const modes = mode.split(/\^(?:ODER|VEL)\^ANT/).map(m => m.trim());
-    return modes[index] || modes[0];
+    return modes[index] ?? modes[0];
 };
 
 // Formatiert Gebetstext mit speziellen Tags und saisonalen Anpassungen
