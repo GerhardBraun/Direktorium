@@ -910,6 +910,7 @@ const PrayerTextDisplay = ({
                         userPrefLanguage={userPrefLanguage}
                         formatPrayerText={formatPrayerText}
                         showRubric={false}
+                        marker="1. Ant.°°"
                       />
                     )}
                     {hasAlternatives && num > 1 && antPs.selected && (

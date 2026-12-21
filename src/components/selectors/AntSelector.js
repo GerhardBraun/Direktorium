@@ -10,8 +10,9 @@ import React from 'react';
 // Wiederholungen und der Psalmton (mode0/modeev) von ihr abhängen.
 // Bei den Antiphonen zu den Psalmen (ant1–ant3) steht der AntSelector nur vor dem 1. Psalm und
 // ohne die einleitende Rubrik (showRubric = false); die Wahl gilt auch für die 2. und 3. Antiphon.
+// Statt der Rubrik steht dann vor jeder Antiphon der übliche Marker „1. Ant.“ (marker).
 const AntSelector = ({ options = [], selectedIndex = 0, onSelect,
-    userPrefLanguage = '', formatPrayerText, showRubric = true }) => {
+    userPrefLanguage = '', formatPrayerText, showRubric = true, marker = '' }) => {
 
     if (options.length === 0) return null;
 
@@ -25,6 +26,14 @@ const AntSelector = ({ options = [], selectedIndex = 0, onSelect,
     const rubric = userPrefLanguage === '_lat'
         ? 'Dicitur una ex sequentibus antiphonis ad°libitum°selecta:'
         : 'Man kann eine der folgenden Antiphonen wählen:';
+
+    // marker (z. B. „1. Ant.“) in Rubrikenfarbe vor jeder Antiphon; eine einleitende Rubrik
+    // der Alternative (z. B. „Im Antiphonale zum Stundengebet:“) bleibt davor stehen
+    const withMarker = (antiphon) => {
+        if (!marker) return antiphon;
+        const leadingRubric = antiphon.match(/^\^RUBR[\s\S]*?\^0RUBR(\^l)?/)?.[0] || '';
+        return leadingRubric + `^r${marker}^0r` + antiphon.slice(leadingRubric.length);
+    };
 
     return (
         <div className="mt-1 mb-4">
@@ -40,7 +49,7 @@ const AntSelector = ({ options = [], selectedIndex = 0, onSelect,
                         border border-gray-300 dark:border-gray-600
                         ${selectedIndex === index ? 'ring-2 ring-[#b6a03a]' : ''}`}
                     aria-pressed={selectedIndex === index}>
-                    {formatPrayerText(antiphon)}
+                    {formatPrayerText(withMarker(antiphon))}
                 </button>
             ))}
         </div>
