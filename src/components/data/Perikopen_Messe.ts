@@ -1,4 +1,4 @@
-// Perikopen_Messe.ts - Automatisch generiert am 06.12.2026 03:48:35
+// Perikopen_Messe.ts - Automatisch generiert am 22.12.2026 05:51:03
 // Perikopen_Messe-Datenbank: ID -> { Buch?, Stelle, Motto?, Text }
 
 export const perikopenMesse = {
@@ -5711,5 +5711,23 @@ export const perikopenMesse = {
   "Röm 8,15": {
     "Stelle": "Röm 8,15bc",
     "Text": "Ihr habt den Geist empfangen, der euch zu Söhnen macht,^lden Geist, in dem wir rufen: Abba, Vater!"
+  },
+  "Mt 10,17-22": {
+    "Buch": "Mt",
+    "Stelle": "10,17-22",
+    "Motto": "Nicht ihr werdet dann reden, sondern der Geist eures Vaters wird durch euch reden",
+    "Text": "In jener Zeit sprach Jesus zu seinen Aposteln:^lNehmt euch aber vor den Menschen in Acht!^lDenn sie werden euch an die Gerichte ausliefern^lund in ihren Synagogen auspeitschen.^lIhr werdet um meinetwillen^l^EINZUGvor Statthalter und Könige geführt werden,^l^EINZUGihnen und den Heiden zum Zeugnis.^pWenn sie euch aber ausliefern,^l^EINZUGmacht euch keine Sorgen, wie und was ihr reden sollt;^ldenn es wird euch in jener Stunde eingegeben,^l^EINZUGwas ihr sagen sollt.^lNicht ihr werdet dann reden,^l^EINZUGsondern der Geist eures Vaters wird durch euch reden.^pDer Bruder wird den Bruder dem Tod ausliefern^lund der Vater das Kind^lund Kinder werden sich gegen die Eltern auflehnen^l^EINZUGund sie in den Tod schicken.^lUnd ihr werdet um meines Namens willen^l^EINZUGvon allen gehasst werden;^lwer aber bis zum Ende standhaft bleibt,^l^EINZUGder wird gerettet."
+  },
+  "Joh 20,1-9": {
+    "Buch": "Joh",
+    "Stelle": "20,1-9",
+    "Motto": "Er sah und glaubte",
+    "Text": "Am ersten Tag der Woche kam Maria von Magdala^l^EINZUGfrühmorgens, als es noch dunkel war, zum Grab^lund sah, dass der Stein vom Grab weggenommen war.^lDa lief sie schnell zu Simon Petrus^l^EINZUGund dem anderen Jünger, den Jesus liebte,^lund sagte zu ihnen:^l^EINZUGSie haben den Herrn aus dem Grab weggenommen^lund wir wissen nicht, wohin sie ihn gelegt haben.^pDa gingen Petrus und der andere Jünger hinaus^l^EINZUGund kamen zum Grab;^lsie liefen beide zusammen,^laber weil der andere Jünger schneller war als Petrus,^l^EINZUGkam er als Erster ans Grab.^lEr beugte sich vor^l^EINZUGund sah die Leinenbinden liegen,^lging jedoch nicht hinein.^pDa kam auch Simon Petrus, der ihm gefolgt war,^l^EINZUGund ging in das Grab hinein.^lEr sah die Leinenbinden liegen^lund das Schweißtuch, das auf dem Haupt Jesu gelegen hatte;^les lag aber nicht bei den Leinenbinden,^l^EINZUGsondern zusammengebunden daneben^l^EINZUGan einer besonderen Stelle.^pDa ging auch der andere Jünger,^l^EINZUGder als Erster an das Grab gekommen war, hinein;^ler sah und glaubte.^lDenn sie hatten noch nicht die Schrift verstanden,^l^EINZUGdass er von den Toten auferstehen müsse."
+  },
+  "Joh 20,2-8": {
+    "Buch": "Joh",
+    "Stelle": "20,2-8",
+    "Motto": "Auch der andere Jünger, der als Erster an das Grab gekommen war, ging hinein; er sah und glaubte.",
+    "Text": "Am ersten Tag der Woche^l^EINZUGlief Maria von Magdala schnell zu Simon Petrus^l^EINZUGund anderen dem Jünger, den Jesus liebte,^lund sagte zu ihnen:^l^EINZUGSie haben den Herrn aus dem Grab weggenommen^lund wir wissen nicht, wohin sie ihn gelegt haben.^pDa gingen Petrus und der andere Jünger hinaus^l^EINZUGund kamen zum Grab;^lsie liefen beide zusammen,^laber weil der andere Jünger schneller war als Petrus,^l^EINZUGkam er als Erster ans Grab.^lEr beugte sich vor^l^EINZUGund sah die Leinenbinden liegen,^lging jedoch nicht hinein.^pDa kam auch Simon Petrus, der ihm gefolgt war,^l^EINZUGund ging in das Grab hinein.^lEr sah die Leinenbinden liegen^lund das Schweißtuch, das auf dem Haupt Jesu gelegen hatte;^les lag aber nicht bei den Leinenbinden,^l^EINZUGsondern zusammengebunden daneben^l^EINZUGan einer besonderen Stelle.^pDa ging auch der andere Jünger,^l^EINZUGder als Erster an das Grab gekommen war, hinein;^ler sah und glaubte."
   }
 };
