@@ -306,7 +306,7 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
             return calendarDay < 25 ? 'adventLast' : 'christmasOctave';
         } else if (calendarMonth === 1 && calendarDay === 1) {
             return 'christmasOctave';
-        } else if (delaySolemnity.epiphany && season === 'w') {
+        } else if (delaySolemnity.epiphany && season === 'w' && calendarDay < 13) {
             return calendarDay - dayOfWeek > 1 ? 'christmasLast' : 'christmas';
         } else if (season === 'w' && calendarDay < 13) {
             return calendarDay < 6 ? 'christmas' : 'christmasLast';
@@ -390,10 +390,10 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
             // bei Verlegung von Epiphanie: Texte nach Wochentag statt nach Kalendertag;
             // 6. und 7. Januar haben vor dem verschobenen Epiphanie-Sonntag eigene Texte: k-1-5.6 und k-1-5.7
             // nach dem verschobenen Epiphanie-Sonntag: Texte nach Wochentag statt nach Kalendertag;
-            const dayToRead = !delaySolemnity.epiphany ? calendarDay
-                : (season === 'w' && week === 1 && calendarDay > 5) ? 5 + calendarDay / 10
-                    : (season === 'w' && week === 2 && dayOfWeek > 0) ? 6 + dayOfWeek
-                        : calendarDay;
+            const epiphanyShift = delaySolemnity.epiphany && season === 'w' && calendarDay < 13;
+            const dayToRead = (epiphanyShift && week === 1 && calendarDay > 5) ? 5 + calendarDay / 10
+                : (epiphanyShift && week === 2 && dayOfWeek > 0) ? 6 + dayOfWeek
+                : calendarDay;
             addLayer('k', calendarMonth, dayToRead);
             // wiederholte Behandlung der Sonntage in diesem Zeitraum
             // (3. und 4. Advent, Hl. Familie, 2. Sonntag nach Weihnachten):
