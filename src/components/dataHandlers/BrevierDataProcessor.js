@@ -393,7 +393,7 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
             const epiphanyShift = delaySolemnity.epiphany && season === 'w' && calendarDay < 13;
             const dayToRead = (epiphanyShift && week === 1 && calendarDay > 5) ? 5 + calendarDay / 10
                 : (epiphanyShift && week === 2 && dayOfWeek > 0) ? 6 + dayOfWeek
-                : calendarDay;
+                    : calendarDay;
             addLayer('k', calendarMonth, dayToRead);
             // wiederholte Behandlung der Sonntage in diesem Zeitraum
             // (3. und 4. Advent, Hl. Familie, 2. Sonntag nach Weihnachten):
@@ -459,6 +459,7 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
             // alternative Psalmen und Antiphonen an Aschermittwoch (Laudes) und Gründonnerstag (Lesehore)
             // in den Datenbanken unter den fiktiven Daten '33. und 34. März' gespeichert (1er-Stelle entsprechend dem Wochentag)
             processCalendar(hours, yearABC, season, 3, 30 + dayOfWeek, 'alt');
+            processCalendar(hours, yearABC, season, calendarMonth, calendarDay, 'alt');
         }
         else if (branch === 'aroundPentecost') {
             // Christi Himmelfahrt ist als '40. Mai' gespeichert,

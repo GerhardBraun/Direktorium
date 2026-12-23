@@ -164,7 +164,7 @@ export function classifyDay(info, rankDate, { marianMemorial = false } = {}) {
     }
     if (rankDate === 2 && isCommemoration) return { branch: 'commemoration' };
     if (rankDate > 1 && rankDate > rank_wt) return { branch: 'oblig' };
-    if (rank_wt < 2 || (rank_wt === 2 && isCommemoration)) {
+    if (rank_wt < 2 || (Math.floor(rank_wt) === 2 && isCommemoration)) {
         return { branch: 'optional', marianSaturday: rankDate < 2 && season === 'j' && dayOfWeek === 6 && !marianMemorial };
     }
     return { branch: 'obligOnSunday' };

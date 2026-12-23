@@ -1962,7 +1962,7 @@ export const lecture1Data = {
           "ms_les_text": "Tob 12,1.5-15.20",
           "ms_aps_stelle": "Tob 13,2.6-8",
           "ms_aps_kv": "Gepriesen sei Gott, der in Ewigkeit lebt.",
-          "ms_aps_text": "Gepriesen sei Gott, der in Ewigkeit lebt, +^psein Königtum sei gepriesen.^*Er°züchtigt und hat auch wieder Erbarmen;^per führt hinab in die Unterwelt +^pund führt auch wieder zum Leben.^*Niemand kann seiner Macht entfliehen. – (R)^PWenn ihr zu ihm umkehrt, von ganzem Herzen und aus ganzer Seele,^*und euch an seine Wahrheit haltet,^pdann kehrt er sich euch zu^*und verbirgt sein Angesicht nicht mehr vor euch. – (R)^PWenn ihr dann seht, was er für euch tut,^*bekennt euch laut und offen zu ihm!^pPreist den Herrn der Gerechtigkeit,^*rühmt den ewigen König! – (R)^PIch bekenne mich zum Herrn im Land der Verbannung,^*ich bezeuge den Sündern seine Macht und erhabene Größe.^pKehrt um, ihr Sünder, tut, was recht ist in seinen Augen.^*Vielleicht ist er gnädig und hat mit euch Erbarmen. – R^p",
+          "ms_aps_text": "Gepriesen sei Gott, der in Ewigkeit lebt,^+sein Königtum sei gepriesen.^*Er°züchtigt und hat auch wieder Erbarmen;^per führt hinab in die Unterwelt^+und führt auch wieder zum Leben.^*Niemand kann seiner Macht entfliehen. – (R)^PWenn ihr zu ihm umkehrt, von ganzem Herzen und aus ganzer Seele,^*und euch an seine Wahrheit haltet,^pdann kehrt er sich euch zu^*und verbirgt sein Angesicht nicht mehr vor euch. – (R)^PWenn ihr dann seht, was er für euch tut,^*bekennt euch laut und offen zu ihm!^pPreist den Herrn der Gerechtigkeit,^*rühmt den ewigen König! – (R)^PIch bekenne mich zum Herrn im Land der Verbannung,^*ich bezeuge den Sündern seine Macht und erhabene Größe.^pKehrt um, ihr Sünder, tut, was recht ist in seinen Augen.^*Vielleicht ist er gnädig und hat mit euch Erbarmen. – R^p",
           "ms_ruf_text": "Mt 5,3",
           "ms_ev_text": "Mk 12,38-44"
         }
@@ -3575,7 +3575,7 @@ export const lecture1Data = {
           "ms_les_text": "Jos 24,14-29",
           "ms_aps_stelle": "Ps 16,1-2+5.7-8.9+11",
           "ms_aps_kv": "Du, Herr, bist mein Anteil und Erbe.",
-          "ms_aps_text": "Behüte mich, Gott, denn ich vertraue dir. +^pIch sage zum Herrn: «Du bist mein Herr;^*mein ganzes Glück bist du allein.»^PDu, Herr, gibst mir das Erbe und reichst mir den Becher;^*du hältst mein Los in deinen Händen.^KV^PIch preise den Herrn, der mich beraten hat.^*Auch mahnt mich mein Herz in der Nacht.^PIch habe den Herrn beständig vor Augen.^*Er°steht mir zur Rechten, ich wanke nicht.^KV^PDarum freut sich mein Herz und frohlockt meine Seele;^*auch mein Leib wird wohnen in Sicherheit.^PDu zeigst mir den Pfad zum Leben. +^pVor deinem Angesicht herrscht Freude in Fülle,^*zu deiner Rechten Wonne für alle Zeit.",
+          "ms_aps_text": "Behüte mich, Gott, denn ich vertraue dir.^+Ich sage zum Herrn: «Du bist mein Herr;^*mein ganzes Glück bist du allein.»^PDu, Herr, gibst mir das Erbe und reichst mir den Becher;^*du hältst mein Los in deinen Händen.^KV^PIch preise den Herrn, der mich beraten hat.^*Auch mahnt mich mein Herz in der Nacht.^PIch habe den Herrn beständig vor Augen.^*Er°steht mir zur Rechten, ich wanke nicht.^KV^PDarum freut sich mein Herz und frohlockt meine Seele;^*auch mein Leib wird wohnen in Sicherheit.^PDu zeigst mir den Pfad zum Leben.^+Vor deinem Angesicht herrscht Freude in Fülle,^*zu deiner Rechten Wonne für alle Zeit.",
           "ms_ruf_text": "Mt 11,25",
           "ms_ev_text": "Mt 19,13-15"
         }
@@ -4199,7 +4199,7 @@ export const lecture1Data = {
           "ms_les_text": "1 Tim 1,1-2.12-14",
           "ms_aps_stelle": "Ps 16,1-2+5.7-8.9+11",
           "ms_aps_kv": "Du, Herr, bist mein Anteil und Erbe.",
-          "ms_aps_text": "Behüte mich, Gott, denn ich vertraue dir. +^pIch sage zum Herrn: «Du bist mein Herr;^*mein ganzes Glück bist du allein.»^PDu, Herr, gibst mir das Erbe und reichst mir den Becher;^*du hältst mein Los in deinen Händen.^KV^PIch preise den Herrn, der mich beraten hat.^*Auch mahnt mich mein Herz in der Nacht.^PIch habe den Herrn beständig vor Augen.^*Er°steht mir zur Rechten, ich wanke nicht.^KV^PDarum freut sich mein Herz und frohlockt meine Seele;^*auch mein Leib wird wohnen in Sicherheit.^PDu zeigst mir den Pfad zum Leben. +^pVor deinem Angesicht herrscht Freude in Fülle,^*zu deiner Rechten Wonne für alle Zeit.",
+          "ms_aps_text": "Behüte mich, Gott, denn ich vertraue dir.^+Ich sage zum Herrn: «Du bist mein Herr;^*mein ganzes Glück bist du allein.»^PDu, Herr, gibst mir das Erbe und reichst mir den Becher;^*du hältst mein Los in deinen Händen.^KV^PIch preise den Herrn, der mich beraten hat.^*Auch mahnt mich mein Herz in der Nacht.^PIch habe den Herrn beständig vor Augen.^*Er°steht mir zur Rechten, ich wanke nicht.^KV^PDarum freut sich mein Herz und frohlockt meine Seele;^*auch mein Leib wird wohnen in Sicherheit.^PDu zeigst mir den Pfad zum Leben.^+Vor deinem Angesicht herrscht Freude in Fülle,^*zu deiner Rechten Wonne für alle Zeit.",
           "ms_ruf_text": "Joh 17,17",
           "ms_ev_text": "Lk 6,39-42"
         }
@@ -6166,7 +6166,7 @@ export const lecture1Data = {
         "Messe": {
           "ms_les_text": "1 Joh 4,7-10",
           "ms_aps_stelle": "Ps 72,1-2.3-4b.7-8",
-          "ms_aps_kv": "Alle Könige müssen ihm huldigen.",
+          "ms_aps_kv": "Alle Könige werfen sich vor ihm nieder,^les dienen ihm alle Völker.",
           "ms_aps_text": "Verleih dein Richteramt, o°Gott, dem König,^*dem Königssohn gib dein gerechtes Walten.^pEr regiere dein Volk in Gerechtigkeit^*und deine Elenden durch rechtes Urteil.^KV^PDann tragen die Berge Frieden für das Volk^*und die Hügel Gerechtigkeit.^pEr schaffe Recht den Elenden des Volkes,^*er rette die Kinder der Armen.^KV^PIn seinen Tagen sprosse der Gerechte^*und Fülle des Friedens, bis der Mond nicht mehr da ist.^pEr herrsche von Meer zu Meer,^*vom Strom bis an die Enden der Erde.",
           "ms_ruf_text": "Jes 61,1",
           "ms_ev_text": "Mk 6,34-44"
@@ -6190,7 +6190,7 @@ export const lecture1Data = {
         "Messe": {
           "ms_les_text": "1 Joh 4,11-18",
           "ms_aps_stelle": "Ps 72,1-2.10-11.12-13",
-          "ms_aps_kv": "Alle Könige müssen ihm huldigen.",
+          "ms_aps_kv": "Alle Könige werfen sich vor ihm nieder,^les dienen ihm alle Völker.",
           "ms_aps_text": "Verleih dein Richteramt, o°Gott, dem König,^*dem Königssohn gib dein gerechtes Walten.^pEr regiere dein Volk in Gerechtigkeit^*und deine Elenden durch rechtes Urteil.^KV^PDie Könige von Tarschisch und von den Inseln bringen Gaben,^*mit Tribut nahen die Könige von Scheba und Saba.^pAlle Könige werfen sich vor ihm nieder,^*es dienen ihm alle Völker.^KV^PJa, er befreie den Armen, der um Hilfe schreit,^*den Elenden und den, der keinen Helfer hat.^pEr habe Mitleid mit dem Geringen und Armen,^*er rette das Leben der Armen.",
           "ms_ruf_text": "1 Tim 3,16",
           "ms_ev_text": "Mk 6,45-52"
@@ -6214,7 +6214,7 @@ export const lecture1Data = {
         "Messe": {
           "ms_les_text": "1 Joh 4,19-5,4",
           "ms_aps_stelle": "Ps 72,1-2.14+15bc.17",
-          "ms_aps_kv": "Alle Könige müssen ihm huldigen.",
+          "ms_aps_kv": "Alle Könige werfen sich vor ihm nieder,^les dienen ihm alle Völker.",
           "ms_aps_text": "Verleih dein Richteramt, o°Gott, dem König,^*dem Königssohn gib dein gerechtes Walten.^pEr regiere dein Volk in Gerechtigkeit^*und deine Elenden durch rechtes Urteil.^KV^PAus Unterdrückung und Gewalt erlöse er ihr Leben,^*kostbar sei ihr Blut in seinen Augen.^pMan soll für ihn allezeit beten,^*jeden Tag für ihn Segen erflehen.^KV^PSein Name soll ewig bestehen,^*solange die Sonne bleibt, sprosse sein Name.^pMit ihm wird man sich segnen,^*ihn werden seligpreisen alle Völker.",
           "ms_ruf_text": "Jes 61,1",
           "ms_ev_text": "Lk 4,14-22a"
@@ -6433,7 +6433,7 @@ export const lecture1Data = {
           "ms_les_text": "Mal 3,1-4.23-24",
           "ms_aps_stelle": "Ps 25,4-5.8-9.10+14",
           "ms_aps_kv": "Richtet euch auf, erhebt euer Haupt;^ldenn es naht eure Erlösung.",
-          "ms_aps_text": "Zeige mir, Herr, deine Wege,^*lehre mich deine Pfade!^PFühre mich in deiner Treue und lehre mich; +^pdenn du bist der Gott meines Heiles.^*Auf dich hoffe ich allezeit.^KV^PDenk an dein Erbarmen, Herr, +^pund an die Taten deiner Huld;^*denn sie bestehen seit Ewigkeit.^PDenk nicht an meine Jugendsünden und meine Frevel!^*In deiner Huld denk an mich, Herr, denn du bist gütig.^KV^PGut und gerecht ist der Herr,^*darum weist er die Irrenden auf den rechten Weg.^PDie Demütigen leitet er nach seinem Recht,^*die Gebeugten lehrt er seinen Weg.^KV^PAlle Pfade des Herrn sind Huld und Treue^*denen, die seinen Bund und seine Gebote bewahren.^PDie sind Vertraute des Herrn, die ihn fürchten;^*er weiht sie ein in seinen Bund.",
+          "ms_aps_text": "Zeige mir, HERR, deine Wege,^*lehre mich deine Pfade!^pFühre mich in deiner Treue und lehre mich;^+denn du bist der Gott meines Heiles.^*Auf dich hoffe ich den ganzen Tag.^KV^PDer HERR ist gut und redlich,^*darum weist er Sünder auf den rechten Weg.^pDie Armen leitet er nach seinem Recht,^*die Armen lehrt er seinen Weg.^KV^PAlle Pfade des HERRN sind Huld und Treue^*denen, die seinen Bund und seine Zeugnisse wahren.^pDer Rat des HERRN steht denen offen, die ihn fürchten,^*und sein Bund, um ihnen Erkenntnis zu schenken.",
           "ms_ruf_text": "Du Immanuel, unser König und Lehrer:^lkomm, eile und schaffe uns Hilfe, du unser Herr und unser Gott!",
           "ms_ev_text": "Lk 1,57-66"
         }
@@ -7325,7 +7325,7 @@ export const lecture1Data = {
           "ms_les_text": "Apg 16,1-10",
           "ms_aps_stelle": "Ps 100,2-3.4-5",
           "ms_aps_kv": "Jauchzt vor Gott, alle Länder der Erde!^lOder:^lHalleluja.",
-          "ms_aps_text": "Dient dem Herrn mit Freude!^*Kommt vor sein Antlitz mit Jubel!^PErkennt: Der Herr allein ist Gott. +^pEr hat uns geschaffen, wir sind sein Eigentum,^*sein Volk und die Herde seiner Weide.^KV^PTretet mit Dank durch seine Tore ein! +^pKommt mit Lobgesang in die Vorhöfe seines Tempels!^*Dankt ihm, preist seinen Namen!^PDenn der Herr ist gütig, +^pewig währt seine Huld,^*von Geschlecht zu Geschlecht seine Treue.",
+          "ms_aps_text": "Dient dem Herrn mit Freude!^*Kommt vor sein Antlitz mit Jubel!^PErkennt: Der Herr allein ist Gott.^+Er hat uns geschaffen, wir sind sein Eigentum,^*sein Volk und die Herde seiner Weide.^KV^PTretet mit Dank durch seine Tore ein!^+Kommt mit Lobgesang in die Vorhöfe seines Tempels!^*Dankt ihm, preist seinen Namen!^PDenn der Herr ist gütig,^+ewig währt seine Huld,^*von Geschlecht zu Geschlecht seine Treue.",
           "ms_ruf_text": "Kol 3,1",
           "ms_ev_text": "Joh 15,18-21"
         }

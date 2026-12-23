@@ -1,4 +1,4 @@
-// Perikopen_Messe.ts - Automatisch generiert am 22.12.2026 05:51:03
+// Perikopen_Messe.ts - Automatisch generiert am 23.12.2026 23:32:59
 // Perikopen_Messe-Datenbank: ID -> { Buch?, Stelle, Motto?, Text }
 
 export const perikopenMesse = {
@@ -5122,7 +5122,7 @@ export const perikopenMesse = {
   },
   "Hebr 1,1": {
     "Stelle": "vgl. Hebr 1,1–2",
-    "Text": "Einst hat Gott zu den Vätern gesprochen durch die Propheten;^lHeute aber hat er zu uns gesprochen durch den Sohn."
+    "Text": "Einst hat Gott zu den Vätern gesprochen durch die Propheten;^lheute aber hat er zu uns gesprochen durch den Sohn."
   },
   "Hebr 4,12": {
     "Stelle": "vgl. Hebr 4,12",
