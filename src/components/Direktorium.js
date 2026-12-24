@@ -697,6 +697,12 @@ const PrayerTextDisplay = ({
       note = "Das Stundenbuch enthält heute eine widersprüchliche Rubrik zur Wahl der Psalmen. Dem°Vorbild der Liturgia Horarum entsprechend, werden hier "
         + (hour === 'lesehore' ? "die Psalmen" : "Psalmen und Canticum")
         + " vom°Tag angezeigt; es°gibt aber die Option, sie°der°Rubrik im Stundenbuch entsprechend vom Samstag der IV.°Woche zu nehmen."
+    // Komplet am Heiligen Abend
+    if (texts.date.mmdd === '12-24' && hour === 'komplet') {
+      userPrefLanguage === '_lat'
+        ? note = "Completorium dicitur tantum ab iis, qui Officio lectionis et Missæ in nocte non intersunt."
+        : note = "Die Komplet wird nur von denen gebetet, die nicht an der Vigilfeier und der Mitternachtsmesse teilnehmen."
+    }
     // Vesper am Gründonnerstag
     if (texts?.swd?.combined === 'q-6-4' && hour === 'vesper') {
       userPrefLanguage === '_lat'
