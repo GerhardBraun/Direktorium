@@ -254,7 +254,8 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
         aroundEpiphany,
         aroundPentecost,
         isCommemoration,
-        hasVigil
+        hasVigil,
+        date: todayDateFormats
     } = getLiturgicalInfo(date);
     // Eigenschaften, bei denen eine etwaige Verlegung berücksichtigt werden muss
     const {
@@ -443,9 +444,9 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
         // ZUSAMMENSTELLUNG DER oblig-, n- und d-SOURCES
         // (Zweige nach classifyDay, s. CelebrationRules.js)
         const { branch, saintAsOptional, marianSaturday } = classifyDay(
-            { aroundEpiphany, aroundPentecost, swdCombined, isCommemoration, rank_wt, season, dayOfWeek }, rank_date,
+            { aroundEpiphany, aroundPentecost, swdCombined, isCommemoration, rank_wt, season, dayOfWeek, date: todayDateFormats }, rank_date,
             { marianMemorial: hasMarianMemorial(getDayCalendarData(calendarMonth, calendarDay)) });
-        // sowie alt (alternative Psalmen an Aschermittwoch und Gründonnerstag)
+        // sowie alt (alternative Psalmen an Aschermittwoch, Gründonnerstag und am 24. Dezember)
         // und mar (Gedächtnis Mariens am Samstag)
         if (branch === 'epiphany') {
             // Epiphanie: kann auf den Sonntag nach dem 1. Januar verlegt werden;
@@ -454,6 +455,12 @@ function getPrayerTexts(brevierData, personalData, date, dateToRead = 0) {
                 // Taufe des Herrn wird in die wt-Source geladen,
                 // Epiphanie hingegen in die oblig-Source
                 aroundEpiphany === 67 ? 'wt' : '');
+        }
+        else if (branch === 'alt' && todayDateFormats?.mmdd === '12-24') {
+            // 24. Dezember: alternative Psalmen in Lesehore und Laudes stehen unter dem Datum selbst
+            // (Source 'alt', von processCalendar mit eingelesen); die Tagestexte stehen unter k-12-24
+            // in Brevier.ts, Heiligenfeiern gibt es an diesem Tag nicht
+            processCalendar(hours, yearABC, season, calendarMonth, calendarDay, '', swdCombined, dateFormats);
         }
         else if (branch === 'alt') {
             // alternative Psalmen und Antiphonen an Aschermittwoch (Laudes) und Gründonnerstag (Lesehore)
@@ -667,9 +674,11 @@ function processCalendar(hours, yearABC, season, calendarMonth, calendarDay, rep
     const ordinalData = getDayCalendarData(13, dateFormats?.ordinal, hasOblig);
     const ordinalLastData = getDayCalendarData(13, dateFormats?.ordinalLast, hasOblig);
 
-    // 'alt' (alternative Psalmen an Aschermittwoch und Gründonnerstag) ist keine wählbare Feier
-    // und steht deshalb nicht in sourceKeys, muss hier aber mit eingelesen werden
-    const keysToRead = replaceSourceKey === 'alt' ? [...sourceKeys, 'alt'] : sourceKeys;
+    // 'alt' (alternative Psalmen an Aschermittwoch, Gründonnerstag und am 24. Dezember) ist keine
+    // wählbare Feier und steht deshalb nicht in sourceKeys, muss hier aber mit eingelesen werden.
+    // Immer mitlesen: 'alt' gibt es nur unter den fiktiven Daten 33./34. März (nur im Zweig 'alt'
+    // gelesen) und unter dem 24. Dezember, wo das Datum ohne replaceSourceKey 'alt' gelesen wird.
+    const keysToRead = [...sourceKeys, 'alt'];
 
     [processData, swdData, ordinalData, ordinalLastData].forEach(data => {
         if (!data) return;
@@ -1267,7 +1276,9 @@ export function processBrevierData(todayDate) {
         || (rank_date === 4 && dayOfWeek === 0) // Herrenfeste am Sonntag
     if (useComplementaryPsalms) finalData.rank.useComplementaryPsalms = true;
 
-    // alternative Psalmen an Aschermittwoch (Laudes) und Gründonnerstag (Lesehore)
+    // alternative Psalmen an Aschermittwoch (Laudes) und Gründonnerstag (Lesehore) als Vorauswahl;
+    // am 24. Dezember gibt es die Alternative auch (Sa der IV. Woche), vorausgewählt sind aber
+    // die Psalmen vom Tag (s. PreliminaryNotes in Direktorium.js)
     if (swdCombined === 'q-0-3' || swdCombined === 'q-6-4')
         finalData.rank.useAlternativePsalms = true;
 

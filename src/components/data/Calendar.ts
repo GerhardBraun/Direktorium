@@ -13177,6 +13177,57 @@ export const calendarData: CalendarData = {
           }
         }
       },
+      "24": {
+        "alt": {
+          "Lesehore": {
+            "psalm1": 78.4,
+            "psalm2": 78.5,
+            "psalm3": 78.6,
+            "ant1": "Denkt an Gottes mächtige Hand, denkt an den Tag, an dem er euch befreite.^HALLo",
+            "ant2": "Er°brachte sie in sein heiliges Land, zum Berge, den seine Rechte sich erworben.^HALLo",
+            "ant3": "Der Herr hat sich Juda zum Eigentum erwählt und David zum Hirten seines Volkes.^HALLo",
+            "ant1_lat": "Redémit eos Dóminus de manu tribulántis.^ALLo",
+            "ant2_lat": "Indúxit eos Dóminus in montem sanctificatiónis suæ.^ALLo",
+            "ant3_lat": "Elégit tribum Iuda, et David servum suum páscere Israel hereditátem suam.^ALLo"
+          },
+          "Laudes": {
+            "psalm1": 92.0,
+            "psalm2": 196.0,
+            "psalm3": 8.0
+          }
+        },
+        "oblig": {
+          "Invitatorium": {
+            "ant0_lat": "Hódie sciétis quia véniet Dóminus, et mane vidébitis glóriam eius."
+          },
+          "Lesehore": {
+            "versikel0_lat": "Annúntiat Dóminus verbum suum Iacob.",
+            "versikel1_lat": "Iustítias et iudícia sua Israel."
+          },
+          "Laudes": {
+            "ant1_lat": "Tu, Béthlehem, terra Iuda, non eris mínima: ex te enim éxiet Dux qui regat pópulum meum Israel.",
+            "ant2_lat": "Leváte cápita vestra: ecce appropínquat redémptio vestra.",
+            "ant3_lat": "Crástina erit vobis salus, dicit Dóminus Deus exercítuum.",
+            "resp1_lat": "Crástina die",
+            "resp2_lat": "delébitur iníquitas terræ.",
+            "resp3_lat": "Et regnábit super nos Salvátor mundi.",
+            "antev_lat": "Compléti sunt dies Maríæ ut páreret Fílium suum primogénitum.",
+            "bitten_e_lat": "Christum redemptórem, fratres caríssimi, devotióne mentis orémus, qui véniet cum glória et potestáte magna, atque súpplices invocémus:",
+            "bitten_r_lat": "Veni, Dómine Iesu.",
+            "bitten_lat": "Christe Dómine, qui excélsus in fortitúdine vénies, réspice humília nostra,^qut dignos nos fácias munéribus tuis.^pQui Evangélium homínibus manifestáre venísti,^qda tuam nos semper prædicáre salútem.^pTu, qui es benedíctus et vivis et ómnia regis,^qda nos gaudéntes exspectáre beátam spem et advéntum magnificéntiæ tuæ.^pEt nos, qui advéntus tui grátiæ anhelámus,^qdivinitátis tuæ múnere consoláre.",
+            "les_text_lat": "Egrediétur virga de stirpe Iesse, et flos de radíce eius ascéndet; et requiéscet super eum spíritus Dómini: spíritus sapiéntiæ et intelléctus, spíritus consílii et fortitúdinis, spíritus sciéntiæ et timóris Dómini; et delíciæ eius in timóre Dómini."
+          },
+          "Terz": {
+            "les_text_lat": "In die illa erit germen Dómini in splendórem et glóriam et fructus terræ sublímis et exsultátio his, qui salváti fúerint de Israel."
+          },
+          "Sext": {
+            "les_text_lat": "Omnis qui relíctus fúerit in Sion et resíduus in Ierúsalem, sanctus vocábitur, omnis, qui scriptus est ad vitam in Ierúsalem."
+          },
+          "Non": {
+            "les_text_lat": "Sicut terra profert germen suum et sicut hortus semen suum gérminat, sic Dóminus Deus germinábit iustítiam et laudem coram univérsis géntibus."
+          }
+        }
+      },
       "25": {
         "oblig": {
           "each": {
@@ -13533,39 +13584,6 @@ export const calendarData: CalendarData = {
           "Vesper": {
             "oration": "",
             "oration_lat": ""
-          }
-        }
-      },
-      "24": {
-        "oblig": {
-          "Invitatorium": {
-            "ant0_lat": "Hódie sciétis quia véniet Dóminus, et mane vidébitis glóriam eius."
-          },
-          "Lesehore": {
-            "versikel0_lat": "Annúntiat Dóminus verbum suum Iacob.",
-            "versikel1_lat": "Iustítias et iudícia sua Israel."
-          },
-          "Laudes": {
-            "ant1_lat": "Tu, Béthlehem, terra Iuda, non eris mínima: ex te enim éxiet Dux qui regat pópulum meum Israel.",
-            "ant2_lat": "Leváte cápita vestra: ecce appropínquat redémptio vestra.",
-            "ant3_lat": "Crástina erit vobis salus, dicit Dóminus Deus exercítuum.",
-            "resp1_lat": "Crástina die",
-            "resp2_lat": "delébitur iníquitas terræ.",
-            "resp3_lat": "Et regnábit super nos Salvátor mundi.",
-            "antev_lat": "Compléti sunt dies Maríæ ut páreret Fílium suum primogénitum.",
-            "bitten_e_lat": "Christum redemptórem, fratres caríssimi, devotióne mentis orémus, qui véniet cum glória et potestáte magna, atque súpplices invocémus:",
-            "bitten_r_lat": "Veni, Dómine Iesu.",
-            "bitten_lat": "Christe Dómine, qui excélsus in fortitúdine vénies, réspice humília nostra,^qut dignos nos fácias munéribus tuis.^pQui Evangélium homínibus manifestáre venísti,^qda tuam nos semper prædicáre salútem.^pTu, qui es benedíctus et vivis et ómnia regis,^qda nos gaudéntes exspectáre beátam spem et advéntum magnificéntiæ tuæ.^pEt nos, qui advéntus tui grátiæ anhelámus,^qdivinitátis tuæ múnere consoláre.",
-            "les_text_lat": "Egrediétur virga de stirpe Iesse, et flos de radíce eius ascéndet; et requiéscet super eum spíritus Dómini: spíritus sapiéntiæ et intelléctus, spíritus consílii et fortitúdinis, spíritus sciéntiæ et timóris Dómini; et delíciæ eius in timóre Dómini."
-          },
-          "Terz": {
-            "les_text_lat": "In die illa erit germen Dómini in splendórem et glóriam et fructus terræ sublímis et exsultátio his, qui salváti fúerint de Israel."
-          },
-          "Sext": {
-            "les_text_lat": "Omnis qui relíctus fúerit in Sion et resíduus in Ierúsalem, sanctus vocábitur, omnis, qui scriptus est ad vitam in Ierúsalem."
-          },
-          "Non": {
-            "les_text_lat": "Sicut terra profert germen suum et sicut hortus semen suum gérminat, sic Dóminus Deus germinábit iustítiam et laudem coram univérsis géntibus."
           }
         }
       },
@@ -14152,548 +14170,383 @@ export const calendarData: CalendarData = {
       }
     }
   },
-  "Limburg": {
-    "1": {
-      "5": {
-        "d1": {
-          "Invitatorium": {
-            "ant0": "Lasst uns Gott loben am Gedenktag des heiligen Johannes Neumann!"
-          },
-          "Lesehore": {
-            "hymn_1": 8105.1,
-            "les_buch": "Aus dem zweiten Korintherbrief.",
-            "les_stelle": "11,16.23b-31",
-            "les_text": "Noch einmal sage ich: Keiner soll mich für einen Narren halten. Tut ihr es aber doch, dann lasst mich auch als Narren gewähren, damit auch ich ein wenig prahlen kann.^pIch ertrug mehr Mühsal, war häufiger im Gefängnis, wurde mehr geschlagen, war oft in Todesgefahr. Fünfmal erhielt ich von Juden die neunundreißig Hiebe; dreimal wurde ich ausgepeitscht, einmal gesteinigt, dreimal erlitt ich Schiffbruch, eine Nacht und einen Tag trieb ich auf hoher See. Ich war oft auf Reisen, gefährdet durch Flüsse, gefährdet durch Räuber, gefährdet durch das eigene Volk, gefährdet durch Heiden, gefährdet in der Stadt, gefährdet in der Wüste, gefährdet auf dem Meer, gefährdet durch falsche Brüder. Ich erduldete Mühsal und Plage, durchwachte viele Nächte, ertrug Hunger und Durst, häufiges Fasten, Kälte und Blöße. Um von allem anderen zu schweigen, weise ich noch auf den täglichen Andrang zu mir und die Sorge für alle Gemeinden hin. Wer leidet unter seiner Schwachheit, ohne dass ich mit ihm leide? Wer kommt zu Fall, ohne dass ich von Sorge verzehrt werde? Wenn schon geprahlt sein muss, will ich mit meiner Schwachheit prahlen. Gott, der Vater Jesu, des Herrn, er, der gepriesen ist in Ewigkeit, weiß, dass ich nicht lüge.",
-            "resp1": "Ich habe den guten Kampf gekämpft, den Lauf vollendet, die Treue gehalten.",
-            "resp2": "Schon jetzt liegt für mich der Kranz der Gerechtigkeit bereit.",
-            "resp3": "Ich habe alles als Verlust erkannt, weil die Erkenntnis Christi Jesu, meines Herrn, alles übertrifft. Christus will ich erkennen und die Gemeinschaft mit seinen Leiden; sein Tod soll mich prägen.",
-            "patr_autor": "Johannes Nepomuk Neumann († 1860)",
-            "patr_werk": "Aus einem Brief an einen priesterlichen Freund.",
-            "patr_text": "(Um) die Mühseligkeiten eines Missionars in Amerika nicht zu vergessen, muss ich sagen, dass sie vielfach und bedeutend sind; aber eben darum wird dieser Stand einem jeden erwünscht sein, der, wie ich, Gelegenheit sucht, die göttliche Gerechtigkeit wegen der begangenen Sünden zu versöhnen. Die Gewalt, die sich der Missionar antun muss, ist ihm ein tröstliches Unterpfand des Himmelreiches. Die Mission unter den eingewanderten Deutschen, Franzosen und Irländern hat wohl nicht so viel Anziehendes, fast möchte ich sagen Abenteuerliches, wie die Indianer – sie ist aber auch nicht so mühsam, und der Gedanke, dass man die Glieder des Leibes Christi pflege und nach dem Willen des göttlichen Meisters für die verlorenen Schafe des Hauses Israel sorge, lehrt unwillkürlich Demut und Liebe Gottes und seiner heiligen Kirche. Es°geschieht wohl gewöhnlich, dass jene Congregationen (Missionsstationen) die undankbarsten sind, die vorher am dringendsten um einen Seelenhirten flehten: in diesem schwierigen Falle muss es sich der Missionar zur Ehre machen, dass er dem lange und sehnlichst erwarteten Messias, der auch so übel aufgenommen wurde, in geduldiger Ergebung nachfolge.^pEin jeder, der sein Vaterland verlässt, um unserer heiligen Kirche in diesem Teil der Welt zu dienen, muss entschlossen sein, sein Leben so teuer wie möglich zu verkaufen: sein Wahlspruch muss sein: Aut pati aut mori (leiden oder sterben).",
-            "patr_resp1": "Nehmt mein Joch auf euch, spricht der Herr, und lernt von mir; ich bin gütig und von Herzen demütig",
-            "patr_resp2": "mein Joch drückt nicht und meine Last ist leicht.",
-            "patr_resp3": "So werdet ihr Ruhe finden für eure Seelen."
-          },
-          "Laudes": {
-            "hymn_1": 8105.2,
-            "hymn_2": 1210.0,
-            "les_buch": "1°Thess",
-            "les_stelle": "2,13",
-            "les_text": "Wir danken Gott unablässig dafür, dass ihr das Wort Gottes, das ihr durch unsere Verkündigung empfangen habt, nicht als Menschenwort, sondern – was es in Wahrheit ist – als Wort Gottes angenommen habt; und jetzt ist es in euch, den Gläubigen, wirksam.",
-            "resp1": "Ihr habt Christus Jesus als Herrn angenommen;",
-            "resp2": "er ist die Hoffnung auf Herrlichkeit.",
-            "resp3": "Bleibt in ihm verwurzelt und auf ihn gegründet.",
-            "button": "Hl. Johannes Nepomuk Neumann",
-            "genitiv": "des heiligen Johannes Nepomuk",
-            "antev": "Dem Bischof Johannes wurden Gnade und Kraft zuteil durch unseren Herrn Jesus Christus, damit er ihm vorangehe und ihm den Weg bereite in den Herzen der Menschen."
-          },
-          "Vesper": {
-            "hymn_1": 8105.2,
-            "hymn_2": 1151.0,
-            "les_buch": "1°Petr",
-            "les_stelle": "5,2-4",
-            "les_text": "Sorgt als Hirten für die euch anvertraute Herde Gottes, nicht aus Zwang, sondern freiwillig, wie Gott es will; auch nicht aus Gewinnsucht, sondern aus Neigung; seid nicht Beherrscher eurer Gemeinden, sondern Vorbilder für die Herde! Wenn dann der oberste Hirt erscheint, werdet ihr den nie verwelkenden Kranz der Herrlichkeit empfangen.",
-            "resp1": "Wer mit dem Herzen glaubt und mit dem Mund bekennt,",
-            "resp2": "wird Gerechtigkeit und Heil erlangen.",
-            "resp3": "Wer den Namen des Herrn anruft,",
-            "antev": "Bischof Johannes hat den guten Kampf gekämpft, den Lauf vollendet, die Treue gehalten. Jetzt liegt für ihn der Kranz der Gerechtigkeit bereit."
-          },
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Gott, unser Vater, du hast den heiligen Johannes Nepomuk Neumann zum Bischof berufen und ihn befähigt, deinem Volk in den Gemeinden Amerikas mit großer Liebe zu dienen. Höre auf seine Fürsprache und mache uns durch das Beispiel seiner brüderlichen Liebe bereit, stets die Gemeinschaft deiner Kirche zu stärken und wie er die jungen Menschen zu überzeugten Christen zu erziehen.^ORV"
-          }
-        }
-      }
-    },
-    "2": {
-      "14": {
-        "d1": {
-          "Invitatorium": {
-            "ant0": "Lasst uns Gott loben am Gedenktag des heiligen Valentin!"
-          },
-          "Lesehore": {
-            "hymn_1": 1123.0,
-            "versikel0": "Der Gerechte blüht wie die Palme,",
-            "versikel1": "wie die Zeder des Libanon wächst er empor.",
-            "les_buch": "Aus dem zweiten Korintherbrief.",
-            "les_stelle": "4,7-5,8",
-            "les_text": "^h^pWir tragen den Schatz (unseres Glaubens) in zerbrechlichen Gefäßen; so wird deutlich, dass das Übermaß der Kraft von Gott und nicht von uns kommt. Von allen Seiten werden wir in die Enge getrieben und finden doch noch Raum; wir wissen weder aus noch ein und verzweifeln dennoch nicht; wir werden gehetzt und sind doch nicht verlassen; wir werden niedergestreckt und doch nicht vernichtet. Wohin wir auch kommen, immer tragen wir das Todesleiden Jesu an unserem Leib, damit auch das Leben Jesu an unserem Leib sichtbar wird.^pDenn immer werden wir, obgleich wir leben, um Jesu willen dem Tod ausgeliefert, damit auch das Leben Jesu an unserem sterblichen Fleisch offenbar wird.^pSo erweist an uns der Tod, an euch aber das Leben seine Macht. Doch haben wir den gleichen Geist des Glaubens, von dem es in der Schrift heißt: Ich habe geglaubt, darum habe ich geredet. Auch wir glauben, und darum reden wir. Denn wir wissen, dass der, welcher Jesus, den Herrn, auferweckt hat, auch uns mit Jesus auferwecken und uns zusammen mit euch (vor sein Angesicht) stellen wird. Alles tun wir euretwegen, damit immer mehr Menschen aufgrund der überreich gewordenen Gnade den Dank vervielfachen, Gott zur Ehre.^pDarum werden wir nicht müde; wenn auch unser äußerer Mensch aufgerieben wird, der innere wird Tag für Tag erneuert. Denn die kleine Last unserer gegenwärtigen Not schafft uns in maßlosem Übermaß ein ewiges Gewicht an Herrlichkeit, uns, die wir nicht auf das Sichtbare starren, sondern nach dem Unsichtbaren ausblicken; denn das Sichtbare ist vergänglich, das Unsichtbare ist ewig.^pWir wissen: Wenn unser irdisches Zelt abgebrochen wird, dann haben wir eine Wohnung von Gott, ein nicht von Menschenhand errichtetes ewiges Haus im Himmel. Im gegenwärtigen Zustand seufzen wir und sehnen uns danach, mit dem himmlischen Haus überkleidet zu werden. So bekleidet, werden wir nicht nackt erscheinen. Solange wir nämlich in diesem Zelt leben, seufzen wir unter schwerem Druck, weil wir nicht entkleidet, sondern überkleidet werden möchten, damit so das Sterbliche vom Leben verschlungen werde. Gott aber, der uns gerade dazu fähig gemacht hat, er hat uns auch als ersten Anteil den Geist gegeben.^pWir sind also immer zuversichtlich, auch wenn wir wissen, dass wir fern vom Herrn in der Fremde leben, solange wir in diesem Leib zu Hause sind; denn als Glaubende gehen wir unseren Weg, nicht als Schauende. Weil wir aber zuversichtlich sind, ziehen wir es vor, aus dem Leib auszuwandern und daheim beim Herrn zu sein.",
-            "resp1": "Selig seid ihr, wenn ihr um meinetwillen beschimpft und verfolgt und auf alle mögliche Weise verleumdet werdet. Freut euch und jubelt,",
-            "resp2": "euer Lohn wird groß sein im Himmel.",
-            "resp3": "Selig, die um der Gerechtigkeit willen verfolgt werden; denn ihnen gehört das Himmelreich.",
-            "patr_text": "Limburg-02-14"
-          },
-          "Laudes": {
-            "farbe": "LuV",
-            "les_buch": "Jak",
-            "les_stelle": "1,2-4",
-            "les_text": "Seid voll Freude, meine Brüder, wenn ihr in mancherlei Versuchungen geratet. Ihr wisst, dass die Prüfung eures Glaubens Ausdauer bewirkt. Die Ausdauer aber soll zu einem vollendeten Werk führen; denn so werdet ihr vollendet und untadelig sein, es wird euch nichts mehr fehlen.",
-            "resp1": "Kraft und Stärke verleiht Gott seinem Volk,",
-            "resp2": "er ist wunderbar in seinen Heiligen.",
-            "resp3": "Bei denen, die ihn lieben, führt Gott alles zum Guten,",
-            "button": "Hl. Valentin",
-            "antev": "Heiliger Valentin, den Glauben an Christus, das aufstrahlende Licht aus der Höhe, hast du bekannt bis in den Tod hinein."
-          },
-          "Vesper": {
-            "hymn_1": 1123.0,
-            "les_buch": "Offb",
-            "les_stelle": "3,7a.10-11",
-            "les_text": "So spricht der Heilige, der Wahrhaftige: Du hast dich an mein Gebot gehalten, standhaft zu bleiben: daher werde ich auch zu dir halten und dich bewahren vor der Stunde der Versuchung, die über die ganze Erde kommen soll, um die Bewohner der Erde auf die Probe zu stellen. Ich komme bald. Halte fest, was du hast, damit kein anderer deinen Kranz bekommt.",
-            "resp1": "Ich will dich loben, du Gott meines Heiles,",
-            "resp2": "du hast mich vom Tod errettet.",
-            "resp3": "In deiner großen Huld hast du mich befreit aus der Hand der Feinde.",
-            "antev": "Der Herr hat Großes an ihm getan und ihm das ewige Leben geschenkt, das denen verheißen ist, die Gott lieben."
-          },
-          "major": {
-            "oration": "Allmächtiger und barmherziger Gott, mit deiner Hilfe hat der heilige Valentin die Qualen des Martyriums ausgehalten. Hilf uns, dich mit ungeteiltem Herzen zu suchen und so alle Krankheit und Last zu ertragen.^ORV"
-          }
-        }
-      },
-      "1": {
-        "oblig": {
-          "major": {
-            "oration": "Allmächtiger Gott, du hast der seligen Katharina Kasper die Größe eines armen und verborgenen Lebens in deinem Dienst gezeigt und ihre Gemeinschaft zu einer Zufluchtsstätte der Kinder, der Armen und der Kranken gemacht; höre auf ihre Fürsprache und gib, daß auch wir deinen Willen über alles stellen und aus der Kraft des Glaubens Werke der Liebe tun.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Maria Katharina Kasper († 1898)",
-            "patr_werk": "Aus ihren Briefen.",
-            "patr_text": "Die heilige Fastenzeit hat schon ihren Anfang genommen. Welche Gnadenzeit für uns. Benutzen wir diese heilige Zeit gut, machen wir uns der Gnaden recht würdig, indem wir treu dem Herzen Jesu dienen. Wir wollen nicht stehen bleiben beim Betrachten des Leidens Jesu, nein, wir wollen das Beispiel Jesu tatkräftig nachahmen und das Kreuz täglich auf uns nehmen und unserem göttlichen Heiland nachfolgen.^pDie jetzigen Zeiten sind ja besonders geeignet dazu. Wirken wir allezeit treu mit der Gnade mit; die der Herr besonders liebte, führte er in die Kreuzesschule.^pWir wollen ein gläubiges Leben führen in Gott. Wir dürfen uns nicht leiten lassen durch das natürliche Gefühl, durch unsere verkehrten Neigungen, sondern durch die Vernunft und nach der Lehre der Kirche. Wir müssen einen tiefen, lebendigen Glauben in uns tragen.^pDazu muß uns ein großes und festes Vertrauen auf Gott beseelen, wodurch wir alles von Gott hoffen und in allem auf den Herrn vertrauen. Die inbrünstige Liebe Gottes muß uns beseelen.^pDazu müssen wir das Kreuz tragen, wozu wir täglich Gelegenheit haben. Schlagen wir ja diese Kreuzesübung nicht gering an. Unser göttlicher Heiland hat es getragen für uns sein ganzes Leben, von der Krippe an bis auf Golgotha, wo er am Kreuze für uns gestorben ist. Diese Kreuzesliebe ahmen wir nach! Sein Leben war aus Gott, und so erfüllte er nur in allem den heiligen Willen Gottes und besann sich keinen Augenblick, etwas anderes zu wollen noch zu tun. Unser Leben und Wirken muß ebenfalls ein Gnadenleben, ein Tugendleben sein, welches wir beständig schöpfen sollen aus Jesus. Das Herz Jesu soll uns beleben, beseelen und beglücken. Täglich müssen wir eifrig im Gebet den lieben Gott bitten, um dieses Gnadenleben zu führen.^pWir leben auf dieser Welt in der streitenden Kirche. Alle Tugenden müssen unter Mühen und Anstrengungen geübt werden, lehrt schon der Katechismus. Jedoch ist es ein großer Unterschied, wie man die Mühen, Beschwerden, Prüfungen, Schwächen und Gebrechen körperlicher und geistiger Art, alles, was uns begegnet, annimmt und trägt. Nehmen wir sie im Glauben als vom lieben Gott geschickt oder zugelassen an, tragen und dulden wir sie aus Liebe zu Gott und üben die entgegengesetzten Tugenden wieder im Glauben und aus dem Glauben, so wird dies Opferleben süß; denn es läutert unsere Seelen und führt uns Gott näher. Es°bringt Ruhe, Frieden und Trost in unsere Seelen. Anders aber ist es mit dem Opferleben, wenn man alles schwere Kreuz, Leiden, körperlich oder geistig, innerlich oder äußerlich, nur immer betrachtet nach seinem Gefühl und menschlichen Verstand, als von den Menschen verursacht: so sucht man nur zu tragen mit seinen menschlichen Kräften und menschlichem Geist und nach Neigung und Gefühl, und so werden die Opfer zu Essig, also sauer und bitter, machen unzufrieden und verwirrt. Dieses Opferleben führt von Gott ab.^pJe älter wir werden, desto mehr Mut und Vertrauen müssen wir haben, für Gott leben und wirken zu wollen. Die Liebe ermüdet nicht und ist in und mit uns wirksam, auch in kranken und unseren alten Tagen; denn so lange wir leben, können wir das Gute üben. Möge der rechte Eifer, der von Gott kommt, uns verzehren. Der Herr ist stark in den Schwachen.",
-            "patr_resp1": "Ich war hungrig, und ihr habt mir zu essen gegeben; ich war durstig, und ihr habt mir zu trinken gegeben; ich war fremd und obdachlos und ihr habt mich aufgenommen.",
-            "patr_resp2": "Amen, ich sage euch: Was ihr für einen meiner geringsten Brüder getan habt, das habt ihr mir getan.",
-            "patr_resp3": "Wer sich des Armen erbarmt, der liebt den Herrn."
-          },
-          "Laudes": {
-            "button": "Hl. Maria Katharina Kasper"
-          }
-        }
-      }
-    },
+  "Berlin": {
     "4": {
-      "23": {
+      "27": {
         "oblig": {
-          "each": {
-            "comm_1": "MärtSg",
-            "oration": "Starker Gott, am Gedenktag des heiligen Georg preisen wir deine Macht. Auf seine Fürsprache hin stehe uns in jeder Not bei. Hilf uns, deinem Sohn im Leiden nachzufolgen und in der Kraft des Kreuzes das Böse zu besiegen.^ORV"
-          },
-          "ErsteV": {
-            "button": "1. Vesper zum Hochfest des hl. Georg",
-            "farbe": "r",
-            "hymn_1": 8423.4,
-            "ant1": "Heiliger Georg, du Zeuge für Christus, lass uns mit dir Gott loben und preisen.^HALLo",
-            "ant2": "Wer sich zu mir vor den Menschen bekennt, zu dem werde ich mich auch vor meinem Vater bekennen.^HALLo",
-            "ant3": "Der heilige Georg ist für Christus gestorben, nun lebt er in Ewigkeit.^HALLo",
-            "les_buch": "2°Tim",
-            "les_stelle": "2,8-10",
-            "les_text": "Denk daran, dass Jesus Christus, der Nachkomme Davids, von den Toten auferstanden ist; so lautet mein Evangelium, für das ich zu leiden habe und sogar wie ein Verbrecher gefesselt bin; aber das Wort Gottes ist nicht gefesselt. Das alles erdulde ich um der Auserwählten willen, damit auch sie das Heil in Christus Jesus und die ewige Herrlichkeit erlangen.",
-            "resp1": "Ihr Heiligen freut euch im Herrn.",
-            "resp2": "Halleluja,°halleluja.",
-            "resp3": "Gott hat sich euch zum Erbe erwählt.",
-            "antev": "Auf festen Fels gegründet, kämpfte Georg bis zum Tod für den Glauben an Christus. Nun liegt der Kranz der Gerechtigkeit für ihn bereit.^HALLo",
-            "bitten_e": "Lasst uns beten zu unserem Herrn Jesus Christus, er ist der wahre Weinstock und erfüllt alle mit Leben, die mit ihm verbunden bleiben.",
-            "bitten_r": "Auf die Fürsprache des heiligen Georg erhöre uns.",
-            "bitten": "Erneuere das religiöse Leben in unserem Bistum^qund lass das Wirken seiner Amtsträger Frucht bringen.^pFühre zurück, die sich von Deiner Kirche getrennt haben^qund lass alle Glieder der Kirche die Früchte des Geistes: Liebe, Freude und Geduld unter den Menschen verbreiten.^pSei mit Deinem Heiligen Geist bei den politischen Gesprächen und Begegnungen,^qdamit sie Frieden und Gerechtigkeit wirken.^pHilf allen, die in Zweifel geraten, vom Unglück heimgesucht und von Krankheit gezeichnet sind,^qdamit sie die Verbindung zu Dir, dem Weinstock, nicht aufgeben.^pErbarme dich der verstorbenen Bischöfe, Priester und Diakone unseres Bistums^qund nimm sie in deine ewige Liebe auf."
-          },
-          "Invitatorium": {
-            "ant0": "Kommt, lasst uns den Herrn anbeten und am Hochfest des heiligen Georg ihn preisen.^HALLo"
-          },
           "Lesehore": {
-            "hymn_1": 8423.1,
-            "ant1": "Um meines Namens willen werden alle euch hassen. Wer aber standhaft bleibt bis zum Ende, der wird gerettet.^HALLo",
-            "ant2": "Wer rechtschaffen lebt, darf Gottes Angesicht schauen.^HALLo",
-            "ant3": "Ich ruf’ dich an, Herr Gott, erhöre mich.^HALLo",
-            "versikel0": "Voll Vertrauen schritt Georg zum Kampf.^HALLo",
-            "versikel1": "Des Heiligen Geistes Waffenrüstung zog er an.^HALLo",
-            "les_buch": "Aus dem zweiten Timotheusbrief.",
-            "les_stelle": "2,1-15",
-            "les_text": "Du, mein Sohn, sei stark in der Gnade, die dir in Christus Jesus geschenkt ist. Was du vor vielen Zeugen von mir gehört hast, das vertrau zuverlässigen Menschen an, die fähig sind, auch andere zu lehren.^pLeide mit mir als guter Soldat Christi Jesu. Keiner, der in den Krieg zieht, lässt sich in Alltagsgeschäfte verwickeln, denn er will, dass sein Heerführer mit ihm zufrieden ist. Und wer an einem Wettkampf teilnimmt, erhält den Siegeskranz nur, wenn er nach den Regeln kämpft. Der Bauer, der die ganze Arbeit tut, soll als erster seinen Teil von der Ernte erhalten.^pÜberleg dir, was ich sage. Dann wird der Herr dir in allem das rechte Verständnis geben.^pDenk daran, dass Jesus Christus, der Nachkomme Davids, von den Toten auferstanden ist; so lautet mein Evangelium, für das ich zu leiden habe und sogar wie ein Verbrecher gefesselt bin; aber das Wort Gottes ist nicht gefesselt. Das alles erdulde ich um der Auserwählten willen, damit auch sie das Heil in Christus Jesus und die ewige Herrlichkeit erlangen.^pDas Wort ist glaubwürdig: Wenn wir mit Christus gestorben sind, werden wir auch mit ihm leben; wenn wir standhaft bleiben, werden wir auch mit ihm herrschen; wenn wir ihn verleugnen, wird auch er uns verleugnen. Wenn wir untreu sind, bleibt er doch treu, denn er kann sich selbst nicht verleugnen.^pRuf ihnen das ins Gedächtnis und beschwöre sie bei Gott, sich nicht um Worte zu streiten; das ist unnütz und führt die Zuhörer nur ins Verderben. Bemüh dich darum, dich vor Gott zu bewähren als ein Arbeiter, der sich nicht zu schämen braucht, als ein Mann, der offen und klar die wahre Lehre vertritt.",
-            "resp1": "Bis zum Tod setze dich ein für das Recht, dann wird der Herr für dich kämpfen.",
-            "resp2": "Halleluja,°halleluja.",
-            "resp3": "Wer siegt, dem kann der zweite Tod nichts anhaben, er wird den Kranz des Lebens erhalten.",
-            "patr_text": "REF&Limburg-04-23"
-          },
-          "Laudes": {
-            "referenz": "AAA-4-23-n2",
-            "hymn_1": 9029.1,
-            "hymn_2": 8423.2,
-            "ant1": "Meine Lippen preisen dich, Herr; denn deine Huld ist besser als Leben.^HALLo",
-            "ant2": "Preist den Herrn, ihr Märtyrer des Herrn, preist ihn in Ewigkeit.^HALLo",
-            "ant3": "Wer siegt, den mache ich zu einer Säule im Tempel meines Gottes, und meinen Namen schreibe ich auf ihn.^HALLo",
-            "les_buch": "1°Joh",
-            "les_stelle": "5,3-5",
-            "les_text": "Die Liebe zu Gott besteht darin, dass wir seine Gebote halten. Seine Gebote sind nicht schwer. Denn alles, was von Gott stammt, besiegt die Welt. Und das ist der Sieg, der die Welt besiegt hat, unser Glaube. Wer sonst besiegt die Welt außer dem, der glaubt, dass Jesus der Sohn Gottes ist?",
-            "resp1": "Er°stritt bis zum Tod für das Gesetz seines Gottes und fürchtete sich nicht vor den Worten der Gottlosen;",
-            "resp2": "denn er war auf einen festen Felsen gegründet.^HALLo",
-            "resp3": "Er°hat das Leben der Welt geringgeachtet und ist zum Reich des Himmels gelangt.",
-            "antev": "Wenn man euch um des Namens Christi willen beschimpft, seid ihr seligzupreisen; denn der Geist Gottes ruht auf euch.",
-            "bitten_e": "Gepriesen sei Jesus Christus, der den heiligen Georg durch das Martyrium ausgezeichnet hat:",
-            "bitten_r": "Erhöre uns, Christus.",
-            "bitten": "Deine Märtyrer haben freiwillig den Tod auf sich genommen:^qschenke uns die Freiheit von aller Versklavung und die Bereitschaft zum Zeugnis.^pDeine Märtyrer haben den Glauben bekannt bis in den Tod:^qhilf uns in allen Anfechtungen des Glaubens.^pDeine Märtyrer haben ihr Kreuz auf sich genommen und sind dir nachgefolgt:^qgib uns Kraft in den Stunden der Entscheidung.^pDeine Märtyrer haben ihre Hoffnung allein auf dich gesetzt:^qlass nicht zu, dass wir den Verführungen der Welt erliegen."
-          },
-          "Terz": {
-            "hymn_1": 8423.2,
-            "hymn_2": 8423.4,
-            "ant0": "Gott verlieh ihm den Siegespreis, und Georg erkannte, dass Gottes Weisheit mächtiger ist als alles andere.^HALLo",
-            "les_buch": "Offb",
-            "les_stelle": "2,10-11",
-            "les_text": "Fürchte dich nicht vor dem, was du noch erleiden musst: Der Teufel wird einige von euch ins Gefängnis werfen, um euch auf die Probe zu stellen, und ihr werdet in Bedrängnis sein, zehn Tage lang. Sei treu bis in den Tod; dann werde ich dir den Kranz des Lebens geben. Wer Ohren hat, der höre, was der Geist den Gemeinden sagt: Wer siegt, dem kann der zweite Tod nichts anhaben.",
-            "resp0": "Voll Vertrauen schritt Georg zum Kampf.^HALLo",
-            "resp1": "Des Heiligen Geistes Waffenrüstung zog er an.^HALLo"
-          },
-          "Sext": {
-            "hymn_1": 8423.2,
-            "hymn_2": 8423.4,
-            "ant0": "Tapfer beugte Georg sein Haupt, und so verdiente er sich um Christi willen die Krone des Martyriums.^HALLo",
-            "les_buch": "2°Tim",
-            "les_stelle": "2,10-11",
-            "les_text": "Das alles erdulde ich um der Auserwählten willen, damit auch sie das Heil in Christus Jesus und die ewige Herrlichkeit erlangen. Das Wort ist glaubwürdig: Wenn wir mit Christus gestorben sind, werden wir auch mit ihm leben.",
-            "resp0": "Ewiges Licht wird deinen Heiligen leuchten, Herr.^HALLo",
-            "resp1": "Und unvergängliches Leben.^HALLo"
-          },
-          "Non": {
-            "hymn_1": 8423.2,
-            "hymn_2": 8423.4,
-            "ant0": "Unter dem Schutz des hl. Georg wollen wir bleiben und seiner Fürbitte uns erfreuen.^HALLo",
-            "les_buch": "2°Tim",
-            "les_stelle": "2,12-13",
-            "les_text": "Wenn wir standhaft bleiben, werden wir auch mit ihm herrschen; wenn wir ihn verleugnen, wird auch er uns verleugnen. Wenn wir untreu sind, bleibt er doch treu, denn er kann sich selbst nicht verleugnen.",
-            "resp0": "Kostbar ist in den Augen des Herrn.^HALLo",
-            "resp1": "Der Tod seiner Heiligen.^HALLo"
-          },
-          "Vesper": {
-            "hymn_1": 8423.4,
-            "ant1": "Heiliger Georg, du Zeuge für Christus, lass uns mit dir Gott loben und preisen.^HALLo",
-            "ant2": "Wer sich zu mir vor den Menschen bekennt, zu dem werde ich mich auch vor meinem Vater bekennen.^HALLo",
-            "ant3": "Der heilige Georg ist für Christus gestorben, nun lebt er in Ewigkeit.^HALLo",
-            "les_buch": "Offb",
-            "les_stelle": "7,14b-17",
-            "les_text": "Das sind die, die aus der großen Bedrängnis kommen; sie haben ihre Gewänder gewaschen und im Blut des Lammes weiß gemacht. Deshalb stehen sie vor dem Thron Gottes und dienen ihm bei Tag und Nacht in seinem Tempel; und der, der auf dem Thron sitzt, wird sein Zelt über ihnen aufschlagen. Sie werden keinen Hunger und keinen Durst mehr leiden, und weder Sonnenglut noch irgendeine sengende Hitze wird auf ihnen lasten. Denn das Lamm in der Mitte vor dem Thron wird sie weiden und zu den Quellen führen, aus denen das Wasser des Lebens strömt, und Gott wird alle Tränen von ihren Augen abwischen.",
-            "resp1": "Ihr Heiligen freut euch im Herrn.",
-            "resp2": "Halleluja,°halleluja.",
-            "resp3": "Gott hat sich euch zum Erbe erwählt.",
-            "antev": "Wer in mir bleibt und in wem ich bleibe, der bringt reiche Frucht; denn ohne mich könnt ihr nichts vollbringen.^HALLo",
-            "bitten_e": "Lasst uns beten zu unserem Herrn Jesus Christus, er ist der wahre Weinstock und erfüllt alle mit Leben, die mit ihm verbunden bleiben.",
-            "bitten_r": "Auf die Fürsprache des heiligen Georg erhöre uns.",
-            "bitten": "Erneuere das religiöse Leben in unserem Bistum^qund lass das Wirken seiner Amtsträger Frucht bringen.^pFühre zurück, die sich von Deiner Kirche getrennt haben^qund lass alle Glieder der Kirche die Früchte des Geistes: Liebe, Freude und Geduld unter den Menschen verbreiten.^pSei mit Deinem Heiligen Geist bei den politischen Gesprächen und Begegnungen,^qdamit sie Frieden und Gerechtigkeit wirken.^pHilf allen, die in Zweifel geraten, vom Unglück heimgesucht und von Krankheit gezeichnet sind,^qdamit sie die Verbindung zu Dir, dem Weinstock, nicht aufgeben.^pErbarme dich der verstorbenen Bischöfe, Priester und Diakone unseres Bistums^qund nimm sie in deine ewige Liebe auf."
-          }
-        }
-      }
-    },
-    "5": {
-      "15": {
-        "d1": {
-          "Invitatorium": {
-            "ant0": "Lasst uns Gott loben am Gedenktag des heiligen Rupert!"
-          },
-          "Laudes": {
-            "les_buch": "Eph",
-            "les_stelle": "1,3-4",
-            "les_text": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus: Er°hat uns mit allem Segen seines Geistes gesegnet durch unsere Gemeinschaft mit Christus im Himmel. Denn in ihm hat er uns erwählt vor der Erschaffung der Welt, damit wir heilig und untadelig leben vor Gott.",
-            "les_text_neu": "",
-            "resp1": "Alles, was aus Gott geboren ist, besiegt die Welt.",
-            "resp2": "Halleluja,°halleluja.",
-            "resp3": "Wer sonst besiegt die Welt außer dem, der glaubt, dass Jesus der Sohn Gottes ist?",
-            "referenz": "Trier-5-15-d1",
-            "button": "Hl. Rupert von Bingen",
-            "antev": "Niemand soll dich wegen deiner Jugend geringschätzen; sei den Gläubigen ein Vorbild in deinen Worten, im Leben, in der Liebe und im Glauben und lenke ihre Schritte auf den Weg des Friedens.^HALLo",
-            "hymn_1": 8515.1
-          },
-          "Vesper": {
-            "les_buch": "Weish",
-            "les_stelle": "4,13-16",
-            "les_text": "Früh vollendet, hat der Gerechte doch ein volles Leben gehabt; da seine Seele dem Herrn gefiel, enteilte sie aus der Mitte des Bösen. Die Leute sahen es, ohne es zu verstehen; sie nahmen es sich nicht zu Herzen, dass Gnade und Erbarmen seinen Auserwählten zuteil wird, Belohnung seinen Heiligen. Der Gerechte, der entschlafen ist, verurteilt die Frevler, die noch leben, die früh vollendete Jugend das hohe Alter des Ungerechten.",
-            "les_text_neu": "",
-            "resp1": "Ich betete, und es ward mir Weisheit gegeben.",
-            "resp2": "Halleluja,°halleluja.",
-            "resp3": "Ich zog sie Zepter und Kronen vor und achtete Reichtum für nichts.",
-            "antev": "Wir verehren dich, heiliger Rupert, und preisen den mächtigen Gott, der Großes an dir getan und dich zur Heiligkeit geführt hat.^HALLo",
-            "hymn_1": 8515.1
-          },
-          "Lesehore": {
-            "patr_text": "REF&Limburg-05-15",
-            "hymn_1": 1199.0
-          }
-        }
-      }
-    },
-    "6": {
-      "19": {
-        "d1": {
-          "Invitatorium": {
-            "ant0": "Lasst uns Gott loben am Gedenktag der heiligen Elisabeth!"
-          },
-          "Lesehore": {
-            "les_buch": "Aus dem Brief an die Philipper.",
-            "les_stelle": "3,7-4,1.4-9",
-            "les_text": "^hFreut euch im Herrn zu jeder Zeit^pWas mir ein Gewinn war, das habe ich um Christi Willen als Verlust erkannt. Ja noch mehr: ich sehe alles als Verlust an, weil die Erkenntnis Christi Jesu, meines Herrn, alles übertrifft. Seinetwegen habe ich alles aufgegeben und halte es für Unrat, um Christus zu gewinnen und in ihm zu sein.^pNicht meine eigene Gerechtigkeit suche ich, die aus dem Gesetz hervorgeht, sondern jene, die durch den Glauben an Christus kommt, die Gerechtigkeit, die Gott aufgrund des Glaubens schenkt.^pChristus will ich erkennen und die Macht seiner Auferstehung und die Gemeinschaft mit seinen Leiden; sein Tod soll mich prägen. So hoffe ich, auch zur Auferstehung von den Toten zu gelangen.^pNicht dass ich es schon erreicht hätte oder dass ich schon vollendet wäre. Aber ich strebe danach, es zu ergreifen, weil auch ich von Christus Jesus ergriffen worden bin.^pBrüder, ich bilde mir nicht ein, dass ich es schon ergriffen hätte. Eines aber tue ich: Ich vergesse, was hinter mir liegt, und strecke mich nach dem aus, was vor mir ist. Das Ziel vor Augen, jage ich nach dem Siegespreis: der himmlischen Berufung, die Gott uns in Christus Jesus schenkt.^pDas wollen wir bedenken, wir Vollkommenen. Und wenn ihr anders über etwas denkt, wird Gott euch auch das offenbaren. Nur müssen wir festhalten, was wir erreicht haben.^pAhmt auch ihr mich nach, Brüder, und achtet auf jene, die nach dem Vorbild leben, das ihr an uns habt. Denn viele – von denen ich oft zu euch gesprochen habe, doch jetzt unter Tränen spreche – leben als Feinde des Kreuzes Christi. Ihr Ende ist das Verderben, ihr Gott der Bauch; ihr Ruhm besteht in ihrer Schande; Irdisches haben sie im Sinn.^pUnsere Heimat aber ist im Himmel. Von dorther erwarten wir auch Jesus Christus, den Herrn, als Retter, der unseren armseligen Leib verwandeln wird in die Gestalt seines verherrlichten Leibes, in der Kraft, mit der er sich alles unterwerfen kann.^pDarum, meine geliebten Brüder, nach denen ich mich sehne, meine Freude und mein Ehrenkranz, steht fest in der Gemeinschaft mit dem Herrn, liebe Brüder.^pFreut euch im Herrn zu jeder Zeit! Noch einmal sage ich: Freut euch! Eure Güte werde allen Menschen bekannt. Der Herr ist nahe. Sorgt euch um nichts, sondern bringt in jeder Lage betend und flehend eure Bitten mit Dank vor Gott! Und der Friede Gottes, der alles Verstehen übersteigt, wird eure Herzen und eure Gedanken in der Gemeinschaft mit Christus Jesus bewahren.^pSchließlich, Brüder: Was immer wahrhaft, edel, recht, was lauter, liebenswert, ansprechend ist, was Tugend heißt und lobenswert ist, darauf seid bedacht! Was ihr gelernt und angenommen, gehört und an mir gesehen habt, das tut! Und der Gott des Friedens wird mit euch sein.",
-            "les_text_neu": "",
-            "resp1": "Die Welt und alle ihre Schönheit habe ich geringgeachtet aus Liebe zu Christus.",
-            "resp2": "Ihn habe ich gefunden, ihn liebe ich, an ihn habe ich geglaubt und mich ihm geweiht.",
-            "resp3": "Mein Herz fließt über von froher Kunde, ich weihe mein Lied dem König.",
-            "patr_autor": "Marianna Schrader OSB",
-            "patr_werk": "Aus dem Leben der hl. Elisabeth.",
-            "patr_text": "^hAuserwähltes Werkzeug Gottes^pZu den außergewöhnlich religiösen Menschen im Umkreis unserer Heimat gehört Elisabeth von Schönau. 1129 wurde sie geboren. Ihr Geburtsort und Familienname sind unbekannt geblieben. Doch lassen ihre verwandtschaftlichen Beziehungen erkennen, dass sie einem angesehenen Adelsgeschlecht entstammte.^pMit 12 Jahren wird sie, der Sitte ihrer Zeit entsprechend, von den Eltern dem noch jungen Kloster Schönau bei Nastätten{1#@einst Diözese Trier, heute Diözese Limburg} zur Erziehung übergeben. In dieses Kloster trat sie dann selbst 1147 mit 18 Jahren ein.^pNichts deutete darauf hin, dass der jungen, immer etwas kränkelnden Nonne außergewöhnliche Erlebnisse bevorstehen sollten. Es°ist bekannt, wie besonders ernst sie die übliche Askese des klösterlichen Lebens nahm, und dass ihre ältere mütterliche Freundin Hildegard von Bingen sie vor Übermaß warnte.^pDa Elisabeth eine ausgeprägte religiöse Natur besaß, fühlte sie sich, durchdrungen vom Bußgeist, verpflichtet, Gott mit harten Werken der Buße und Abtötung für die Sünden ihrer Zeit Sühne zu leisten. Aber ihr zarter, kränklicher Körper war diesen Kasteiungen nicht gewachsen.^pElisabeth war 23 Jahre alt, als sie nach einer schweren Krise die ersten Visionen hatte. In der Folgezeit wurden sie immer häufiger und erstreckten sich über 13 Jahre bis zu ihrem Tode. Ihre theologischen Visionen waren es, die ihren Ruf weithin verbreiteten. Viele Ratsuchenden haben sich mit ihren Problemen schriftlich an sie gewandt oder sind persönlich nach Schönau gekommen, um durch sie Hilfe und Auskunft zu erhalten.^pElisabeth hatte eine große Liebe zur Kirche. Im Bewusstsein ihrer besonderen Sendung richtete sie deshalb scharfe Mahnungen an Zeitgenossen, an Klerus und Volk.^pTrotz ihrer schwachen Gesundheit und häufigen Leiden wählte sie das Kloster 1157 zur Meisterin, ein Amt, das sie acht Jahre verwaltet.^pSie stirbt, erst 36 Jahre alt, am 18. Juni 1165. Ihre letzte Ruhestätte fand Elisabeth neben dem Hochaltar in der Abteikirche. Später wurden ihre sterblichen Überreste in eine eigens erbaute Elisabeth-Kapelle umgebettet.^pEine Plünderung durch schwedische Truppen zerstörte 1631 das Grab Elisabeths und zerstreute ihre Gebeine. Nur die Schädeldecke blieb erhalten und wird noch heute in der Kirche in einem neugotischen Reliquiar aus der Zeit der Jahrhundertwende zur Verehrung ausgesetzt. Diese Reliquie ist das letzte sichtbare Unterpfand, das von der Wirkungsstätte der Seherin, dem ehemaligen Benediktinerinnenkloster, und seiner einst hochberühmten Kirche erhalten blieb.^pDennoch ist Elisabeth nicht ganz vergessen, und das Zurücktreten in der allgemeinen Beachtung schmälert keineswegs ihre Bedeutung, die sie in ihrem Jahrhundert und für die Mitlebenden hatte.^pElisabeths Absicht war, den Ratsuchenden zu helfen, indem sie ihren Glauben auf den rechten Weg führen wollte. Dabei fühlte sie sich als auserwähltes Werkzeug Gottes, durch das er seinen Willen offenbarte.^pVon Schönau ausgehend setzte ihre kultische Verehrung ein, obwohl Elisabeth nie offiziell heiliggesprochen wurde. Dennoch hat das Martyrologium Romanum, das amtliche Verzeichnis der kirchlich anerkannten Heiligen, Elisabeth in der 1584 neu erarbeiteten Fassung als Heilige verzeichnet. Der Limburger Bischof Peter Josef Blum veranlasste die Aufnahme der Seherin in das Proprium Limburgense.",
-            "patr_resp1": "Seid einander in Liebe verbunden, in Demut schätze einer den anderen höher ein als sich selbst.",
-            "patr_resp2": "Jeder achte nicht nur auf das eigene Wohl, sondern auch auf das der anderen.",
-            "patr_resp3": "Nehmet euch der Schwachen an, seid geduldig mit allen; bemüht euch immer, einander und allen Gutes zu tun.",
-            "hymn_1": 8619.1
-          },
-          "major": {
-            "comm_1": "Frau_Ord",
-            "comm_2": "Frau",
-            "oration": "Gütiger Gott, mit deiner Hilfe ist die heilige Elisabeth Christus in seiner Armut und Demut nachgefolgt. Hilf uns, dass auch wir unserer Berufung treu bleiben und die Vollendung erreichen, zu der uns dein Sohn den Weg gezeigt hat,^ORR"
-          },
-          "Laudes": {
-            "button": "Hl. Elisabeth von Schönau",
-            "genitiv": "der heiligen Elisabeth",
-            "genitiv_lat": "sanctæ Elisabéthæ",
-            "hymn_1": 8619.2
-          },
-          "Vesper": {
-            "antev": "Der Herr hat sie zu seiner Braut erwählt auf ewig, in Treue und Erbarmen.",
-            "hymn_1": 8619.1
-          }
-        }
-      }
-    },
-    "7": {
-      "6": {
-        "d1": {
-          "Invitatorium": {
-            "ant0": "Lasst uns Gott loben am Gedenktag des heiligen Goar!"
-          },
-          "Lesehore": {
-            "versikel0": "Der Herr führte den Gerechten auf geraden Wegen.",
-            "versikel1": "Und ließ in schauen das Gottesreich.",
             "les_buch": "Aus dem ersten Brief an die Korinther.",
-            "les_stelle": "12,31b-13,13",
-            "les_text": "^hDas Hohelied der Liebe^pIch zeige euch jetzt noch einen anderen Weg, einen, der alles übersteigt:^pWenn ich in den Sprachen der Menschen und Engel redete,^lhätte aber die Liebe nicht,^lwäre ich dröhnendes Erz oder eine lärmende Pauke.^pUnd wenn ich prophetisch reden könnte^lund alle Geheimnisse wüsste^lund alle Erkenntnis hätte;^lwenn ich alle Glaubenskraft besäße^lund Berge damit versetzen könnte,^lhätte aber die Liebe nicht,^lwäre ich nichts.^pUnd wenn ich meine ganze Habe verschenkte^lund wenn ich meinen Leib dem Feuer übergäbe,^lhätte aber die Liebe nicht,^lnützte es mir nichts.^pDie Liebe ist langmütig,^ldie Liebe ist gütig.^lSie ereifert sich nicht,^lsie prahlt nicht,^lsie bläht sich nicht auf.^lSie handelt nicht ungehörig,^lsucht nicht ihren Vorteil,^llässt sich nicht zum Zorn reizen,^lträgt das Böse nicht nach.^lSie freut sich nicht über das Unrecht,^lsondern freut sich an der Wahrheit.^lSie erträgt alles,^lglaubt alles,^lhofft alles,^lhält allem stand.^lDie Liebe hört niemals auf.^pProphetisches Reden hat ein Ende,^lZungenrede verstummt,^lErkenntnis vergeht.^lDenn Stückwerk ist unser Erkennen,^lStückwerk unser prophetisches Reden;^lwenn aber das Vollendete kommt,^lvergeht alles Stückwerk.^pAls ich ein Kind war,^lredete ich wie ein Kind,^ldachte wie ein Kind^lund urteilte wie ein Kind.^lAls ich ein Mann wurde,^llegte ich ab, was Kind an mir war.^pJetzt schauen wir in einen Spiegel^lund sehen nur rätselhafte Umrisse,^ldann aber schauen wir von Angesicht zu Angesicht.^lJetzt erkenne ich unvollkommen,^ldann aber werde ich durch und durch erkennen,^lso wie ich auch durch und durch erkannt worden bin.^pFür jetzt bleiben Glaube, Hoffnung, Liebe,^ldiese drei;^ldoch am größten unter ihnen ist die Liebe.",
-            "resp1": "Wir haben die Liebe, die Gott zu uns hat, erkannt und gläubig angenommen.",
-            "resp2": "Wer in der Liebe bleibt, bleibt in Gott, und Gott bleibt in ihm.",
-            "resp3": "Wir wollen einander lieben; denn die Liebe ist aus Gott.",
-            "patr_autor": "LEER",
-            "patr_werk": "Nach der legendären Vita des°heiligen°Goar.",
-            "patr_text": "^hHerbergsvater der Müden und Hungrigen^pDie Gastlichkeit wurde dem Herbergsvater am Rhein Anlass einer Verleumdung beim Bischof von Trier. Goar führe ein ungeistliches Leben, sei unmäßig im Essen und Trinken.^pZwei Priester, die behaupteten, viel Böses von Goar zu wissen, schickte der Bischof zum Einsiedler, um die Anklage zu prüfen und Goar mit nach Trier zu bringen. Dort sollte er sich vor dem Bischof verantworten.^pWie all seinen Besuchern, setzte Goar auch den Abgesandten des Bischofs ein reichliches Mahl und Wein vor. Die beiden Priester lehnten jedoch die guten Gaben Gottes ab und empfahlen Goar Beherrschung und Maß im Essen und Trinken, die einem Priester besser anstünden als Schwelgerei. Goar antwortete, was ihnen aus Liebe angeboten würde, könnten sie unbedenklich auch mit Liebe annehmen.^pDie beiden Priester forderten dann Goar auf, unverzüglich mit ihnen nach Trier zum Bischof zu reisen. Die Reise nach Trier war ein mühseliger Weg, der über Berg und Tal führte. Während seine Begleiter bald erschöpft waren von Hitze, Hunger und Durst, schritt Goar weiter. Er°hatte reichlichen Mundvorrat eingepackt.^pAls er nun sah, dass die beiden Priester vor Erschöpfung fast von ihren Pferden fielen, bot er ihnen eine Stärkung an. Diesmal widerstanden sie nicht.^pUnterwegs betete Goar, bis sie in Trier angelangt waren. Er°begab sich sofort in eine Kirche, und die Priester suchten den Bischof auf. Der wunderte sich nun, dass statt der Gegner des Goar Bewunderer des Heiligen vor ihm standen.^pGoar konnte sich auch durch Wunder vor dem Bischof rechtfertigen. So wird erzählt, dass er im Audienzsaal des Bischofs seinen Habit an einen durchs Fenster einfallenden Sonnenstrahl aufgehängt habe.^pAn den Rhein zurückgekehrt, bat er den fränkischen König Sigisbert, ihm vor seinem Tod die Priester Agrippinus und Eusebius zu schicken. Drei Jahre darauf starb Goar in Gegenwart der beiden Priester in seiner Zelle am Rhein und wurde am Wocherbach begraben.",
-            "hymn_1": 1199.0
-          },
-          "major": {
-            "comm_2": "x"
+            "les_stelle": "2,1–16",
+            "les_text": "^hPaulus, Verkünder der Weisheit Gottes^pAls ich zu euch kam, Brüder, kam ich nicht, um glänzende Reden oder gelehrte Weisheit vorzutragen, sondern um euch das Zeugnis Gottes zu verkündigen. Denn ich hatte mich entschlossen, bei euch nichts zu wissen außer Jesus Christus, und zwar als den Gekreuzigten. Zudem kam ich in Schwäche und in Furcht, zitternd und bebend zu euch.^pMeine Botschaft und Verkündigung war nicht Überredung durch gewandte und kluge Worte, sondern war mit dem Erweis von Geist und Kraft verbunden, damit sich euer Glaube nicht auf Menschenweisheit stützte, sondern auf die Kraft Gottes.^pUnd doch verkündigen wir Weisheit unter den Vollkommenen, aber nicht Weisheit dieser Welt oder der Machthaber dieser Welt, die einst entmachtet werden. Vielmehr verkündigen wir das Geheimnis der verborgenen Weisheit Gottes, die Gott vor allen Zeiten vorausbestimmt hat zu unserer Verherrlichung.^pKeiner der Machthaber dieser Welt hat sie erkannt; denn hätten sie die Weisheit Gottes erkannt, so hätten sie den Herrn der Herrlichkeit nicht gekreuzigt. Nein, wir verkündigen, wie es in der Schrift heißt, was kein Auge gesehen und kein Ohr gehört hat, was keinem Menschen in den Sinn gekommen ist: das Große, das Gott denen bereitet hat, die ihn lieben. Denn uns hat es Gott enthüllt durch den Geist.^pDer Geist ergründet nämlich alles, auch die Tiefen Gottes. Wer von den Menschen kennt den Menschen, wenn nicht der Geist des Menschen, der in ihm ist? So erkennt auch keiner Gott – nur der Geist Gottes.^pWir aber haben nicht den Geist der Welt empfangen, sondern den Geist, der aus Gott stammt, damit wir das erkennen, was uns von Gott geschenkt worden ist. Davon reden wir auch, nicht mit Worten, wie menschliche Weisheit sie lehrt, sondern wie der Geist sie lehrt, indem wir den Geisterfüllten das Wirken des Geistes deuten.^pDer irdisch gesinnte Mensch aber lässt sich nicht auf das ein, was vom Geist Gottes kommt. Torheit ist es für ihn, und er kann es nicht verstehen, weil es nur mit Hilfe des Geistes beurteilt werden kann. Der geisterfüllte Mensch urteilt über alles, ihn aber vermag niemand zu beurteilen. Denn wer begreift den Geist des Herrn? Wer kann ihn belehren? Wir aber haben den Geist Christi.",
+            "resp1": "Gott hat beschlossen, alle, die glauben, durch die Torheit der Verkündigung zu retten.",
+            "resp2": "Wir verkündigen Christus als den Gekreuzigten.^HALLo",
+            "resp3": "Denn das Törichte an Gott ist weiser als die Menschen, und das Schwache an Gott ist stärker als die Menschen."
           },
           "Laudes": {
-            "referenz": "Trier-7-6-d1",
-            "button": "Hl. Goar",
-            "antev": "Wohlan, du guter und getreuer Knecht. Weil du über weniges treu gewesen, will ich dich über vieles setzen; geh ein in die Freude deines Herrn."
-          },
-          "Vesper": {
-            "antev": "Dieser Mann hat die Welt und das Irdische verachtet; er hat triumphiert über sie und durch Wort und Tat sich Schätze gesammelt für den Himmel."
-          }
-        }
-      }
-    },
-    "8": {
-      "11": {
-        "oblig": {
-          "ErsteV": {
-            "hymn_1": 8811.2,
-            "hymn_2": 8811.3
-          },
-          "Vesper": {
-            "hymn_1": 8811.2,
-            "hymn_2": 8811.3
-          },
-          "each": {
-            "comm_1": "Kirchw",
-            "oration": "^RUBRIm Limburger Dom:^0RUBR^lGroßer und heiliger Gott, jedes Jahr feiern wir den Weihetag dieses heiligen Hauses. Höre auf die Bitten deines Volkes. Hilf uns, dass wir an diesem Ort in rechter Gesinnung den heiligen Dienst vollziehen und den Reichtum der Erlösungsgnade empfangen.^ORV^p^RUBRIn den übrigen Kirchen:^0RUBR^lErhabener Gott, du erbaust dir aus lebendigen und erlesenen Steinen ein ewiges Haus. Mache die Kirche reich an Früchten des Geistes, den du ihr geschenkt hast, und lass alle Gläubigen in der Gnade wachsen, bis das Volk, das dir gehört, im himmlischen Jerusalem vollendet wird.^ORV^ODERAllmächtiger Gott, du hast gewollt, dass dein Volk Kirche heiße, denn wir sind das Haus, in dem deine Herrlichkeit wohnt. Gib, dass die Gläubigen, die sich in deinem Namen versammeln, dich ehren, dich lieben und dir gehorchen damit sie unter deiner Führung das ewige Erbe erlangen.^ORV",
-            "oration_lat": "^RUBRIn Ecclesia cathedrali Limburgensi:^0RUBR^lDeus, qui nobis per síngulos annos huius sancti templi tui consecratiónis réparas diem, exáudi preces pópuli tui, et præsta, ut fiat hic tibi semper purum servítium et nobis plena redémptio.^ORlV^p^RUBRIn aliis ecclesiis:^0RUBR^lDeus, qui de vivis et eléctis lapídibus ætérnum habitáculum tuæ prǽparas maiestáti, multíplica in Ecclésia tua spíritum grátiæ, quem dedísti, ut fidélis tibi pópulus in cæléstis ædificatiónem Ierúsalem semper accréscat.^ORlV^VELDeus, qui pópulum tuum Ecclésiam vocáre dignátus es, da, ut plebs in nómine tuo congregáta te tímeat, te díligat, te sequátur et ad cæléstia promíssa, te ducénte, pervéniat.^ORlV"
-          },
-          "Lesehore": {
-            "patr_text": "Limburg-08-11",
-            "hymn_1": 8811.1
-          },
-          "Laudes": {
-            "button": "Domkirchweihfest",
-            "hymn_1": 1139.0
-          },
-          "Messe": {
-            "ms_aps_kv": "Kündet den Völkern die Herrlichkeit des Herrn!",
-            "ms_aps_text": "Singet dem HERRN ein neues Lied,^*singt dem HERRN, alle Lande,^psingt dem HERRN, preist seinen Namen!^*Verkündet sein Heil von Tag zu Tag!^KV^PErzählt bei den Nationen von seiner Herrlichkeit,^*bei allen Völkern von seinen Wundern!^pBringt dar dem HERRN, ihr Stämme der Völker,^*bringt dar dem HERRN Ehre und Macht!^KV^PBringt dar dem HERRN die Ehre seines Namens!^*Bringt Gaben und tretet ein in die Höfe seines Heiligtums!^pVerkündet bei den Nationen: Der HERR ist König!^+Fest ist der Erdkreis gegründet, er wird nicht wanken.^*Er°richtet die Völker so, wie es recht ist.",
-            "ms_ev_motto": "Ich vermache euch das Reich, wie es mein Vater mir vermacht hat",
-            "ms_ev_text": "In jener Zeit^l^EINZUGentstand unter den Aposteln ein Streit darüber,^l^EINZUGwer von ihnen wohl der Größte sei.^pDa sagte Jesus zu ihnen:^l^EINZUGDie Könige herrschen über ihre Völker^lund die Vollmacht über sie haben, lassen sich Wohltäter nennen.^lBei euch aber soll es nicht so sein,^lsondern der Größte unter euch soll werden wie der Jüngste^l^EINZUGund der Führende soll werden wie der Dienende.^lDenn wer ist größer:^lDer bei Tisch sitzt^l^EINZUGoder der bedient?^lIst es nicht der, der bei Tisch sitzt?^lIch aber bin unter euch wie der, der bedient.^pIhr aber habt in meinen Prüfungen bei mir ausgeharrt.^lDarum vermache ich euch das Reich,^l^EINZUGwie es mein Vater mir vermacht hat:^lIhr sollt in meinem Reich^l^EINZUGan meinem Tisch essen und trinken^lund ihr sollt auf Thronen sitzen^l^EINZUGund die zwölf Stämme Israels richten."
-          }
-        }
-      },
-      "18": {
-        "d1": {
-          "Invitatorium": {
-            "ant0": "Lasst uns Gott loben am Gedenktag der heiligen Helena!"
-          },
-          "Lesehore": {
-            "hymn_1": 3323.0,
-            "hymn_2": 8818.1,
-            "les_buch": "Aus dem Buch der Sprichwörter.",
-            "les_stelle": "31,10-31",
-            "les_text": "^h^pEine tüchtige Frau, wer findet sie? Sie übertrifft alle Perlen an Wert. Das Herz ihres Mannes vertraut auf sie, und es fehlt ihm nicht an Gewinn. Sie tut ihm Gutes und nichts Böses alle Tage ihres Lebens. Sie sorgt für Wolle und Flachs und schafft mit emsigen Händen. Sie gleicht den Schiffen des Kaufmanns: Aus der Ferne holt sie ihre Nahrung. Noch bei Nacht steht sie auf, um ihrem Haus Speise zu geben [und den Mägden, was ihnen zusteht]. Sie überlegt es und kauft einen Acker, vom Ertrag ihrer Hände pflanzt sie einen Weinberg. Sie gürtet ihre Hüften mit Kraft und macht ihre Arme stark. Sie spürt den Erfolg ihrer Arbeit, auch des Nachts erlischt ihre Lampe nicht. Nach dem Spinnrocken greift ihre Hand, ihre Finger fassen die Spindel. Sie öffnet ihre Hand für den Bedürftigen und reicht ihre Hände dem Armen. Ihr bangt nicht für ihr Haus vor dem Schnee; denn ihr ganzes Haus hat wollene Kleider. Sie hat sich Decken gefertigt, Leinen und Purpur sind ihr Gewand.^pIhr Mann ist in den Torhallen geachtet, wenn er zu Rat sitzt mit den Ältesten des Landes. Sie webt Tücher und verkauft sie, Gürtel liefert sie dem Händler. Kraft und Würde sind ihr Gewand, sie spottet der drohenden Zukunft. Öffnet sie ihren Mund, dann redet sie klug, und gütige Lehre ist auf ihrer Zunge.^pSie achtet auf das, was vorgeht im Haus, und isst nicht träge ihr Brot. Ihre Söhne stehen auf und preisen sie glücklich, auch ihr Mann erhebt sich und rühmt sie:^pViele Frauen erwiesen sich tüchtig, doch du übertriffst sie alle. Trügerisch ist Anmut, vergänglich die Schönheit, nur eine gottesfürchtige Frau verdient Lob. Preist sie für den Ertrag ihrer Hände, ihre Werke soll man am Stadttor loben.",
-            "resp1": "Sie gürtet ihre Hüften mit Kraft und macht ihre Arme stark.",
-            "resp2": "Ihre Lampe erlischt nicht auf ewig.",
-            "resp3": "Gott ist in ihrer Mitte, darum wird sie niemals wanken."
-          },
-          "Laudes": {
-            "les_buch": "Hebr",
-            "les_stelle": "2,9b.10",
-            "les_text": "Wir sehen Jesus um seines Todesleidens willen mit Herrlichkeit und Ehre gekrönt; es war nämlich Gottes gnädiger Wille, dass er für alle den Tod erlitt. Denn es war angemessen, dass Gott, für den und durch den das All ist und der viele Söhne zur Herrlichkeit führen wollte, den Urheber ihres Heils durch Leiden vollendete.",
-            "resp1": "Wir beten dich an, Herr Jesus Christus,",
-            "resp2": "wir preisen dein heiliges Leiden.",
-            "resp3": "Durch deinen Tod am Kreuz hast du die Welt erlöst.",
-            "referenz": "Trier-8-18-d1",
-            "button": "Hl. Helena",
-            "genitiv": "der heiligen Helena",
-            "genitiv_lat": "sanctæ Helenæ",
-            "antev": "Dein Kreuz, o Herr, verehren wir, und deine heilige Auferstehung preisen und rühmen wir: Denn siehe, durch das Holz des Kreuzes kam Freude in alle Welt.",
-            "hymn_1": 8818.2
-          },
-          "major": {
-            "comm_1": "Frau"
-          },
-          "Vesper": {
-            "antev": "Die heilige Helena hat den Ruhm irdischer Herrschaft verachtet, aber des höchsten Königs Herrschertum in der Enthüllung des Kreuzes der Welt offenbart.",
-            "hymn_1": 8818.4
-          }
-        }
-      },
-      "13": {
-        "d1": {
-          "major": {
-            "comm_1": "Jgfr",
-            "comm_2": "Jgfr_Ord"
-          },
-          "Laudes": {
-            "referenz": "Trier-8-13-d1",
-            "button": "Sel. Gertrud von Altenberg",
-            "nominativ": "Die selige Gertrud",
-            "genitiv": "der seligen Gertrud",
-            "genitiv_lat": "beátæ Gertrúdis"
-          }
-        }
-      }
-    },
-    "9": {
-      "11": {
-        "d1": {
-          "Invitatorium": {
-            "ant0": "Christus den Herrn, den Hirten der Hirten – kommt wir beten ihn an."
-          },
-          "Lesehore": {
-            "hymn_1": 8911.1,
-            "hymn_2": 2112.0,
-            "les_buch": "Aus dem ersten Thessalonicherbrief.",
-            "les_stelle": "2,1-13.19-20",
-            "les_text": "^h^pIhr wisst selbst, Brüder, dass wir nicht vergebens zu euch gekommen sind.^pWir hatten vorher in Philippi viel zu leiden und wurden misshandelt, wie ihr wisst; dennoch haben wir im Vertrauen auf unseren Gott das Evangelium Gottes trotz harter Kämpfe freimütig und furchtlos bei euch verkündet.^pDenn wir predigen nicht, um euch irrezuführen, in schmutziger Weise auszunutzen oder zu betrügen, sondern wir tun es, weil Gott uns geprüft und uns das Evangelium anvertraut hat, nicht also um den Menschen, sondern um Gott zu gefallen, der unsere Herzen prüft.^pNie haben wir mit unseren Worten schmeicheln versucht, das wisst ihr, und nie haben wir aus versteckter Habgier gehandelt, dafür ist Gott Zeuge. Wir haben auch keine Ehre bei den Menschen gesucht, weder bei euch noch bei anderen, obwohl wir als Apostel Christi unser Ansehen hätten geltend machen können.^pIm Gegenteil, wir sind euch freundlich begegnet: Wie eine Mutter für ihre Kinder sorgt, so waren wir euch zugetan und wollten euch nicht nur am Evangelium Gottes teilhaben lassen, sondern auch an unserem eigenen Leben; denn ihr wart uns sehr lieb geworden.^pIhr erinnert euch, Brüder, wie wir uns gemüht und geplagt haben. Bei Tag und Nacht haben wir gearbeitet, um keinem von euch zur Last zu fallen, und haben euch so das Evangelium Gottes verkündet. Ihr seid Zeugen, und auch Gott ist Zeuge, wie gottgefällig, gerecht und untadelig wir uns euch, den Gläubigen, gegenüber verhalten haben. Ihr wisst auch, dass wir, wie ein Vater seine Kinder, jeden einzelnen von euch ermahnt, ermutigt und beschworen haben zu leben, wie es Gottes würdig ist, der euch zu seinem Reich und zu seiner Herrlichkeit beruft.^pDarum danken wir Gott unablässig dafür, dass ihr das Wort Gottes, das ihr durch unsere Verkündigung empfangen habt, nicht als Menschenwort, sondern – was es in Wahrheit ist – als Gottes Wort angenommen habt; und jetzt ist es in euch, den Gläubigen, wirksam.^pDenn, Brüder, ihr seid den Gemeinden Gottes in Judäa gleich geworden, die sich zu Christus Jesus bekennen. Ihr habt von euren Mitbürgern das gleiche erlitten wie jene von den Juden. Diese haben sogar Jesus, den Herrn, und die Propheten getötet; auch uns haben sie verfolgt.^pSie missfallen Gott und sind Feinde aller Menschen; sie hindern uns daran, den Heiden das Evangelium zu verkünden und ihnen so das Heil zu bringen. Dadurch machen sie unablässig das Maß ihrer Sünden voll. Aber der ganze Zorn ist schon über sie gekommen.^pFür kurze Zeit, Brüder, sind wir verwaist, weil ihr uns fern seid, den Augen fern, nicht dem Herzen; deshalb haben wir uns in größter Sehnsucht umso eifriger bemüht, euch wiederzusehen. Ja, wir hatten uns fest vorgenommen, zu euch zu kommen, und das wollte ich, Paulus, schon einige Male; aber der Satan hat uns daran gehindert.^pDenn wer ist unsere Hoffnung, unsere Freude, der Kranz unseres Ruhmes vor Jesus, unserem Herrn, wenn er kommen wird? Nicht etwa auch ihr? Ja, ihr seid unsere Ehre und Freude.",
-            "resp1": "Gebt acht auf die ganze Herde, in der euch der Heilige Geist zu Bischöfen bestellt hat.",
-            "resp2": "Sorgt wie Hirten für die Kirche Gottes, die er sich durch das Blut seines eigenen Sohnes erworben hat.",
-            "resp3": "Von Verwaltern verlangt man, dass sie sich treu erweisen.",
-            "patr_text": "Limburg-09-11"
-          },
-          "Laudes": {
-            "hymn_1": 8911.1,
-            "hymn_2": 8911.2,
-            "les_buch": "Hebr",
-            "les_stelle": "2,9b.10",
-            "les_text": "Wir sehen Jesus um seines Todesleidens willen mit Herrlichkeit und Ehre gekrönt; es war nämlich Gottes gnädiger Wille, dass er für alle den Tod erlitt. Denn es war angemessen, dass Gott, für den und durch den das All ist und der viele Söhne zur Herrlichkeit führen wollte, den Urheber ihres Heils durch Leiden vollendete.",
-            "resp1": "Wir beten dich an, Herr Jesus Christus,",
-            "resp2": "wir preisen dein heiliges Leiden.",
-            "resp3": "Durch deinen Tod am Kreuz hast du die Welt erlöst.",
-            "button": "Hll. Eucharius, Valerius und Maternus",
-            "genitiv": "der Heiligen Eucharius, Valerius und Maternus",
-            "antev": "Schaut euch um, wachet und betet, denn ihr wisst nicht, wann der Herr des Hauses kommt."
-          },
-          "Vesper": {
-            "hymn_1": 8911.1,
-            "hymn_2": 8911.2,
-            "antev": "Die weise waren, werden wie der Glanz des Firmamentes leuchten; die viele in Gerechtigkeit unterwiesen, werden wie die Sterne in Ewigkeit strahlen."
-          },
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Allmächtiger Gott, du hast die heiligen Bischöfe Eucharius, Valerius und Maternus berufen, den wahren Glauben zu verkünden und für die Einheit der Kirche zu wirken. Höre auf ihre Fürsprache und gib, dass alle, die durch die eine Taufe miteinander verbunden sind, deine Heilstaten vor den Menschen bezeugen.^ORV"
+            "referenz": "AAA-4-27-n1"
           }
         }
       },
       "17": {
         "d1": {
+          "major": {
+            "comm_1": "MärtSg",
+            "comm_2": "Hirten",
+            "oration": "Gott, unser Licht und unsere Stärke, du hast die Stunde der Finsternis durch das Zeugnis deines Dieners, des Priesters und Märtyrers Max Josef, erhellt. Gib, dass wir nach seinem Beispiel die Einheit der Kirche bewahren und der Welt Christus, den König des Friedens, verkünden.^ORR",
+            "oration_lat": "Deus, lux et fortitúdo nostra, qui tenebrárum horam illustrásti per testimónium servi tui Maximiliáni, presbýteri et mártyris, præsta, quǽsumus, ut, eius exémplo inspiráti, unitátem Ecclésiæ custodiámus et Christum, pacis Regem, univérso mundo nuntiáre valeámus.^ORlR"
+          },
+          "Lesehore": {
+            "patr_autor": "Max Josef Metzger (1887–1944)",
+            "patr_werk": "Aus einem Brief an Bruder Ambrosius, einen Mitbruder der Societas Christi Regis (Christkönigsgesellschaft) vom Allerseelentag 1943",
+            "patr_text": "^hWie es der Herr will^p Wenn ich vielleicht in wenigen Tagen dieses Leben verlassen muss – ganz bereit gegenüber Gottes heiligem Willen und doch nicht leichten Herzens, weil ich noch so große Aufgaben vor mir sehe und unerhörte Schaffenskräfte in mir verspüre –, so erfüllt mich bis zum letzten Augenblick die Sorge um die Zukunft der Societas Christi Regis.^pAls ich mich zu dem Werk gerufen fühlte, da war es wahrlich nicht der Ehrgeiz, zu den ungezählten geistlichen Genossenschaften eine neue hinzuzufügen, auch nicht der gewiss vorhandene Drang, ein Instrument für die großen praktischen Pläne zu schaffen, die mir am Herzen lagen. Der wesentliche Ausgangspunkt der Gründung war das Wissen um die Not der Kirche Christi, auf die zu einem großen Teil die Not der Welt, die mich bewegte, zurückgeht.^pDie Veräußerlichung und Vergesetzlichung der Kirche, das Verlassen des urchristlichen Geistes der Buße, der Gemeinschaft des Dienstes und der Liebe, die Selbstgerechtigkeit gerade bei den zur Führung Berufenen, der Methodismus einer Leistungsgerechtigkeit, der Mangel an lebendigem, zündendem Geist, die nicht zuletzt in diesem inneren Mangel begründete Spaltung der Kirche,^pdiese ganze Not der Kirche verlangte eine Erneuerungsbewegung und für sie in der Societas Christi Regis das notwendige Werkzeug, die vorbildliche, stellvertretende und dienende innerkirchliche Gemeinschaft, deren Ziele sein müssten:^pplanmäßige Arbeit in der Erziehung einer wesentlichen Christusjüngerschaft, urchristliche Opfer- und Liebesbewegung, geisterfüllte Apostolatsbewegung, und dies alles auf dem Grund einer Neubesinnung auf das Gotteswort und das Sakrament des Herrn, also biblisch-liturgische Bewegung,^pauf diesem Grund dann Mitarbeit an der Lösung der großen Weltaufgaben bei der Begründung einer wahrhaften innerstaatlichen und zwischenstaatlichen sozialen Ordnung,^pnicht zuletzt durch all das Verwirklichung der Una Sancta, wie sie der Herr will, wie sie die Welt braucht.^pIch weiß, wie so ganz unzureichend, fast lächerlich unbedeutend im Hinblick auf das große Ziel das ist, was ich hinterlasse. Vielleicht muss ich dazu mein Leben opfern, um als Weizenkorn in den Boden gelegt zu werden, damit erst die Frucht erwachsen kann, die durch mein zeitliches Leben noch verhindert wurde.^pIch bin überzeugt davon, dass auch ohne diese meine Bemühung nicht unfruchtbar bleiben wird, was nicht ich, sondern der Herr grundgelegt hat.",
+            "patr_resp1": "Wer sein Leben liebt, verliert es.",
+            "patr_resp2": "Wenn das Weizenkorn nicht in die Erde fällt und stirbt, bleibt es allein; wenn es aber stirbt, bringt es reiche Frucht. Halleluja, halleluja.",
+            "patr_resp3": "Wer sein Leben in dieser Welt gering achtet, wird es bewahren bis ins ewige Leben."
+          },
+          "Laudes": {
+            "button": "Sel. Max Josef Metzger",
+            "farbe": "r",
+            "genitiv": "des seligen Max Josef"
+          }
+        }
+      },
+      "23": {
+        "oblig": {
+          "Laudes": {
+            "referenz": "AAA-4-23-n1",
+            "button": "Hl. Adalbert"
+          }
+        }
+      }
+    },
+    "6": {
+      "30": {
+        "oblig": {
           "Invitatorium": {
-            "ant0": "Lasst uns Gott loben am Gedenktag der heiligen Hildegard!"
+            "ant0": "Christus, der uns Otto als Boten des Glaubens gesandt hat – kommt,°wir°beten°ihn°an!"
+          },
+          "Lesehore": {
+            "les_buch": "Aus dem ersten Thessalonicherbrief.",
+            "les_stelle": "2,1-13.19-20",
+            "les_text": "^h^pIhr wisst selbst, Brüder, dass wir nicht vergebens zu euch gekommen sind.^pWir hatten vorher in Philippi viel zu leiden und wurden misshandelt, wie ihr wisst; dennoch haben wir im Vertrauen auf unseren Gott das Evangelium Gottes trotz harter Kämpfe freimütig und furchtlos bei euch verkündet. Denn wir predigen nicht, um euch irrezuführen, in schmutziger Weise auszunutzen oder zu betrügen, sondern wir tun es, weil Gott uns geprüft und uns das Evangelium anvertraut hat, nicht also um den Menschen, sondern um Gott zu gefallen, der unsere Herzen prüft. Nie haben wir mit unseren Worten schmeicheln versucht, das wisst ihr, und nie haben wir aus versteckter Habgier gehandelt, dafür ist Gott Zeuge.^pWir haben auch keine Ehre bei den Menschen gesucht, weder bei euch noch bei anderen, obwohl wir als Apostel Christi unser Ansehen hätten geltend machen können. Im Gegenteil, wir sind euch freundlich begegnet: Wie eine Mutter für ihre Kinder sorgt, so waren wir euch zugetan und wollten euch nicht nur am Evangelium Gottes teilhaben lassen, sondern auch an unserem eigenen Leben; denn ihr wart uns sehr lieb geworden.^pIhr erinnert euch, Brüder, wie wir uns gemüht und geplagt haben. Bei Tag und Nacht haben wir gearbeitet, um keinem von euch zur Last zu fallen, und haben euch so das Evangelium Gottes verkündet. Ihr seid Zeugen, und auch Gott ist Zeuge, wie gottgefällig, gerecht und untadelig wir uns euch, den Gläubigen, gegenüber verhalten haben. Ihr wisst auch, dass wir, wie ein Vater seine Kinder, jeden einzelnen von euch ermahnt, ermutigt und beschworen haben zu leben, wie es Gottes würdig ist, der euch zu seinem Reich und zu seiner Herrlichkeit beruft.^pDarum danken wir Gott unablässig dafür, dass ihr das Wort Gottes, das ihr durch unsere Verkündigung empfangen habt, nicht als Menschenwort, sondern – was es in Wahrheit ist – als Gottes Wort angenommen habt; und jetzt ist es in euch, den Gläubigen, wirksam.^pDenn, Brüder, ihr seid den Gemeinden Gottes in Judäa gleich geworden, die sich zu Christus Jesus bekennen. Ihr habt von euren Mitbürgern das gleiche erlitten wie jene von den Juden. Diese haben sogar Jesus, den Herrn, und die Propheten getötet; auch uns haben sie verfolgt. Sie missfallen Gott und sind Feinde aller Menschen; sie hindern uns daran, den Heiden das Evangelium zu verkünden und ihnen so das Heil zu bringen. Dadurch machen sie unablässig das Maß ihrer Sünden voll. Aber der ganze Zorn ist schon über sie gekommen.^pFür kurze Zeit, Brüder, sind wir verwaist, weil ihr uns fern seid, den Augen fern, nicht dem Herzen; deshalb haben wir uns in größter Sehnsucht umso eifriger bemüht, euch wiederzusehen. Ja, wir hatten uns fest vorgenommen, zu euch zu kommen, und das wollte ich, Paulus, schon einige Male; aber der Satan hat uns daran gehindert.^pDenn wer ist unsere Hoffnung, unsere Freude, der Kranz unseres Ruhmes vor Jesus, unserem Herrn, wenn er kommen wird? Nicht etwa auch ihr? Ja, ihr seid unsere Ehre und Freude.",
+            "resp1": "Gebt acht auf die ganze Herde, in der euch der Heilige Geist zu Bischöfen bestellt hat;",
+            "resp2": "sorgt wie Hirten für die Kirche Gottes, die er sich durch das Blut seines eigenen Sohnes erworben hat.",
+            "resp3": "Von Verwaltern verlangt man, dass sie sich treu erweisen.",
+            "patr_autor": "Herbord († 1168)",
+            "patr_werk": "Aus einer Rede zum Gedenken an den heiligen Otto.",
+            "patr_text": "^hOtto verwirklichte das Beispiel Christi^pIn der großen Schar der Gerechten, die im Buch des Lebens verzeichnet sind und deren Gedächtnis die Kirche ehrfurchtsvoll pflegt, ragt der Bischof Otto wegen seines Lebens und seines Charakters besonders hervor. Die Braut Christi, die Kirche, zu schmücken, galt sein Bemühen, durch Wort und Beispiel wollte er allen voranleuchten. Er°liebte Gott und suchte seine Verehrung auszubreiten. Gott hat ihn zum Bischofsamt berufen, und er trachtete danach, mehr Diener als Vorsteher zu sein. Er°wollte nicht über den Klerus herrschen. Er°passte sich seiner Aufgabe so sehr an, dass er mit ihnen vertraut war wie ein Vater mit seinen Söhnen. Mit großer Umsicht und klugem Eifer achtete er darauf, dass es dem Bedürftigen weder an der geistigen Speise der Lehre noch an leiblicher Nahrung fehle: so stark war sein Mitleid, so groß seine Liebe!^pDie Bamberger Kirche war ihm anvertraut. Er°leitete sie aber so, dass er sich über diese seine besondere Sorge hinaus auch für die entlegenen Teile der Erde wie ein guter Hausvater verantwortlich fühlte. Zweimal zog er in das Gebiet der Pommern und gewann durch das Wort seiner Predigt und das Bad der Wiedergeburt für Christus eine neue Familie. Viele tausend Menschen führte er in den Schoß der heiligen Mutter Kirche. So freue sich unser Bischof Otto! Wie ein guter Landmann hat er im Schweiße seines Angesichtes das Land unermüdlich bebaut: die Dornen und das Unkraut des Unglaubens hat er ausgerodet, in der Zeit der Verfolgung den Samen des Wortes Gottes beharrlich und geduldig ausgestreut und dann eine so reiche Frucht des Glaubens geerntet, eine so reiche Ernte an Gläubigen gesammelt! Wahrlich, dessen Hände Werk ist gesegnet, durch den der Gute Hirt die Zahl seiner Schafe vermehrt, die Grenzen seines Besitzes erweitert hat. Jenes Besitzes meine ich, von dem der Vater zum Sohn gesagt hat: „Fordere von mir, und ich gebe dir die Heiden zum Erbe, die Enden der Erde zum Eigentum.“^pEine besondere Liebe hegte er zu den Mönchen, deren Klöster er mit großem Aufwand an verschiedenen Orten errichtet hatte und die er unterstützte, damit das Lob Gottes Tag für Tag erklinge. Mit vollem Recht nennt man ihn daher „Vater der Mönche“.^pAls kluger und treuer Verwalter auf Erden wurde er himmlischen Lohnes würdig und über viele Güter des Herrn gesetzt. Mit großer Sorge nahm er sich auch der Not der Armen an. Es°freute ihn, die erquickt zu sehen, die er auf seine Kosten gespeist; die bekleidet zu sehen, deren Blöße er zuvor bedeckt hatte. Seine Güte und Menschenfreundlichkeit bekamen sie alle zu spüren: die Kranken in ihrer Krankheit, die Schwachen in ihrer Schwäche, die Verbannten in ihren Schwierigkeiten, die Waisen in ihrer Not, die Witwen in ihrer Einsamkeit und Klage. Ihnen allen ließ er Wohlwollen und Unterstützung besonders zuteilwerden. – Die sechs Werke der Barmherzigkeit: den Hungernden speisen, dem Durstigen Trank reichen, den Fremdling aufnehmen, den Nackten bekleiden, den Kranken besuchen und zu dem Gefangenen gehen, übte er mit großem Eifer.^pDenn in allen, denen er seinen Dienst erwies, sah er den Herrn gegenwärtig. Diese guten Werke der Gerechtigkeit und Barmherzigkeit übte der von Gott und den Menschen geliebte Mann in so reichem Maße, dass daran „wie an Fett und Mark satt seine Seele“ wurde. Die Tugend der Nächstenliebe ist wichtig. Nimmst du sie aus dem Leben des Menschen weg, ist es, als ob du der Welt die Sonne entziehst. Aus Nächstenliebe zeigt einer einem Reisenden den richtigen Weg, ruft einen Verirrten zurück, erweist einem Fremden Gastfreundschaft. – Zu den sechs Werken der Barmherzigkeit fügte der Gottes würdige Bischof Otto, den wir heute verehren, aus dem vollen Schatz seines Herzens noch die übrigen Tugenden hinzu. So gereicht er der Kirche zur Zierde und hinterlässt der Welt das Beispiel seines Lebens als bleibende Erinnerung an ihn. Nachdem er das mühevolle Werk der Wanderung auf Erden beendet hatte, ging er glücklich in die ewige Ruhe ein, um den wahren Sabbat des Volkes Gottes zu feiern.",
+            "patr_resp1": "Ich habe gepflanzt, Gott ließ wachsen.",
+            "patr_resp2": "Wir sind Gottes Mitarbeiter.",
+            "patr_resp3": "So ist weder der, welcher pflanzt, noch der, welcher begießt, etwas – nur Gott, der wachsen ließ."
+          },
+          "Laudes": {
+            "referenz": "AAA-6-30-n2",
+            "les_buch": "2 Kor",
+            "les_stelle": "4,1–2.5",
+            "les_text": "Unser Eifer erlahmt nicht in dem Dienst, der uns von Gottes Barmherzigkeit übertragen wurde. Wir handeln nicht hinterhältig und verfälschen das Wort Gottes nicht, sondern lehren offen die Wahrheit. Wir verkündigen nicht uns selbst, sondern Christus als den Herrn, uns aber als eure Knechte um Jesu willen.",
+            "resp1": "Alles kommt von Gott, der uns durch Christus mit sich versöhnt",
+            "resp2": "und uns den Dienst der Versöhnung aufgetragen hat.",
+            "resp3": "Gott ist es also, der durch uns mahnt",
+            "antev": "Von Gottes Liebe getrieben, brachte der heilige Bischof Otto durch das Wort seiner Predigt unserem Volk das Licht des Glaubens.^l^RUBROder, wenn die Laudes mit der Gemeinde gesungen werden:^0RUBR^lDie Liebe Gottes trieb ihn, uns Glauben und Heil zu bringen.",
+            "bitten_e": "Gepriesen sei Jesus Christus, der Gute Hirt, der sein Leben hingegeben hat für die Seinen. Zu ihm lasst uns am Fest des heiligen Otto beten:",
+            "bitten_r": "Herr, sei du der Hirt deines Volkes.",
+            "bitten": "Du hast den heiligen Otto unserem Bistum als himmlischen Schutzpatron gegeben;^qlass uns auf seine Fürbitte im Glauben wachsen, aus der Hoffnung leben und in der Liebe handeln.^pDu hast uns den heiligen Otto als ein Beispiel unermüdlichen Wirkens für das Gottesreich geschenkt;^qgib uns die Kraft, die Frohe Botschaft in Wort und Tat zu bezeugen.^pDu gabst dem heiligen Otto großen Eifer in der Reform deiner Kirche;^qschenke uns und unseren Gemeinden immer wieder die Gnade geistlicher Erneuerung.^pDu hast den heiligen Otto mit Sorge für die Armen und Kranken erfüllt;^qmache uns heute bereit, die Not unserer Mitmenschen zu sehen und zu lindern.^pDu hast den heiligen Otto nach einem gesegneten Wirken zur Vollendung geführt;^qleite uns durch sein Vorbild und schenke uns mit ihm die ewige Gemeinschaft in deiner Herrlichkeit."
+          },
+          "Vesper": {
+            "les_buch": "1 Thess",
+            "les_stelle": "1,3.5",
+            "les_text": "Unablässig erinnern wir uns vor Gott, unserem Vater, an das Werk eures Glaubens, an die Opferbereitschaft eurer Liebe und an die Standhaftigkeit eurer Hoffnung auf Jesus Christus, unseren Herrn. Denn wir haben euch das Evangelium nicht nur mit Worten verkündet, sondern auch mit Macht und mit dem Heiligen Geist.",
+            "resp1": "Wir haben das Evangelium unter großer Anstrengung verkündigt,",
+            "resp2": "nicht um Menschen, sondern um Gott zu gefallen.",
+            "resp3": "Wir predigen, weil Gott uns das Evangelium anvertraut hat.",
+            "antev": "Als guter Hirte brachte Otto unserem Volk die Botschaft vom ewigen Heil und half ihm auch in irdischer Not.^l^RUBROder, wenn die Vesper mit der Gemeinde gesungen wird:^0RUBR^lAls guter Hirt brachte der Heilige Otto uns das Heil und half in vieler Not.",
+            "bitten_e": "Christus, du Ruhm deiner Heiligen, bei dir erfreut sich der heilige Otto ewiger Herrlichkeit. An seinem Festtag rufen wir zu dir:",
+            "bitten_r": "Erhöre uns, Christus.",
+            "bitten": "Du hast uns den heiligen Otto als Boten des Glaubens gesandt;^qschenke unserem Bistum allezeit gute Hirten und Seelsorger.^pDu hast den heiligen Otto mit unermüdlichem Eifer für die Verkündigung des Glaubens erfüllt;^qlass den Glauben dort, wo er ihn verkündete, auch in Zukunft bestehen und weiter wachsen.^pDu hast das Wirken des heiligen Otto weit über die Grenzen seines Bistums gesegnet und ihn zum Apostel der Pommern bestimmt;^qführe die Völker zusammen, die durch sein Zeugnis den christlichen Glauben empfingen.^pDu hast dem heiligen Otto die Gabe der Versöhnung geschenkt;^qlass uns alle immer dem Frieden und der Versöhnung dienen.^pDu hast den Bischof Otto in die Schar deiner Heiligen aufgenommen;^qnimm unsere verstorbenen Bischöfe und Priester auf in dein ewiges Reich."
+          }
+        }
+      },
+      "16": {
+        "oblig": {
+          "Laudes": {
+            "referenz": "AAA-6-16-n1",
+            "button": "Hl. Benno"
+          }
+        }
+      }
+    },
+    "11": {
+      "6": {
+        "oblig": {
+          "each": {
+            "comm_1": "Kirchw",
+            "oration": "^RUBRIn der St.-Hedwigs-Kathedrale:^0RUBR^lGroßer und heiliger Gott, jedes Jahr feiern wir den Weihetag dieses heiligen Hauses. Höre auf die Bitten deines Volkes. Hilf uns, dass wir an diesem Ort in rechter Gesinnung den heiligen Dienst vollziehen und den Reichtum der Erlösungsgnade empfangen.^ORV^p^RUBRIn den übrigen Kirchen:^0RUBR^lErhabener Gott, du erbaust dir aus lebendigen und erlesenen Steinen ein ewiges Haus. Mache die Kirche reich an Früchten des Geistes, den du ihr geschenkt hast, und lass alle Gläubigen in der Gnade wachsen, bis das Volk, das dir gehört, im himmlischen Jerusalem vollendet wird.^ORV"
+          },
+          "Lesehore": {
+            "les_buch": "Aus dem zweiten Buch der Chronik.",
+            "les_stelle": "7,12.15.16.19-22",
+            "les_text": "^hGottes Verheißung für den neuen Tempel^pNach der Weihe des Tempels erschien der Herr dem Salomo des Nachts und sprach zu ihm: „Ich habe dein Gebet erhört und diesen Ort mir zur Opferstätte erwählt. Nun sollen meine Augen offen stehen und meine Ohren aufmerken auf das Gebet an dieser Stätte. Denn jetzt erwähle ich dieses Haus und weihe es, auf dass mein Name hierfür immer sei und meine Augen und mein Herz hier für immer weilen. Doch fallt ihr ab und verlasset meine Vorschriften und Satzungen, die ich euch vorgelegt, und dienet anderen Göttern und werft euch vor sie hin, dann reiße ich sie weg von meiner Scholle, die ich ihnen einst verliehen, und weg von meinem Angesicht verwerfe ich das Haus, das ich meinem Namen geweiht, und mache es zum Hohn und Spott für alle Völker. Und über dieses Haus, das so erhaben war, entsetzt sich jeder, der daran vorübergeht, und fragt dann: ,Weswegen hat der Herr diesem Land und diesem Hause so getan?‘, dann sagen sie: ,Weil sie den Herrn, ihrer Väter Gott, verlassen und sich alsdann an andere Götter hielten und sie anbeteten und ihnen dienten, deswegen hat der Herr all dieses Unheil über sie gebracht.‘“",
+            "resp1": "Herr, segne dieses Haus, das deinem Namen erbaut ist. Wenn dein Volk an diese Stätte kommt,",
+            "resp2": "erhöre seine Bitten auf dem hohen Throne deiner Herrlichkeit.",
+            "resp3": "Herr, wenn dein Volk sich zu dir wendet und betet in deinem Heiligtum,",
+            "patr_text": "Berlin-11-06"
+          },
+          "Laudes": {
+            "button": "Jahrestag der Weihe der Kathedrale°zur°heiligen°Hedwig",
+            "antev": "Herr, ich liebe den Ort, wo dein Tempel steht, die Stätte, wo deine Herrlichkeit wohnt.^l^RUBROder, wenn die Laudes mit der Gemeinde gesungen werden:^0RUBR^l^ANTIch liebe die Stätte: Gottes Herrlichkeit wohnt dahier.",
+            "bitten_e": "Gepriesen sei unser Herr Jesus Christus, dessen Freude es ist, bei den Menschen zu sein. Zu ihm lasst uns beten:",
+            "bitten_r": "Herr, bleibe bei uns.",
+            "bitten": "Du hast uns in deiner Kirche zusammengeführt,^qbewahre uns in der Treue zu Bischof und Papst.^pDu hast deine Kirche zum Zeugnis für die Welt berufen,^qgib uns den Mut, tapfer für dein Reich einzutreten.^pDu hast unserem Bistum in der Kathedrale einen Mittelpunkt gegeben,^qschenke und erhalte uns die Einheit im Glauben und in der Liebe.^pDu hast uns die Kathedrale als Stätte der Verehrung und der Verkündigung gegeben,^qgib, dass alle Gläubigen unseres Bistums dich immer im Geist und in der Wahrheit anbeten.^pDu hast unserer Kathedrale die heilige Hedwig als Patronin bestellt,^qlass ihr heiliges Leben uns lehren, dir in allen Situationen des Lebens geduldig zu folgen."
+          },
+          "Vesper": {
+            "antev": "Der Herr hat den Zion erwählt, ihn zu seinem Wohnsitz erkoren. „Das ist für immer der Ort meiner Ruhe, hier will ich wohnen, ich hab’ ihn erkoren.“^l^RUBROder, wenn die Vesper mit der Gemeinde gesungen wird:^0RUBR^ANTDas ist der Ort, den der Herr erkor, immer will er bei uns wohnen.",
+            "bitten_e": "Lasset uns beten zu Jesus Christus, unserem Herrn, der als der Auferstandene unter uns wohnt:",
+            "bitten_r": "Herr, behüte dein Volk.",
+            "bitten": "Du hast deine Kirche auf das Fundament der Apostel gebaut,^qsteh unserem Erzbischof ^NB bei, dass er uns immer wieder stärke.^pWir bitten dich für unsere Priester,^qlass sie unseren Gemeinden allezeit gute Seelsorger sein.^pDu hast gewollt, dass die ewige Herrlichkeit uns entgegenleuchte in einem Leben nach den Räten des Evangeliums,^qerhalte auch in unserem Bistum das Zeugnis der Ordensleute.^pWir bitten dich für die Familien,^qbewahre sie als Hort der Liebe und Geborgenheit, damit auch die Kinder und Jugendlichen fähig werden, den Glauben in die Zukunft zu tragen.^pDu hast dich auf Erden über Not und Krankheit erbarmt,^qlass die Einsamen, die Alten und Kranken deine Liebe durch unsere Gemeinden erfahren.^pWir bitten dich für alle, die noch nicht an dich glauben,^qhilf, dass durch das Beispiel deiner Gläubigen ihre Herzen für deine Botschaft geöffnet werden.^pDu willst alle Menschen in deinem ewigen Reich vereinen,^qlass alle Verstorbenen dein Angesicht schauen."
+          }
+        }
+      },
+      "8": {
+        "oblig": {
+          "each": {
+            "comm_1": "MärtPl",
+            "oration": "Herr, unser Gott, du hast zu allen Zeiten Glieder deiner Kirche befähigt, durch ihr Leben und Sterben Zeugnis von dir abzulegen. Wir gedenken heute aller Märtyrer unseres Bistums. Lass auch uns dir Tag für Tag in ungebrochener Treue dienen.^ORV"
+          },
+          "Lesehore": {
+            "patr_text": "Berlin-11-08"
+          },
+          "Laudes": {
+            "button": "Gedächtnis aller Märtyrer des°Bistums",
+            "farbe": "r",
+            "genitiv": "der heiligen Blutzeugen unseres Bistums",
+            "antev": "Wer sich vor den Menschen zu mir bekennt, zu dem werde ich mich vor meinem Vater im Himmel bekennen.",
+            "bitten_e": "Gepriesen sei Jesus Christus, der treue Zeuge. Zu ihm lasst uns beten:",
+            "bitten_r": "Erhöre uns, Christus.",
+            "bitten": "Deine Märtyrer haben freiwillig den Tod auf sich genommen;^qschenke uns die wahre Freiheit und die Bereitschaft zum Zeugnis.^pDeine Märtyrer haben den Glauben bekannt bis in den Tod;^qhilf unserem Unglauben.^pDeine Märtyrer haben ihr Kreuz auf sich genommen und sind dir nachgefolgt;^qgib uns Kraft in den Stunden der Entscheidung.^pDeine Märtyrer haben ihre Hoffnung allein auf dich gestellt;^qlass nicht zu, dass wir den Verführungen der Welt erliegen.^pDeine Märtyrer haben für Glauben und Gewissen ihr Leben hingegeben;^qlass ihr Blutzeugnis für unser Bistum reiche Frucht bringen, heute und in aller Zukunft."
+          },
+          "Vesper": {
+            "antev": "Im Leben haben sie Christus geliebt, im Tode sind sie ihm nachgefolgt; deshalb herrschen sie mit ihm auf ewig."
+          }
+        }
+      },
+      "19": {
+        "oblig": {
+          "Lesehore": {
+            "les_buch": "Aus dem ersten Johannesbrief.",
+            "les_stelle": "4,7–21",
+            "les_text": "^hWer Gott liebt, soll°auch°seinen°Bruder°lieben^pLiebe Brüder, wir wollen einander lieben; denn die Liebe ist aus Gott, und jeder, der liebt, stammt von Gott und erkennt Gott. Wer nicht liebt, hat Gott nicht erkannt; denn Gott ist die Liebe.^pDie Liebe Gottes wurde unter uns dadurch offenbart, dass Gott seinen einzigen Sohn in die Welt gesandt hat, damit wir durch ihn leben. Nicht darin besteht die Liebe, dass wir Gott geliebt haben, sondern dass er uns geliebt und seinen Sohn als Sühne für unsere Sünden gesandt hat.^pLiebe Brüder, wenn Gott uns so geliebt hat, müssen auch wir einander lieben. Niemand hat Gott je geschaut; wenn wir einander lieben, bleibt Gott in uns, und seine Liebe ist in uns vollendet.^pDaran erkennen wir, dass wir in ihm bleiben und er in uns bleibt: Er°hat uns von seinem Geist gegeben. Wir haben gesehen und bezeugen, dass der Vater den Sohn gesandt hat als den Retter der Welt. Wer bekennt, dass Jesus der Sohn Gottes ist, in dem bleibt Gott, und er bleibt in Gott.^pWir haben die Liebe, die Gott zu uns hat, erkannt und gläubig angenommen. Gott ist die Liebe, und wer in der Liebe bleibt, bleibt in Gott, und Gott bleibt in ihm.^pDarin ist unter uns die Liebe vollendet, dass wir am Tag des Gerichts Zuversicht haben. Denn wie er, so sind auch wir in dieser Welt. Furcht gibt es in der Liebe nicht, sondern die vollkommene Liebe vertreibt die Furcht. Denn die Furcht rechnet mit Strafe, und wer sich fürchtet, dessen Liebe ist nicht vollendet.^pWir wollen lieben, weil er uns zuerst geliebt hat. Wenn jemand sagt: Ich liebe Gott!, aber seinen Bruder hasst, ist er ein Lügner. Denn wer seinen Bruder nicht liebt, den er sieht, kann Gott nicht lieben, den er nicht sieht. Und dieses Gebot haben wir von ihm: Wer Gott liebt, soll auch seinen Bruder lieben.",
+            "resp1": "Ein neues Gebot gebe ich euch: Liebt einander!",
+            "resp2": "Wie ich euch geliebt habe, so sollt auch ihr einander lieben.",
+            "resp3": "Die Armen habt ihr immer bei euch und könnt ihnen Gutes tun, so oft ihr wollt."
+          },
+          "Laudes": {
+            "referenz": "AAA-11-19-oblig",
+            "button": "Hl. Elisabeth"
+          }
+        }
+      },
+      "5": {
+        "oblig": {
+          "major": {
+            "comm_1": "MärtSg",
+            "oration": "Gott und Vater aller Menschen, in Treue zu dir widerstand der selige Bernhard Lichtenberg ungerechter Gewalt. In den Tod getrieben, hat er als Märtyrer bereitwillig sein Leben eingesetzt für die Würde des Menschen. Lass auch uns stets nach deinem Willen fragen und dem Anruf unseres Gewissens folgen.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Bernhard Lichtenberg († 1943)",
+            "patr_werk": "Aus seinen Aufzeichnungen während°der°Haft.",
+            "patr_text": "^hWir sollen alles im Lichte der Ewigkeit ansehen, beurteilen und°danach°handeln^pFange also an, meine Seele, am Morgen beim Erwachen langsam und bedächtig zu sagen: „Heute will ich alles im Lichte der Ewigkeit ansehen, alles, was mir widerfährt, Freudiges und Schmerzliches, Erhebendes und Niederdrückendes.“^pVielleicht werde ich schon nach einigen Wochen einen zweiten Vorsatz hinzunehmen, ja hinzunehmen müssen, denn ich bin schon gewahr geworden, was mich hindert: Es°ist meine Ungeduld. Also werde ich in Zukunft nach dem ersten Vorsatz langsam und bedächtig sagen: „Heute will ich meine Seele besitzen in meiner Geduld.“ Ich weiß, ich werde tausendmal die Geduld verlieren, aber ich werde immer wieder den Vorsatz der Geduld erneuern.^pVielleicht werde ich nach einigen Monaten wissen, warum ich so schnell die Geduld verliere: Ich spreche zu schnell, das Herz liegt mir auf der Zunge, ich mache meinem Unwillen zu schnell Luft – und ich werde einen dritten Vorsatz hinzunehmen: „Heute will ich in keinem Worte sündigen.“^pUnd weil ein Wort immer einen Gedanken voraussetzt, werde ich den dritten Vorsatz so formulieren: „Heute will ich in keinem Gedanken und in keinem Worte sündigen.“^pJetzt scheint der Zirkel geschlossen. Jetzt werde ich ein paar Jahre nach diesem Rezepte handeln, und wenn ich merke, dass ich immer noch nicht „amor et deliciæ“{1#@Anspielung auf den sel.°Papst Innozenz°XI. (†°1689), den man „amor et deliciæ generis humani“ nannte} meiner Umgebung, meiner Familie, meiner Kollegen geworden bin, da werde ich wieder einmal innehalten und der Sache noch tiefer auf den Grund gehen: „Wer und was hindert mich?“^pUnd ich werde finden: Trotzdem und alledem, mir fehlt die rechte übernatürliche Gesinnung. Ich will mich bloß lieb Kind bei den Menschen machen und nicht beim lieben Gott. Ich möchte gern gelobt und anerkannt werden. Es°ärgert mich, wenn ich getadelt, kritisiert, hämisch beurteilt werde, und so werde ich einen vierten Vorsatz hinzunehmen: „Heute will ich alles aus Liebe tun und alles aus Liebe leiden.“^pJetzt will ich ein paar Jahre treu nach diesem Rezepte handeln und dann sehen, wie weit ich komme, und der liebe Gott möge mich recht dabei in seine Kur nehmen. Und das tut der liebe Gott schon: „Wen der Herr liebt, den züchtigt er.“{2#Spr 3,12} „Er°schlägt mit der Rute jeden Sohn, den er gern hat.“{3#Hebr 12,6}^pWie oft habe ich mich{4#@Hier wählte Bernhard Lichtenberg die Bezeichnung „Fridolin“ – wohl nach dem hl.°Fridolin von Säckingen (†°7.°Jh.). Der folgende Text ist dementsprechend verändert.} in der praktischen Seelsorge davon überzeugen können.^pIn der St.^-Michael-Gemeinde lag eine ganze Familie mit Ausnahme des Vaters, der ein schlichter Postbeamter war, auf dem Sterbebett: Mutter und drei Kinder; die jüngste Tochter erkrankte schwer am Tage nach der ersten hl.°Kommunion. Monatlich empfingen alle vier die hl.°Kommunion. Der älteste Sohn Georg starb zuerst, dann folgte die Mutter, dann die vierzehnjährige Tochter.^pJetzt wartete der siebzehnjährige Franz auf den Tod, nachdem er gesehen hatte, wie die anderen starben. Aber wie erwartete er den Tod? Ich hatte ihm das Neue Testament mitgebracht, in dem er fleißig las. Als ich ihn einmal besuchte, rief mir Franz, der siebzehnjährige Berliner Jüngling, leuchtenden Auges, von seinem Krankenlager aus zu: „Bei all unserer Trübsal strömt unser Herz über vor Freude.“{5#vgl. 2 Kor 7,4} Dieses paulinische Wort hatte es ihm angetan, das musste er loswerden. So ist er gestorben.",
+            "patr_resp1": "Christus Jesus sitzt zur Rechten Gottes und tritt für uns ein.",
+            "patr_resp2": "Was kann uns scheiden von der Liebe Christi? Bedrängnis oder Not, Verfolgung oder das Schwert?",
+            "patr_resp3": "All das überwinden wir durch den, der uns geliebt hat."
+          },
+          "Laudes": {
+            "button": "Sel. Bernhard Lichtenberg",
+            "farbe": "r",
+            "genitiv": "des seligen Bernhard"
+          }
+        }
+      },
+      "14": {
+        "d1": {
+          "major": {
+            "comm_1": "Jgfr",
+            "oration": "Allmächtiger und barmherziger Gott, du hast der seligen Jungfrau Maria Louise die Gnade geschenkt, Christus im Dienst an den Armen und Kranken nachzufolgen. Gib, dass wir nach ihrem Beispiel und auf ihre Fürsprache den Willen des himmlischen Vaters treu erfüllen, gerne die Werke der Liebe ausüben und so mit den Heiligen teilhaben können an deinem Reich.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Maria Louise Merkert (1817–1872)",
+            "patr_werk": "Aus den Rundbriefen.",
+            "patr_text": "^hAllen nur Gutes tun und°alle°in°Gott°lieben^pGott möge mein unwürdiges Gebet erhören und Ihnen, liebe Schwestern, alles Gute in reichem Maße verleihen. Vor allem wünsche ich Ihnen den Frieden mit Gott, mit sich selbst und dem Nächsten, und sind Sie so glücklich diesen Frieden zu besitzen, dann bitten Sie Gott, dass er Ihnen dauernd bleiben möge.^pSollten Sie aber so unglücklich sein, denselben oft nicht zu besitzen, o dann möge sich Gott Ihrer erbarmen und in Ihr Herz eine heiße Sehnsucht nach diesem kostbaren höchsten Erdengut legen, damit Sie alle das göttliche Kind so lange mit Bitten bestürmen, bis es Sie erhört und Ihnen den Frieden gegeben hat.^pWieder ist ein Jahr vorübergegangen mit seinen Sorgen, Freuden und Leiden, mehr oder minder haben sie auch unseren Lebensweg berührt, aber niemals geschah es, ohne dass wir mit gläubigem Herzen und lebendigem Vertrauen die liebende Vaterhand Gottes erkannt hätten, die alle unsere Geschicke führt und leitet.^pWenn wir heute noch einmal dankbaren Herzens darauf zurückblicken, müssen wir bekennen, dass es für uns ein recht gesegnetes Jahr war. Gar manches ist geschehen, was unsere Kongregation für die Zukunft noch mehr befestigt, namentlich sind durch die neuen Konstitutionen die Wege angebahnt worden, welche uns unter dem Schütze und dem Segen der Kirche immer mehr und mehr zu einem gemeinsameren und gleichförmigeren Leben leiten und die Tugenden des Ordenslebens herrlicher zu erblühen verheißen. Möchten wir alle uns nur recht ernstlich bemühen, den Konstitutionen gemäß zu leben, davon hängt nicht nur unser zeitliches, sondern auch unser ewiges Wohl ab.^pLegen wir unser ferneres Geschick vertrauensvoll in die Vaterhand Gottes, versprechen wir ihm aber auch zugleich, unsere schwachen Kräfte nur allein seinem Dienste zu weihen und allzeit dahin zu streben, in unserer Kongregation die Tugenden immer mehr und mehr erblühen zu lassen, die unsere heiligen Gelübde von uns fordern, und in echter Gottes- und Nächstenliebe, in Frieden und Eintracht, liebevollem Mitleid mit den Armen und Kranken, in wechselseitiger Geduld, in liebevoller Ertragung der geistlichen und leiblichen Gebrechen, in immer größerer Selbstverleugnung nach dem Worte des Herrn zu leben, dass nur diejenigen, welche mit Gewalt das Himmelreich an sich reißen, es auch erben werden.^pFliehen wir die Freundschaft der Welt, üben wir uns im Stillschweigen, besonders bei lieblosen Urteilen über andere.^pBitten und flehen wir, dass wir als eine echte, treue Braut unseres himmlischen Bräutigams uns erweisen und einst teilnehmen können an dem ewigen Hochzeitsmahl.^pDie Hauptaufgabe unseres Lebens ist es, aus Liebe zu Gott treu und gewissenhaft unsere Pflichten zu erfüllen (...) Deshalb bitte ich Sie inständig, die Kranken mit Liebe und Geduld zu pflegen und sich überhaupt um nichts zu kümmern, was außerhalb Ihrer Pflicht liegt.^pDie Welt liegt wahrhaft im Argen, und die Not derselben ist in geistiger und weltlicher Beziehung so groß, dass wir, die wir aus freier Wahl den Beruf gewählt haben, welcher uns zwingt, mit ihr zu verkehren, doppelt, ja dreifach verpflichtet sind zu zeigen: Wir wollen allen nur Gutes tun, alle in Gott lieben, und wenn wir ihnen nichts anderes tun können, so wollen wir wenigstens für sie beten.^pAuch möge jede Schwester täglich während der hl.°Messe für den hl.°Vater und die hartbedrängte Kirche beten.^pWenn Sie sich nach Kräften mühen, meinen Wünschen und Bitten nachzukommen, dann wird der liebe Gott Ihr Wirken segnen und Sie können einst, wenn der Herr sie abberufen wird, was bei vielen von uns eher geschehen kann, als wir glauben und denken, mit festem Vertrauen auf das Erbarmen Gottes hinübergehen in die Ewigkeit.^pBeten Sie, dass auch ich meiner Pflicht treu nachkomme und dadurch meine Seele rette. Könnte ich doch einst zu Gott sagen: Herr, hier sind alle, die du mir gegeben, ich habe keine verloren.^pGott beschütze uns alle und helfe uns in allen Lagen dieses armseligen Lebens. Gottes heiligster Segen helfe uns allen!",
+            "patr_resp1": "Kommt her, die ihr von meinem Vater gesegnet seid.",
+            "patr_resp2": "Ich war hungrig, und ihr habt mir zu essen gegeben; ich war nackt, und ihr habt mir Kleidung gegeben; ich war krank, und ihr habt mich besucht.",
+            "patr_resp3": "Amen, ich sage euch: Was ihr für einen meiner geringsten Brüder getan habt, das habt ihr mir getan."
+          },
+          "Laudes": {
+            "button": "Sel. Maria Louise Merkert",
+            "nominativ": "Die selige Maria Louise",
+            "genitiv": "der seligen Maria Louise",
+            "genitiv_lat": "beátæ Maríæ Luísæ"
+          }
+        }
+      }
+    },
+    "2": {
+      "7": {
+        "d1": {
+          "major": {
+            "comm_1": "MärtSg",
+            "oration": "Gott, von dir kommt die Festigkeit im Glauben und die Kraft in der Schwachheit. Auf die Fürsprache des seligen Märtyrers und Priesters Petrus gewähre uns, nach seinem Beispiel und in Frieden verbunden nach der Einheit aller zu streben, die an Christus glauben. Er,^ORR"
+          },
+          "Lesehore": {
+            "patr_werk": "Aus dem Dekret des Zweiten Vatikanischen Ökumenischen Konzils über die katholischen Ostkirchen („Orientalium Ecclesiarum“, Nrn. 2, 3, 5 und 6)",
+            "patr_text": "^hDas geistige Erbe der katholischen Ostkirchen^p2. Die heilige katholische Kirche ist der mystische Leib Christi und besteht aus den Gläubigen, die durch denselben Glauben, dieselben Sakramente und dieselbe oberhirtliche Führung im Heiligen Geist organisch geeint sind. Durch ihre Hierarchie zu verschiedenen Gemeinschaften zusammengeschlossen, bilden sie „Teilkirchen“ oder „Riten“. Unter diesen herrscht eine wunderbare Verbundenheit, so dass ihre Vielfalt in der Kirche keinesfalls der Einheit Abbruch tut, sondern im Gegenteil diese Einheit deutlich aufzeigt. Das ist nämlich das Ziel der katholischen Kirche: dass die Überlieferungen jeder einzelnen Teilkirche oder eines jeden Ritus unverletzt erhalten bleiben; zugleich soll sich der Lebensstil dieser Kirchen den verschiedenen zeitlichen und örtlichen Notwendigkeiten anpassen.^p3. Diese Teilkirchen – seien es die östlichen oder westlichen – unterscheiden sich in gewissem Grade durch ihre sogenannten Riten, d. h. durch ihre Liturgie, ihr kirchliches Recht und ihr geistiges Erbgut; aber alle sind sie in gleicher Weise der Hirtenführung des Bischofs von Rom anvertraut, der nach göttlichem Recht dem hl. Petrus im Primat über die ganze Kirche nachfolgt. Alle nehmen sie daher die gleiche Würde ein, so dass auf Grund ihres Ritus keine von ihnen einen Vorrang vor den anderen hat. Alle genießen dieselben Rechte und haben dieselben Verpflichtungen, auch bezüglich der unter Oberleitung des Bischofs von Rom auszuübenden Verkündigung des Evangeliums an die ganze Welt (vgl. Mk 16,15).^p5. Die Geschichte, die Überlieferungen und zahlreiche kirchliche Einrichtungen legen ein glänzendes Zeugnis für die großen Verdienste der Ostkirchen um die Gesamtkirche ab. Darum begnügt sich das Heilige Konzil nicht damit, diesem kirchlichen und geistigen Erbgut schuldige Achtung und gebührendes Lob zu zollen. Es°betrachtet all das darüber hinaus als echtes Erbgut der gesamten Kirche Christi. Daher erklärt es feierlich: Die Kirchen des Ostens wie auch des Westens haben das volle Recht und die Pflicht, sich jeweils nach ihren eigenen Grundsätzen zu richten, die sie durch ihr ehrwürdiges Alter empfehlen, den Gewohnheiten ihrer Gläubigen angemessener erscheinen.^p6. Alle Ostchristen sollen wissen und davon überzeugt sein, dass sie ihre rechtmäßigen liturgischen Bräuche und die ihnen eigene Ordnung bewahren dürfen und müssen, es sei denn dass aus eigenständigem und organischem Fortschritt Änderungen eingeführt werden sollten. Über das alles sollen also die Orientalen selbst mit größter Gewissenhaftigkeit wachen. Sie sollen auch immer tiefer eindringen in die Kenntnis dieser Dinge und sich immer mehr vervollkommnen in deren praktischer Verwirklichung. Wenn sie aber wegen besonderer Zeitumstände oder persönlicher Verhältnisse ungebührlich von ihren östlichen Gebräuchen abgekommen sind, sollen sie sich befleißigen, zu den Überlieferungen ihrer Väter zurückzukehren. Indessen sollen sich alle, die durch ihr Amt oder ihren apostolischen Dienst in engere Berührung mit den Ostkirchen oder ihren Gläubigen kommen, angesichts ihrer verantwortungsschweren Aufgabe in der Kenntnis und Ausübung ostkirchlicher Gebräuche, in ostkirchlicher Ordnung, Lehre, Geschichte und charakterlicher Eigenart gründlich unterrichten lassen. Den Orden und Genossenschaften des lateinischen Ritus aber, die in ostkirchlichen Gebieten oder unter ostkirchlichen Gläubigen seelsorglich tätig sind, wird dringend empfohlen, dass sie nach Möglichkeit, um ihr Apostolat wirksamer zu machen, Häuser oder auch Provinzen des östlichen Ritus errichten.",
+            "patr_resp1": "Ihr seid jetzt nicht mehr Fremde ohne Bürgerrecht, sondern Mitbürger der Heiligen und Hausgenossen Gottes.",
+            "patr_resp2": "Ihr seid auf das Fundament der Apostel und Propheten gebaut. Der Schlussstein ist Christus Jesus selbst.",
+            "patr_resp3": "Durch ihn wird der ganze Bau zusammengehalten und wächst zu einem heiligen Tempel im Herrn."
+          },
+          "Laudes": {
+            "button": "Sel. Petro Werhun",
+            "farbe": "r",
+            "genitiv": "des seligen Petro"
+          }
+        }
+      }
+    },
+    "3": {
+      "22": {
+        "d1": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Allmächtiger, ewiger Gott, dein Diener Clemens August hat als Bischof unerschrocken deine Ehre, den Glauben der Kirche und das Leben der Schwachen verteidigt; gib uns auf seine Fürsprache, dass wir dir immer mit ganzem Herzen dienen und die Menschen so lieben, wie du sie liebst.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Bischof Clemens August Graf von Galen († 1946)",
+            "patr_werk": "Aus einer Predigt von Bischof Clemens August Graf von Galen (vom 3. August 1941 in der Lambertikirche zu Münster; in: Domkapitel Münster (Hg.), Clemens August Kardinal von Galen: Predigten in dunkler Zeit, Münster 1993, 39-42)",
+            "patr_text": "^hVerteidiger des Glaubens und Anwalt der Rechte des Menschen^pAm 3. August 1941 klagt Bischof Clemens August in der Lambertikirche das nationalsozialistische Regime des Mordes an geistig kranken Menschen an. Er°weist darauf hin, dass seine schriftlichen Einsprüche und Proteste nichts genutzt haben und fährt fort: „So müssen wir damit rechnen, dass die armen, wehrlosen Kranken über kurz oder lang umgebracht werden. Warum? ... weil sie nach dem Urteil irgendeines Amtes, nach dem Gutachten irgendeiner Kommission ,lebensunwert' geworden sind, weil sie nach diesem Gutachten zu ,unproduktiven Volksgenossen' gehören! Man urteilt: Sie können nicht mehr Güter produzieren, sie sind wie eine alte Maschine, die nicht mehr läuft, sie sind wie ein altes Pferd, das unheilbar lahm geworden ist, sie sind wie eine Kuh, die nicht mehr Milch gibt. Was tut man mit solch alter Maschine? Sie wird verschrottet. Was tut man mit einem lahmen Pferd, mit solch einem unproduktiven Stück Vieh? Nein, ich will den Vergleich nicht zu Ende führen, so furchtbar seine Berechtigung ist und seine Leuchtkraft! ... Wenn einmal zugegeben wird, dass Menschen das Recht haben, ,unproduktive' Menschen zu töten – und wenn es jetzt zunächst auch nur arme, wehrlose Geisteskranke trifft –, dann ist grundsätzlich der Mord an allen unproduktiven Menschen, also den unheilbar Kranken, den arbeitsunfähigen Krüppeln, den Invaliden der Arbeit und des Krieges, dann ist der Mord an uns allen, wenn wir alt und altersschwach und damit unproduktiv werden, freigegeben. ... Dann ist keiner von uns seines Lebens mehr sicher. Irgend eine Kommission kann ihn auf die Liste der ,Unproduktiven' setzen, die nach ihrem Urteil ,lebensunwert' geworden sind. Wehe den Menschen, wehe unserem deutschen Volk, wenn das heilige Gottesgebot: ,Du sollst nicht töten!' dass der Herr unter Donner und Blitz auf Sinai verkündet hat, dass Gott, unser Schöpfer, von Anfang an in das Gewissen der Menschen geschrieben hat, nicht nur übertreten wird, sondern wenn diese Übertretung sogar geduldet und ungestraft ausgeübt wird! ... ,Du sollst nicht töten!' Dieses Gebot Gottes, des einzigen Herrn, der das Recht hat über Leben und Tod zu bestimmen, war von Anfang an in die Herzen der Menschen geschrieben, längst bevor Gott den Kindern Israels am Berg Sinai sein Sittengesetz mit jenem lapidaren, in Stein gehauenen kurzen Sätzen verkündet hat, die uns in der Heiligen Schrift aufgezeichnet sind, die wir als Kinder aus dem Katechismus auswendig gelernt haben. ,Ich bin der Herr, dein Gott!' So hebt dieses unabänderliche Gesetz an: ,Du sollst keine fremden Götter neben mir haben!' Der einzige, überweltliche, allmächtige, allwissende, unendlich heilige und gerechte Gott hat diese Gebote gegeben, unser Schöpfer und einstiger Richter! Aus Liebe zu uns hat er diese Gebote unserem Herzen eingeschrieben und sie uns verkündet; denn sie entsprechen dem Bedürfnis unserer von Gott geschaffenen Natur; sie sind die unabdingbaren Normen eines vernunftmäßigen, eines Gott gefälligen, eines Heil bringenden und heiligen Menschenlebens und Gemeinschaftslebens.“",
+            "patr_resp1": "Gebt acht auf die ganze Herde, in der euch der Heilige Geist zu Bischöfen bestellt hat.",
+            "patr_resp2": "Sorgt wie Hirten für die Kirche Gottes, die er sich durch das Blut seines eigenen Sohnes erworben hat.",
+            "patr_resp3": "Von Verwaltern verlangt man, dass sie sich treu erweisen."
+          },
+          "Laudes": {
+            "button": "Sel. Clemens August von Galen",
+            "genitiv": "des seligen Clemens August"
+          }
+        }
+      }
+    },
+    "8": {
+      "17": {
+        "d1": {
+          "major": {
+            "comm_1": "Mann_Ord",
+            "oration": "Allmächtiger Gott, du hast den heiligen Hyazinth berufen, durch seine Predigt den Glauben vieler Völker Osteuropas zu erneuern und durch die Errichtung von Kirchen und Klöstern zu festigen. Vermehre auf seine Fürsprache auch unseren Glauben, damit wir dich verherrlichen und dem Heil der Menschen dienen.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "II. Vatikanisches Konzil (1962–1965)",
+            "patr_werk": "Aus der dogmatischen Konstitution über die Kirche.",
+            "patr_text": "^hDie Bedeutung der Ordensleute für Kirche und Welt^pDie Ordensleute sollen sorgfältig darauf achten, dass durch sie die Kirche wirklich von Tag zu Tag mehr den Gläubigen wie den Ungläubigen Christus sichtbar mache: wie Er°auf dem Berg in der Beschattung weilt oder wie Er°den Scharen das Reich Gottes verkündigt oder wie Er°die Kranken und Schwachen heilt und die Sünder zu guter Frucht der Umkehr bringt oder wie Er°die Kinder segnet und Wohltaten erweist, immer aber dem Willen des Vaters gehorsam ist, der Ihn gesandt hat.^pAlle sollen einsehen, dass das Gelöbnis der evangelischen Räte, wenn es auch Verzicht auf zweifellos sehr wertvolle Güter mit sich bringt, dennoch der wahren Entfaltung der menschlichen Person nicht entgegensteht, sondern aus ihrem Wesen heraus sie aufs höchste fördert.^pDie Räte tragen nämlich, da sie entsprechend der persönlichen Berufung eines jeden freiwillig übernommen werden, nicht wenig zur Reinigung des Herzens und zur geistlichen Freiheit bei, fachen ständig die Glut der Liebe an und vermögen den Christen vor allem der jungfräulichen und armen Lebensweise, die sich Christus, der Herr, erwählt und die seine jungfräuliche Mutter umfangen hat, mehr gleichförmig zu machen. Das beweist das Beispiel so vieler heiliger Ordensgründer.^pEs soll auch keiner meinen, die Ordensleute würden durch ihre Weihe den Menschen fremd oder für die irdische Gesellschaft unnütz. Denn wenn sie auch zuweilen mit ihren Zeitgenossen nicht unmittelbar umgehen, haben sie sie doch auf tiefere Weise im Inneren Christi gegenwärtig und wirken geistlich mit ihnen zusammen, dass der Aufbau der irdischen Gesellschaft immer in Gott gründe und auf ihn ausgerichtet sei und seine Erbauer nicht vergeblich arbeiten.",
+            "patr_resp1": "Ich diene der Kirche durch das Amt, das Gott mir übertragen hat, damit ich das Wort Gottes bei euch zur Vollendung führe.",
+            "patr_resp2": "Auf jede Weise wird Christus verkündigt, und darüber freue ich mich.",
+            "patr_resp3": "Wenn ich das Evangelium verkündige, kann ich mich deswegen nicht rühmen; denn ein Zwang liegt auf mir. Wehe mir, wenn ich das Evangelium nicht verkündige."
+          },
+          "Laudes": {
+            "button": "Hl. Hyazinth",
+            "nominativ": "Der heilige Hyzinth",
+            "genitiv": "des heiligen Hyazinth",
+            "genitiv_lat": "sancti Hyacínthi"
+          }
+        }
+      }
+    },
+    "9": {
+      "17": {
+        "oblig": {
+          "Laudes": {
+            "referenz": "AAA-9-17-n1",
+            "button": "Hl. Hildegard von Bingen"
           }
         }
       }
     },
     "10": {
-      "13": {
+      "9": {
         "d1": {
-          "Invitatorium": {
-            "ant0": "Lasst uns Gott loben am Gedenktag des heiligen Lubentius!"
+          "major": {
+            "comm_1": "Mann_Ord",
+            "oration": "Herr, unser Gott, du hast den heiligen Gunther in der Einsamkeit reifen lassen, unseren Vorfahren die Botschaft des Heiles zu künden und der Versöhnung zwischen Menschen und Völkern zu dienen. Erfülle uns mit gleicher Gesinnung, damit wir unseren Brüdern in selbstloser Liebe dienen und für Verständigung und Frieden untereinander wirken.^ORV"
           },
           "Lesehore": {
-            "hymn_1": 8911.1,
-            "hymn_2": 9013.1,
-            "les_buch": "Aus dem ersten Petrusbrief.",
-            "les_stelle": "5,1-11",
-            "les_text": "^hHirt und Herde^pEure Ältesten ermahne ich, da ich ein Ältester bin wie sie und ein Zeuge der Leiden Christi und auch an der Herrlichkeit teilhaben soll, die sich offenbaren wird:^pSorgt als Hirten für die euch anvertraute Herde Gottes, nicht aus Zwang, sondern freiwillig, wie Gott es will; auch nicht aus Gewinnsucht, sondern aus Neigung; seid nicht Beherrscher eurer Gemeinden, sondern Vorbilder für die Herde!^pWenn dann der oberste Hirt erscheint, werdet ihr den nie verwelkenden Kranz der Herrlichkeit empfangen.^pSodann, ihr Jüngeren: ordnet euch den Ältesten unter! Alle aber begegnet einander in Demut! Denn Gott tritt den Stolzen entgegen, den Demütigen aber schenkt er seine Gnade. Beugt euch also in Demut unter die mächtige Hand Gottes, damit er euch erhöht, wenn die Zeit gekommen ist. Werft alle eure Sorge auf ihn, denn er kümmert sich um euch. Seid nüchtern und wachsam! Euer Widersacher, der Teufel, geht wie ein brüllender Löwe umher und sucht, wen er verschlingen kann.^pLeistet ihm Widerstand in der Kraft des Glaubens! Wisst, dass eure Brüder in der ganzen Welt die gleichen Leiden ertragen müssen! Der Gott aller Gnade aber, der euch in (der Gemeinschaft mit) Christus zu seiner ewigen Herrlichkeit berufen hat, wird euch, die ihr kurze Zeit leiden müsst, wiederaufrichten, stärken, kräftigen und auf festen Grund stellen. Sein ist die Macht in Ewigkeit. Amen.",
-            "resp1": "Als Diener Christi soll man uns betrachten und als Verwalter von Geheimnissen Gottes.",
-            "resp2": "Von Verwaltern verlangt man, dass sie sich treu erweisen.",
-            "resp3": "Viele Menschen rühmen sich ihrer Güte, aber wer findet einen, auf den Verlass ist?",
-            "patr_autor": "Bischof Wilhelm Kempf († 1982)",
-            "patr_werk": "Aus dem Brief „Treue°zum°Evangelium“.",
-            "patr_text": "^hDas Evangelium verkünden^pDas Evangelium ist der Kirche anvertraut zu treuer Bewahrung und zu missionarischer Weitergabe. Nach dem Willen Christi muss es in die jeweilige Zeit hinein verkündet und ausgelegt werden. Es°muss daher übersetzt und mit den Fragen, Denkweisen, Erkenntnissen und Anliegen der jeweiligen Zeit konfrontiert werden. Dabei kann und soll es zu einem immer tieferen Verständnis des Evangeliums kommen; denn das „Wort Gottes“ ist so reich, dass kein einzelner Mensch und keine Zeit seinen ganzen Reichtum ermessen und ausschöpfen kann. In den verschiedenen Situationen der Menschheitsgeschichte gilt es, die Antworten und Weisungen des Evangeliums zu suchen und zu finden.^pBei der Verkündigung des Evangeliums hat die Kirche unter dem Wirken des Heiligen Geistes in den verschiedenen Epochen ihrer Geschichte den Reichtum des Wortes Gottes in jeweils neuer Weise verbindlich ausgesagt. Schon in den Schriften des Neuen Testamentes begegnet uns das Wort Gottes in unterschiedlicher Weise und in großer Vielfalt. Diese Vielfalt geht zurück auf den Geist Gottes, der uns darin die eine und selbe Wahrheit kundtut: die Botschaft von Jesus, dem Sohn Gottes und Erlöser der Welt.^pUm den Reichtum dieser Botschaft zu entfalten und vor Substanzverlust und Entstellungen zu schützen, hat die Kirche auch letztverbindliche Aussagen geprägt. Solche Aussagen nennt man Dogmen. Evangelium und Dogmen stehen in einem inneren Zusammenhang.^pDer Inhalt des Evangeliums ist der Kirche bei ihrer Verkündigung vorgegeben. Sie kann über diesen Inhalt nicht verfügen. Zugleich aber hat sie die Frohbotschaft den Menschen in ganz verschiedenen zeitgeschichtlichen und kulturellen Situationen zu vermitteln und verständlich zu machen. Beides miteinander zu verbinden, ist keine leichte Aufgabe.^pDabei ist mit einer doppelten Gefahr zu rechnen: Entweder übersieht man, dass das Evangelium situationsbezogen verkündet werden muss, oder der Verkündiger beachtet nicht, dass er den Inhalt des Evangeliums nicht antasten darf. Die Treue zu dem gleichbleibenden und zugleich immer wieder neu darzulegenden Evangelium ist allen Gliedern der Kirche aufgetragen."
+            "patr_autor": "Emmanuel Maria Heufelder OSB, Abt°von°Niederaltaich°(1949–1968)",
+            "patr_werk": "Aus einer Festschrift zum Guntherjubiläum°1955.",
+            "patr_text": "^hGunthers Bedeutung für unsere Zeit^pSt. Gunther zeigt, wie man Wege baut und wie man Frieden stiftet. Er°zeigt vor allem, in welchem Geist allein ein wirklich gangbarer Weg gebaut und echter Friede gestiftet werden kann: im Geist eines radikalen Christentums, wie er es lebte.^pGunther drang von seiner Gründung in Rinchnach aus in den damals noch kaum erschlossenen Nordwald ein. Er°baute Wege von Bayern nach Böhmen, die zum ersten Male einen ungestörten friedlichen Verkehr zwischen Ost und West ermöglichten.^pGunther sprach die Sprache der slawischen Völker, er war mit ihrer Eigenart vertraut, er achtete ihre Kultur. In all dem ist er beispielgebend, wie eine dauernde Verständigung möglich werden kann. So konnte er immer wieder zum Friedensstifter zwischen den Völkern des Ostens und des Westens werden.^pDer Ruhm des Wegebauers und Friedensstifters im bayerischen Grenzland verbreitete sich bis nach Ungarn. König Stephan der Heilige rief ihn in sein Land als Helfer bei der Missionsarbeit. Der hl. Kaiser Heinrich II. übertrug ihm die Glaubenspredigt bei den Liutizen.^pGunther entwirft kein Reformprogramm zur Erneuerung der Welt. Er°lebte sein Christsein radikal in der Form, in der Gottes Ruf es ihn tun heißt: Als Fünfzigjähriger verlässt er seine hohe politische Stellung, ein gesichertes Standesleben und wird Mönch. Dadurch wird er nicht nur durch sein Werk, sondern mehr noch durch seine Entscheidung zum „Zeichen“ für unsere Zeit.^pDarüber hinaus ist Gunther auch darin wegweisend, dass er ein konkretes soziales Werk vollbringt: Er°legt bäuerliche Siedlungen an für die nachgeborenen Bauernsöhne. Er°erschließt Rodungsland. Der Mensch der „neuen Zeit“ wird der „soziale Mensch“ sein. So wird Gunther auch für unsere Zeit ein Zeichen.",
+            "patr_resp1": "Bahnt für den Herrn einen Weg! Baut eine Straße für unseren Gott! Dann offenbart sich die Herrlichkeit des Herrn, und alle Menschen werden ihn schauen.",
+            "patr_resp2": "Selig, die Frieden stiften, denn sie werden Söhne Gottes genannt werden.",
+            "patr_resp3": "Wie ist der Freudenbote willkommen, der durch das Bergland eilt, der den Frieden ankündigt, gute Nachricht bringt und Rettung verheißt."
           },
           "Laudes": {
-            "referenz": "Trier-10-13-d1",
-            "button": "Hl. Lubentius"
+            "button": "Hl. Gunther",
+            "nominativ": "Der heilige Gunther",
+            "genitiv": "des heiligen Gunther",
+            "genitiv_lat": "sancti Gunthéri"
           }
         }
       },
-      "29": {
-        "d1": {
-          "Invitatorium": {
-            "ant0": "Lasst uns Gott loben am Gedenktag des heiligen Ferrutius!"
-          },
-          "Lesehore": {
-            "hymn_1": 9029.1,
-            "les_buch": "Aus dem zweiten Korintherbrief.",
-            "les_stelle": "4,7-5,8",
-            "les_text": "^hLeidensgemeinschaft mit Christus^pDiesen Schatz tragen wir in zerbrechlichen Gefäßen; so wird deutlich, dass das Übermaß der Kraft von Gott und nicht von uns kommt. Von allen Seiten werden wir in die Enge getrieben und finden doch noch Raum; wir wissen weder aus noch ein und verzweifeln dennoch nicht; wir werden gehetzt und sind doch nicht verlassen; wir werden niedergestreckt und doch nicht vernichtet.^pWohin wir auch kommen, immer tragen wir das Todesleiden Jesu an unserem Leib, damit auch das Leben Jesu an unserem Leib sichtbar wird. Denn immer werden wir, obgleich wir leben, um Jesu willen dem Tod ausgeliefert, damit auch das Leben Jesu an unserem sterblichen Fleisch offenbar wird. So erweist an uns der Tod, an euch aber das Leben seine Macht.^pDoch haben wir den gleichen Geist des Glaubens, von dem es in der Schrift heißt: Ich habe geglaubt, darum habe ich geredet. Auch wir glauben, und darum reden wir.^pDenn wir wissen, dass der, welcher Jesus, den Herrn, auferweckt hat, auch uns mit Jesus auferwecken und uns zusammen mit euch (vor sein Angesicht) stellen wird. Alles tun wir euretwegen, damit immer mehr Menschen aufgrund der überreich gewordenen Gnade den Dank vervielfachen, Gott zur Ehre.^pDarum werden wir nicht müde; wenn auch unser äußerer Mensch aufgerieben wird, der innere wird Tag für Tag erneuert. Denn die kleine Last unserer gegenwärtigen Not schafft uns in maßlosem Übermaß ein ewiges Gewicht an Herrlichkeit, uns, die wir nicht auf das Sichtbare starren, sondern nach dem Unsichtbaren ausblicken; denn das Sichtbare ist vergänglich, das Unsichtbare ist ewig.^pWir wissen: Wenn unser irdisches Zelt abgebrochen wird, dann haben wir eine Wohnung von Gott, ein nicht von Menschenhand errichtetes ewiges Haus im Himmel.^pIm gegenwärtigen Zustand seufzen wir und sehnen uns danach, mit dem himmlischen Haus überkleidet zu werden. So bekleidet, werden wir nicht nackt erscheinen. Solange wir nämlich in diesem Zelt leben, seufzen wir unter schwerem Druck, weil wir nicht entkleidet, sondern überkleidet werden möchten, damit so das Sterbliche vom Leben verschlungen werde.^pGott aber, der uns gerade dazu fähig gemacht hat, er hat uns auch als ersten Anteil den Geist gegeben.^pWir sind also immer zuversichtlich, auch wenn wir wissen, dass wir fern vom Herrn in der Fremde leben, solange wir in diesem Leib zu Hause sind; denn als Glaubende gehen wir unseren Weg, nicht als Schauende. Weil wir aber zuversichtlich sind, ziehen wir es vor, aus dem Leib auszuwandern und daheim beim Herrn zu sein.",
-            "resp1": "Selig seid ihr, wenn ihr um meinetwillen beschimpft und verfolgt und auf alle mögliche Weise verleumdet werdet. Freut euch und jubelt,",
-            "resp2": "euer Lohn wird groß sein im Himmel.",
-            "resp3": "Selig, die um der Gerechtigkeit willen verfolgt werden; denn ihnen gehört das Himmelreich.",
-            "patr_autor": "Maximus (5. Jh.)",
-            "patr_werk": "Aus einer Auslegung zum°Lukasevangelium.",
-            "patr_text": "^hDas Beispiel des Märtyrers stärkt°unseren°Glauben^pBrüder, wenn wir den Geburtstag aller heiligen Blutzeugen ganz fromm feiern sollen, so muss doch ganz besonders das Fest derjenigen ehrfürchtig begangen werden, die in unserer Heimat ihr eigenes Blut vergossen haben. Gewiss sind alle Heiligen überall da und sind ein Segen für alle; gleichwohl legen ganz besonders diejenigen Fürbitte für uns ein, die dazu noch Marterqualen für uns erduldet haben.^pDenn wenn ein Blutzeuge leidet, so leidet er nicht nur für seine Person, sondern auch für seine Mitbürger. Für sich leidet er zur Belohnung, für seine Mitbürger als Vorbild. Für sich leidet er, um zur ewigen Ruhe einzugehen, für seine Mitbürger, damit sie zum Heile gelangen.^pDenn durch ihr Beispiel haben wir gelernt, an Christus zu glauben, haben wir gelernt, bei allen Unbilden das ewige Leben zu suchen, haben wir gelernt, den Tod nicht zu fürchten.^pSeht also, was wir den Blutzeugen schulden: Der eine ist gefoltert worden, damit der andere gerettet würde; der eine erduldete den Henker, damit der andere Christus anerkenne; der eine ist dem Tode geweiht worden, damit der andere das ewige Leben erlange. Und schließlich ist der Heilige getötet worden, damit der Sünder heil davonkomme.^pDie Blutzeugen haben also nicht für sich selbst gelebt, noch sind sie für sich selbst gestorben.{1#vgl. Röm 14,7} Sie haben uns durch ihr frommes Leben ein Beispiel des Lebenswandels hinterlassen, ein Beispiel des Leidens durch ihr tapferes Ertragen.^pDeshalb nämlich wollte der Herr, dass die Blutzeugen auf der ganzen Welt und an verschiedenen Orten leiden sollten, um uns gewissermaßen durch das augenblickliche Glaubensbeispiel ihres Zeugnisses gleichsam als die berechtigten Zeugen anzutreiben. So soll die menschliche Schwachheit, die bei längerem Zuhören der Predigt über den Herrn nur eben kaum glauben will, nunmehr durch das Martyrium der Seligen zum Glauben kommen, wenn sie deren Zeugnis wirklich vor Augen sieht.^pAlle Blutzeugen also sollen wir ganz ehrfürchtig ehren. Darum lasst uns, Brüder, in dieser Welt diejenigen verehren, die wir später als Verteidiger haben können. Wir wollen uns mit ihnen in der Nachahmung ihres Glaubens verbinden.^pDies möge gnädig verleihen, der da lebt und als König herrscht von Ewigkeit zu Ewigkeit.",
-            "patr_resp1": "Weil ihr nicht aus der Welt seid, sondern weil ich euch aus der Welt erwählt habe, hasst euch die Welt.",
-            "patr_resp2": "Der Knecht ist nicht größer als sein Herr, denn wenn sie mich verfolgt haben, werden sie auch euch verfolgen.",
-            "patr_resp3": "Das alles werden sie euch antun um meines Namens willen!"
-          },
+      "16": {
+        "oblig": {
           "Laudes": {
-            "hymn_1": 9029.2,
-            "hymn_2": 1118.0,
-            "les_buch": "1°Petr",
-            "les_stelle": "4,1-2",
-            "les_text": "Da Christus im Fleisch gelitten hat, wappnet auch ihr euch mit diesem Gedanken: Wer im Fleisch gelitten hat, für den hat die Sünde ein Ende. Darum richtet euch, solange ihr noch auf Erden lebt, nicht mehr nach den menschlichen Begierden, sondern nach dem Willen Gottes!",
-            "resp1": "Dich, Gott, loben wir, dich, Herr, preisen wir!",
-            "resp2": "Dich preist der Märtyrer leuchtendes Heer.",
-            "resp3": "Dich preist über das Erdenrund die heilige Kirche!",
-            "button": "Hl. Ferrutius",
-            "antev": "Um Christi willen müssen wir Freunde und Feinde lieben, wie es der heilige Ferrutius getan hat."
+            "referenz": "AAA-10-16-n2",
+            "button": "Hl. Hedwig",
+            "antev": "Auch uns soll gefallen, was immer unserem Herrn gefällt."
           },
           "Vesper": {
-            "hymn_1": 9029.2,
-            "hymn_2": 1123.0,
-            "les_buch": "1°Petr",
-            "les_stelle": "3,13-15a",
-            "les_text": "Wer wird euch Böses zufügen, wenn ihr euch voll Eifer um das Gute bemüht? Aber auch wenn ihr um der Gerechtigkeit willen leiden müsst, seid ihr seligzupreisen. Fürchtet euch nicht vor ihnen und lasst euch nicht erschrecken, sondern haltet in eurem Herzen Christus, den Herrn, heilig!",
-            "resp1": "Alle, die auf den Herrn vertrauen, werden die Wahrheit erkennen,",
-            "resp2": "die Treuen werden in Liebe bei ihm bleiben.",
-            "resp3": "Die Seelen der Gerechten sind in Gottes Hand und haben nie mehr Qualen zu erdulden.",
-            "antev": "Der heilige Märtyrer Ferrutius wurde im Sterben geboren. Man hat ihn getötet, aber er lebt. Auf Erden glaubte man ihn erloschen, er aber leuchtet im Himmel."
-          },
+            "antev": "Heil’ge Hedwig, im Himmel gekrönt, führ uns zur Freude des Himmels."
+          }
+        }
+      },
+      "22": {
+        "d1": {
           "major": {
-            "oration": "Allmächtiger, ewiger Gott, du hast dem heiligen Ferrutius die Kraft gegeben, durch seinen Tod für Recht und Wahrheit einzutreten. Höre auf seine Fürsprache und hilf uns, alle Mühe und Last zu ertragen und dich, unser wahres Leben, mit ungeteiltem Herzen zu suchen.^ORV"
+            "comm_1": "Mann",
+            "oration": "Allmächtiger Gott, du hast dem seligen Contardo Ferrini die Fähigkeit geschenkt, Menschen um sich zu sammeln, sie im Glauben zu festigen und zu tätiger Nächstenliebe anzuleiten. Erwecke und erhalte auch in uns diese Gesinnung, damit wir deine Wahrheit tiefer erkennen und dir in den Brüdern dienen.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Contardo Ferrini (1859–1902)",
+            "patr_werk": "Aus einem Brief an seinen Freund Vittorio°Mapelli.",
+            "patr_text": "^hVon Gott stammen Naturgesetz und°die°Regeln°der°Moral^pIn dem einen Wort „Liebe“ fasst die Kirche ihr höchstes Ziel zusammen; so wie in dem Begriff „Hass“ alles Trennende, das von Menschenherzen Besitz ergreift, eingeschlossen ist.^pWenn du daran denkst, dass Liebe nichts anderes ist als die Bewegung des Geistes hin zum geliebten Objekt, wirst du dich nicht wundern, dass die Menschen von demselben Gesetz geleitet werden, nach dem auch die Planeten die Sonne und diese wieder ein anderes Gestirn umkreisen und so fort. Sie kreisen in gleicher Weise um jene uns unbekannte Mitte, die der unsichtbare Gott als innersten Zusammenhalt des ganzen Universums gesetzt hat.^pDieser hohe Gedankengang soll dir, bitte, nicht als zu schwierig erscheinen. Gehst du nämlich das Buch der Weisheit aufmerksam durch, findest du, dass die ungeschaffene Weisheit, „der Widerschein des ewigen Lichts, der ungetrübte Spiegel von Gottes Kraft, das Bild Seiner Vollkommenheit“{#vgl. Weish 7,26}, das Wort des Vaters, nicht nur die Normen der Gerechtigkeit und Heiligkeit festgelegt hat, sondern auch die Grundfesten des unermesslichen Weltalls verankert, das Firmament mit Sternen geschmückt und den Meeren ihre Grenzen zugewiesen hat.^pDenn alle Naturgesetze, die das ganze sichtbare All zusammenhalten, und die Regeln der Moral, die das Verhalten der Menschen ordnen, stammen aus ein und derselben Quelle. Dementsprechend ist es auch kein Wunder, dass die Natur ein gutes Mittel ist, dem Menschen den Weg des Heiles zu weisen.^pDies ist in der Tat der Hauptinhalt dessen, was die Kirche uns vorlegt. Der Apostel Paulus, der jedem und besonders jedem jungen Menschen vertraut sein sollte, drückt dies in einer umfassenden, gewaltigen Zusammenschau mit den Worten aus: „Vor allem, Brüder: was immer wahrhaft, edel, recht, was lauter, liebenswert, ansprechend ist, darauf seid bedacht …, das tut! Und der Gott des Friedens wird mit euch sein.“{#Phil 4,8-9}^pVersuchen wir darum, diese göttlichen Lehren klug zu durchforschen; denn auch unser liebster Heiland gibt uns kein anderes Gebot. Er, der Schatz, Hoffnung und Freude unserer Seelen ist, will, dass wir vollkommen seien, wie unser Vater im Himmel vollkommen ist{#vgl. Mt 5,48}. Der Jünger, den Jesus liebte, fasst dies in dem schönen Wort zusammen: „Gott ist die Liebe.“{#1 Joh 4,16}^pBitten wir darum Gott, der die Liebe ist, inständig, dass Er°jenes Feuer der Liebe, von dem gesagt ist, dass Christus kam, um es auf die Erde zu bringen{#vgl. Lk 12,49}, in unseren Herzen entzünde.^pBitten wir den Heiligen Geist, den Tröster, die ewige wesenhafte Liebe zwischen Vater und Sohn, dass Er°uns jene Liebe einhauche, die niemals sagt, es ist genug.^pBitten wir schließlich Gott, dass wir die Gestalt dieser Welt hintansetzen und Ihm mit der glühenden Liebe der himmlischen Geister anhangen.",
+            "patr_resp1": "Gott ist die Liebe,",
+            "patr_resp2": "und wer in der Liebe bleibt, bleibt in Gott und Gott in ihm.",
+            "patr_resp3": "Wir haben die Liebe erkannt und der Liebe geglaubt, die Gott zu uns hat."
+          },
+          "Laudes": {
+            "button": "Sel. Contardo Ferrini",
+            "nominativ": "Der selige Contardo",
+            "genitiv": "des seligen Contardo",
+            "genitiv_lat": "beáti Contárdi Ferrini",
+            "antev": "Eure Liebe werde überreich an aller Erkenntnis, damit ihr nach dem Höheren strebt, damit ihr rein und makellos dasteht am Tage Christi."
+          },
+          "Vesper": {
+            "antev": "Die Weisen werden strahlen, wie der Himmel strahlt. Sie haben viele zum rechten Tun geführt; darum werden sie leuchten wie die Sterne, auf immer und ewig."
+          }
+        }
+      },
+      "30": {
+        "d1": {
+          "major": {
+            "comm_1": "Jgfr",
+            "oration": "Allmächtiger und barmherziger Gott, du hast die selige Maria Teresa mit einer wunderbaren Sorge erfüllt, deinem Volk in Ausdauer durch Gebet und Arbeit zu dienen; gewähre uns auf ihre Fürsprache, dass auch wir in allen Schwierigkeiten mit derselben Liebe wirken und mit Einsatz dem Aufbau deiner Kirche dienen.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Maria Teresa vom hl. Josef (Anna°Maria°Tauscher°van°den°Bosch) (1855–1938)",
+            "patr_werk": "Aus der Selbstbiographie.",
+            "patr_text": "^hBerufungsvision^pEs war am 21. Januar 1890, als ich ein ergreifendes Traumgesicht hatte. Ich sah ein lebendes, lebensgroßes Kruzifix. Den ganzen Körper entlang, von den Händen bis zu den Füßen, waren an beiden Seiten Dornenranken, in derselben Weise, wie man die Dornenranken zu flechten pflegt, fest eingedrückt. Und auf der linken Seite, auf dem Herzen, war ein Dornengeflecht in Herzform fest eingepresst. Das Haupt war nicht mit Dornen gekrönt; die Arme auch nicht gesenkt, sondern ganz gerade ausgestreckt als Zeichen des Lebens. –^pEin Anblick, so erschütternd und Mitleid erweckend so schrecklich und ergreifend, dass es keine Worte gibt, ihn zu beschreiben. Während meine Augen darauf ruhten, erzitterte mein Herz vor Schmerz.^pDer göttliche Heiland ist das Haupt, das im Himmel ohne Schmerz und Dornenkrone lebt. Die Glieder, der Leib ist die heilige Kirche, die nicht nur von Staatsgewalten an das Kreuz gefesselt ist, sondern von lauen und abtrünnigen Katholiken tief verwundet wird. Diese deuten die Dornen an dem Leibe an, während die Dornen auf dem Herzen die lauen und untreuen Gottgeweihten (Priester und Ordensleute) bedeuten.^pIch erwachte, und da es Morgen war, eilte ich alsbald zur Kirche. Mein Herz war von Schmerz und Mitleid tief bewegt, nein, verwundet. Nun war mir klar geworden, was Gott von mir verlangte: Beten und Sühnen! Gnade erflehen für die Bekehrung der Sünder! Ringen mit Gott für die Freiheit der heutigen Kirche.^pVon diesem Morgen an ist mein Herz erfüllt mit neuem „Hunger und Durst“ nicht nur nach Gottes Wohlgefallen, nach Vollkommenheit, sondern mit Hunger und Durst, mit glühendem Verlangen, dem göttlichen Herzen Seelen zu gewinnen.^pDies Kruzifix stand und steht vor meinen Augen wie an jenem Morgen, so noch heut, und hält meinen Eifer, für die Rettung der Seelen zu flehen und an der Rettung derselben zu arbeiten, nicht nur immer wach, sondern macht ihn immer brennender und lässt mich nach meinem Ende seufzen, um vor Gottes Thron mein glühendes Verlangen, meinen Durst nach Seelen, stillen zu können.",
+            "patr_resp1": "Jetzt freue ich mich in den Leiden, die ich für euch ertrage.",
+            "patr_resp2": "Für den Leib Christi, die Kirche, ergänze ich in meinem irdischen Leben, was an den Leiden Christi noch fehlt.",
+            "patr_resp3": "Das Kreuz hielt ich stets für den größten Beweis der göttlichen Liebe."
+          },
+          "Laudes": {
+            "button": "Sel. Maria Teresa vom hl. Josef",
+            "nominativ": "Die selige Maria Teresa",
+            "genitiv": "der seligen Maria Teresa",
+            "genitiv_lat": "beátæ Maríæ Terésæ"
           }
         }
       }
@@ -16051,6 +15904,2008 @@ export const calendarData: CalendarData = {
       }
     }
   },
+  "Köln": {
+    "5": {
+      "21": {
+        "oblig": {
+          "Laudes": {
+            "hymn_1": 8521.2,
+            "hymn_2": 1248.0,
+            "referenz": "AAA-5-21-n1",
+            "button": "Hl. Hermann Josef"
+          },
+          "Lesehore": {
+            "hymn_1": 8521.1
+          },
+          "Vesper": {
+            "hymn_1": 8521.1
+          }
+        }
+      }
+    },
+    "7": {
+      "23": {
+        "d1": {
+          "major": {
+            "oration": "Gott, du Licht aller Völker, du hast den Weisen aus dem Morgenland auf ihrem Weg zu deinem Sohn dein Licht aufleuchten lassen. Gib auch uns die Fülle dieses Lichtes und allen Völkern das Glück deines Friedens.^ORV"
+          },
+          "Invitatorium": {
+            "ant0": "Den Herrn, den König der Könige, kommt,°wir°beten°ihn°an!"
+          },
+          "Lesehore": {
+            "hymn_1": 3244.1,
+            "patr_autor": "Leo der Große (†°461)",
+            "patr_werk": "Aus einer Predigt am Fest der Erscheinung des Herrn.",
+            "patr_text": "^hDer Glaube der Weisen erleuchtet unseren°Glauben^pGeliebte! Als die Weisen, geführt von dem voranziehenden Stern, nach Bethlehem kamen, „wurden sie von sehr großer Freude erfüllt“, wie der Evangelist erzählt. „Sie gingen in das Haus und sahen das Kind und Maria, seine Mutter; da fielen sie nieder und huldigten ihm. Dann holten sie ihre Schätze hervor und brachten ihm Gold, Weihrauch und Myrrhe als Gaben dar“ {1#Mt 2,10-11}.^pAußer dem Glanz des Sterns, der den Blick ihrer leiblichen Augen auf sich zog, erleuchtete der noch strahlendere Glanz der Wahrheit ihr Herz. So erkannten sie schon, ehe sie ihre mühevolle Wanderung begannen, durch dieses Zeichen jenen, den das Gold als König ehren sollte, der Weihrauch als Gott anbeten und die Myrrhe als sterblichen Menschen bekennen.^pDiese Überzeugung, diese Erkenntnis hätte schon genügt, um in ihnen das Licht des Glaubens zu entzünden. Sie brauchten also nicht erst mit leiblichem Auge das zu suchen, in was ihr Geist bereits einen so tiefen Einblick gewonnen hatte. Aber in ihrem Pflichteifer und Scharfsinn ruhten sie nicht eher, bis sie den Knaben wirklich gesehen hatten. Dadurch stellten sie sich in den Dienst der künftigen Völker und der jetzt lebenden Menschen.^pWie es für uns alle von Nutzen war, dass die Hand des Apostels Thomas nach der Auferstehung des Herrn die Wundmale an seinem Leib erkundete, so sollte es für uns auch von Vorteil sein, wenn durch das, was die Magier gesehen hatten, die Kindheit des Herrn bestätigt würde.^pSo sahen denn die Weisen den aus dem Stamm Juda hervorgegangenen Knaben und huldigten ihm, „der dem Fleisch nach geboren ist als Nachkomme Davids“{2#Röm 1,3}, „geboren von einer Frau und dem Gesetz unterstellt“{3#Gal 4,4}, das er durch seine Ankunft nicht aufheben, sondern erfüllen wollte{4#vgl. Mt 5,17}. Sie sahen und verehrten den Knaben, der noch klein und fremder Hilfe bedürftig war, der noch nicht sprechen konnte und sich in nichts von der Kindesnatur, wie sie allen Menschen eigen ist, unterschied.^pGenauso wie jene Zeugnisse zuverlässig waren, die in ihm die Majestät der unsichtbaren Gottheit bestätigen sollten, so musste es auch ganz sicher sein, dass das Wort Fleisch geworden war{5#vgl. Joh 1,14}, dass die ewige Wesenheit des Gottessohnes die wahre menschliche Natur angenommen hatte.",
+            "patr_resp1": "Drei kostbare Geschenke bringen die Weisen dem Herrn am heutigen Tag; sie haben eine geheimnisvolle, heilige Bedeutung:",
+            "patr_resp2": "Im Gold wird uns die Macht des Königs dargestellt, im Weihrauch erkenne den Hohenpriester, in der Myrrhe aber das Begräbnis des Herrn.",
+            "patr_resp3": "Die Könige von Tarschisch und von den Inseln bringen Geschenke, die Könige von Saba und Seba kommen mit Gaben."
+          },
+          "Laudes": {
+            "button": "Übertragung der Reliquien der°Heiligen°Drei°Könige",
+            "farbe": "LuV",
+            "hymn_1": 8723.502,
+            "ant1": "Drei Geschenke brachten die Weisen dem Herrn, dem Sohne Gottes, dem großen König: Gold, Weihrauch, Myrrhe.",
+            "ant2": "Mit großer Freude schauten die Weisen den Stern. Sie traten in das Haus und taten ihre Schätze auf: Gold, Weihrauch und Myrrhe.",
+            "ant3": "Dieser Stern leuchtet auf wie loderndes Feuer. Er°zeigt Gott an, den König der Könige. Die Weisen sahen den Stern und brachten dem König ihre Gaben dar.",
+            "les_buch": "Jes",
+            "les_stelle": "65,1",
+            "les_text": "Ich war zu erreichen für die, die nicht nach mir fragten; ich war zu finden für die, die nicht nach mir suchten. Ich sagte: Hier bin ich, hier bin ich! zu einem Volk, das meinen Namen nicht anrief.",
+            "resp1": "Die Könige von Tarschisch und von den Inseln,",
+            "resp2": "sie°bringen°Geschenke.",
+            "resp3": "Die Könige von Saba und Seba kommen mit Gaben.",
+            "antev": "Die Weisen aus dem Morgenland kamen nach Betlehem, um dem Herrn zu huldigen. Sie taten ihre Schätze auf und brachten ihm ihre Gaben dar: Gold dem König, Weihrauch dem wahren Gott und Myrrhe für sein Begräbnis.",
+            "bitten_e": "Lasset uns beten zu unserem Erlöser, den die Weisen angebetet haben:",
+            "bitten_r": "Du Licht vom Licht, erhelle unseren Tag.",
+            "bitten": "Christus, geoffenbart im Fleisch,^qheilige die Welt durch dein Wort.^pChristus, gerechtfertigt im Geist,^qschenke uns deinen Heiligen Geist.^pChristus, geschaut von den Engeln,^qlass uns die Freuden des Himmels erfahren.^pChristus, verkündet unter den Heiden,^qöffne die Herzen der Menschen für dein Wort.^pChristus, geglaubt in der Welt,^qerneuere den Glauben in allen, die sich zu dir bekennen.^pChristus, aufgenommen in die Herrlichkeit,^qentzünde in uns die Sehnsucht nach deinem Reich.",
+            "genitiv_lat": "translatiónis reliquiárum sanctórum Magórum"
+          },
+          "Vesper": {
+            "comm_1": "Mann",
+            "hymn_1": 8723.504,
+            "ant1": "Drei Geschenke brachten die Weisen dem Herrn, dem Sohne Gottes, dem großen König: Gold, Weihrauch, Myrrhe.",
+            "ant2": "Mit großer Freude schauten die Weisen den Stern. Sie traten in das Haus und taten ihre Schätze auf: Gold, Weihrauch und Myrrhe",
+            "ant3": "Dieser Stern leuchtet auf wie loderndes Feuer. Er°zeigt Gott an, den König der Könige. Die Weisen sahen den Stern und brachten dem König ihre Gaben dar.",
+            "les_buch": "Jes",
+            "les_stelle": "2,2-3",
+            "les_text": "Am Ende der Tage wird es geschehen: Der Berg mit dem Haus des Herrn steht fest gegründet als höchster der Berge; er überragt alle Hügel. Zu ihm strömen alle Völker. Viele Nationen machen sich auf den Weg; sie sagen: Kommt, wir ziehen hinauf zum Berg des Herrn und zum Haus des Gottes Jakobs. Er°zeigt uns seine Wege, auf seinen Pfaden wollen wir gehen. Denn von Zion kommt die Weisung des Herrn, aus Jerusalem sein Wort.",
+            "resp1": "Die Könige von Tarschisch und von den Inseln,",
+            "resp2": "sie°bringen°Geschenke.",
+            "resp3": "Die Könige von Saba und Seba kommen mit Gaben.",
+            "antev": "Wir haben seinen Stern im Osten gesehen und sind mit Geschenken gekommen, um dem Herrn zu huldigen.",
+            "bitten_e": "Lasset uns beten zu unserem Erlöser, dem die Weisen gehuldigt haben:",
+            "bitten_r": "Rette, o Herr, alle, die an dich glauben.",
+            "bitten": "König der Völker, du hast die Weisen als Erstlinge aus den Heiden berufen, dich anzubeten;^qschenke uns den Geist der Anbetung.^pKönig des Friedens, du richtest dein Volk in Gerechtigkeit;^qgib der Welt den Frieden.^pKönig der Ewigkeit, dein Reich überdauert alle Geschlechter;^qlass dein Wort unser Herz durchdringen, wie der Regen in die Erde dringt.^pKönig der Gerechtigkeit, du befreist den Armen, der keinen Helfer hat;^qerbarme dich der Entrechteten und Unterdrückten.^pKönig des Lebens, dein Name sei gepriesen auf ewig;^qführe die Verstorbenen zur ewigen Vollendung."
+          }
+        },
+        "d2": {
+          "major": {
+            "comm_1": "MärtSg",
+            "comm_2": "Hirten",
+            "oration": "Gütiger Gott, du belohnst die Treue deiner Diener. Du hast den heutigen Tag durch das Blutzeugnis des heiligen Apollinaris geheiligt; auf seine Fürsprache schenke uns bei dieser Feier deine versöhnende Liebe.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Hippolyt von Rom († um 235)",
+            "patr_werk": "Aus der „Apostolischen°Tradition“.",
+            "patr_text": "^hAltchristliche Bischofsweihe^pZum Bischof soll geweiht werden, wer vom ganzen Volk erwählt ist. Wenn er ernannt ist und allen gefallen hat, soll sich das Volk mit dem Presbyterium und den anwesenden Bischöfen am Herrentag versammeln. Unter Zustimmung aller sollen die Bischöfe ihm die Hände auflegen, während das Presbyterium ruhig dabeistehe. Alle mögen still für sich um die Herabkunft des Heiligen Geistes beten. Einer der anwesenden Bischöfe soll dann, von allen darum gebeten, dem, der zum Bischof geweiht wird, die Hände auflegen und beten:^p„Gott, du Vater unseres Herrn Jesus Christus, du Vater der Barmherzigkeit und Gott allen Trostes, du wohnst in der Höhe und schaust herab auf das Niedrige, du weißt alles, ehe es geschieht.^pDu hast der Kirche Ordnungen gesetzt durch das Wort deiner Gnade, hast das von Anbeginn bestehende Geschlecht der Gerechten seit Abraham vorherbestimmt, hast Vorsteher und Priester eingesetzt und dein Heiligtum nicht ohne Dienst gelassen; du hast seit Grundlegung der Welt Gefallen daran gehabt, von denen, die du erwählt hast, gepriesen zu werden.^pSo gieße nun aus die Kraft, die von dir stammt: den Geist des Vorsteheramtes, den du durch deinen geliebten Sohn Jesus Christus deinen heiligen Aposteln geschenkt hast, welche die Kirche an den einzelnen Orten deines Heiligtums begründet haben zum Preis und unaufhörlichen Lob deines Namens.^pGib, aller Herzen kundiger, diesem deinem Diener, den du zum Bischofsamt erwählt hast, die Kraft, deine heilige Herde zu weiden, dir Hohepriesterdienst zu leisten, tadellos bei Tag und Nacht, unaufhörlich dein Antlitz zu versöhnen, die Opfergaben deiner heiligen Kirche darzubringen, im hohepriesterlichen Geist die Gewalt der Sündenvergebung gemäß deinem Gebot auszuüben, Stellen zu vergeben nach deinem Befehl, jedes Band zu lösen nach der Vollmacht, die du den Aposteln verliehen hast.^pEr soll dir wohlgefällig sein in Sanftmut und mit reinem Herzen, indem er dir lieblichen Wohlgeruch darbringt.^pDurch deinen Knecht Jesus Christus, unseren Herrn, durch den dir Ruhm und Macht und Ehre ist mit dem Heiligen Geist – jetzt, immerdar und in alle Ewigkeit. Amen.“^pDann geben alle dem Neugeweihten den Friedensgruß und grüßen ihn, der nun würdig geworden ist.",
+            "patr_resp1": "Komm, du guter und treuer Knecht, du bist im Kleinen ein treuer Verwalter gewesen, darum will ich dir eine große Aufgabe übertragen.",
+            "patr_resp2": "Komm, nimm teil an der Freude deines Herrn.",
+            "patr_resp3": "Herr, fünf Talente hast du mir gegeben; siehe, ich habe noch fünf dazugewonnen."
+          },
+          "Laudes": {
+            "button": "Hl. Apollinaris",
+            "farbe": "r",
+            "genitiv": "des heiligen Apollinaris"
+          }
+        }
+      },
+      "8": {
+        "d1": {
+          "major": {
+            "comm_1": "MärtSg",
+            "oration": "Herr, unser Gott, du hast uns in den heiligen Blutzeugen Johannes und seinen Gefährten ein strahlendes Vorbild des Glaubens und der Tapferkeit geschenkt. Lass uns durch ihre Predigt und ihr Beispiel den Anfechtungen der Welt mutig widerstehen und den wahren Glauben unerschütterlich bekennen.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Origenes (†°253/54)",
+            "patr_werk": "Aus der Schrift „Aufforderung°zum°Blutzeugnis“.",
+            "patr_text": "^hWer am Leiden Christi teilhat, der°hat°auch°teil°am°Trost^pWir wissen, dass wir aus dem Tod in das Leben hinübergegangen sind{1#1 Joh 3,14}, dadurch, dass wir vom Unglauben zum Glauben gekommen sind. Darum dürfen wir uns nicht wundern, dass die Welt uns hasst.{2#vgl. 1 Joh 3,1} Denn keiner, der den Übergang vom Tod zum Leben nicht vollzogen hat, sondern im Tod verharrt, kann die Menschen lieben, die sozusagen vom finsteren Haus des Todes zum Palast des Lichtes und des Lebens gegangen sind, der aus lebendigen Steinen gefertigt ist.^pJesus „hat sein Leben für uns hingegeben“{3#vgl. 1 Joh 3,16}. So wollen auch wir es geben, ich will nicht einmal sagen: für ihn, sondern: für uns, ich denke für die, welche durch unser Zeugnis erbaut werden sollen.^pDie Zeit ist gekommen, da die Christen sich rühmen dürfen. Es°heißt: „Mehr noch, wir rühmen uns ebenso unserer Bedrängnis; denn wir wissen, Bedrängnis bewirkt Geduld, Geduld aber Bewährung, die Bewährung Hoffnung. Die Hoffnung aber lässt nicht zugrunde gehen; denn die Liebe Gottes ist ausgegossen in unsere Herzen durch den Heiligen Geist, der uns gegeben ist“{4#Röm 5,3-5}…^p„Wie uns nämlich die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil.“{5#2 Kor 1,7} Wenn wir so die Leiden Christi mit höchster Bereitwilligkeit annehmen, sollen sie uns überreich zuteilwerden, wenn wir nach überreichem Trost verlangen, mit dem alle Leidenden getröstet werden, vielleicht nicht in gleichem Maß; denn wenn der Trost gleich groß wäre, dann hieße es in der heiligen Schrift nicht: „Wie uns die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil“. In dem Maß, in dem uns die Leiden Christi zuteilwerden, in demselben Maß wird uns auch der Trost zuteil. Das lernt von dem, der in voller Zuversicht gesagt hat: „Wir sind sicher, dass ihr mit uns nicht nur an den Leiden teilhabt, sondern auch am Trost.“{6#2 Kor 1,7}^pDurch den Propheten sagt Gott: „Zur Zeit der Gnade will ich dich erhören, am Tag der Rettung dir helfen.“{7#Jes 49,8; 2 Kor 6,2} Welche Zeit ist aber mehr ‚Zeit der Gnade‘ als diese, da wir um unserer christlichen Gottesliebe willen unter Bewachung im Triumphzug dieser Welt mitziehen müssen, dabei aber selber eher triumphieren als im Triumphzug der Welt gefangen geführt werden?^pDie Märtyrer in Christus berauben mit Christus die Herrschaften und Mächte, mit Christus triumphieren sie über sie; denn wie die Märtyrer an den Leiden teilhatten, so auch an der Tapferkeit des Leidens. Welcher Tag ist also so sehr Tag des Heils wie der, an dem wir aus diesem Leben scheiden?^pDoch ich ermahne euch: Gebt niemand den geringsten Anstoß, „damit unser Dienst nicht getadelt werden kann“{8#2 Kor 6,3}, sondern erweist euch in allem als Gottes Diener durch große Standhaftigkeit und sprecht: „Und nun, Herr, worauf soll ich hoffen? Auf dich allein will ich harren.“{9#Ps 39,8}",
+            "patr_resp1": "Wir haben nicht gegen Menschen von Fleisch und Blut zu kämpfen, sondern gegen die Fürsten und Gewalten.",
+            "patr_resp2": "Seid standhaft, gürtet euch mit der Wahrheit.",
+            "patr_resp3": "Darum legt die Rüstung Gottes an, damit ihr am Tag des Unheils bestehen könnt."
+          },
+          "Laudes": {
+            "button": "Hl. Johannes von Köln",
+            "farbe": "r",
+            "genitiv": "des heiligen Johannes von Köln"
+          }
+        }
+      },
+      "9": {
+        "d1": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Gott, du Hirt deiner Gläubigen, du hast den heiligen Agilolf zum Bischof in der Kirche bestellt, dass er deiner Herde die frohe Botschaft künde und die Priester durch eigenes Beispiel in der Treue festige. Seine Fürsprache helfe uns, den Glauben zu bewahren, den er verkündet hat, und dem Weg der Liebe zu folgen, den er vorangegangen ist.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Papst Zacharias (†°752)",
+            "patr_werk": "Aus einem Brief an die Bischöfe des fränkischen Reiches.",
+            "patr_text": "^hEinheit der Ortskirchen mit°dem°Stuhl°Petri^pIch danke Gott, dem allmächtigen Vater, seinem Sohn, dem Herrn Jesus Christus, und dem Heiligen Geist, der über euch seine Gnade ausgegossen und euer Herz entflammt hat, damit ihr euren Weg geht in der Einheit des Glaubens und im Band des Friedens.^pMeine Lieben, der Lichtglanz des Herrn, unseres Gottes, sei über euch und die Gnadenfülle des Friedens und der Liebe, damit ihr seid der eine Leib eurer geistlichen Mutter, der heiligen, katholischen und apostolischen Kirche Gottes, der wir nach seinem Willen vorstehen.^pErfüllt so das prophetische Wort: „Seht doch, wie gut und schön es ist, wenn Brüder miteinander in Eintracht leben!“ {#Ps 133,1}.^pObwohl wir wegen der weiten Entfernung leiblich abwesend sind, so weilen wir doch im Geist der Liebe immer unter euch, haben euch ins Herz geschlossen und beten unablässig für euch, dass unser Gott und Herr Jesus Christus euer Herz noch mehr stärke und festige für die Verkündigung des Evangeliums in dem Amt, das ihr ausübt.^pSo soll das euch anvertraute Volk durch eure gläubige Predigt mit Gottes Hilfe frei werden von allem Satansbetrug und sein Heil finden, ihr aber sollt für seine Seelen am Tag Christi den Lohn erhalten. Denn es steht geschrieben: „Die Söhne der Weisheit bilden die Gemeinde der Gerechten; Gehorsam und Liebe sind ihre Kinder“ {#Sir 3,1 Vg}.^pIch bitte euch also, Geliebte, ein Leben zu führen, das des Rufes würdig ist, der an euch erging, wie es sich für Heilige geziemt: Seid geduldig, ertragt einander in Liebe und bemüht euch, die Einheit des Geistes zu wahren durch den Frieden und die Liebe{#vgl. Eph 4,1-3}, denn das Ziel der Unterweisung ist Liebe aus reinem Herzen, gutem Gewissen und ungeheucheltem Glauben {#1 Tim 1,5}.^pIch freue mich über euch, ihr Lieben, weil eure Treue zu uns und eure Einheit mit uns kostbar sind und offenkundig nicht nur vor Gott, sondern auch vor allen Menschen, seit ihr euch eurem gottgesetzten Gönner und Lehrer, dem Apostelfürsten Petrus, wohlwollend zugewandt habt. Löblich sind euer Glaube und euer guter Ruf, weil ihr das erkannt habt, was man erkennen soll.^pJetzt ist dank Gottes Werk eure Heiligkeit unserer Gemeinschaft in der einen Herde zugestellt, und wir haben den einen Hirten, der von dem Hirten aller Hirten, dem Herrn, unserem Gott und Erlöser, als erster der Apostel und als unser Lehrer eingesetzt worden ist. An unserer Stelle habt ihr den heiligsten und ehrwürdigen Erzbischof Bonifatius, Legat des Apostolischen Stuhls und unseren persönlichen Vertreter, der euch in der Liebe stärkt und mit euch arbeitet bei der Verkündigung des Evangeliums Christi.^pSeid also standhaft gegen alle Anfechtungen durch jene, die Feindliches sinnen und nicht das, was von Gott kommt. Dann wird eure Standhaftigkeit fester sein als Felsen, wie geschrieben steht: „Erschreckt nicht und fürchtet euch nicht vor denen, die den Leib töten, die Seele aber nicht töten können“ {#vgl. Mt 10,28}.^pUnser Gott und Herr Jesus Christus schenke euch Frieden und Gnade in reichem Maße! Als wären wir anwesend, umarmen und küssen wir euch, ihr Lieben, in der Einheit des Geistes, im Band des Friedens und der Liebe Christi. Gott behüte euch, Geliebte!",
+            "patr_resp1": "Wir waren euch zugetan und wollten euch nicht nur am Evangelium Gottes teilhaben lassen, sondern auch an unserem eigenen Leben;",
+            "patr_resp2": "denn ihr wart uns sehr lieb geworden.",
+            "patr_resp3": "Für euch, meine Kinder, erleide ich von neuem Geburtswehen, bis Christus in euch Gestalt gewinnt."
+          },
+          "Laudes": {
+            "button": "Hl. Agilolf",
+            "genitiv": "des heiligen Agilolf"
+          }
+        }
+      }
+    },
+    "10": {
+      "10": {
+        "d1": {
+          "Laudes": {
+            "referenz": "Köln-10-10-oblig",
+            "button": "Hl. Gereon und Gefährten (in°der°Stadt°Köln)",
+            "ant2": "Das heilige Köln ist geweiht durch das Blut der Märtyrer, zum Heil für das heutige, zum Schutz für das kommende Geschlecht.",
+            "ant3": "Freu dich, glückliches Köln, und lobe Gott: Er°hat dir so viele Heilige gegeben als Bollwerk gegen die Feinde."
+          },
+          "Vesper": {
+            "ant2": "Das heilige Köln ist geweiht durch das Blut der Märtyrer, zum Heil für das heutige, zum Schutz für das kommende Geschlecht.",
+            "ant3": "Freu dich, glückliches Köln, und lobe Gott: Er°hat dir so viele Heilige gegeben als Bollwerk gegen die Feinde."
+          }
+        },
+        "d2": {
+          "each": {
+            "comm_1": "MärtPl",
+            "oration": "Gott, du hast den Grund zur Festfreude des heutigen Tages geschenkt, an dem wir das Blutzeugnis der heiligen Cassius und Florentius feiern. Du hast sie durch den Sieg des Martyriums zur ewigen Freude geführt, so schenke auch uns ewigen Lohn bei dir.^ORV"
+          },
+          "major": {
+            "oration": "Gott, du hast den Grund zur Festfreude des heutigen Tages geschenkt, an dem wir das Blutzeugnis der heiligen Cassius und Florentius feiern. Du hast sie durch den Sieg des Martyriums zur ewigen Freude geführt, so schenke auch uns ewigen Lohn bei dir.^ORV"
+          },
+          "ErsteV": {
+            "hymn_1": 9010.1,
+            "ant1": "Der Herr Jesus Christus, siegreich in seinem Leiden, hat die thebäische Legion erwählt, seinen Namen zu verherrlichen.",
+            "ant2": "Diese Männer, berühmt durch Tapferkeit, berühmter noch durch Glaubenskraft, befolgen auch als Soldaten des Evangeliums Gebote.",
+            "ant3": "Die Schar der Heiligen war entschlossen, lieber zu sterben als Christus zu verlassen und dem heilbringenden Glauben zu entsagen.",
+            "les_buch": "1 Petr",
+            "les_stelle": "4,13-14",
+            "les_text": "Freut euch, dass ihr Anteil an den Leiden Christi habt; denn so könnt ihr auch bei der Offenbarung seiner Herrlichkeit voll Freude jubeln. Wenn ihr wegen des Namens Christi beschimpft werdet, seid ihr selig zu preisen; denn der Geist der Herrlichkeit, der Geist Gottes, ruht auf euch.",
+            "resp1": "Freut euch im Herrn",
+            "resp2": "und jauchzet, ihr Gerechten.",
+            "resp3": "Jubelt alle, ihr Menschen mit redlichem Herzen.",
+            "antev": "Selig die Leiber der Märtyrer: Für Christus wurden sie niedergeworfen, nun ruhen sie hier. Ihre Seelen siegten mit ihm; er hat sie aufgenommen zu sich, nun herrschen sie im Himmel mit den Engeln."
+          },
+          "Laudes": {
+            "referenz": "Köln-10-10-oblig",
+            "button": "Hl. Cassius und hl.°Florentinus (Hochfest°in°Bonn)",
+            "farbe": "rLuVTSN",
+            "genitiv": "der Heiligen Cassius und Florentinus"
+          },
+          "Terz": {
+            "ant0": "Der Herr Jesus Christus, siegreich in seinem Leiden, hat die thebäische Legion erwählt, seinen Namen zu verherrlichen.",
+            "les_buch": "Weish",
+            "les_stelle": "3,5-6",
+            "les_text": "Gott hat sie geprüft und fand sie seiner würdig. Wie Gold im Schmelzofen hat er sie erprobt und sie angenommen als ein vollgültiges Opfer.",
+            "resp0": "Freut euch im Herrn und jauchzet, ihr Gerechten.",
+            "resp1": "Jubelt alle, ihr Menschen mit redlichem Herzen."
+          },
+          "Sext": {
+            "ant0": "Diese Männer, berühmt durch Tapferkeit, berühmter noch durch Glaubenskraft, befolgen auch als Soldaten des Evangeliums Gebote.",
+            "les_buch": "Weish",
+            "les_stelle": "10,17",
+            "les_text": "Gott gab den Heiligen den Lohn ihrer Mühen und geleitete sie auf wunderbarem Weg. Er°wurde ihnen am Tag zum Schutz und in der Nacht zum Sternenlicht.",
+            "resp0": "Die Gerechten leben in Ewigkeit.",
+            "resp1": "Für immer wird der Herr ihr Lohn sein."
+          },
+          "Non": {
+            "ant0": "Die Schar der Heiligen war entschlossen, lieber zu sterben als Christus zu verlassen und dem heilbringenden Glauben zu entsagen.",
+            "les_buch": "Weish",
+            "les_stelle": "3,7-8",
+            "les_text": "Beim Endgericht werden sie aufleuchten, als ob Funken durch ein Stoppelfeld sprühen. Sie werden Völker richten und über Nationen herrschen, und der Herr wird ihr König sein in Ewigkeit.",
+            "resp0": "In festlichem Glanz frohlocken die Heiligen.",
+            "resp1": "Sie freuen sich an der Stätte ihrer Ruhe."
+          }
+        },
+        "oblig": {
+          "major": {
+            "comm_1": "MärtPl",
+            "oration": "Gott, du hast den Grund zur Festfreude des heutigen Tages geschenkt, an dem wir das Blutzeugnis des heiligen Gereon und seiner Gefährten feiern. Du hast sie durch den Sieg des Martyriums zur ewigen Freude geführt, so schenke auch uns ewigen Lohn bei dir.^ORV"
+          },
+          "Invitatorium": {
+            "ant0": "Den Herrn, den König der Märtyrer, kommt,°wir°beten°ihn°an!"
+          },
+          "Lesehore": {
+            "hymn_1": 9010.1,
+            "resp1": "Dir, dem König der Könige, huldigen wir, denn du wirkst Wunder in deinen Heiligen. Dich, Christus, loben wir, denn du vollbringst machtvolle Taten.",
+            "resp2": "Von dir her strömt wie aus frischer Quelle der Ruhm deiner Heiligen.",
+            "resp3": "Dein Volk ehrt und preist dich, denn von dir kommt all seine Kraft.",
+            "patr_autor": "Helinand († nach 1229)",
+            "patr_werk": "Prolog zur Passio der°thebäischen°Märtyrer.",
+            "patr_text": "^hFröhlich in der Hoffnung, geduldig°in°der°Bedrängnis^pDieser Tag lädt uns ein, die heilige Legion der thebäischen Märtyrer festlich zu preisen, der Tag, an dem wir die kostbaren Vertreter dieser Gemeinschaft, Gereon, Victor, Cassius, Florentius und ihre Gefährten verehren. Denn in der Freude des ewigen Lohnes sind sie vereint, die gemeinsam standhaft geblieben sind in ihrem siegreichen Leiden.^pDenn obgleich sie nicht an dem selben Tag und an dem selben Ort die Herrlichkeit des Märtyrertodes erlangten, hatten sie doch nach dem Wort des Apostels den einen Herrn, den einen Glauben, die eine Taufe, den einen Gott und Vater aller{1#vgl. Eph 4,5 f}, den Gott, der in Ewigkeit gepriesen wird.^pIhm dienten sie alle mit gleicher Absicht, gleicher Hingabe und fruchtbarer Ausdauer; so erfüllten sie das Wort des Psalmensängers: „Gott nahe zu sein, ist mein Glück; ich setze auf Gott, den Herrn, mein Vertrauen“{2#Ps 73,28}. Standhaft und einmütig bedachten sie die höchste Liebe, die Gott ist, mit dem Herzen glaubend zur Gerechtigkeit, mit dem Mund bekennend zum Heil{3#vgl. Röm 10,10}, und bereiteten sich mit Willen und Tat vor auf die unerschrockene Haltung des Apostels: „Was kann uns scheiden von der Liebe Christi? Bedrängnis oder Not oder Verfolgung, Hunger oder Kälte, Gefahr oder Schwert?“{4#Röm 8,35}. Sie fügten auch den Grund ihres sicheren Vertrauens hinzu: „Doch all das überwinden wir durch den, der uns geliebt hat“{5#Röm 8,37}.^pEs soll sich niemand daran stören, dass wir in dieser unserer Aufzählung die Taten der einzelnen thebäischen Märtyrer und ihren heiligen Kampf für den Christusglauben nicht vollständig nach Art der Historiker darlegen.^pDenn mit dieser Rede haben wir uns vorgenommen, die Herzen der Zuhörer mit uns zusammen zur geistlichen Freude hinzuführen; sie sollen durch die Sehnsucht nach himmlischen Dingen entflammt werden und so mehr danach streben, durch aufbauende Liebe auf dem Weg zur Gemeinschaft mit den Märtyrern vorwärts zu kommen, als durch aufgeblasenes Wissen den Genuss der ewigen Freude zu verlieren.^pNach dem siegreichen Leiden des seligen Mauritius (Wallis) hat die wunderbare Vorsehung des allmächtigen Gottes diese berühmten Sieger noch eine Weile aufbewahrt – fröhlich in der Hoffnung, geduldig in der Bedrängnis. Soweit es menschlichem Forschen gegeben ist, können wir vermuten, dass sie umso glücklicher die Frucht der ewigen Freude ernten sollten, je mehr sie in Tränen gesät hatten{6#vgl. Ps 127,5}.^pUnd je länger sie das Beispiel der um Christi Namen willen übernommenen Mühe ausdehnen, umso mehr Menschen sollten sie zur Nachahmung ihrer Standhaftigkeit und Großherzigkeit anspornen, da sie selbst doch endlich, die Herzen zum Himmel erhoben, in jenem Wunsch des Apostels erglühten: „Ich sehne mich danach, aufzubrechen und bei Christus zu sein – um wie viel besser wäre das!“{7#Phil 1,23}.^pTatsächlich blieben schon kurze Zeit nach ihrem Martyrium in der Provinz, in der sie gelitten hatten, nur noch wenige zurück, die nicht glühend dasselbe ersehnten, was ihnen früher Schrecken eingeflößt hätte, so als ob der enge Weg vorher nicht begehbar gewesen wäre, der nun durch die Fußspuren so vieler Vorangehender gebahnt war.",
+            "patr_resp1": "Dem Kaiser geben wir, was dem Kaiser gehört, und Gott, was Gott gehört. Christus verehren wir, keinem anderen Gott können wir dienen als ihm allein.",
+            "patr_resp2": "Denn er ist Gott, gepriesen in Ewigkeit.",
+            "patr_resp3": "Die heilige Schar wollte ihr Haupt nicht beugen vor Göttern, sie betete Christus an."
+          },
+          "Laudes": {
+            "button": "Hl. Gereon und Gefährten",
+            "farbe": "rLuV",
+            "genitiv": "des heiligen Gereon",
+            "hymn_1": 9010.2,
+            "hymn_2": 9010.1,
+            "psalm1": 63.0,
+            "psalm2": 160.0,
+            "psalm3": 149.0,
+            "ant1": "Der Herr Jesus Christus, siegreich in seinem Leiden, hat die thebäische Legion erwählt, seinen Namen zu verherrlichen.",
+            "ant2": "Diese Männer, berühmt durch Tapferkeit, berühmter noch durch Glaubenskraft, befolgen auch als Soldaten des Evangeliums Gebote.",
+            "ant3": "Die Schar der Heiligen war entschlossen, lieber zu sterben als Christus zu verlassen und dem heilbringenden Glauben zu entsagen.",
+            "les_buch": "2 Kor",
+            "les_stelle": "1,3-5",
+            "les_text": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus, der Vater des Erbarmens und der Gott allen Trostes. Er°tröstet uns in aller Not, damit auch wir die Kraft haben, alle zu trösten, die in Not leben, durch den Trost, mit dem auch wir von Gott getröstet werden. Wie uns nämlich die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil.",
+            "resp1": "Die Gerechten leben in Ewigkeit,",
+            "resp2": "für immer wird der Herr ihr Lohn sein.",
+            "resp3": "Sie empfangen das Reich der Herrlichkeit und die Krone der Schönheit.",
+            "antev": "Das Himmelreich gehört den Zeugen Christi, die ihre Kleider wuschen im Blut des Lammes. Das Leben dieser Welt verschmähten sie und gewannen als Preis das ewige Leben."
+          },
+          "Vesper": {
+            "hymn_1": 9010.1,
+            "ant1": "Der Herr Jesus Christus, siegreich in seinem Leiden, hat die thebäische Legion erwählt, seinen Namen zu verherrlichen.",
+            "ant2": "Diese Männer, berühmt durch Tapferkeit, berühmter noch durch Glaubenskraft, befolgen auch als Soldaten des Evangeliums Gebote.",
+            "ant3": "Die Schar der Heiligen war entschlossen, lieber zu sterben als Christus zu verlassen und dem heilbringenden Glauben zu entsagen.",
+            "les_buch": "1 Petr",
+            "les_stelle": "4,13-14",
+            "les_text": "Freut euch, dass ihr Anteil an den Leiden Christi habt; denn so könnt ihr auch bei der Offenbarung seiner Herrlichkeit voll Freude jubeln. Wenn ihr wegen des Namens Christi beschimpft werdet, seid ihr selig zu preisen; denn der Geist der Herrlichkeit, der Geist Gottes, ruht auf euch.",
+            "resp1": "Freut euch im Herrn",
+            "resp2": "und jauchzet, ihr Gerechten.",
+            "resp3": "Jubelt alle, ihr Menschen mit redlichem Herzen.",
+            "antev": "Selig die Leiber der Märtyrer: Für Christus wurden sie niedergeworfen, nun ruhen sie hier. Ihre Seelen siegten mit ihm; er hat sie aufgenommen zu sich, nun herrschen sie im Himmel mit den Engeln."
+          }
+        }
+      },
+      "21": {
+        "oblig": {
+          "major": {
+            "comm_1": "Jgfr",
+            "oration": "Gott, du hast der heiligen Ursula und ihren Gefährtinnen Kraft und Standhaftigkeit im Martyrium gegeben und sie so zur Schau deiner Herrlichkeit geführt. Wir bitten dich für die Gläubigen der Kirche von Köln, wo die Jungfrauen ihr Leben für Christus geopfert haben, und für alle Christen: Stärke ihr Hoffnung auf die Auferstehung und gib ihnen ewige Gemeinschaft mit den Heiligen.^ORV"
+          },
+          "ErsteV": {
+            "hymn_1": 9021.4,
+            "ant1": "Die heilige Ursula und ihre Gefährtinnen gelobten Gott unversehrte Jungfräulichkeit.",
+            "ant2": "Die heilige Jungfrau Ursula führte ihre ganze Schar zur himmlischen Siegeskrone.",
+            "ant3": "Lieber wollten sie sterben, als von Christus, ihrem Bräutigam, getrennt zu werden.",
+            "les_buch": "Offb",
+            "les_stelle": "12,11-12",
+            "les_text": "Sie haben gesiegt durch das Blut des Lammes und durch das Wort ihres Zeugnisses. Sie hielten ihr Leben nicht fest, bis hinein in den Tod. Darum jubelt, ihr Himmel, und alle, die in ihm wohnen!",
+            "resp1": "Mein Anteil ist der Herr,",
+            "resp2": "auf ihm ruht mein Vertrauen.",
+            "resp3": "Der Herr ist gütig zur Seele, die ihn sucht.",
+            "antev": "Selig die Leiber der Jungfrauen: Für Christus wurden sie niedergeworfen, nun ruhen sie hier. Ihre Seelen siegten mit ihm; er hat sie aufgenommen zu sich, nun herrschen sie im Himmel mit den Engeln.",
+            "bitten_e": "Lasst uns beten zu Jesus Christus, denn er ist die Freude und die Hoffnung der Menschen, die jungfräulich leben um des Himmelreiches willen:",
+            "bitten_r": "Christus, du König der Jungfrauen, erhöre uns.",
+            "bitten": "Du hast dir die Kirche zur Braut erwählt;^qheilige sie, damit sie ohne Makel vor dir stehe.^pDurch deine Gnade hat deine Braut, die Kirche, dir die Treue gehalten;^qgib allen Christen die Gnade, den Glauben unverfälscht zu bewahren.^pDu schenkst der Kölner Kirche die Freude, das Fest der heiligen Ursula und ihrer Gefährtinnen zu feiern;^qlass uns Hilfe und Trost finden durch ihr fürbittendes Gebet.^pDir gingen die heiligen Jungfrauen mit brennenden Lampen entgegen;^qgib, dass die Ordensfrauen in deinem Dienst ausharren.^pDu hast die heiligen Jungfrauen aufgenommen zum Hochzeitsmahl des ewigen Lebens;^qlass auch unsere Verstorbenen teilhaben am himmlischen Mahl."
+          },
+          "Invitatorium": {
+            "ant0": "Den König der Könige, den Herrn, kommt, wir beten ihn an: denn er ist die Krone der heiligen Jungfrauen."
+          },
+          "Lesehore": {
+            "hymn_1": 9021.1,
+            "ant1": "Sie gaben ihren Leib hin in den Tod; nun dürfen sie ewige Kronen tragen.",
+            "ant2": "Die Schar der heiligen Jungfrauen blieb nach Gottes Willen ihrem Stand treu bis in den blutigen Tod.",
+            "ant3": "Erhaben ist die Jungfräulichkeit: Sie strahlt in den Märtyrern, sie selbst bringt Märtyrer hervor.",
+            "versikel0": "Du zeigst mir den Pfad zum Leben.",
+            "versikel1": "Vor deinem Angesicht herrscht Freude in Fülle.",
+            "les_buch": "Aus dem zweiten Korintherbrief.",
+            "les_stelle": "4,6-18",
+            "les_text": "^hLeidensgemeinschaft mit Christus^pGott, der sprach: Aus Finsternis soll Licht aufleuchten, er ist in unseren Herzen aufgeleuchtet, damit wir erleuchtet werden zur Erkenntnis des göttlichen Glanzes auf dem Antlitz Christi. Diesen Schatz tragen wir in zerbrechlichen Gefäßen; so wird deutlich, dass das Übermaß der Kraft von Gott und nicht von uns kommt. Von allen Seiten werden wir in die Enge getrieben und finden doch noch Raum; wir wissen weder aus noch ein und verzweifeln dennoch nicht; wir werden gehetzt und sind doch nicht verlassen; wir werden niedergestreckt und doch nicht vernichtet. Wohin wir auch kommen, immer tragen wir das Todesleiden Jesu an unserem Leib, damit auch das Leben Jesu an unserem Leib sichtbar wird. Denn immer werden wir, obgleich wir leben, um Jesu willen dem Tod ausgeliefert, damit auch das Leben Jesu an unserem sterblichen Fleisch offenbar wird.^pSo erweist an uns der Tod, an euch aber das Leben seine Macht. Doch haben wir den gleichen Geist des Glaubens, von dem es in der Schrift heißt: Ich habe geglaubt, darum habe ich geredet. Auch wir glauben, darum reden wir. Denn wir wissen, dass der, welcher Jesus, den Herrn, auferweckt hat, auch uns mit Jesus auferwecken und uns zusammen mit euch vor sein Angesicht stellen wird.^pAlles tun wir euretwegen, damit immer mehr Menschen aufgrund der überreich gewordenen Gnade den Dank vervielfachen, Gott zur Ehre.^pDarum werden wir nicht müde; wenn auch unser äußerer Mensch aufgerieben wird, der innere wird Tag für Tag erneuert. Denn die kleine Last unserer gegenwärtigen Not schafft uns in maßlosem Übermaß ein ewiges Gewicht an Herrlichkeit, uns, die wir nicht auf das Sichtbare starren, sondern nach dem Unsichtbaren ausblicken; denn das Sichtbare ist vergänglich, das Unsichtbare ist ewig.",
+            "resp1": "Wir sind Erben Gottes und Miterben Christi,",
+            "resp2": "wenn wir mit ihm leiden, um mit ihm auch verherrlicht zu werden.",
+            "resp3": "Die Leiden der gegenwärtigen Zeit bedeuten nichts im Vergleich zu der Herrlichkeit, die an uns offenbar werden soll.",
+            "patr_text": "Köln-10-21"
+          },
+          "Laudes": {
+            "button": "Hl. Ursula und Gefährtinnen",
+            "farbe": "rLuV",
+            "hymn_1": 9021.2,
+            "hymn_2": 9021.1,
+            "hymn_3": 9021.4,
+            "ant1": "Die heilige Ursula und ihre Gefährtinnen gelobten Gott unversehrte Jungfräulichkeit.",
+            "ant2": "Die heilige Ursula führte ihre ganze Schar zur himmlischen Siegeskrone.",
+            "ant3": "Lieber wollten sie sterben, als von Christus, ihrem Bräutigam, getrennt zu werden.",
+            "les_buch": "Röm",
+            "les_stelle": "8,38-39",
+            "les_text": "Ich bin gewiss: Weder Tod noch Leben, weder Engel noch Mächte, weder Gegenwärtiges noch Zukünftiges, weder Gewalten der Höhe oder Tiefe noch irgendeine andere Kreatur können uns scheiden von der Liebe Gottes, die offenbart ist in Christus Jesus, unserem Herrn.",
+            "resp1": "Mein Herz denkt an dein Wort:",
+            "resp2": "„Suchet°mein°Antlitz!“",
+            "resp3": "Dein Angesicht, Herr, will ich suchen.",
+            "antev": "Ihr Chöre der Märtyrer, lobt den Herrn im Himmel.",
+            "bitten_e": "Lasst uns beten zu Jesus Christus, denn er ist der Ruhm und die Krone der Jungfrauen:",
+            "bitten_r": "Christus, du Krone der heiligen Jungfrauen, erhöre uns.",
+            "bitten": "Dir, ihrem Bräutigam, haben sich die heiligen Jungfrauen geweiht;^qgib, dass auch uns nichts von deiner Liebe trenne.^pDu hast Maria, deine Mutter, zur Königin der Jungfrauen erhoben;^qauf ihre Fürsprache hin schenke uns die Reinheit des Herzens.^pDie heiligen Jungfrauen haben dir mit ungeteiltem Herzen gedient;^qgib, dass auch uns nichts in dieser vergänglichen Welt hindere auf dem Weg zu dir.^pDu bist der Bräutigam, auf dessen Ankunft die klugen Jungfrauen gewartet haben;^qgib, dass wir stets wachsam deine Wiederkunft erwarten.^pDu hast den heiligen Jungfrauen Ursula und ihren Gefährtinnen Weisheit und Klugheit geschenkt;^qschenke auch uns auf ihre Fürsprache Weisheit und reines Leben.",
+            "genitiv_lat": "sanctæ Ursulæ et sociárum eius"
+          },
+          "Terz": {
+            "ant0": "Die heilige Ursula und ihre Gefährtinnen gelobten Gott unversehrte Jungfräulichkeit.",
+            "les_buch": "1 Petr",
+            "les_stelle": "5,10-11",
+            "les_text": "Der Gott aller Gnade, der euch durch Christus zu seiner ewigen Herrlichkeit berufen hat, wird euch, die ihr kurze Zeit leiden müsst, wieder aufrichten, stärken, kräftigen und auf festen Grund stellen. Sein ist die Macht in Ewigkeit. Amen.",
+            "resp0": "Herr, du hast sie gekrönt mit Herrlichkeit und Ehre.",
+            "resp1": "Du hast sie eingesetzt als Herrscher über das Werk deiner Hände."
+          },
+          "Sext": {
+            "ant0": "Die heilige Jungfrau Ursula führte ihre ganze Schar zur himmlischen Siegeskrone.",
+            "les_buch": "Offb",
+            "les_stelle": "7,14",
+            "les_text": "Das sind die, die aus der großen Bedrängnis kommen; sie haben ihre Gewänder gewaschen und im Blut des Lammes weiß gemacht.",
+            "resp0": "Judas Töchter freuen sich.",
+            "resp1": "Weil du ihnen Gerechtigkeit schenkst, o Herr."
+          },
+          "Non": {
+            "ant0": "Lieber wollten sie sterben, als von Christus, ihrem Bräutigam, getrennt zu werden.",
+            "les_buch": "Weish",
+            "les_stelle": "4,1",
+            "les_text": "Wie schön ist ein keusches Geschlecht voll Tugend! Unsterblich ist sein Ruhm; es steht in Ehren bei Gott und bei den Menschen.",
+            "resp0": "Der Herr hat sie erwählt, vor allen hat er sie erkoren.",
+            "resp1": "In seinem Zelt lässt er sie wohnen."
+          },
+          "Vesper": {
+            "hymn_1": 9021.4,
+            "ant1": "Die heilige Ursula und ihre Gefährtinnen gelobten Gott unversehrte Jungfräulichkeit.",
+            "ant2": "Die heilige Jungfrau Ursula führte ihre ganze Schar zur himmlischen Siegeskrone.",
+            "ant3": "Lieber wollten sie sterben, als von Christus, ihrem Bräutigam, getrennt zu werden.",
+            "les_buch": "Offb",
+            "les_stelle": "12,11-12",
+            "les_text": "Sie haben gesiegt durch das Blut des Lammes und durch das Wort ihres Zeugnisses. Sie hielten ihr Leben nicht fest, bis hinein in den Tod. Darum jubelt, ihr Himmel, und alle, die in ihm wohnen!",
+            "resp1": "Mein Anteil ist der Herr,",
+            "resp2": "auf ihm ruht mein Vertrauen.",
+            "resp3": "Der Herr ist gütig zur Seele, die ihn sucht.",
+            "antev": "Selig die Leiber der Jungfrauen: Für Christus wurden sie niedergeworfen, nun ruhen sie hier. Ihre Seelen siegten mit ihm; er hat sie aufgenommen zu sich, nun herrschen sie im Himmel mit den Engeln.",
+            "bitten_e": "Lasst uns beten zu Jesus Christus, denn er ist die Freude und die Hoffnung der Menschen, die jungfräulich leben um des Himmelreiches willen:",
+            "bitten_r": "Christus, du König der Jungfrauen, erhöre uns.",
+            "bitten": "Du hast dir die Kirche zur Braut erwählt;^qheilige sie, damit sie ohne Makel vor dir stehe.^pDurch deine Gnade hat deine Braut, die Kirche, dir die Treue gehalten;^qgib allen Christen die Gnade, den Glauben unverfälscht zu bewahren.^pDu schenkst der Kölner Kirche die Freude, das Fest der heiligen Ursula und ihrer Gefährtinnen zu feiern;^qlass uns Hilfe und Trost finden durch ihr fürbittendes Gebet.^pDir gingen die heiligen Jungfrauen mit brennenden Lampen entgegen;^qgib, dass die Ordensfrauen in deinem Dienst ausharren.^pDu hast die heiligen Jungfrauen aufgenommen zum Hochzeitsmahl des ewigen Lebens;^qlass auch unsere Verstorbenen teilhaben am himmlischen Mahl."
+          }
+        }
+      },
+      "3": {
+        "d1": {
+          "major": {
+            "comm_1": "MärtPl",
+            "oration": "Herr und Gott, du hast die heiligen Brüder Ewald als Zeugen deines Wortes zu den Sachsen gesandt. Durch ihr Martyrium und auf ihre Fürsprache bewege auch uns, im Leben zu bezeugen, was wir im Glauben bekennen.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Paul VI. (†°1978)",
+            "patr_werk": "Aus dem Apostolischen Schreiben „Evangelii°nuntiandi“.",
+            "patr_text": "^hMission in der Kraft des°Heiligen°Geistes^pOhne das Wirken des Heiligen Geistes wird die Evangelisierung niemals möglich sein. Auf Jesus von Nazaret kommt der Heilige Geist bei der Taufe herab, als die Stimme des Vaters mit den Worten: „Das ist mein geliebter Sohn, an dem ich Gefallen gefunden habe“{#Mt 3,17}, vernehmbar seine Auserwählung und Mission offenbart. „Vom Geist geführt“{#Mt 4,1}, durchlebt er in der Wüste die entscheidende Auseinandersetzung und letzte Prüfung vor Beginn dieser Sendung.^p„Erfüllt von der Kraft des Geistes kehrte er nach Galiläa zurück“{#Lk 4,14} und setzt in Nazaret den Anfang seiner Predigt, indem er auf sich selbst die Jesaja-Stelle anwendet: „Der Geist des Herrn ruht auf mir“{#Jes 61,1}. „Heute“, so verkündet er, „hat sich das Schriftwort, das ihr eben gehört habt, erfüllt“{#Lk 4,21}.^pBei der Sendung der Jünger hauchte er sie an und sprach: „Empfangt den Heiligen Geist“{#Joh 20,22}. Erst nachdem der Heilige Geist am Pfingstfest auf sie herabgekommen war, brachen die Apostel zu den Grenzen der Erde auf, um mit dem großen Evangelisierungswerk der Kirche zu beginnen. Petrus deutet dieses Ereignis als die Verwirklichung der Weissagung des Joël: „Ich werde von meinem Geist ausgießen“{#Apg 2,17; Joël 3,1}.^pPetrus ist vom Heiligen Geist erfüllt, um vor dem Volk von Jesus, dem Sohne Gottes, zu sprechen{#vgl. Apg 4,8}. Auch Paulus wird vom Heiligen Geist erfüllt, ehe er sich dem apostolischen Dienst hingibt{#vgl. Apg 9,17}; ebenso Stephanus, als er für das Diakonat erwählt wird und später zum Blutzeugnis{#vgl. Apg 6,5.10; 7,55}. Der Geist, der Petrus, Paulus und die Zwölf sprechen lässt und ihnen die Worte eingibt, die sie verkünden sollen, kommt auch „auf alle herab, die das Wort hören“{#Apg 10,44}.^pIm Trost des Heiligen Geistes geschieht es, dass die Kirche sich auferbaut{#vgl. Apg 9,31}. Der Heilige Geist ist die Seele dieser Kirche. Er°ist es, der den Gläubigen den tiefen Sinn der Lehre Jesu und seiner Geheimnisse erklärt. Er°ist derjenige, der heute wie in den Anfängen der Kirche in jedem Verkünder handelt, der sich von ihm ergreifen und führen lässt; er legt ihm die Worte in den Mund, die er allein niemals finden könnte, und disponiert zugleich die Seele des Hörers, dass er offen sei und die Frohbotschaft und das ausgerufene Gottesreich annehme.^pMan könnte sagen, der Heilige Geist ist der Erstbeweger der Evangelisierung, er ist es, der jeden antreibt, das Evangelium zu verkünden, und er ist es auch, der die Heilsbotschaft in den Tiefen des Bewusstseins annehmen und verstehen lässt. Doch könnte man ebenso gut sagen, er sei das Ziel der Evangelisierung: er allein bewirkt die Neuschöpfung, die neue Menschheit, zu der die Evangelisierung führen soll.",
+            "patr_resp1": "Geht hinaus in die ganze Welt und verkündet das Evangelium allen Geschöpfen!",
+            "patr_resp2": "Wer glaubt und sich taufen lässt, wird gerettet.",
+            "patr_resp3": "Wenn jemand nicht aus Wasser und Geist geboren wird, kann er nicht in das Reich Gottes kommen."
+          },
+          "Laudes": {
+            "button": "Die heiligen Brüder Ewald",
+            "farbe": "r",
+            "genitiv": "der heiligen Brüder Ewald"
+          }
+        }
+      },
+      "6": {
+        "d1": {
+          "Laudes": {
+            "referenz": "AAA-10-6-n1",
+            "button": "Hl. Bruno der Kartäuser"
+          }
+        }
+      },
+      "11": {
+        "oblig": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Gott, du Licht deiner Heiligen, du hast den heiligen Bischof Bruno als Boten des Friedens in Staat und Kirche gesandt. Auf seine Fürsprache gib, dass alle, die in Eintracht leben, den Frieden bewahren, und alle, die entzweit sind, durch deine friedensstiftende Liebe versöhnt werden.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Bruno (†°965)",
+            "patr_werk": "Abschiedsworte vor seinem Tod in°Reims.",
+            "patr_text": "^hDreifaches Bekenntnis^pDrei Arten von Bekenntnis scheint es mir zu geben, durch die sich das Herz des Menschen für seinen Herrn und Gott öffnet, der die Herzen und heimlichen Gedanken kennt und durchforscht{#vgl. Weish 1,6}; nicht um es ihm, dem Allwissenden, klarer zu offenbaren, sondern damit jener, der sich allzu wenig kennt, sich selbst wahrhaftiger erkennt und entweder Gott wegen seiner Wohltaten lobt oder sich seiner eigenen Missetaten wegen anklagt.^pWenn man dies auch immer tun soll – so wird uns nämlich geboten zu wachen, damit der Dieb nicht komme zu einer Stunde, da er sich einschleichen und Schaden stiften kann, weil wir nicht wachsam sind –, so ist es doch dann, wenn der Herr des Hauses anklopft durch beschwerliche Krankheit, notwendig, dass der Geist sich mit aller Kraft aufrichte, sich mit ganzer Bereitwilligkeit zu seinem nahenden Richter erhebe, alle irdischen Wünsche in sich ertöte und in der Hoffnung auf das Überirdische entbrenne, an den ewigen Gütern, auch wenn er sie nicht verdient hat, keineswegs verzweifle, sich selbst misstraue, dem Herrn aber vertraue.^pSeht, geliebte Brüder, wie ihr erkennt, klopft es an der Pforte meines Herzens, ich werde gerufen, um über mein Werk Rechenschaft abzulegen. Wenn ihr etwas vermögt, so bitte ich euch: leiht mir euren Beistand, reicht mir die Hand eures Gebetes. Unsicher schwanke ich zwischen Furcht und Hoffnung, und ich muss darauf achten, mich nach keiner Seite allzu bereitwillig zu neigen. Aber was für Kräfte habe ich denn? Ich harre auf das Heilmittel der Barmherzigkeit, ich bin in der Hand meines Schöpfers, ich erwarte, dass mit mir geschehe, was ihm gefällt.^pWie schön ist es, den Herrn zu preisen{#vgl. Ps 92,2}; er waltet in Hoheit und Pracht{#vgl. Ps 111,3}. Denn nichts Gutes kann getan werden, ohne dass er es wirkt.^pEs gibt aber eine Art des Bekenntnisses, das nicht die Sünden beweint, dennoch aber das Erbarmen anfleht; von ihm sagt Gott in der Person des Psalmisten: „Wer Opfer des Lobes bringt, ehrt mich; wer rechtschaffen lebt, dem zeig ich mein Heil“{#Ps 50,23}. Dieses Heil, das heißt den Herrn Jesus, bekenne ich mit dem Munde, und an ihn glaube ich mit dem Herzen{#vgl. Röm 10,10}, weil Gott ihn von den Toten erweckte.^pIch erkenne an, dass hier alle Schätze der Weisheit und Erkenntnis verborgen sind{#vgl. Kol 2,3}. Ihn kann niemand den Herrn Jesus nennen, wenn er nicht aus dem Heiligen Geist redet{#vgl. 1 Kor 12,3}.^pVor ihm liegt all mein Sehnen offen, mein Seufzen ist ihm nicht verborgen{#vgl. Ps 38,5}. Ich sagte, ich will dem Herrn mein Unrecht bekennen{#vgl. Ps 32,5}; das ist die zweite Art des Bekenntnisses, zu klagen über seine Sünden.^pDie dritte Art des Bekenntnisses, die der heilige Apostel Jakobus empfiehlt, wenn er sagt: „Bekennt einander eure Sünden und betet füreinander, damit ihr geheilt werdet“{#Jak 5,16}, die will ich mit euch zusammen, meine Herren und Brüder, vollziehen; um dieses bitte ich angsterfüllt. Ich hoffe aber, dass wir einen Beistand haben beim Vater, Jesus Christus, den Gerechten, und dass er selbst die Sühne für unsere Sünden ist{#vgl. 1 Joh 2,1-2}.",
+            "patr_resp1": "Bekennt einander eure Sünden und betet füreinander, damit ihr geheilt werdet.",
+            "patr_resp2": "Viel vermag das inständige Gebet eines Gerechten.",
+            "patr_resp3": "Christus Jesus ist unser Friede; er versöhnte uns durch das Kreuz mit Gott, er hat in seiner Person die Feindschaft getötet."
+          },
+          "Laudes": {
+            "button": "Hl. Bruno von Köln",
+            "genitiv": "des heiligen Bruno"
+          }
+        }
+      },
+      "23": {
+        "oblig": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Starker Gott, der heilige Bischof Severin hat in den Wirren seiner Zeit seine Herde nicht verlassen und die Heiden zum Glauben bekehrt. Im Vertrauen auf seine Fürsprache bitten wir dich für alle Diener deiner Kirche: Lass sie durch keinerlei Verwirrung des Geistes je von dir getrennt werden, sondern in Treue dir verbunden bleiben.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Hilarius von Poitiers (†°367)",
+            "patr_werk": "Aus dem Buch über die Dreifaltigkeit.",
+            "patr_text": "^hDie Lehre sei Zier seines Lebens und°das°Leben Zier°seiner°Lehre^pDer heilige Paulus hat das Bild eines Mannes gezeichnet, der zum Bischof eingesetzt werden soll; er hat damit eine neue Art eines kirchlich gesinnten Mannes durch seine Weisungen aufgezeigt. Denn dies hat er als die wichtigsten Tugenden genannt, die ein Bischof besitzen soll: „Er°muss ein Mann sein, der sich an das wahre Wort der Lehre hält; dann kann er mit der gesunden Lehre die Gemeinde ermahnen und die Gegner widerlegen. Denn es gibt viele Ungehorsame, Schwätzer und Schwindler“{1#Tit 1,9-10}.^pDamit deutet er an, dass Lebenszucht und Gesittung dem Priester dann zum Nutzen sein werden, wenn auch das nicht fehlt, was zum Lehren und zum Schutz der Glaubenserkenntnis notwendig ist. Denn es ist nicht ohne weiteres Kennzeichen für einen guten und tüchtigen Priester, entweder nur ein tadelloses Leben zu führen oder nur in gelehrter Weise den Glauben zu verkünden. Denn ein rechtschaffener Priester hat für sich selbst nur dann Gewinn, wenn er auch ein geistig Gebildeter ist; ein Hochgebildeter aber bleibt mit seiner Lehre ohne Einfluss, wenn er nicht auch rechtschaffen lebt.^pDas Apostelwort stellt mit seinen Forderungen nach Rechtschaffenheit und Ehrbarkeit den Mann nicht nur auf die Seite der Welt, um zum Leben hinzuführen; er setzt anderseits auch nicht um des gelehrten Wissens willen die Schriftgelehrten der Synagoge ein, um das Gesetz zu lehren. Den vollkommenen Vorsteher der Kirche bestimmt er vielmehr als einen Mann mit den Gütern eines ganz hoch stehenden Lebens, damit die Lehre Zier seines Lebens sei und das Leben Zier seiner Lehre.^pEndlich hat er den Titus, an den der Brief gerichtet war, mit folgender Anordnung über die vollkommene Religion belehrt: „Gib selbst ein Beispiel durch gute Werke. Lehre die Wahrheit unverfälscht und mit Würde, mit gesunden, unanfechtbaren Worten; so wird der Gegner beschämt und kann nichts Schlechtes über uns sagen“{2#Tit 2,7-8}.^pDer Völkerapostel und erwählte Lehrmeister der Kirche erkannte hier aus dem Bewusstsein, dass Christus in ihm sprach und wohnte, sehr wohl, dass die Seuche kranker Lehre um sich fressen würde; dass wider die gesunde Lehre der Gläubigen die Verderbnis todbringender Lehre wüten würde, die das Gift ihrer ungläubigen Auslegung sogar bis in die Tiefen der Seele hinabträufeln und mit böser Krankheit schleichend durchdringen würde. Daher sagt er: „Ihre Lehre wird um sich fressen wie ein Krebsgeschwür“{3#2 Tim 2,17}, das mit versteckter und unheimlich wuchernder Ansteckung die Gesundheit des Geistes anfrisst, in den es eingedrungen ist.^pDeshalb fordert er, dass der Bischof die Lehre gesunden Wortes besitzt, Wissen um den Glauben, Verständnis zur Aufmunterung, das sich gegen die ungläubigen, lügnerischen und wahnwitzigen Widersprüche behauptet.^pDenn viele gibt es, die Glauben vortäuschen, sich aber dem Glauben nicht unterwerfen; die eher sich selbst den Glauben zusammenstellen als ihn anzunehmen, aufgeblasen in der Denkweise menschlicher Hoheit, indem sie nur das für ihr Denken annehmen, was sie selbst wollen, nicht aber das annehmen wollen, was wahr ist. Denn dies ist doch erst die wahre Weisheit, zuweilen auch das im Denken hinzunehmen, was man nicht will. Die Folge solcher Weisheit des eigenen Willens sind aber törichte Worte, denn törichtes Denken wird notwendig auch zu törichter Lehre.",
+            "patr_resp1": "Komm, du guter und treuer Knecht, du bist im Kleinen ein treuer Verwalter gewesen, darum will ich dir eine große Aufgabe übertragen.",
+            "patr_resp2": "Komm, nimm teil an der Freude deines Herrn.",
+            "patr_resp3": "Herr, fünf Talente hast du mir gegeben; siehe, ich habe noch fünf dazugewonnen."
+          },
+          "Laudes": {
+            "button": "Hl. Severin",
+            "genitiv": "des heiligen Severin"
+          }
+        }
+      },
+      "24": {
+        "d1": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Gott, du hast den heiligen Bischof Evergislus berufen, das religiöse Leben zu erneuern und den kirchlichen Frieden zu festigen. Auf seine Fürsprache belebe in uns Glaube und Liebe und mach uns bereit, die Einigkeit in der Kirche zu fördern.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Ignatius von Antiochien († nach 107)",
+            "patr_werk": "Aus dem Brief an die Epheser.",
+            "patr_text": "^hEinheit mit dem Bischof – Einheit°mit°Gott^pDie Liebe lässt mich um euretwillen nicht schweigen. Darum habe ich mir vorgenommen, euch zuzureden, dass ihr mit Gottes Willen einig geht. Denn auch Jesus Christus, unser unvergängliches Leben, ist die Stimme des Vaters, wie auch die Bischöfe, die bis in die fernsten Länder eingesetzt sind, mit dem Willen Jesu Christi übereinstimmen.^pDeshalb ziemt es sich für euch, mit dem Willen des Bischofs übereinzukommen, was ihr ja auch tut. Denn euer Presbyterium, das Gottes würdig ist und seinen Namen mit Recht trägt, ist so mit dem Bischof verbunden wie die Saiten mit der Zither. Deshalb erklingt Jesu Christi Lied in eurer Eintracht und einmütigen Liebe.^pAuch jeder von euch soll zum Chor beitragen, damit ihr einmütig zusammen klingt, die Melodie Gottes in Einheit aufnehmt und einstimmig durch Jesus Christus dem Vater lobsingt, damit er euch höre und an eurem Tun als Glieder seines Sohnes erkenne. Es°ist also gut, wenn ihr in vollkommener Einheit verbleibt, damit ihr auch an Gott allzeit Anteil habt.^pDenn wenn ich mit eurem Bischof schon in so kurzer Zeit in so enge – menschliche und auch geistliche – Beziehung eingetreten bin, um wie viel mehr muss ich euch glücklich preisen, die ihr so fest mit ihm verbunden seid wie die Kirche mit Jesus Christus und wie Jesus Christus mit dem Vater, damit alles in Einheit zusammenklinge.^pNiemand lasse sich täuschen: Wer nicht innerhalb des Altarraumes bleibt, verliert die Teilhabe am Brot Gottes. Denn wenn schon das Gebet eines einzelnen oder zweier Menschen eine solche Kraft hat, wie viel mehr das Gebet des Bischofs mit der ganzen Kirche!^pWer also nicht zur Versammlung kommt, der ist hochmütig und hat sich damit bereits das Urteil gesprochen. Denn es steht geschrieben: „Den Hochmütigen widersteht Gott“{1#Spr 3,34}. Hüten wir uns also davor, uns mit dem Bischof zu entzweien, damit wir Gott unterstellt bleiben.^pUnd je mehr einer den Bischof schweigen sieht, umso größere Ehrfurcht soll er vor ihm haben. Gilt es doch, den der Herr des Hauses zur Verwaltung seines Hauswesens schickt, so aufzunehmen wie den, der ihn gesandt hat. Es°ist also offenbar, dass wir den Bischof ehren müssen wie den Herrn selbst.",
+            "patr_resp1": "Kommt zum Herrn, dem lebendigen Stein.",
+            "patr_resp2": "Lasst euch als lebendige Steine aufbauen zu einem geistigen Haus, zu einer heiligen Priesterschaft, um durch Jesus Christus geistige Opfer darzubringen, die Gott gefallen.",
+            "patr_resp3": "Dies ist der Stein, der zum Eckstein geworden ist."
+          },
+          "Laudes": {
+            "button": "Hl. Evergislus",
+            "genitiv": "des heiligen Evergislus"
+          }
+        }
+      }
+    },
+    "1": {
+      "23": {
+        "d1": {
+          "Laudes": {
+            "referenz": "Paderborn-1-23-d1",
+            "button": "Sel. Nikolaus Groß"
+          }
+        }
+      }
+    },
+    "2": {
+      "5": {
+        "d1": {
+          "major": {
+            "comm_1": "Frau_Liebe",
+            "oration": "Barmherziger Gott, in der heiligen Äbtissin Adelheid hast du uns ein leuchtendes Beispiel der Liebe gegeben und durch sie das Ordensleben zu neuer Blüte gebracht. Hilf uns auf ihre Fürsprache, die Werke der Liebe zu vollbringen, und reiche uns ein unter die Gesegneten in deinem Reich.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Johannes Chrysostomus (†°407)",
+            "patr_werk": "Aus den Predigten des hl. Johannes Chrysostomus über den Römerbrief (21,1-2: PG 60,603-604)",
+            "patr_text": "^hGib deine Gabe mit Freudigkeit^pEs genügt nicht, Werke der Barmherzigkeit zu tun, man muss es auch freigebig und ohne Traurigkeit tun, ja noch mehr: nicht nur ohne Traurigkeit, sondern geradezu mit Heiterkeit und Freude. Denn sich freuen ist mehr als nicht traurig sein.^pDiesen Gedanken führt der Apostel im Brief an die Korinther sehr sorgfältig aus. Um zur Freigebigkeit anzuspornen, sagt er dort: „Wer kärglich sät, wird auch kärglich ernten; wer reichlich sät, wird reichlich ernten“{1#2 Kor 9,6}. Um die Absicht beim Geben richtig zu lenken, fügt er hinzu: „Nicht in Traurigkeit und nicht unter Zwang“{2#2 Kor 9,7}. Beides soll bei einem Werk der Barmherzigkeit vereint sein: Freigebigkeit und Freudigkeit.^pWarum machst du ein weinerliches Gesicht beim Almosengeben? Was bist du betrübt bei Werken der Barmherzigkeit und bringst dich so um den Lohn des guten Werkes? Wenn du dabei betrübt bist, tust du kein Werk der Barmherzigkeit, sondern bist roh und gefühllos; denn wenn du betrübt bist, wie kannst du dann jemanden, der in Trauer ist, aufmuntern? Man kann ja nur wünschen, dass ein Beschenkter, auch wenn ihm die Gabe freudig gegeben worden ist, nicht trotzdem Böses vermutet; denn weil dem Menschen nichts so unangenehm ist, als von anderen empfangen zu müssen, so wirst du den Empfänger deiner Gabe eher niederdrücken als aufrichten, wenn du nicht durch sehr große Freundlichkeit seinen Verdacht beseitigst und dich mehr als Empfänger denn als Geber zeigst. Darum heißt es: „Wer Barmherzigkeit übt, der tue es freudig“{3#Röm 12,8}.^pHalte dir nicht die Geldausgabe vor, sondern den Gewinn, den du durch die Ausgabe erzielst! Denn wenn ein Bauer, der Samen ausstreut, sich freut, obwohl er doch ohne Gewissheit auf Erfolg sät, dann muss sich umso mehr freuen, wer das Ackerfeld des Himmels bebaut. Wenn du mit Freudigkeit nur wenig gibst, gibst du dennoch viel; anderseits wenn du mit grämlicher Miene gibst, auch das Viele, das du gibst, zu einem Wenig. So hat die arme Witwe durch ihre zwei kleinen Münzen viele Talente aufgewogen, denn sie war freigebig ihrer inneren Absicht nach.^pWie kann aber jemand, so fragst du, der selbst in äußerster Armut lebt und alles hingeben soll, dies auch noch mit Bereitwilligkeit tun? Frage nur die arme Witwe, und du wirst hören; du wirst erfahren, dass Armut nicht notwendig die Engherzigkeit nach sich zieht, sondern dass es der freie Wille ist, der diese oder auch ihr Gegenteil schafft. Man kann auch in Armut großmütig und im Reichtum engherzig sein. Darum fordert der Apostel Einfalt beim Spenden, Freudigkeit bei den Werken der Barmherzigkeit und Eifer beim Vorsteheramt. Er°will, dass wir den Bedürftigen nicht nur mit Geld unter die Arme greifen, sondern auch durch Wort und Tat, durch körperliche Hilfeleistungen und auf alle möglichen Weisen.",
+            "patr_resp1": "Ich war hungrig, und ihr habt mir zu essen gegeben; ich war durstig, und ihr habt mir zu trinken gegeben; ich war fremd und obdachlos, und ihr habt mich aufgenommen.",
+            "patr_resp2": "Amen, ich sage euch: Was ihr für einen meiner geringsten Brüder getan habt, das habt ihr mir getan.",
+            "patr_resp3": "Wer sich des Armen erbarmt, der liebt den Herrn."
+          },
+          "Laudes": {
+            "button": "Hl. Adelheid von Vilich",
+            "genitiv": "der heiligen Adelheid",
+            "genitiv_lat": "sænctæ Adelheid"
+          }
+        }
+      }
+    },
+    "8": {
+      "30": {
+        "oblig": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Heiliger Gott, dich finden wir, wenn wir Gutes tun, dich erkennen wir, wenn wir in Stille beten. So hat der heilige Bischof Heribert politische Aufgaben erfüllt und Klöster als Stätten des Gebetes gegründet. Hilf uns auf seine Fürsprache, dass wir der Menschheit mit Hingabe dienen und dir im Gebet allzeit verbunden bleiben.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Rupert von Deutz (†°1129)",
+            "patr_werk": "Aus der Lebensbeschreibung des°heiligen°Heribert.",
+            "patr_text": "^hDenkt an die Armen!^pAls Heribert, ermüdet durch seinen langen Pilgerweg auf Erden, voll Sehnsucht Ausschau hielt nach der ewigen Bleibe im himmlischen Vaterland, wurde er vom Fieber befallen. Und siehe, der Diener Gottes, immer wachsam in dieser Erwartung, glaubte, der Herr komme bereits und klopfe an.^pEr weilte damals in einem Gut seiner Diözese in Neuss. Als er durch heftige und wachsende Beschwerden geplagt wurde, sandte er einen Eilboten nach Köln und ließ Abt Elias herbeirufen. Nach dessen Ankunft empfing er gemäß der Weisung des Apostels die heilige Salbung im Namen des Herrn.^pDann trug man ihn auf ein Schiff, um ihn nach Köln zu bringen. Auf seine Anordnung hin trug man ihn in die Kirche des Apostelfürsten und legte ihn vor dem Kreuzaltar in deren Mitte nieder. Lange betete er und hielt dabei Haupt, Augen und Hände zum Himmel erhoben, soweit seine Kräfte das zuließen.^pAls die Krankheit sich verschlimmerte und sein Tod schon sicher war, stimmten seine Brüder auf seinen Wunsch hin die Sterbepsalmen an. Er°selbst, mühsam atmend, strengte seine Stimme an, so gut er es noch vermochte, und sang den Psalm mit: „Zum Hause Gottes will ich ziehen in festlicher Schar, mit Jubel und Dank in feiernder Menge“{#Ps 42,5}.^pInzwischen bemerkte er in der Schar der Trauernden den Armenpfleger, dem er selbst dieses Amt anvertraut hatte, ganz nah bei sich stehen und fragte ihn: „Was werden jetzt meine Brüder machen? Fehlt irgendetwas für den Dienst an ihnen?“ Er°meinte die Armen, denn in seiner Demut war er gewohnt, sie als seine Brüder ja sogar als seine Herren und Fürsprecher bei Gott anzusehen.^pAls jener antwortete, er habe alles verteilt, was er erhalten habe, nichts sei mehr übrig geblieben, rief Heribert sofort den Dompropst und den Stadtvogt zu sich und sagte ihnen: „Ihr habt es gehört, Geliebte, und ihr müsst sehr wachsam auf die Schrift hören, die sagt: ‚Wer Erbarmen hat mit dem Armen, leiht dem Herrn’ {#Spr 19,17}, und: ‚Wie Wasser loderndes Feuer löscht, so sühnt Mildtätigkeit Sünde‘ {#Sir 3,30}.^pWenn ich euch diesen Worten gemäß ein wenig an gutem Beispiel gegeben habe, wenn ich einiges bei den Armen gesät habe, so wird jetzt bald der zurückgelegte Gewinn aufgerechnet und die Ernte, die ich erworben habe, eingeholt, wie auch geschrieben steht: ‚Wer kärglich sät, wird kärglich ernten; wer reichlich sät, wird reichlich ernten‘ {#1 Kor 9,6}. Denn ich werde nicht mehr lange unter euch sein hier, wo noch gesät wird.^pEuch also, geliebte Söhne, spreche ich mit diesem letzten Zeugnis an, ich, der Vater, der in den letzten Atemzügen liegt und bald sterben wird: Denkt an die Armen, gebt meiner Seele diesen Trost, dass bis zur Wahl eines neuen Bischofs den Armen die von mir verfügten Gaben durch eure helfenden Hände nicht fehlen.“^pAls sie dies hörten, waren sie tief betroffen und gelobten, diesen Auftrag sehr gern auszuführen. Sie betrauerten den Dahinscheidenden umso mehr, als sie bedachten, wie sehr diese seine letzten Worte seinen früheren Taten entsprachen, als ihnen aufging, wer er war, wie er gelebt hatte, wie oft und eifrig er sie mit Gnadenerweisen überhäuft hatte. So sahen sie die Notwendigkeit und das Ziel der bevorstehenden Stunde, in der alles Lob gesungen wird, wie er es weise vorausgeschaut hatte.",
+            "patr_resp1": "Komm, du guter und treuer Knecht; du bist im Kleinen ein treuer Verwalter gewesen, darum will ich dir eine große Aufgabe übertragen.",
+            "patr_resp2": "Komm, nimm teil an der Freude deines Herrn.",
+            "patr_resp3": "Herr, fünf Talente hast du mir gegeben; siehe, ich habe noch fünf dazugewonnen."
+          },
+          "Laudes": {
+            "button": "Hl. Heribert",
+            "genitiv": "des heiligen Heribert"
+          }
+        }
+      }
+    },
+    "9": {
+      "4": {
+        "d1": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Ewiger Gott, durch die Predigt des heiligen Bischofs Swidbert hast du viele Menschen aus der Finsternis in das Licht der Wahrheit gerufen. Lass uns auf seine Fürsprache im Glauben treu bleiben und die Hoffnung bewahren, die uns das Evangelium gibt.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Radbod (†°917)",
+            "patr_werk": "Aus einer Predigt.",
+            "patr_text": "^hFür alles, was er lehrte, gab°er°zuvor persönliches°Beispiel^pLiebe Brüder! Mit großer Freude beginnen wir den Tag, an dem wir das Andenken an unseren heiligen Patron Swidbert feiern. Da ziemt es sich, bereit zu sein zu jedem guten Werk und sich auch innerlich zu bereiten, auf Gottes heiliges Gesetz zu hören, das Gehörte dann in die Tat umzusetzen, soweit wir es vermögen, und schließlich auch andere zu belehren. So hat es auch unser Herr Jesus Christus getan, von dem geschrieben steht: Jesus vollbrachte Werke und lehrte{#vgl. Apg 1,1}.^pLasst uns also den Spuren unseres Erlösers folgen, unser Ohr willig allem Guten öffnen und das, was wir hören, durch entsprechendes Tun erfüllen; lasst uns dann zu den Nächsten hingehen, sie zu unterweisen, ihnen zu helfen im Guten durch Wort und Beispiel.^pDamit dies ohne Zögern geschehen kann, soll uns das Lebenswerk unseres Vaters, den wir eben genannt haben, in Erinnerung gerufen werden. Von ihm gilt, dass er seinen Hörern für alle seine Lehren zuvor das eigene gute Beispiel gab; nie hat er in der Kirche eine Forderung gestellt, in deren Ausführung er nicht vorangegangen wäre.^pZur Zeit des heiligen Willibrord, des Bischofs von Utrecht, wählten die Friesenmissionare aus ihrer Mitte einen bescheidenen und friedliebenden Mann, Swidbert, der für sie zum Bischof geweiht werden sollte. Sie schickten ihn nach Britannien; auf ihre Bitte hin weihte ihn dort der hochwürdigste Bischof Wilfried (York), der damals aus seinem Land vertrieben war und sich in der Gegend der Mercier aufhielt. Denn Kent hatte zu dieser Zeit nach dem Tod von Theodor keinen Bischof; dessen Nachfolger Bertwald, der über das Meer gereist war zur Bischofsweihe, war zu seinem Sitz noch nicht zurückgekehrt.^pSwidbert empfing die Bischofsweihe, kehrte aus Britannien zurück und ging wenig später zum Stamm der Brukterer. Durch seine Predigt führte er viele Menschen auf den Weg der Wahrheit. Aber nach einiger Zeit wurden die Brukterer im Kampf durch die Sachsen bezwungen, und alle, die das Wort empfangen hatten, wurden zerstreut.^pDer Bischof und einige Begleiter wandten sich an Pippin. Dieser gab ihm auf Drängen seiner Frau Plektrud eine Bleibe auf einer Rheininsel, die in der dortigen Sprache „Am Ufer“ genannt wird. Hier erbaute er ein Kloster, das seine Erben heute noch besitzen, und vollendete seine Tage.^pWir können nicht bezweifeln, dass dieser Mann eine umfassende Ausbildung in der christlichen Religion erhalten hat, er der unter den Leuchten der Kirche Gottes, die damals bei den Angeln und Galliern wunderbar strahlten, als Hirt der Schafe Christi von so heiligen Männern geweiht zu werden verdiente. Denn wäre er nicht im pastoralen Dienst gut geschult gewesen, hätte man seiner Wachsamkeit nicht eine so große Herde Christi anvertraut.^pSo lasst uns also dem allmächtigen Gott Dank sagen am Fest dieses heiligen Bischofs und beten, dass wir, die wir auf Erden sein ruhmreiches Leben verkünden, im Himmel seine Fürbitte erfahren dürfen.",
+            "patr_resp1": "Geht hinaus in die ganze Welt und verkündet das Evangelium allen Geschöpfen!",
+            "patr_resp2": "Wer glaubt und sich taufen lässt, wird gerettet.",
+            "patr_resp3": "Wenn jemand nicht aus Wasser und Geist geboren wird, kann er nicht in das Reich Gottes kommen."
+          },
+          "Laudes": {
+            "button": "Hl. Swidbert",
+            "genitiv": "des heiligen Swidbert"
+          }
+        }
+      },
+      "11": {
+        "oblig": {
+          "each": {
+            "comm_1": "Hirten",
+            "oration": "Allmächtiger Gott, du hast den heiligen Bischof Maternus berufen, den wahren Glauben zu verkünden und für die Einheit der Kirche zu wirken. Höre auf seine Fürsprache und gib, dass alle, die durch die eine Taufe miteinander verbunden sind, deine Heilstaten den Völkern bezeugen.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Eusebius von Cäsarea (†°339)",
+            "patr_werk": "Aus der Kirchengeschichte.",
+            "patr_text": "^hAlle sollen eins sein^pAbschrift des Briefes, durch den der Kaiser eine Bischofsversammlung in Rom anordnet, um die Einheit und Eintracht der Kirchen wieder herzustellen:^p„Kaiser Konstantin an Miltiades, den Bischof der Römer, und an Markus.^pVon Anylinus, dem erlauchten Prokonsul Afrikas, sind mir mehrere Schriftstücke zugesandt worden; aus ihnen geht hervor, dass Cäcilianus, Bischof von Karthago, von einigen seiner Amtsgenossen in Afrika vieler Dinge beschuldigt wird.^pEs erscheint mir als eine sehr wichtige Angelegenheit, dass in diesen stark bevölkerten Provinzen, welche die göttliche Vorsehung meiner Ergebenheit ohne mein Zutun anvertraut hat, das Volk gespalten ist und sich auf schlimmem Weg befindet, dass vor allem die Bischöfe unter sich uneins sind.^pDeshalb hielt ich es für gut, dass Cäcilianus persönlich mit zehn Bischöfen aus den Reihen seiner Ankläger und zehn anderen, die er seinem eigenen Urteil als für seine Verteidigung nötig erachtet, sich per Schiff nach Rom begebe. Dort soll er vor euch sowie vor euren Amtsbrüdern Reticius (Autun), Maternus (Köln) und Marinus (Arles), denen ich Befehl erteilte, zu diesem Zweck eilends nach Rom zu reisen, verhört werden.^pIhr sollt genauen Einblick gewinnen, um dem ehrwürdigsten Gesetz entsprechen zu können. Damit ihr euch aber über die ganze hier vorliegende Frage gut unterrichten könnt, habe ich meinem Brief Abschriften der mir von Anylinus zugeschickten Schriftstücke beigefügt und sie auch an eure oben genannten Amtsbrüder abgesandt.^pWenn ihr sie in aller Strenge lest, werdet ihr genau überlegen, auf welche Weise die erwähnte Streitsache gewissenhaft zu untersuchen und nach Gerechtigkeit beizulegen ist. Denn eurer Sorgfalt ist es ja nicht verborgen, welch große Ehrfurcht ich der anerkannten katholischen Kirche entgegenbringe, und dass ich daher nicht will, dass auch nur eine Spur von Spaltung oder Uneinigkeit an irgendeinem Ort durch euch belassen werde.^pDie Göttlichkeit des großen Gottes möge euch, Hochgeehrter, erhalten auf viele Jahre!“",
+            "patr_resp1": "Bemüht euch, die Einheit des Geistes zu wahren durch den Frieden, der euch zusammenhält.",
+            "patr_resp2": "EIN Leib und EIN Geist, wie euch auch durch eure Berufung EINE gemeinsame Hoffnung gegeben ist.",
+            "patr_resp3": "EIN Herr, Ein Glaube, EINE Taufe, EIN Gott und Vater aller, der über allem und durch alles und in allem ist."
+          },
+          "Laudes": {
+            "button": "Hl. Maternus",
+            "genitiv": "des heiligen Maternus"
+          }
+        }
+      },
+      "27": {
+        "oblig": {
+          "each": {
+            "comm_1": "Kirchw",
+            "oration": "^RUBRIm Kölner Dom:^0RUBR^lGroßer und heiliger Gott, jedes Jahr feiern wir den Weihetag dieses heiligen Hauses. Höre auf die Bitten deines Volkes. Hilf uns, dass wir an diesem Ort in rechter Gesinnung den heiligen Dienst vollziehen und den Reichtum der Erlösungsgnade empfangen.^ORV^p^RUBRIn den übrigen Kirchen:^0RUBR^lErhabener Gott, du erbaust dir aus lebendigen und erlesenen Steinen ein ewiges Haus. Mache die Kirche reich an Früchten des Geistes, den du ihr geschenkt hast, und lass alle Gläubigen in der Gnade wachsen, bis das Volk, das dir gehört, im himmlischen Jerusalem vollendet wird.^ORV"
+          },
+          "Lesehore": {
+            "patr_text": "Köln-09-27"
+          },
+          "Laudes": {
+            "button": "Weihefest der Kölner Domkirche"
+          }
+        }
+      }
+    },
+    "11": {
+      "7": {
+        "oblig": {
+          "major": {
+            "comm_1": "Hirten",
+            "comm_2": "MärtSg",
+            "oration": "Gott, du Hoffnung der Schwachen, zu deiner Ehre hat der heilige Bischof Engelbert sein Leben eingesetzt, um die Unterdrückten zu schützen. Gewähre allen, die seine Hilfe erflehen, dass sie die Macht seiner Fürsprache erfahren.^ORV",
+            "oration_lat": "Deus, spes imbecillórum, in cuius honórem beátus póntifex Engelbértus tuéndo oppréssos vitam suam impéndit; præsta, quǽsumus, ut omnes, qui eius implórant auxílium, petitiónis suæ virtútem consequántur.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Augustinus (†°430)",
+            "patr_werk": "Aus dem Psalmenkommentar.",
+            "patr_text": "^hUnsere Mühe ist vergeblich, wenn°er°nicht°wacht^p„Der Herr baut sein Haus“: Der Herr Jesus Christus baut sein Haus. Viele mühen sich bei diesem Bauen ab, aber „wenn nicht der Herr das Haus baut, müht sich jeder umsonst, der daran baut“{1#Ps 127,1}.^pWer sind jene, die unter Mühen bauen? Es°sind alle, die in der Kirche das Wort Gottes verkünden, die Diener der Geheimnisse Gottes.^pWir also reden außen, er baut innen. Wir merken, wie ihr zuhört; aber was ihr denkt, weiß er allein, der eure Gedanken sieht. Er°ist es, der baut, der ermahnt, der aufschreckt, der die Einsicht auftut, der euer Verständnis dem Glauben anpasst. Und doch arbeiten auch wir wie Werkleute; aber „wenn nicht der Herr das Haus baut, müht sich jeder umsonst, der daran baut.“^pWie die Kirche ihre Bauleute hat, so hat sie auch ihre Wächter. Dazu sind die Bischöfe da. Und darum ist der Platz der Bischöfe erhöht, damit sie einen Überblick haben und gleichsam über dem Volke wachen. Denn das griechische Wort „Episkopos“ bedeutet in unserer Sprache „Aufseher“.^pUnd über diesen erhöhten Platz wird eine gefährliche Rechenschaft gefordert, wenn wir nicht mit solchem Herzen hier stehen, dass wir in Demut euch zu Füßen sind und für euch beten, dass er, der eure Seelen kennt, selbst die Wache übernehme.^pDenn wir können euch nur herein- und hinausgehen sehen, aber was ihr in eurem Herzen denkt, das wissen wir so wenig, wie wir auch nicht sehen können, was ihr in euren Häusern tut. Wie also halten wir Wache? Nach Art von Menschen: so gut wie wir es können und so weit wir es empfangen haben.^pDa wir also nur auf Menschenweise Aufsicht halten, vollkommene Wache aber nicht halten können – bleibt ihr deshalb ohne Aufsicht? Keineswegs! Denn wo ist der, von dem es heißt: „Wenn nicht der Herr die Stadt bewacht, wacht der Wächter umsonst“?^pWir bemühen uns, Aufsicht zu halten, aber unser Bemühen ist umsonst, wenn nicht er die Aufsicht führt, der eure Gedanken kennt. Er°hält Wache, wenn ihr wach seid; er hält auch Wache, wenn ihr schlaft.^pWir wachen über euch gemäß unserem Amt der Ausspendung;{#vgl.°1°Kor°4,1; vgl.°2°Kor°5,18} aber wir möchten mit euch zusammen behütet werden. Wir sind eure Hirten, aber unter jenem Hirten sind wir mit euch zusammen Schafe. Wir sind für euch von diesem Platz der Lehrer, aber unter dem einen Lehrer sind wir in dieser Schule mit euch zusammen Schüler.",
+            "patr_resp1": "Kommt zum Herrn, dem lebendigen Stein.",
+            "patr_resp2": "Lasst euch als lebendige Steine aufbauen zu einem geistigen Haus, zu einer heiligen Priesterschaft, um durch Jesus Christus geistige Opfer darzubringen, die Gott gefallen.",
+            "patr_resp3": "Dies ist der Stein, der zum Eckstein geworden ist."
+          },
+          "Laudes": {
+            "button": "Hl. Engelbert",
+            "farbe": "r",
+            "genitiv": "des heiligen Engelbert"
+          }
+        }
+      },
+      "8": {
+        "d1": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Herr, unser Gott, Quelle aller Weisheit, du hast uns den seligen Johannes Duns Scotus, einen unermüdlichen Verteidiger der unbefleckten Empfängnis Mariens, zum Lehrer des Lebens und der Erkenntnis gegeben. Lass uns, durch sein Beispiel und durch seine Lehre genährt, Christus in Treue nachfolgen,^ORR"
+          },
+          "Lesehore": {
+            "patr_autor": "Johannes Duns Scotus",
+            "patr_werk": "Aus dem Traktat „Ordinatio“.",
+            "patr_text": "^hÜber das Wesen und die Einzigartigkeit der°göttlichen°Liebe°(Caritas)^pDie Tugend der göttlichen Liebe ist ein Verhalten, durch das Gott geliebt wird.^pGott könnte mit einer ausschließenden Liebe geliebt werden, bei der der Liebende keinen Partner haben möchte (wie Eifersüchtige ihre Frauen lieben). Aber diese Haltung wäre ungeordnet und unvollkommen.^pSie ist ungeordnet, weil Gott das Gut aller ist und nicht will, dass ein Einzelner sich dieses als privates Gut aneignet. Nach rechtem Verständnis darf sich niemand dieses Gut, das für alle da ist, aneignen wollen. Jene Liebe also, die dieses Gut als Eigentum erstrebt, das kein anderer mitlieben und mitbesitzen darf, wäre ungeordnet.^pSie wäre auch unvollkommen, weil die vollkommene Liebe wünscht, dass der Geliebte geliebt wird. Gott, der der Seele den Wunsch eingießt, in einer geordneten und vollkommenen Weise zu ihm zu streben, schenkt uns also eine Haltung, durch die er geliebt wird als einer, der auch von anderen geliebt werden soll.^pWie jene Haltung den Menschen bewegt, Gott in einer geordneten und vollkommenen Weise zu lieben, so weckt sie in ihm den Wunsch, dass Gott nicht nur von ihm selbst, sondern auch von jedem anderen Menschen, mit dem er freundschaftlich verbunden ist, geliebt wird.^pSo wird deutlich, dass die Tugend der göttlichen Liebe etwas Einzigartiges ist. Denn sie richtet ihr Begehren erstens nicht auf mehrere Gegenstände, sondern ihr erstes Ziel ist Gott allein, der in sich das erste Gute ist.^lDann will sie, dass er von jedem geliebt und durch die Liebe zu Eigen wird, wie er in sich ist. Denn dies ist die vollkommene und geordnete Liebe.^pWer so liebt, liebt sich und den Nächsten mit der Tugend der göttlichen Liebe, indem er für sich und den anderen Gott, wie er in sich ist, erstrebt und durch Liebe besitzen will.^pEs ist somit offensichtlich dasselbe Verhalten, das mich Gott lieben lässt und den Wunsch in mir weckt, dass er von dir geliebt wird. Diese Liebe entspringt der Tugend der göttlichen Liebe; denn auf Grund dieser Liebe wünsche ich für dich das Gute, das dir rechtmäßig zusteht.^pUnd aus diesem Grund darf man den Nächsten nicht als zweites Ziel der Liebe betrachten, sondern als ein Ziel, das ganz und gar mitbezogen ist, nämlich als einen, der fähig ist, den Geliebten vollkommen und in der rechten Weise mit mir mitzulieben. Ich liebe ihn deshalb, dass er mitliebt. Ich liebe ihn gleichsam als einen, der miteinbezogen ist, d.h. nicht um seiner selbst willen, sondern wegen des Gegenstandes meiner Liebe, den er mit mir mitlieben soll. Da ich wünsche, dass dieser von ihm geliebt wird, wünsche ich ihm zugleich das Gute, das ihm rechtmäßig zukommt.",
+            "patr_resp1": "Gott hat uns zuerst geliebt und seinen Sohn als Sühne für unsere Sünden gesandt.",
+            "patr_resp2": "Wenn Gott uns so geliebt hat, müssen auch wir einander lieben.",
+            "patr_resp3": "Wir haben die Liebe erkannt und an die Liebe geglaubt, die Gott zu uns hat."
+          },
+          "Laudes": {
+            "button": "Sel. Johannes Duns Scotus",
+            "genitiv": "des seligen Johannes Duns Scotus"
+          }
+        }
+      },
+      "12": {
+        "oblig": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Gütiger Gott, du hast den heiligen Bischof Kunibert erwählt, das religiöse Leben von Grund auf zu erneuern und Gemeinschaften tätiger Liebe zu gründen. Erneuere auch uns im Glauben und in der Liebe, und führe uns zusammen mit den Brüdern und Schwestern in dein ewiges Reich.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Albert der Große (†°1280)",
+            "patr_werk": "Aus dem Kommentar zum Lukasevangelium.",
+            "patr_text": "^hDer Führende soll dem Dienenden gleich°werden^pJesus sagte zu den Jüngern: „Wer unter euch allen der Kleinste ist, der ist groß“{1#Lk 9, 48}, als wollte er sagen: Anstatt über die Größe im Reich Gottes zu streiten, solltet ihr wetteifern, wer von euch der Demütigste ist. Denn wer in der Gesinnung der Demut in seinen Augen der Geringste ist, der ist groß im Reich Gottes, also in der kirchlichen und göttlichen Würde.^pDemgemäß ist ein von stolzer Überheblichkeit Aufgeblasener, selbst wenn er auf dem Thron Christi säße, ein Niemand im Reich Gottes: „Die Könige herrschen über ihre Völker, und die Mächtigen lassen sich Wohltäter nennen. Bei euch aber soll es nicht so sein, sondern der Größte unter euch soll werden wie der Kleinste, und der Führende soll werden wie der Dienende.“{2#Lk 22,25–26}^pDenn dies ist der Maßstab Christi zur Erlangung der Gnade, zur Nachahmung Christi, für die Zulassung zu kirchlicher Weihe, zum Gewinn ewiger Ehre, für die Rangordnung der Heiligen. Gnade nämlich empfängt nur der Demütige, und größere Gnaden kann empfangen, wer demütiger ist: „Den Hochmütigen widersteht Gott, den Demütigen erweist er seine Gunst“{3#Spr 3,34}.^pJener Frau aber, welche die Demütigste war, hat er die Fülle der Gnaden eingegossen: der Jungfrau Maria, ähnlich wie die tieferen Schalen auch mehr Wasser aufnehmen. Darum sagt der Philosoph Ptolemäus: „Wer unter den Weisen der Demütigste ist, ist der Weiseste unter den Weisen, wie auch die tieferen Becken das meiste Wasser aufnehmen können.“^pDarin liegt ferner Nachahmung Christi: „Seid untereinander so gesinnt, wie es dem Leben in Christus Jesus entspricht: Er°war Gott gleich, hielt aber nicht daran fest, wie Gott zu sein, sondern er entäußerte sich und wurde wie ein Sklave.“{4#Phil 2,5–6}^pDas macht auch würdig, zum kirchlichen Amt erhoben zu werden: „Weil du gering von dir gedacht hast, bist du das Haupt der Stämme Israels geworden“{5#vgl. 1 Sam 15,17}; „ich will tanzen und mich gering machen vor den Augen des Herrn, der mich erwählt hat mehr als das Haus deines Vaters“{6#vgl. 2 Sam 6,21–22}, des überheblichen Saul.^pDas erhebt zu ewiger Ehre: „Setz dich auf den untersten Platz; dann wird der Gastgeber zu dir kommen und sagen: Mein Freund, rücke weiter hinauf! Das wird für dich eine Ehre sein vor allen anderen Gästen.“{7#Lk 14,10}^pDas ist auch maßgebend für die Rangordnung der Heiligen: „Der Kleinste im Himmelreich ist größer als der, welcher der Größte war unter allen von einer Frau Geborenen.“{8#vgl. Mt 11,11}",
+            "patr_resp1": "Komm, du guter und treuer Knecht, du bist im Kleinen ein treuer Verwalter gewesen, darum will ich dir eine große Aufgabe übertragen.",
+            "patr_resp2": "Komm, nimm teil an der Freude deines Herrn.",
+            "patr_resp3": "Herr, fünf Talente hast du mir gegeben; siehe, ich habe noch fünf dazugewonnen."
+          },
+          "Laudes": {
+            "button": "Hl. Kunibert",
+            "genitiv": "des heiligen Kunibert"
+          }
+        }
+      }
+    }
+  },
+  "Limburg": {
+    "1": {
+      "5": {
+        "d1": {
+          "Invitatorium": {
+            "ant0": "Lasst uns Gott loben am Gedenktag des heiligen Johannes Neumann!"
+          },
+          "Lesehore": {
+            "hymn_1": 8105.1,
+            "les_buch": "Aus dem zweiten Korintherbrief.",
+            "les_stelle": "11,16.23b-31",
+            "les_text": "Noch einmal sage ich: Keiner soll mich für einen Narren halten. Tut ihr es aber doch, dann lasst mich auch als Narren gewähren, damit auch ich ein wenig prahlen kann.^pIch ertrug mehr Mühsal, war häufiger im Gefängnis, wurde mehr geschlagen, war oft in Todesgefahr. Fünfmal erhielt ich von Juden die neunundreißig Hiebe; dreimal wurde ich ausgepeitscht, einmal gesteinigt, dreimal erlitt ich Schiffbruch, eine Nacht und einen Tag trieb ich auf hoher See. Ich war oft auf Reisen, gefährdet durch Flüsse, gefährdet durch Räuber, gefährdet durch das eigene Volk, gefährdet durch Heiden, gefährdet in der Stadt, gefährdet in der Wüste, gefährdet auf dem Meer, gefährdet durch falsche Brüder. Ich erduldete Mühsal und Plage, durchwachte viele Nächte, ertrug Hunger und Durst, häufiges Fasten, Kälte und Blöße. Um von allem anderen zu schweigen, weise ich noch auf den täglichen Andrang zu mir und die Sorge für alle Gemeinden hin. Wer leidet unter seiner Schwachheit, ohne dass ich mit ihm leide? Wer kommt zu Fall, ohne dass ich von Sorge verzehrt werde? Wenn schon geprahlt sein muss, will ich mit meiner Schwachheit prahlen. Gott, der Vater Jesu, des Herrn, er, der gepriesen ist in Ewigkeit, weiß, dass ich nicht lüge.",
+            "resp1": "Ich habe den guten Kampf gekämpft, den Lauf vollendet, die Treue gehalten.",
+            "resp2": "Schon jetzt liegt für mich der Kranz der Gerechtigkeit bereit.",
+            "resp3": "Ich habe alles als Verlust erkannt, weil die Erkenntnis Christi Jesu, meines Herrn, alles übertrifft. Christus will ich erkennen und die Gemeinschaft mit seinen Leiden; sein Tod soll mich prägen.",
+            "patr_autor": "Johannes Nepomuk Neumann († 1860)",
+            "patr_werk": "Aus einem Brief an einen priesterlichen Freund.",
+            "patr_text": "(Um) die Mühseligkeiten eines Missionars in Amerika nicht zu vergessen, muss ich sagen, dass sie vielfach und bedeutend sind; aber eben darum wird dieser Stand einem jeden erwünscht sein, der, wie ich, Gelegenheit sucht, die göttliche Gerechtigkeit wegen der begangenen Sünden zu versöhnen. Die Gewalt, die sich der Missionar antun muss, ist ihm ein tröstliches Unterpfand des Himmelreiches. Die Mission unter den eingewanderten Deutschen, Franzosen und Irländern hat wohl nicht so viel Anziehendes, fast möchte ich sagen Abenteuerliches, wie die Indianer – sie ist aber auch nicht so mühsam, und der Gedanke, dass man die Glieder des Leibes Christi pflege und nach dem Willen des göttlichen Meisters für die verlorenen Schafe des Hauses Israel sorge, lehrt unwillkürlich Demut und Liebe Gottes und seiner heiligen Kirche. Es°geschieht wohl gewöhnlich, dass jene Congregationen (Missionsstationen) die undankbarsten sind, die vorher am dringendsten um einen Seelenhirten flehten: in diesem schwierigen Falle muss es sich der Missionar zur Ehre machen, dass er dem lange und sehnlichst erwarteten Messias, der auch so übel aufgenommen wurde, in geduldiger Ergebung nachfolge.^pEin jeder, der sein Vaterland verlässt, um unserer heiligen Kirche in diesem Teil der Welt zu dienen, muss entschlossen sein, sein Leben so teuer wie möglich zu verkaufen: sein Wahlspruch muss sein: Aut pati aut mori (leiden oder sterben).",
+            "patr_resp1": "Nehmt mein Joch auf euch, spricht der Herr, und lernt von mir; ich bin gütig und von Herzen demütig",
+            "patr_resp2": "mein Joch drückt nicht und meine Last ist leicht.",
+            "patr_resp3": "So werdet ihr Ruhe finden für eure Seelen."
+          },
+          "Laudes": {
+            "hymn_1": 8105.2,
+            "hymn_2": 1210.0,
+            "les_buch": "1°Thess",
+            "les_stelle": "2,13",
+            "les_text": "Wir danken Gott unablässig dafür, dass ihr das Wort Gottes, das ihr durch unsere Verkündigung empfangen habt, nicht als Menschenwort, sondern – was es in Wahrheit ist – als Wort Gottes angenommen habt; und jetzt ist es in euch, den Gläubigen, wirksam.",
+            "resp1": "Ihr habt Christus Jesus als Herrn angenommen;",
+            "resp2": "er ist die Hoffnung auf Herrlichkeit.",
+            "resp3": "Bleibt in ihm verwurzelt und auf ihn gegründet.",
+            "button": "Hl. Johannes Nepomuk Neumann",
+            "genitiv": "des heiligen Johannes Nepomuk",
+            "antev": "Dem Bischof Johannes wurden Gnade und Kraft zuteil durch unseren Herrn Jesus Christus, damit er ihm vorangehe und ihm den Weg bereite in den Herzen der Menschen."
+          },
+          "Vesper": {
+            "hymn_1": 8105.2,
+            "hymn_2": 1151.0,
+            "les_buch": "1°Petr",
+            "les_stelle": "5,2-4",
+            "les_text": "Sorgt als Hirten für die euch anvertraute Herde Gottes, nicht aus Zwang, sondern freiwillig, wie Gott es will; auch nicht aus Gewinnsucht, sondern aus Neigung; seid nicht Beherrscher eurer Gemeinden, sondern Vorbilder für die Herde! Wenn dann der oberste Hirt erscheint, werdet ihr den nie verwelkenden Kranz der Herrlichkeit empfangen.",
+            "resp1": "Wer mit dem Herzen glaubt und mit dem Mund bekennt,",
+            "resp2": "wird Gerechtigkeit und Heil erlangen.",
+            "resp3": "Wer den Namen des Herrn anruft,",
+            "antev": "Bischof Johannes hat den guten Kampf gekämpft, den Lauf vollendet, die Treue gehalten. Jetzt liegt für ihn der Kranz der Gerechtigkeit bereit."
+          },
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Gott, unser Vater, du hast den heiligen Johannes Nepomuk Neumann zum Bischof berufen und ihn befähigt, deinem Volk in den Gemeinden Amerikas mit großer Liebe zu dienen. Höre auf seine Fürsprache und mache uns durch das Beispiel seiner brüderlichen Liebe bereit, stets die Gemeinschaft deiner Kirche zu stärken und wie er die jungen Menschen zu überzeugten Christen zu erziehen.^ORV"
+          }
+        }
+      }
+    },
+    "2": {
+      "14": {
+        "d1": {
+          "Invitatorium": {
+            "ant0": "Lasst uns Gott loben am Gedenktag des heiligen Valentin!"
+          },
+          "Lesehore": {
+            "hymn_1": 1123.0,
+            "versikel0": "Der Gerechte blüht wie die Palme,",
+            "versikel1": "wie die Zeder des Libanon wächst er empor.",
+            "les_buch": "Aus dem zweiten Korintherbrief.",
+            "les_stelle": "4,7-5,8",
+            "les_text": "^h^pWir tragen den Schatz (unseres Glaubens) in zerbrechlichen Gefäßen; so wird deutlich, dass das Übermaß der Kraft von Gott und nicht von uns kommt. Von allen Seiten werden wir in die Enge getrieben und finden doch noch Raum; wir wissen weder aus noch ein und verzweifeln dennoch nicht; wir werden gehetzt und sind doch nicht verlassen; wir werden niedergestreckt und doch nicht vernichtet. Wohin wir auch kommen, immer tragen wir das Todesleiden Jesu an unserem Leib, damit auch das Leben Jesu an unserem Leib sichtbar wird.^pDenn immer werden wir, obgleich wir leben, um Jesu willen dem Tod ausgeliefert, damit auch das Leben Jesu an unserem sterblichen Fleisch offenbar wird.^pSo erweist an uns der Tod, an euch aber das Leben seine Macht. Doch haben wir den gleichen Geist des Glaubens, von dem es in der Schrift heißt: Ich habe geglaubt, darum habe ich geredet. Auch wir glauben, und darum reden wir. Denn wir wissen, dass der, welcher Jesus, den Herrn, auferweckt hat, auch uns mit Jesus auferwecken und uns zusammen mit euch (vor sein Angesicht) stellen wird. Alles tun wir euretwegen, damit immer mehr Menschen aufgrund der überreich gewordenen Gnade den Dank vervielfachen, Gott zur Ehre.^pDarum werden wir nicht müde; wenn auch unser äußerer Mensch aufgerieben wird, der innere wird Tag für Tag erneuert. Denn die kleine Last unserer gegenwärtigen Not schafft uns in maßlosem Übermaß ein ewiges Gewicht an Herrlichkeit, uns, die wir nicht auf das Sichtbare starren, sondern nach dem Unsichtbaren ausblicken; denn das Sichtbare ist vergänglich, das Unsichtbare ist ewig.^pWir wissen: Wenn unser irdisches Zelt abgebrochen wird, dann haben wir eine Wohnung von Gott, ein nicht von Menschenhand errichtetes ewiges Haus im Himmel. Im gegenwärtigen Zustand seufzen wir und sehnen uns danach, mit dem himmlischen Haus überkleidet zu werden. So bekleidet, werden wir nicht nackt erscheinen. Solange wir nämlich in diesem Zelt leben, seufzen wir unter schwerem Druck, weil wir nicht entkleidet, sondern überkleidet werden möchten, damit so das Sterbliche vom Leben verschlungen werde. Gott aber, der uns gerade dazu fähig gemacht hat, er hat uns auch als ersten Anteil den Geist gegeben.^pWir sind also immer zuversichtlich, auch wenn wir wissen, dass wir fern vom Herrn in der Fremde leben, solange wir in diesem Leib zu Hause sind; denn als Glaubende gehen wir unseren Weg, nicht als Schauende. Weil wir aber zuversichtlich sind, ziehen wir es vor, aus dem Leib auszuwandern und daheim beim Herrn zu sein.",
+            "resp1": "Selig seid ihr, wenn ihr um meinetwillen beschimpft und verfolgt und auf alle mögliche Weise verleumdet werdet. Freut euch und jubelt,",
+            "resp2": "euer Lohn wird groß sein im Himmel.",
+            "resp3": "Selig, die um der Gerechtigkeit willen verfolgt werden; denn ihnen gehört das Himmelreich.",
+            "patr_text": "Limburg-02-14"
+          },
+          "Laudes": {
+            "farbe": "LuV",
+            "les_buch": "Jak",
+            "les_stelle": "1,2-4",
+            "les_text": "Seid voll Freude, meine Brüder, wenn ihr in mancherlei Versuchungen geratet. Ihr wisst, dass die Prüfung eures Glaubens Ausdauer bewirkt. Die Ausdauer aber soll zu einem vollendeten Werk führen; denn so werdet ihr vollendet und untadelig sein, es wird euch nichts mehr fehlen.",
+            "resp1": "Kraft und Stärke verleiht Gott seinem Volk,",
+            "resp2": "er ist wunderbar in seinen Heiligen.",
+            "resp3": "Bei denen, die ihn lieben, führt Gott alles zum Guten,",
+            "button": "Hl. Valentin",
+            "antev": "Heiliger Valentin, den Glauben an Christus, das aufstrahlende Licht aus der Höhe, hast du bekannt bis in den Tod hinein."
+          },
+          "Vesper": {
+            "hymn_1": 1123.0,
+            "les_buch": "Offb",
+            "les_stelle": "3,7a.10-11",
+            "les_text": "So spricht der Heilige, der Wahrhaftige: Du hast dich an mein Gebot gehalten, standhaft zu bleiben: daher werde ich auch zu dir halten und dich bewahren vor der Stunde der Versuchung, die über die ganze Erde kommen soll, um die Bewohner der Erde auf die Probe zu stellen. Ich komme bald. Halte fest, was du hast, damit kein anderer deinen Kranz bekommt.",
+            "resp1": "Ich will dich loben, du Gott meines Heiles,",
+            "resp2": "du hast mich vom Tod errettet.",
+            "resp3": "In deiner großen Huld hast du mich befreit aus der Hand der Feinde.",
+            "antev": "Der Herr hat Großes an ihm getan und ihm das ewige Leben geschenkt, das denen verheißen ist, die Gott lieben."
+          },
+          "major": {
+            "oration": "Allmächtiger und barmherziger Gott, mit deiner Hilfe hat der heilige Valentin die Qualen des Martyriums ausgehalten. Hilf uns, dich mit ungeteiltem Herzen zu suchen und so alle Krankheit und Last zu ertragen.^ORV"
+          }
+        }
+      },
+      "1": {
+        "oblig": {
+          "major": {
+            "oration": "Allmächtiger Gott, du hast der seligen Katharina Kasper die Größe eines armen und verborgenen Lebens in deinem Dienst gezeigt und ihre Gemeinschaft zu einer Zufluchtsstätte der Kinder, der Armen und der Kranken gemacht; höre auf ihre Fürsprache und gib, daß auch wir deinen Willen über alles stellen und aus der Kraft des Glaubens Werke der Liebe tun.^ORV"
+          },
+          "Lesehore": {
+            "patr_autor": "Maria Katharina Kasper († 1898)",
+            "patr_werk": "Aus ihren Briefen.",
+            "patr_text": "Die heilige Fastenzeit hat schon ihren Anfang genommen. Welche Gnadenzeit für uns. Benutzen wir diese heilige Zeit gut, machen wir uns der Gnaden recht würdig, indem wir treu dem Herzen Jesu dienen. Wir wollen nicht stehen bleiben beim Betrachten des Leidens Jesu, nein, wir wollen das Beispiel Jesu tatkräftig nachahmen und das Kreuz täglich auf uns nehmen und unserem göttlichen Heiland nachfolgen.^pDie jetzigen Zeiten sind ja besonders geeignet dazu. Wirken wir allezeit treu mit der Gnade mit; die der Herr besonders liebte, führte er in die Kreuzesschule.^pWir wollen ein gläubiges Leben führen in Gott. Wir dürfen uns nicht leiten lassen durch das natürliche Gefühl, durch unsere verkehrten Neigungen, sondern durch die Vernunft und nach der Lehre der Kirche. Wir müssen einen tiefen, lebendigen Glauben in uns tragen.^pDazu muß uns ein großes und festes Vertrauen auf Gott beseelen, wodurch wir alles von Gott hoffen und in allem auf den Herrn vertrauen. Die inbrünstige Liebe Gottes muß uns beseelen.^pDazu müssen wir das Kreuz tragen, wozu wir täglich Gelegenheit haben. Schlagen wir ja diese Kreuzesübung nicht gering an. Unser göttlicher Heiland hat es getragen für uns sein ganzes Leben, von der Krippe an bis auf Golgotha, wo er am Kreuze für uns gestorben ist. Diese Kreuzesliebe ahmen wir nach! Sein Leben war aus Gott, und so erfüllte er nur in allem den heiligen Willen Gottes und besann sich keinen Augenblick, etwas anderes zu wollen noch zu tun. Unser Leben und Wirken muß ebenfalls ein Gnadenleben, ein Tugendleben sein, welches wir beständig schöpfen sollen aus Jesus. Das Herz Jesu soll uns beleben, beseelen und beglücken. Täglich müssen wir eifrig im Gebet den lieben Gott bitten, um dieses Gnadenleben zu führen.^pWir leben auf dieser Welt in der streitenden Kirche. Alle Tugenden müssen unter Mühen und Anstrengungen geübt werden, lehrt schon der Katechismus. Jedoch ist es ein großer Unterschied, wie man die Mühen, Beschwerden, Prüfungen, Schwächen und Gebrechen körperlicher und geistiger Art, alles, was uns begegnet, annimmt und trägt. Nehmen wir sie im Glauben als vom lieben Gott geschickt oder zugelassen an, tragen und dulden wir sie aus Liebe zu Gott und üben die entgegengesetzten Tugenden wieder im Glauben und aus dem Glauben, so wird dies Opferleben süß; denn es läutert unsere Seelen und führt uns Gott näher. Es°bringt Ruhe, Frieden und Trost in unsere Seelen. Anders aber ist es mit dem Opferleben, wenn man alles schwere Kreuz, Leiden, körperlich oder geistig, innerlich oder äußerlich, nur immer betrachtet nach seinem Gefühl und menschlichen Verstand, als von den Menschen verursacht: so sucht man nur zu tragen mit seinen menschlichen Kräften und menschlichem Geist und nach Neigung und Gefühl, und so werden die Opfer zu Essig, also sauer und bitter, machen unzufrieden und verwirrt. Dieses Opferleben führt von Gott ab.^pJe älter wir werden, desto mehr Mut und Vertrauen müssen wir haben, für Gott leben und wirken zu wollen. Die Liebe ermüdet nicht und ist in und mit uns wirksam, auch in kranken und unseren alten Tagen; denn so lange wir leben, können wir das Gute üben. Möge der rechte Eifer, der von Gott kommt, uns verzehren. Der Herr ist stark in den Schwachen.",
+            "patr_resp1": "Ich war hungrig, und ihr habt mir zu essen gegeben; ich war durstig, und ihr habt mir zu trinken gegeben; ich war fremd und obdachlos und ihr habt mich aufgenommen.",
+            "patr_resp2": "Amen, ich sage euch: Was ihr für einen meiner geringsten Brüder getan habt, das habt ihr mir getan.",
+            "patr_resp3": "Wer sich des Armen erbarmt, der liebt den Herrn."
+          },
+          "Laudes": {
+            "button": "Hl. Maria Katharina Kasper"
+          }
+        }
+      }
+    },
+    "4": {
+      "23": {
+        "oblig": {
+          "each": {
+            "comm_1": "MärtSg",
+            "oration": "Starker Gott, am Gedenktag des heiligen Georg preisen wir deine Macht. Auf seine Fürsprache hin stehe uns in jeder Not bei. Hilf uns, deinem Sohn im Leiden nachzufolgen und in der Kraft des Kreuzes das Böse zu besiegen.^ORV"
+          },
+          "ErsteV": {
+            "button": "1. Vesper zum Hochfest des hl. Georg",
+            "farbe": "r",
+            "hymn_1": 8423.4,
+            "ant1": "Heiliger Georg, du Zeuge für Christus, lass uns mit dir Gott loben und preisen.^HALLo",
+            "ant2": "Wer sich zu mir vor den Menschen bekennt, zu dem werde ich mich auch vor meinem Vater bekennen.^HALLo",
+            "ant3": "Der heilige Georg ist für Christus gestorben, nun lebt er in Ewigkeit.^HALLo",
+            "les_buch": "2°Tim",
+            "les_stelle": "2,8-10",
+            "les_text": "Denk daran, dass Jesus Christus, der Nachkomme Davids, von den Toten auferstanden ist; so lautet mein Evangelium, für das ich zu leiden habe und sogar wie ein Verbrecher gefesselt bin; aber das Wort Gottes ist nicht gefesselt. Das alles erdulde ich um der Auserwählten willen, damit auch sie das Heil in Christus Jesus und die ewige Herrlichkeit erlangen.",
+            "resp1": "Ihr Heiligen freut euch im Herrn.",
+            "resp2": "Halleluja,°halleluja.",
+            "resp3": "Gott hat sich euch zum Erbe erwählt.",
+            "antev": "Auf festen Fels gegründet, kämpfte Georg bis zum Tod für den Glauben an Christus. Nun liegt der Kranz der Gerechtigkeit für ihn bereit.^HALLo",
+            "bitten_e": "Lasst uns beten zu unserem Herrn Jesus Christus, er ist der wahre Weinstock und erfüllt alle mit Leben, die mit ihm verbunden bleiben.",
+            "bitten_r": "Auf die Fürsprache des heiligen Georg erhöre uns.",
+            "bitten": "Erneuere das religiöse Leben in unserem Bistum^qund lass das Wirken seiner Amtsträger Frucht bringen.^pFühre zurück, die sich von Deiner Kirche getrennt haben^qund lass alle Glieder der Kirche die Früchte des Geistes: Liebe, Freude und Geduld unter den Menschen verbreiten.^pSei mit Deinem Heiligen Geist bei den politischen Gesprächen und Begegnungen,^qdamit sie Frieden und Gerechtigkeit wirken.^pHilf allen, die in Zweifel geraten, vom Unglück heimgesucht und von Krankheit gezeichnet sind,^qdamit sie die Verbindung zu Dir, dem Weinstock, nicht aufgeben.^pErbarme dich der verstorbenen Bischöfe, Priester und Diakone unseres Bistums^qund nimm sie in deine ewige Liebe auf."
+          },
+          "Invitatorium": {
+            "ant0": "Kommt, lasst uns den Herrn anbeten und am Hochfest des heiligen Georg ihn preisen.^HALLo"
+          },
+          "Lesehore": {
+            "hymn_1": 8423.1,
+            "ant1": "Um meines Namens willen werden alle euch hassen. Wer aber standhaft bleibt bis zum Ende, der wird gerettet.^HALLo",
+            "ant2": "Wer rechtschaffen lebt, darf Gottes Angesicht schauen.^HALLo",
+            "ant3": "Ich ruf’ dich an, Herr Gott, erhöre mich.^HALLo",
+            "versikel0": "Voll Vertrauen schritt Georg zum Kampf.^HALLo",
+            "versikel1": "Des Heiligen Geistes Waffenrüstung zog er an.^HALLo",
+            "les_buch": "Aus dem zweiten Timotheusbrief.",
+            "les_stelle": "2,1-15",
+            "les_text": "Du, mein Sohn, sei stark in der Gnade, die dir in Christus Jesus geschenkt ist. Was du vor vielen Zeugen von mir gehört hast, das vertrau zuverlässigen Menschen an, die fähig sind, auch andere zu lehren.^pLeide mit mir als guter Soldat Christi Jesu. Keiner, der in den Krieg zieht, lässt sich in Alltagsgeschäfte verwickeln, denn er will, dass sein Heerführer mit ihm zufrieden ist. Und wer an einem Wettkampf teilnimmt, erhält den Siegeskranz nur, wenn er nach den Regeln kämpft. Der Bauer, der die ganze Arbeit tut, soll als erster seinen Teil von der Ernte erhalten.^pÜberleg dir, was ich sage. Dann wird der Herr dir in allem das rechte Verständnis geben.^pDenk daran, dass Jesus Christus, der Nachkomme Davids, von den Toten auferstanden ist; so lautet mein Evangelium, für das ich zu leiden habe und sogar wie ein Verbrecher gefesselt bin; aber das Wort Gottes ist nicht gefesselt. Das alles erdulde ich um der Auserwählten willen, damit auch sie das Heil in Christus Jesus und die ewige Herrlichkeit erlangen.^pDas Wort ist glaubwürdig: Wenn wir mit Christus gestorben sind, werden wir auch mit ihm leben; wenn wir standhaft bleiben, werden wir auch mit ihm herrschen; wenn wir ihn verleugnen, wird auch er uns verleugnen. Wenn wir untreu sind, bleibt er doch treu, denn er kann sich selbst nicht verleugnen.^pRuf ihnen das ins Gedächtnis und beschwöre sie bei Gott, sich nicht um Worte zu streiten; das ist unnütz und führt die Zuhörer nur ins Verderben. Bemüh dich darum, dich vor Gott zu bewähren als ein Arbeiter, der sich nicht zu schämen braucht, als ein Mann, der offen und klar die wahre Lehre vertritt.",
+            "resp1": "Bis zum Tod setze dich ein für das Recht, dann wird der Herr für dich kämpfen.",
+            "resp2": "Halleluja,°halleluja.",
+            "resp3": "Wer siegt, dem kann der zweite Tod nichts anhaben, er wird den Kranz des Lebens erhalten.",
+            "patr_text": "REF&Limburg-04-23"
+          },
+          "Laudes": {
+            "referenz": "AAA-4-23-n2",
+            "hymn_1": 9029.1,
+            "hymn_2": 8423.2,
+            "ant1": "Meine Lippen preisen dich, Herr; denn deine Huld ist besser als Leben.^HALLo",
+            "ant2": "Preist den Herrn, ihr Märtyrer des Herrn, preist ihn in Ewigkeit.^HALLo",
+            "ant3": "Wer siegt, den mache ich zu einer Säule im Tempel meines Gottes, und meinen Namen schreibe ich auf ihn.^HALLo",
+            "les_buch": "1°Joh",
+            "les_stelle": "5,3-5",
+            "les_text": "Die Liebe zu Gott besteht darin, dass wir seine Gebote halten. Seine Gebote sind nicht schwer. Denn alles, was von Gott stammt, besiegt die Welt. Und das ist der Sieg, der die Welt besiegt hat, unser Glaube. Wer sonst besiegt die Welt außer dem, der glaubt, dass Jesus der Sohn Gottes ist?",
+            "resp1": "Er°stritt bis zum Tod für das Gesetz seines Gottes und fürchtete sich nicht vor den Worten der Gottlosen;",
+            "resp2": "denn er war auf einen festen Felsen gegründet.^HALLo",
+            "resp3": "Er°hat das Leben der Welt geringgeachtet und ist zum Reich des Himmels gelangt.",
+            "antev": "Wenn man euch um des Namens Christi willen beschimpft, seid ihr seligzupreisen; denn der Geist Gottes ruht auf euch.",
+            "bitten_e": "Gepriesen sei Jesus Christus, der den heiligen Georg durch das Martyrium ausgezeichnet hat:",
+            "bitten_r": "Erhöre uns, Christus.",
+            "bitten": "Deine Märtyrer haben freiwillig den Tod auf sich genommen:^qschenke uns die Freiheit von aller Versklavung und die Bereitschaft zum Zeugnis.^pDeine Märtyrer haben den Glauben bekannt bis in den Tod:^qhilf uns in allen Anfechtungen des Glaubens.^pDeine Märtyrer haben ihr Kreuz auf sich genommen und sind dir nachgefolgt:^qgib uns Kraft in den Stunden der Entscheidung.^pDeine Märtyrer haben ihre Hoffnung allein auf dich gesetzt:^qlass nicht zu, dass wir den Verführungen der Welt erliegen."
+          },
+          "Terz": {
+            "hymn_1": 8423.2,
+            "hymn_2": 8423.4,
+            "ant0": "Gott verlieh ihm den Siegespreis, und Georg erkannte, dass Gottes Weisheit mächtiger ist als alles andere.^HALLo",
+            "les_buch": "Offb",
+            "les_stelle": "2,10-11",
+            "les_text": "Fürchte dich nicht vor dem, was du noch erleiden musst: Der Teufel wird einige von euch ins Gefängnis werfen, um euch auf die Probe zu stellen, und ihr werdet in Bedrängnis sein, zehn Tage lang. Sei treu bis in den Tod; dann werde ich dir den Kranz des Lebens geben. Wer Ohren hat, der höre, was der Geist den Gemeinden sagt: Wer siegt, dem kann der zweite Tod nichts anhaben.",
+            "resp0": "Voll Vertrauen schritt Georg zum Kampf.^HALLo",
+            "resp1": "Des Heiligen Geistes Waffenrüstung zog er an.^HALLo"
+          },
+          "Sext": {
+            "hymn_1": 8423.2,
+            "hymn_2": 8423.4,
+            "ant0": "Tapfer beugte Georg sein Haupt, und so verdiente er sich um Christi willen die Krone des Martyriums.^HALLo",
+            "les_buch": "2°Tim",
+            "les_stelle": "2,10-11",
+            "les_text": "Das alles erdulde ich um der Auserwählten willen, damit auch sie das Heil in Christus Jesus und die ewige Herrlichkeit erlangen. Das Wort ist glaubwürdig: Wenn wir mit Christus gestorben sind, werden wir auch mit ihm leben.",
+            "resp0": "Ewiges Licht wird deinen Heiligen leuchten, Herr.^HALLo",
+            "resp1": "Und unvergängliches Leben.^HALLo"
+          },
+          "Non": {
+            "hymn_1": 8423.2,
+            "hymn_2": 8423.4,
+            "ant0": "Unter dem Schutz des hl. Georg wollen wir bleiben und seiner Fürbitte uns erfreuen.^HALLo",
+            "les_buch": "2°Tim",
+            "les_stelle": "2,12-13",
+            "les_text": "Wenn wir standhaft bleiben, werden wir auch mit ihm herrschen; wenn wir ihn verleugnen, wird auch er uns verleugnen. Wenn wir untreu sind, bleibt er doch treu, denn er kann sich selbst nicht verleugnen.",
+            "resp0": "Kostbar ist in den Augen des Herrn.^HALLo",
+            "resp1": "Der Tod seiner Heiligen.^HALLo"
+          },
+          "Vesper": {
+            "hymn_1": 8423.4,
+            "ant1": "Heiliger Georg, du Zeuge für Christus, lass uns mit dir Gott loben und preisen.^HALLo",
+            "ant2": "Wer sich zu mir vor den Menschen bekennt, zu dem werde ich mich auch vor meinem Vater bekennen.^HALLo",
+            "ant3": "Der heilige Georg ist für Christus gestorben, nun lebt er in Ewigkeit.^HALLo",
+            "les_buch": "Offb",
+            "les_stelle": "7,14b-17",
+            "les_text": "Das sind die, die aus der großen Bedrängnis kommen; sie haben ihre Gewänder gewaschen und im Blut des Lammes weiß gemacht. Deshalb stehen sie vor dem Thron Gottes und dienen ihm bei Tag und Nacht in seinem Tempel; und der, der auf dem Thron sitzt, wird sein Zelt über ihnen aufschlagen. Sie werden keinen Hunger und keinen Durst mehr leiden, und weder Sonnenglut noch irgendeine sengende Hitze wird auf ihnen lasten. Denn das Lamm in der Mitte vor dem Thron wird sie weiden und zu den Quellen führen, aus denen das Wasser des Lebens strömt, und Gott wird alle Tränen von ihren Augen abwischen.",
+            "resp1": "Ihr Heiligen freut euch im Herrn.",
+            "resp2": "Halleluja,°halleluja.",
+            "resp3": "Gott hat sich euch zum Erbe erwählt.",
+            "antev": "Wer in mir bleibt und in wem ich bleibe, der bringt reiche Frucht; denn ohne mich könnt ihr nichts vollbringen.^HALLo",
+            "bitten_e": "Lasst uns beten zu unserem Herrn Jesus Christus, er ist der wahre Weinstock und erfüllt alle mit Leben, die mit ihm verbunden bleiben.",
+            "bitten_r": "Auf die Fürsprache des heiligen Georg erhöre uns.",
+            "bitten": "Erneuere das religiöse Leben in unserem Bistum^qund lass das Wirken seiner Amtsträger Frucht bringen.^pFühre zurück, die sich von Deiner Kirche getrennt haben^qund lass alle Glieder der Kirche die Früchte des Geistes: Liebe, Freude und Geduld unter den Menschen verbreiten.^pSei mit Deinem Heiligen Geist bei den politischen Gesprächen und Begegnungen,^qdamit sie Frieden und Gerechtigkeit wirken.^pHilf allen, die in Zweifel geraten, vom Unglück heimgesucht und von Krankheit gezeichnet sind,^qdamit sie die Verbindung zu Dir, dem Weinstock, nicht aufgeben.^pErbarme dich der verstorbenen Bischöfe, Priester und Diakone unseres Bistums^qund nimm sie in deine ewige Liebe auf."
+          }
+        }
+      }
+    },
+    "5": {
+      "15": {
+        "d1": {
+          "Invitatorium": {
+            "ant0": "Lasst uns Gott loben am Gedenktag des heiligen Rupert!"
+          },
+          "Laudes": {
+            "les_buch": "Eph",
+            "les_stelle": "1,3-4",
+            "les_text": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus: Er°hat uns mit allem Segen seines Geistes gesegnet durch unsere Gemeinschaft mit Christus im Himmel. Denn in ihm hat er uns erwählt vor der Erschaffung der Welt, damit wir heilig und untadelig leben vor Gott.",
+            "les_text_neu": "",
+            "resp1": "Alles, was aus Gott geboren ist, besiegt die Welt.",
+            "resp2": "Halleluja,°halleluja.",
+            "resp3": "Wer sonst besiegt die Welt außer dem, der glaubt, dass Jesus der Sohn Gottes ist?",
+            "referenz": "Trier-5-15-d1",
+            "button": "Hl. Rupert von Bingen",
+            "antev": "Niemand soll dich wegen deiner Jugend geringschätzen; sei den Gläubigen ein Vorbild in deinen Worten, im Leben, in der Liebe und im Glauben und lenke ihre Schritte auf den Weg des Friedens.^HALLo",
+            "hymn_1": 8515.1
+          },
+          "Vesper": {
+            "les_buch": "Weish",
+            "les_stelle": "4,13-16",
+            "les_text": "Früh vollendet, hat der Gerechte doch ein volles Leben gehabt; da seine Seele dem Herrn gefiel, enteilte sie aus der Mitte des Bösen. Die Leute sahen es, ohne es zu verstehen; sie nahmen es sich nicht zu Herzen, dass Gnade und Erbarmen seinen Auserwählten zuteil wird, Belohnung seinen Heiligen. Der Gerechte, der entschlafen ist, verurteilt die Frevler, die noch leben, die früh vollendete Jugend das hohe Alter des Ungerechten.",
+            "les_text_neu": "",
+            "resp1": "Ich betete, und es ward mir Weisheit gegeben.",
+            "resp2": "Halleluja,°halleluja.",
+            "resp3": "Ich zog sie Zepter und Kronen vor und achtete Reichtum für nichts.",
+            "antev": "Wir verehren dich, heiliger Rupert, und preisen den mächtigen Gott, der Großes an dir getan und dich zur Heiligkeit geführt hat.^HALLo",
+            "hymn_1": 8515.1
+          },
+          "Lesehore": {
+            "patr_text": "REF&Limburg-05-15",
+            "hymn_1": 1199.0
+          }
+        }
+      }
+    },
+    "6": {
+      "19": {
+        "d1": {
+          "Invitatorium": {
+            "ant0": "Lasst uns Gott loben am Gedenktag der heiligen Elisabeth!"
+          },
+          "Lesehore": {
+            "les_buch": "Aus dem Brief an die Philipper.",
+            "les_stelle": "3,7-4,1.4-9",
+            "les_text": "^hFreut euch im Herrn zu jeder Zeit^pWas mir ein Gewinn war, das habe ich um Christi Willen als Verlust erkannt. Ja noch mehr: ich sehe alles als Verlust an, weil die Erkenntnis Christi Jesu, meines Herrn, alles übertrifft. Seinetwegen habe ich alles aufgegeben und halte es für Unrat, um Christus zu gewinnen und in ihm zu sein.^pNicht meine eigene Gerechtigkeit suche ich, die aus dem Gesetz hervorgeht, sondern jene, die durch den Glauben an Christus kommt, die Gerechtigkeit, die Gott aufgrund des Glaubens schenkt.^pChristus will ich erkennen und die Macht seiner Auferstehung und die Gemeinschaft mit seinen Leiden; sein Tod soll mich prägen. So hoffe ich, auch zur Auferstehung von den Toten zu gelangen.^pNicht dass ich es schon erreicht hätte oder dass ich schon vollendet wäre. Aber ich strebe danach, es zu ergreifen, weil auch ich von Christus Jesus ergriffen worden bin.^pBrüder, ich bilde mir nicht ein, dass ich es schon ergriffen hätte. Eines aber tue ich: Ich vergesse, was hinter mir liegt, und strecke mich nach dem aus, was vor mir ist. Das Ziel vor Augen, jage ich nach dem Siegespreis: der himmlischen Berufung, die Gott uns in Christus Jesus schenkt.^pDas wollen wir bedenken, wir Vollkommenen. Und wenn ihr anders über etwas denkt, wird Gott euch auch das offenbaren. Nur müssen wir festhalten, was wir erreicht haben.^pAhmt auch ihr mich nach, Brüder, und achtet auf jene, die nach dem Vorbild leben, das ihr an uns habt. Denn viele – von denen ich oft zu euch gesprochen habe, doch jetzt unter Tränen spreche – leben als Feinde des Kreuzes Christi. Ihr Ende ist das Verderben, ihr Gott der Bauch; ihr Ruhm besteht in ihrer Schande; Irdisches haben sie im Sinn.^pUnsere Heimat aber ist im Himmel. Von dorther erwarten wir auch Jesus Christus, den Herrn, als Retter, der unseren armseligen Leib verwandeln wird in die Gestalt seines verherrlichten Leibes, in der Kraft, mit der er sich alles unterwerfen kann.^pDarum, meine geliebten Brüder, nach denen ich mich sehne, meine Freude und mein Ehrenkranz, steht fest in der Gemeinschaft mit dem Herrn, liebe Brüder.^pFreut euch im Herrn zu jeder Zeit! Noch einmal sage ich: Freut euch! Eure Güte werde allen Menschen bekannt. Der Herr ist nahe. Sorgt euch um nichts, sondern bringt in jeder Lage betend und flehend eure Bitten mit Dank vor Gott! Und der Friede Gottes, der alles Verstehen übersteigt, wird eure Herzen und eure Gedanken in der Gemeinschaft mit Christus Jesus bewahren.^pSchließlich, Brüder: Was immer wahrhaft, edel, recht, was lauter, liebenswert, ansprechend ist, was Tugend heißt und lobenswert ist, darauf seid bedacht! Was ihr gelernt und angenommen, gehört und an mir gesehen habt, das tut! Und der Gott des Friedens wird mit euch sein.",
+            "les_text_neu": "",
+            "resp1": "Die Welt und alle ihre Schönheit habe ich geringgeachtet aus Liebe zu Christus.",
+            "resp2": "Ihn habe ich gefunden, ihn liebe ich, an ihn habe ich geglaubt und mich ihm geweiht.",
+            "resp3": "Mein Herz fließt über von froher Kunde, ich weihe mein Lied dem König.",
+            "patr_autor": "Marianna Schrader OSB",
+            "patr_werk": "Aus dem Leben der hl. Elisabeth.",
+            "patr_text": "^hAuserwähltes Werkzeug Gottes^pZu den außergewöhnlich religiösen Menschen im Umkreis unserer Heimat gehört Elisabeth von Schönau. 1129 wurde sie geboren. Ihr Geburtsort und Familienname sind unbekannt geblieben. Doch lassen ihre verwandtschaftlichen Beziehungen erkennen, dass sie einem angesehenen Adelsgeschlecht entstammte.^pMit 12 Jahren wird sie, der Sitte ihrer Zeit entsprechend, von den Eltern dem noch jungen Kloster Schönau bei Nastätten{1#@einst Diözese Trier, heute Diözese Limburg} zur Erziehung übergeben. In dieses Kloster trat sie dann selbst 1147 mit 18 Jahren ein.^pNichts deutete darauf hin, dass der jungen, immer etwas kränkelnden Nonne außergewöhnliche Erlebnisse bevorstehen sollten. Es°ist bekannt, wie besonders ernst sie die übliche Askese des klösterlichen Lebens nahm, und dass ihre ältere mütterliche Freundin Hildegard von Bingen sie vor Übermaß warnte.^pDa Elisabeth eine ausgeprägte religiöse Natur besaß, fühlte sie sich, durchdrungen vom Bußgeist, verpflichtet, Gott mit harten Werken der Buße und Abtötung für die Sünden ihrer Zeit Sühne zu leisten. Aber ihr zarter, kränklicher Körper war diesen Kasteiungen nicht gewachsen.^pElisabeth war 23 Jahre alt, als sie nach einer schweren Krise die ersten Visionen hatte. In der Folgezeit wurden sie immer häufiger und erstreckten sich über 13 Jahre bis zu ihrem Tode. Ihre theologischen Visionen waren es, die ihren Ruf weithin verbreiteten. Viele Ratsuchenden haben sich mit ihren Problemen schriftlich an sie gewandt oder sind persönlich nach Schönau gekommen, um durch sie Hilfe und Auskunft zu erhalten.^pElisabeth hatte eine große Liebe zur Kirche. Im Bewusstsein ihrer besonderen Sendung richtete sie deshalb scharfe Mahnungen an Zeitgenossen, an Klerus und Volk.^pTrotz ihrer schwachen Gesundheit und häufigen Leiden wählte sie das Kloster 1157 zur Meisterin, ein Amt, das sie acht Jahre verwaltet.^pSie stirbt, erst 36 Jahre alt, am 18. Juni 1165. Ihre letzte Ruhestätte fand Elisabeth neben dem Hochaltar in der Abteikirche. Später wurden ihre sterblichen Überreste in eine eigens erbaute Elisabeth-Kapelle umgebettet.^pEine Plünderung durch schwedische Truppen zerstörte 1631 das Grab Elisabeths und zerstreute ihre Gebeine. Nur die Schädeldecke blieb erhalten und wird noch heute in der Kirche in einem neugotischen Reliquiar aus der Zeit der Jahrhundertwende zur Verehrung ausgesetzt. Diese Reliquie ist das letzte sichtbare Unterpfand, das von der Wirkungsstätte der Seherin, dem ehemaligen Benediktinerinnenkloster, und seiner einst hochberühmten Kirche erhalten blieb.^pDennoch ist Elisabeth nicht ganz vergessen, und das Zurücktreten in der allgemeinen Beachtung schmälert keineswegs ihre Bedeutung, die sie in ihrem Jahrhundert und für die Mitlebenden hatte.^pElisabeths Absicht war, den Ratsuchenden zu helfen, indem sie ihren Glauben auf den rechten Weg führen wollte. Dabei fühlte sie sich als auserwähltes Werkzeug Gottes, durch das er seinen Willen offenbarte.^pVon Schönau ausgehend setzte ihre kultische Verehrung ein, obwohl Elisabeth nie offiziell heiliggesprochen wurde. Dennoch hat das Martyrologium Romanum, das amtliche Verzeichnis der kirchlich anerkannten Heiligen, Elisabeth in der 1584 neu erarbeiteten Fassung als Heilige verzeichnet. Der Limburger Bischof Peter Josef Blum veranlasste die Aufnahme der Seherin in das Proprium Limburgense.",
+            "patr_resp1": "Seid einander in Liebe verbunden, in Demut schätze einer den anderen höher ein als sich selbst.",
+            "patr_resp2": "Jeder achte nicht nur auf das eigene Wohl, sondern auch auf das der anderen.",
+            "patr_resp3": "Nehmet euch der Schwachen an, seid geduldig mit allen; bemüht euch immer, einander und allen Gutes zu tun.",
+            "hymn_1": 8619.1
+          },
+          "major": {
+            "comm_1": "Frau_Ord",
+            "comm_2": "Frau",
+            "oration": "Gütiger Gott, mit deiner Hilfe ist die heilige Elisabeth Christus in seiner Armut und Demut nachgefolgt. Hilf uns, dass auch wir unserer Berufung treu bleiben und die Vollendung erreichen, zu der uns dein Sohn den Weg gezeigt hat,^ORR"
+          },
+          "Laudes": {
+            "button": "Hl. Elisabeth von Schönau",
+            "genitiv": "der heiligen Elisabeth",
+            "genitiv_lat": "sanctæ Elisabéthæ",
+            "hymn_1": 8619.2
+          },
+          "Vesper": {
+            "antev": "Der Herr hat sie zu seiner Braut erwählt auf ewig, in Treue und Erbarmen.",
+            "hymn_1": 8619.1
+          }
+        }
+      }
+    },
+    "7": {
+      "6": {
+        "d1": {
+          "Invitatorium": {
+            "ant0": "Lasst uns Gott loben am Gedenktag des heiligen Goar!"
+          },
+          "Lesehore": {
+            "versikel0": "Der Herr führte den Gerechten auf geraden Wegen.",
+            "versikel1": "Und ließ in schauen das Gottesreich.",
+            "les_buch": "Aus dem ersten Brief an die Korinther.",
+            "les_stelle": "12,31b-13,13",
+            "les_text": "^hDas Hohelied der Liebe^pIch zeige euch jetzt noch einen anderen Weg, einen, der alles übersteigt:^pWenn ich in den Sprachen der Menschen und Engel redete,^lhätte aber die Liebe nicht,^lwäre ich dröhnendes Erz oder eine lärmende Pauke.^pUnd wenn ich prophetisch reden könnte^lund alle Geheimnisse wüsste^lund alle Erkenntnis hätte;^lwenn ich alle Glaubenskraft besäße^lund Berge damit versetzen könnte,^lhätte aber die Liebe nicht,^lwäre ich nichts.^pUnd wenn ich meine ganze Habe verschenkte^lund wenn ich meinen Leib dem Feuer übergäbe,^lhätte aber die Liebe nicht,^lnützte es mir nichts.^pDie Liebe ist langmütig,^ldie Liebe ist gütig.^lSie ereifert sich nicht,^lsie prahlt nicht,^lsie bläht sich nicht auf.^lSie handelt nicht ungehörig,^lsucht nicht ihren Vorteil,^llässt sich nicht zum Zorn reizen,^lträgt das Böse nicht nach.^lSie freut sich nicht über das Unrecht,^lsondern freut sich an der Wahrheit.^lSie erträgt alles,^lglaubt alles,^lhofft alles,^lhält allem stand.^lDie Liebe hört niemals auf.^pProphetisches Reden hat ein Ende,^lZungenrede verstummt,^lErkenntnis vergeht.^lDenn Stückwerk ist unser Erkennen,^lStückwerk unser prophetisches Reden;^lwenn aber das Vollendete kommt,^lvergeht alles Stückwerk.^pAls ich ein Kind war,^lredete ich wie ein Kind,^ldachte wie ein Kind^lund urteilte wie ein Kind.^lAls ich ein Mann wurde,^llegte ich ab, was Kind an mir war.^pJetzt schauen wir in einen Spiegel^lund sehen nur rätselhafte Umrisse,^ldann aber schauen wir von Angesicht zu Angesicht.^lJetzt erkenne ich unvollkommen,^ldann aber werde ich durch und durch erkennen,^lso wie ich auch durch und durch erkannt worden bin.^pFür jetzt bleiben Glaube, Hoffnung, Liebe,^ldiese drei;^ldoch am größten unter ihnen ist die Liebe.",
+            "resp1": "Wir haben die Liebe, die Gott zu uns hat, erkannt und gläubig angenommen.",
+            "resp2": "Wer in der Liebe bleibt, bleibt in Gott, und Gott bleibt in ihm.",
+            "resp3": "Wir wollen einander lieben; denn die Liebe ist aus Gott.",
+            "patr_autor": "LEER",
+            "patr_werk": "Nach der legendären Vita des°heiligen°Goar.",
+            "patr_text": "^hHerbergsvater der Müden und Hungrigen^pDie Gastlichkeit wurde dem Herbergsvater am Rhein Anlass einer Verleumdung beim Bischof von Trier. Goar führe ein ungeistliches Leben, sei unmäßig im Essen und Trinken.^pZwei Priester, die behaupteten, viel Böses von Goar zu wissen, schickte der Bischof zum Einsiedler, um die Anklage zu prüfen und Goar mit nach Trier zu bringen. Dort sollte er sich vor dem Bischof verantworten.^pWie all seinen Besuchern, setzte Goar auch den Abgesandten des Bischofs ein reichliches Mahl und Wein vor. Die beiden Priester lehnten jedoch die guten Gaben Gottes ab und empfahlen Goar Beherrschung und Maß im Essen und Trinken, die einem Priester besser anstünden als Schwelgerei. Goar antwortete, was ihnen aus Liebe angeboten würde, könnten sie unbedenklich auch mit Liebe annehmen.^pDie beiden Priester forderten dann Goar auf, unverzüglich mit ihnen nach Trier zum Bischof zu reisen. Die Reise nach Trier war ein mühseliger Weg, der über Berg und Tal führte. Während seine Begleiter bald erschöpft waren von Hitze, Hunger und Durst, schritt Goar weiter. Er°hatte reichlichen Mundvorrat eingepackt.^pAls er nun sah, dass die beiden Priester vor Erschöpfung fast von ihren Pferden fielen, bot er ihnen eine Stärkung an. Diesmal widerstanden sie nicht.^pUnterwegs betete Goar, bis sie in Trier angelangt waren. Er°begab sich sofort in eine Kirche, und die Priester suchten den Bischof auf. Der wunderte sich nun, dass statt der Gegner des Goar Bewunderer des Heiligen vor ihm standen.^pGoar konnte sich auch durch Wunder vor dem Bischof rechtfertigen. So wird erzählt, dass er im Audienzsaal des Bischofs seinen Habit an einen durchs Fenster einfallenden Sonnenstrahl aufgehängt habe.^pAn den Rhein zurückgekehrt, bat er den fränkischen König Sigisbert, ihm vor seinem Tod die Priester Agrippinus und Eusebius zu schicken. Drei Jahre darauf starb Goar in Gegenwart der beiden Priester in seiner Zelle am Rhein und wurde am Wocherbach begraben.",
+            "hymn_1": 1199.0
+          },
+          "major": {
+            "comm_2": "x"
+          },
+          "Laudes": {
+            "referenz": "Trier-7-6-d1",
+            "button": "Hl. Goar",
+            "antev": "Wohlan, du guter und getreuer Knecht. Weil du über weniges treu gewesen, will ich dich über vieles setzen; geh ein in die Freude deines Herrn."
+          },
+          "Vesper": {
+            "antev": "Dieser Mann hat die Welt und das Irdische verachtet; er hat triumphiert über sie und durch Wort und Tat sich Schätze gesammelt für den Himmel."
+          }
+        }
+      }
+    },
+    "8": {
+      "11": {
+        "oblig": {
+          "ErsteV": {
+            "hymn_1": 8811.2,
+            "hymn_2": 8811.3
+          },
+          "Vesper": {
+            "hymn_1": 8811.2,
+            "hymn_2": 8811.3
+          },
+          "each": {
+            "comm_1": "Kirchw",
+            "oration": "^RUBRIm Limburger Dom:^0RUBR^lGroßer und heiliger Gott, jedes Jahr feiern wir den Weihetag dieses heiligen Hauses. Höre auf die Bitten deines Volkes. Hilf uns, dass wir an diesem Ort in rechter Gesinnung den heiligen Dienst vollziehen und den Reichtum der Erlösungsgnade empfangen.^ORV^p^RUBRIn den übrigen Kirchen:^0RUBR^lErhabener Gott, du erbaust dir aus lebendigen und erlesenen Steinen ein ewiges Haus. Mache die Kirche reich an Früchten des Geistes, den du ihr geschenkt hast, und lass alle Gläubigen in der Gnade wachsen, bis das Volk, das dir gehört, im himmlischen Jerusalem vollendet wird.^ORV^ODERAllmächtiger Gott, du hast gewollt, dass dein Volk Kirche heiße, denn wir sind das Haus, in dem deine Herrlichkeit wohnt. Gib, dass die Gläubigen, die sich in deinem Namen versammeln, dich ehren, dich lieben und dir gehorchen damit sie unter deiner Führung das ewige Erbe erlangen.^ORV",
+            "oration_lat": "^RUBRIn Ecclesia cathedrali Limburgensi:^0RUBR^lDeus, qui nobis per síngulos annos huius sancti templi tui consecratiónis réparas diem, exáudi preces pópuli tui, et præsta, ut fiat hic tibi semper purum servítium et nobis plena redémptio.^ORlV^p^RUBRIn aliis ecclesiis:^0RUBR^lDeus, qui de vivis et eléctis lapídibus ætérnum habitáculum tuæ prǽparas maiestáti, multíplica in Ecclésia tua spíritum grátiæ, quem dedísti, ut fidélis tibi pópulus in cæléstis ædificatiónem Ierúsalem semper accréscat.^ORlV^VELDeus, qui pópulum tuum Ecclésiam vocáre dignátus es, da, ut plebs in nómine tuo congregáta te tímeat, te díligat, te sequátur et ad cæléstia promíssa, te ducénte, pervéniat.^ORlV"
+          },
+          "Lesehore": {
+            "patr_text": "Limburg-08-11",
+            "hymn_1": 8811.1
+          },
+          "Laudes": {
+            "button": "Domkirchweihfest",
+            "hymn_1": 1139.0
+          },
+          "Messe": {
+            "ms_aps_kv": "Kündet den Völkern die Herrlichkeit des Herrn!",
+            "ms_aps_text": "Singet dem HERRN ein neues Lied,^*singt dem HERRN, alle Lande,^psingt dem HERRN, preist seinen Namen!^*Verkündet sein Heil von Tag zu Tag!^KV^PErzählt bei den Nationen von seiner Herrlichkeit,^*bei allen Völkern von seinen Wundern!^pBringt dar dem HERRN, ihr Stämme der Völker,^*bringt dar dem HERRN Ehre und Macht!^KV^PBringt dar dem HERRN die Ehre seines Namens!^*Bringt Gaben und tretet ein in die Höfe seines Heiligtums!^pVerkündet bei den Nationen: Der HERR ist König!^+Fest ist der Erdkreis gegründet, er wird nicht wanken.^*Er°richtet die Völker so, wie es recht ist.",
+            "ms_ev_motto": "Ich vermache euch das Reich, wie es mein Vater mir vermacht hat",
+            "ms_ev_text": "In jener Zeit^l^EINZUGentstand unter den Aposteln ein Streit darüber,^l^EINZUGwer von ihnen wohl der Größte sei.^pDa sagte Jesus zu ihnen:^l^EINZUGDie Könige herrschen über ihre Völker^lund die Vollmacht über sie haben, lassen sich Wohltäter nennen.^lBei euch aber soll es nicht so sein,^lsondern der Größte unter euch soll werden wie der Jüngste^l^EINZUGund der Führende soll werden wie der Dienende.^lDenn wer ist größer:^lDer bei Tisch sitzt^l^EINZUGoder der bedient?^lIst es nicht der, der bei Tisch sitzt?^lIch aber bin unter euch wie der, der bedient.^pIhr aber habt in meinen Prüfungen bei mir ausgeharrt.^lDarum vermache ich euch das Reich,^l^EINZUGwie es mein Vater mir vermacht hat:^lIhr sollt in meinem Reich^l^EINZUGan meinem Tisch essen und trinken^lund ihr sollt auf Thronen sitzen^l^EINZUGund die zwölf Stämme Israels richten."
+          }
+        }
+      },
+      "18": {
+        "d1": {
+          "Invitatorium": {
+            "ant0": "Lasst uns Gott loben am Gedenktag der heiligen Helena!"
+          },
+          "Lesehore": {
+            "hymn_1": 3323.0,
+            "hymn_2": 8818.1,
+            "les_buch": "Aus dem Buch der Sprichwörter.",
+            "les_stelle": "31,10-31",
+            "les_text": "^h^pEine tüchtige Frau, wer findet sie? Sie übertrifft alle Perlen an Wert. Das Herz ihres Mannes vertraut auf sie, und es fehlt ihm nicht an Gewinn. Sie tut ihm Gutes und nichts Böses alle Tage ihres Lebens. Sie sorgt für Wolle und Flachs und schafft mit emsigen Händen. Sie gleicht den Schiffen des Kaufmanns: Aus der Ferne holt sie ihre Nahrung. Noch bei Nacht steht sie auf, um ihrem Haus Speise zu geben [und den Mägden, was ihnen zusteht]. Sie überlegt es und kauft einen Acker, vom Ertrag ihrer Hände pflanzt sie einen Weinberg. Sie gürtet ihre Hüften mit Kraft und macht ihre Arme stark. Sie spürt den Erfolg ihrer Arbeit, auch des Nachts erlischt ihre Lampe nicht. Nach dem Spinnrocken greift ihre Hand, ihre Finger fassen die Spindel. Sie öffnet ihre Hand für den Bedürftigen und reicht ihre Hände dem Armen. Ihr bangt nicht für ihr Haus vor dem Schnee; denn ihr ganzes Haus hat wollene Kleider. Sie hat sich Decken gefertigt, Leinen und Purpur sind ihr Gewand.^pIhr Mann ist in den Torhallen geachtet, wenn er zu Rat sitzt mit den Ältesten des Landes. Sie webt Tücher und verkauft sie, Gürtel liefert sie dem Händler. Kraft und Würde sind ihr Gewand, sie spottet der drohenden Zukunft. Öffnet sie ihren Mund, dann redet sie klug, und gütige Lehre ist auf ihrer Zunge.^pSie achtet auf das, was vorgeht im Haus, und isst nicht träge ihr Brot. Ihre Söhne stehen auf und preisen sie glücklich, auch ihr Mann erhebt sich und rühmt sie:^pViele Frauen erwiesen sich tüchtig, doch du übertriffst sie alle. Trügerisch ist Anmut, vergänglich die Schönheit, nur eine gottesfürchtige Frau verdient Lob. Preist sie für den Ertrag ihrer Hände, ihre Werke soll man am Stadttor loben.",
+            "resp1": "Sie gürtet ihre Hüften mit Kraft und macht ihre Arme stark.",
+            "resp2": "Ihre Lampe erlischt nicht auf ewig.",
+            "resp3": "Gott ist in ihrer Mitte, darum wird sie niemals wanken."
+          },
+          "Laudes": {
+            "les_buch": "Hebr",
+            "les_stelle": "2,9b.10",
+            "les_text": "Wir sehen Jesus um seines Todesleidens willen mit Herrlichkeit und Ehre gekrönt; es war nämlich Gottes gnädiger Wille, dass er für alle den Tod erlitt. Denn es war angemessen, dass Gott, für den und durch den das All ist und der viele Söhne zur Herrlichkeit führen wollte, den Urheber ihres Heils durch Leiden vollendete.",
+            "resp1": "Wir beten dich an, Herr Jesus Christus,",
+            "resp2": "wir preisen dein heiliges Leiden.",
+            "resp3": "Durch deinen Tod am Kreuz hast du die Welt erlöst.",
+            "referenz": "Trier-8-18-d1",
+            "button": "Hl. Helena",
+            "genitiv": "der heiligen Helena",
+            "genitiv_lat": "sanctæ Helenæ",
+            "antev": "Dein Kreuz, o Herr, verehren wir, und deine heilige Auferstehung preisen und rühmen wir: Denn siehe, durch das Holz des Kreuzes kam Freude in alle Welt.",
+            "hymn_1": 8818.2
+          },
+          "major": {
+            "comm_1": "Frau"
+          },
+          "Vesper": {
+            "antev": "Die heilige Helena hat den Ruhm irdischer Herrschaft verachtet, aber des höchsten Königs Herrschertum in der Enthüllung des Kreuzes der Welt offenbart.",
+            "hymn_1": 8818.4
+          }
+        }
+      },
+      "13": {
+        "d1": {
+          "major": {
+            "comm_1": "Jgfr",
+            "comm_2": "Jgfr_Ord"
+          },
+          "Laudes": {
+            "referenz": "Trier-8-13-d1",
+            "button": "Sel. Gertrud von Altenberg",
+            "nominativ": "Die selige Gertrud",
+            "genitiv": "der seligen Gertrud",
+            "genitiv_lat": "beátæ Gertrúdis"
+          }
+        }
+      }
+    },
+    "9": {
+      "11": {
+        "d1": {
+          "Invitatorium": {
+            "ant0": "Christus den Herrn, den Hirten der Hirten – kommt wir beten ihn an."
+          },
+          "Lesehore": {
+            "hymn_1": 8911.1,
+            "hymn_2": 2112.0,
+            "les_buch": "Aus dem ersten Thessalonicherbrief.",
+            "les_stelle": "2,1-13.19-20",
+            "les_text": "^h^pIhr wisst selbst, Brüder, dass wir nicht vergebens zu euch gekommen sind.^pWir hatten vorher in Philippi viel zu leiden und wurden misshandelt, wie ihr wisst; dennoch haben wir im Vertrauen auf unseren Gott das Evangelium Gottes trotz harter Kämpfe freimütig und furchtlos bei euch verkündet.^pDenn wir predigen nicht, um euch irrezuführen, in schmutziger Weise auszunutzen oder zu betrügen, sondern wir tun es, weil Gott uns geprüft und uns das Evangelium anvertraut hat, nicht also um den Menschen, sondern um Gott zu gefallen, der unsere Herzen prüft.^pNie haben wir mit unseren Worten schmeicheln versucht, das wisst ihr, und nie haben wir aus versteckter Habgier gehandelt, dafür ist Gott Zeuge. Wir haben auch keine Ehre bei den Menschen gesucht, weder bei euch noch bei anderen, obwohl wir als Apostel Christi unser Ansehen hätten geltend machen können.^pIm Gegenteil, wir sind euch freundlich begegnet: Wie eine Mutter für ihre Kinder sorgt, so waren wir euch zugetan und wollten euch nicht nur am Evangelium Gottes teilhaben lassen, sondern auch an unserem eigenen Leben; denn ihr wart uns sehr lieb geworden.^pIhr erinnert euch, Brüder, wie wir uns gemüht und geplagt haben. Bei Tag und Nacht haben wir gearbeitet, um keinem von euch zur Last zu fallen, und haben euch so das Evangelium Gottes verkündet. Ihr seid Zeugen, und auch Gott ist Zeuge, wie gottgefällig, gerecht und untadelig wir uns euch, den Gläubigen, gegenüber verhalten haben. Ihr wisst auch, dass wir, wie ein Vater seine Kinder, jeden einzelnen von euch ermahnt, ermutigt und beschworen haben zu leben, wie es Gottes würdig ist, der euch zu seinem Reich und zu seiner Herrlichkeit beruft.^pDarum danken wir Gott unablässig dafür, dass ihr das Wort Gottes, das ihr durch unsere Verkündigung empfangen habt, nicht als Menschenwort, sondern – was es in Wahrheit ist – als Gottes Wort angenommen habt; und jetzt ist es in euch, den Gläubigen, wirksam.^pDenn, Brüder, ihr seid den Gemeinden Gottes in Judäa gleich geworden, die sich zu Christus Jesus bekennen. Ihr habt von euren Mitbürgern das gleiche erlitten wie jene von den Juden. Diese haben sogar Jesus, den Herrn, und die Propheten getötet; auch uns haben sie verfolgt.^pSie missfallen Gott und sind Feinde aller Menschen; sie hindern uns daran, den Heiden das Evangelium zu verkünden und ihnen so das Heil zu bringen. Dadurch machen sie unablässig das Maß ihrer Sünden voll. Aber der ganze Zorn ist schon über sie gekommen.^pFür kurze Zeit, Brüder, sind wir verwaist, weil ihr uns fern seid, den Augen fern, nicht dem Herzen; deshalb haben wir uns in größter Sehnsucht umso eifriger bemüht, euch wiederzusehen. Ja, wir hatten uns fest vorgenommen, zu euch zu kommen, und das wollte ich, Paulus, schon einige Male; aber der Satan hat uns daran gehindert.^pDenn wer ist unsere Hoffnung, unsere Freude, der Kranz unseres Ruhmes vor Jesus, unserem Herrn, wenn er kommen wird? Nicht etwa auch ihr? Ja, ihr seid unsere Ehre und Freude.",
+            "resp1": "Gebt acht auf die ganze Herde, in der euch der Heilige Geist zu Bischöfen bestellt hat.",
+            "resp2": "Sorgt wie Hirten für die Kirche Gottes, die er sich durch das Blut seines eigenen Sohnes erworben hat.",
+            "resp3": "Von Verwaltern verlangt man, dass sie sich treu erweisen.",
+            "patr_text": "Limburg-09-11"
+          },
+          "Laudes": {
+            "hymn_1": 8911.1,
+            "hymn_2": 8911.2,
+            "les_buch": "Hebr",
+            "les_stelle": "2,9b.10",
+            "les_text": "Wir sehen Jesus um seines Todesleidens willen mit Herrlichkeit und Ehre gekrönt; es war nämlich Gottes gnädiger Wille, dass er für alle den Tod erlitt. Denn es war angemessen, dass Gott, für den und durch den das All ist und der viele Söhne zur Herrlichkeit führen wollte, den Urheber ihres Heils durch Leiden vollendete.",
+            "resp1": "Wir beten dich an, Herr Jesus Christus,",
+            "resp2": "wir preisen dein heiliges Leiden.",
+            "resp3": "Durch deinen Tod am Kreuz hast du die Welt erlöst.",
+            "button": "Hll. Eucharius, Valerius und Maternus",
+            "genitiv": "der Heiligen Eucharius, Valerius und Maternus",
+            "antev": "Schaut euch um, wachet und betet, denn ihr wisst nicht, wann der Herr des Hauses kommt."
+          },
+          "Vesper": {
+            "hymn_1": 8911.1,
+            "hymn_2": 8911.2,
+            "antev": "Die weise waren, werden wie der Glanz des Firmamentes leuchten; die viele in Gerechtigkeit unterwiesen, werden wie die Sterne in Ewigkeit strahlen."
+          },
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Allmächtiger Gott, du hast die heiligen Bischöfe Eucharius, Valerius und Maternus berufen, den wahren Glauben zu verkünden und für die Einheit der Kirche zu wirken. Höre auf ihre Fürsprache und gib, dass alle, die durch die eine Taufe miteinander verbunden sind, deine Heilstaten vor den Menschen bezeugen.^ORV"
+          }
+        }
+      },
+      "17": {
+        "d1": {
+          "Invitatorium": {
+            "ant0": "Lasst uns Gott loben am Gedenktag der heiligen Hildegard!"
+          }
+        }
+      }
+    },
+    "10": {
+      "13": {
+        "d1": {
+          "Invitatorium": {
+            "ant0": "Lasst uns Gott loben am Gedenktag des heiligen Lubentius!"
+          },
+          "Lesehore": {
+            "hymn_1": 8911.1,
+            "hymn_2": 9013.1,
+            "les_buch": "Aus dem ersten Petrusbrief.",
+            "les_stelle": "5,1-11",
+            "les_text": "^hHirt und Herde^pEure Ältesten ermahne ich, da ich ein Ältester bin wie sie und ein Zeuge der Leiden Christi und auch an der Herrlichkeit teilhaben soll, die sich offenbaren wird:^pSorgt als Hirten für die euch anvertraute Herde Gottes, nicht aus Zwang, sondern freiwillig, wie Gott es will; auch nicht aus Gewinnsucht, sondern aus Neigung; seid nicht Beherrscher eurer Gemeinden, sondern Vorbilder für die Herde!^pWenn dann der oberste Hirt erscheint, werdet ihr den nie verwelkenden Kranz der Herrlichkeit empfangen.^pSodann, ihr Jüngeren: ordnet euch den Ältesten unter! Alle aber begegnet einander in Demut! Denn Gott tritt den Stolzen entgegen, den Demütigen aber schenkt er seine Gnade. Beugt euch also in Demut unter die mächtige Hand Gottes, damit er euch erhöht, wenn die Zeit gekommen ist. Werft alle eure Sorge auf ihn, denn er kümmert sich um euch. Seid nüchtern und wachsam! Euer Widersacher, der Teufel, geht wie ein brüllender Löwe umher und sucht, wen er verschlingen kann.^pLeistet ihm Widerstand in der Kraft des Glaubens! Wisst, dass eure Brüder in der ganzen Welt die gleichen Leiden ertragen müssen! Der Gott aller Gnade aber, der euch in (der Gemeinschaft mit) Christus zu seiner ewigen Herrlichkeit berufen hat, wird euch, die ihr kurze Zeit leiden müsst, wiederaufrichten, stärken, kräftigen und auf festen Grund stellen. Sein ist die Macht in Ewigkeit. Amen.",
+            "resp1": "Als Diener Christi soll man uns betrachten und als Verwalter von Geheimnissen Gottes.",
+            "resp2": "Von Verwaltern verlangt man, dass sie sich treu erweisen.",
+            "resp3": "Viele Menschen rühmen sich ihrer Güte, aber wer findet einen, auf den Verlass ist?",
+            "patr_autor": "Bischof Wilhelm Kempf († 1982)",
+            "patr_werk": "Aus dem Brief „Treue°zum°Evangelium“.",
+            "patr_text": "^hDas Evangelium verkünden^pDas Evangelium ist der Kirche anvertraut zu treuer Bewahrung und zu missionarischer Weitergabe. Nach dem Willen Christi muss es in die jeweilige Zeit hinein verkündet und ausgelegt werden. Es°muss daher übersetzt und mit den Fragen, Denkweisen, Erkenntnissen und Anliegen der jeweiligen Zeit konfrontiert werden. Dabei kann und soll es zu einem immer tieferen Verständnis des Evangeliums kommen; denn das „Wort Gottes“ ist so reich, dass kein einzelner Mensch und keine Zeit seinen ganzen Reichtum ermessen und ausschöpfen kann. In den verschiedenen Situationen der Menschheitsgeschichte gilt es, die Antworten und Weisungen des Evangeliums zu suchen und zu finden.^pBei der Verkündigung des Evangeliums hat die Kirche unter dem Wirken des Heiligen Geistes in den verschiedenen Epochen ihrer Geschichte den Reichtum des Wortes Gottes in jeweils neuer Weise verbindlich ausgesagt. Schon in den Schriften des Neuen Testamentes begegnet uns das Wort Gottes in unterschiedlicher Weise und in großer Vielfalt. Diese Vielfalt geht zurück auf den Geist Gottes, der uns darin die eine und selbe Wahrheit kundtut: die Botschaft von Jesus, dem Sohn Gottes und Erlöser der Welt.^pUm den Reichtum dieser Botschaft zu entfalten und vor Substanzverlust und Entstellungen zu schützen, hat die Kirche auch letztverbindliche Aussagen geprägt. Solche Aussagen nennt man Dogmen. Evangelium und Dogmen stehen in einem inneren Zusammenhang.^pDer Inhalt des Evangeliums ist der Kirche bei ihrer Verkündigung vorgegeben. Sie kann über diesen Inhalt nicht verfügen. Zugleich aber hat sie die Frohbotschaft den Menschen in ganz verschiedenen zeitgeschichtlichen und kulturellen Situationen zu vermitteln und verständlich zu machen. Beides miteinander zu verbinden, ist keine leichte Aufgabe.^pDabei ist mit einer doppelten Gefahr zu rechnen: Entweder übersieht man, dass das Evangelium situationsbezogen verkündet werden muss, oder der Verkündiger beachtet nicht, dass er den Inhalt des Evangeliums nicht antasten darf. Die Treue zu dem gleichbleibenden und zugleich immer wieder neu darzulegenden Evangelium ist allen Gliedern der Kirche aufgetragen."
+          },
+          "Laudes": {
+            "referenz": "Trier-10-13-d1",
+            "button": "Hl. Lubentius"
+          }
+        }
+      },
+      "29": {
+        "d1": {
+          "Invitatorium": {
+            "ant0": "Lasst uns Gott loben am Gedenktag des heiligen Ferrutius!"
+          },
+          "Lesehore": {
+            "hymn_1": 9029.1,
+            "les_buch": "Aus dem zweiten Korintherbrief.",
+            "les_stelle": "4,7-5,8",
+            "les_text": "^hLeidensgemeinschaft mit Christus^pDiesen Schatz tragen wir in zerbrechlichen Gefäßen; so wird deutlich, dass das Übermaß der Kraft von Gott und nicht von uns kommt. Von allen Seiten werden wir in die Enge getrieben und finden doch noch Raum; wir wissen weder aus noch ein und verzweifeln dennoch nicht; wir werden gehetzt und sind doch nicht verlassen; wir werden niedergestreckt und doch nicht vernichtet.^pWohin wir auch kommen, immer tragen wir das Todesleiden Jesu an unserem Leib, damit auch das Leben Jesu an unserem Leib sichtbar wird. Denn immer werden wir, obgleich wir leben, um Jesu willen dem Tod ausgeliefert, damit auch das Leben Jesu an unserem sterblichen Fleisch offenbar wird. So erweist an uns der Tod, an euch aber das Leben seine Macht.^pDoch haben wir den gleichen Geist des Glaubens, von dem es in der Schrift heißt: Ich habe geglaubt, darum habe ich geredet. Auch wir glauben, und darum reden wir.^pDenn wir wissen, dass der, welcher Jesus, den Herrn, auferweckt hat, auch uns mit Jesus auferwecken und uns zusammen mit euch (vor sein Angesicht) stellen wird. Alles tun wir euretwegen, damit immer mehr Menschen aufgrund der überreich gewordenen Gnade den Dank vervielfachen, Gott zur Ehre.^pDarum werden wir nicht müde; wenn auch unser äußerer Mensch aufgerieben wird, der innere wird Tag für Tag erneuert. Denn die kleine Last unserer gegenwärtigen Not schafft uns in maßlosem Übermaß ein ewiges Gewicht an Herrlichkeit, uns, die wir nicht auf das Sichtbare starren, sondern nach dem Unsichtbaren ausblicken; denn das Sichtbare ist vergänglich, das Unsichtbare ist ewig.^pWir wissen: Wenn unser irdisches Zelt abgebrochen wird, dann haben wir eine Wohnung von Gott, ein nicht von Menschenhand errichtetes ewiges Haus im Himmel.^pIm gegenwärtigen Zustand seufzen wir und sehnen uns danach, mit dem himmlischen Haus überkleidet zu werden. So bekleidet, werden wir nicht nackt erscheinen. Solange wir nämlich in diesem Zelt leben, seufzen wir unter schwerem Druck, weil wir nicht entkleidet, sondern überkleidet werden möchten, damit so das Sterbliche vom Leben verschlungen werde.^pGott aber, der uns gerade dazu fähig gemacht hat, er hat uns auch als ersten Anteil den Geist gegeben.^pWir sind also immer zuversichtlich, auch wenn wir wissen, dass wir fern vom Herrn in der Fremde leben, solange wir in diesem Leib zu Hause sind; denn als Glaubende gehen wir unseren Weg, nicht als Schauende. Weil wir aber zuversichtlich sind, ziehen wir es vor, aus dem Leib auszuwandern und daheim beim Herrn zu sein.",
+            "resp1": "Selig seid ihr, wenn ihr um meinetwillen beschimpft und verfolgt und auf alle mögliche Weise verleumdet werdet. Freut euch und jubelt,",
+            "resp2": "euer Lohn wird groß sein im Himmel.",
+            "resp3": "Selig, die um der Gerechtigkeit willen verfolgt werden; denn ihnen gehört das Himmelreich.",
+            "patr_autor": "Maximus (5. Jh.)",
+            "patr_werk": "Aus einer Auslegung zum°Lukasevangelium.",
+            "patr_text": "^hDas Beispiel des Märtyrers stärkt°unseren°Glauben^pBrüder, wenn wir den Geburtstag aller heiligen Blutzeugen ganz fromm feiern sollen, so muss doch ganz besonders das Fest derjenigen ehrfürchtig begangen werden, die in unserer Heimat ihr eigenes Blut vergossen haben. Gewiss sind alle Heiligen überall da und sind ein Segen für alle; gleichwohl legen ganz besonders diejenigen Fürbitte für uns ein, die dazu noch Marterqualen für uns erduldet haben.^pDenn wenn ein Blutzeuge leidet, so leidet er nicht nur für seine Person, sondern auch für seine Mitbürger. Für sich leidet er zur Belohnung, für seine Mitbürger als Vorbild. Für sich leidet er, um zur ewigen Ruhe einzugehen, für seine Mitbürger, damit sie zum Heile gelangen.^pDenn durch ihr Beispiel haben wir gelernt, an Christus zu glauben, haben wir gelernt, bei allen Unbilden das ewige Leben zu suchen, haben wir gelernt, den Tod nicht zu fürchten.^pSeht also, was wir den Blutzeugen schulden: Der eine ist gefoltert worden, damit der andere gerettet würde; der eine erduldete den Henker, damit der andere Christus anerkenne; der eine ist dem Tode geweiht worden, damit der andere das ewige Leben erlange. Und schließlich ist der Heilige getötet worden, damit der Sünder heil davonkomme.^pDie Blutzeugen haben also nicht für sich selbst gelebt, noch sind sie für sich selbst gestorben.{1#vgl. Röm 14,7} Sie haben uns durch ihr frommes Leben ein Beispiel des Lebenswandels hinterlassen, ein Beispiel des Leidens durch ihr tapferes Ertragen.^pDeshalb nämlich wollte der Herr, dass die Blutzeugen auf der ganzen Welt und an verschiedenen Orten leiden sollten, um uns gewissermaßen durch das augenblickliche Glaubensbeispiel ihres Zeugnisses gleichsam als die berechtigten Zeugen anzutreiben. So soll die menschliche Schwachheit, die bei längerem Zuhören der Predigt über den Herrn nur eben kaum glauben will, nunmehr durch das Martyrium der Seligen zum Glauben kommen, wenn sie deren Zeugnis wirklich vor Augen sieht.^pAlle Blutzeugen also sollen wir ganz ehrfürchtig ehren. Darum lasst uns, Brüder, in dieser Welt diejenigen verehren, die wir später als Verteidiger haben können. Wir wollen uns mit ihnen in der Nachahmung ihres Glaubens verbinden.^pDies möge gnädig verleihen, der da lebt und als König herrscht von Ewigkeit zu Ewigkeit.",
+            "patr_resp1": "Weil ihr nicht aus der Welt seid, sondern weil ich euch aus der Welt erwählt habe, hasst euch die Welt.",
+            "patr_resp2": "Der Knecht ist nicht größer als sein Herr, denn wenn sie mich verfolgt haben, werden sie auch euch verfolgen.",
+            "patr_resp3": "Das alles werden sie euch antun um meines Namens willen!"
+          },
+          "Laudes": {
+            "hymn_1": 9029.2,
+            "hymn_2": 1118.0,
+            "les_buch": "1°Petr",
+            "les_stelle": "4,1-2",
+            "les_text": "Da Christus im Fleisch gelitten hat, wappnet auch ihr euch mit diesem Gedanken: Wer im Fleisch gelitten hat, für den hat die Sünde ein Ende. Darum richtet euch, solange ihr noch auf Erden lebt, nicht mehr nach den menschlichen Begierden, sondern nach dem Willen Gottes!",
+            "resp1": "Dich, Gott, loben wir, dich, Herr, preisen wir!",
+            "resp2": "Dich preist der Märtyrer leuchtendes Heer.",
+            "resp3": "Dich preist über das Erdenrund die heilige Kirche!",
+            "button": "Hl. Ferrutius",
+            "antev": "Um Christi willen müssen wir Freunde und Feinde lieben, wie es der heilige Ferrutius getan hat."
+          },
+          "Vesper": {
+            "hymn_1": 9029.2,
+            "hymn_2": 1123.0,
+            "les_buch": "1°Petr",
+            "les_stelle": "3,13-15a",
+            "les_text": "Wer wird euch Böses zufügen, wenn ihr euch voll Eifer um das Gute bemüht? Aber auch wenn ihr um der Gerechtigkeit willen leiden müsst, seid ihr seligzupreisen. Fürchtet euch nicht vor ihnen und lasst euch nicht erschrecken, sondern haltet in eurem Herzen Christus, den Herrn, heilig!",
+            "resp1": "Alle, die auf den Herrn vertrauen, werden die Wahrheit erkennen,",
+            "resp2": "die Treuen werden in Liebe bei ihm bleiben.",
+            "resp3": "Die Seelen der Gerechten sind in Gottes Hand und haben nie mehr Qualen zu erdulden.",
+            "antev": "Der heilige Märtyrer Ferrutius wurde im Sterben geboren. Man hat ihn getötet, aber er lebt. Auf Erden glaubte man ihn erloschen, er aber leuchtet im Himmel."
+          },
+          "major": {
+            "oration": "Allmächtiger, ewiger Gott, du hast dem heiligen Ferrutius die Kraft gegeben, durch seinen Tod für Recht und Wahrheit einzutreten. Höre auf seine Fürsprache und hilf uns, alle Mühe und Last zu ertragen und dich, unser wahres Leben, mit ungeteiltem Herzen zu suchen.^ORV"
+          }
+        }
+      }
+    }
+  },
+  "Paderborn": {
+    "7": {
+      "23": {
+        "oblig": {
+          "each": {
+            "comm_1": "Hirten",
+            "oration": "Gott, du Herr aller Völker, du hast den heiligen Liborius der Kirche von Le Mans als Bischof und der Kirche von Paderborn als Patron gegeben. Hilf uns, auf seine Fürsprache die Einheit der Kirche zu wahren und alle Uneinigkeit zwischen den Völkern zu überwinden.^ORV",
+            "oration_lat": "Dómine ómnium populórum, Deus noster, qui sanctum Libórium Ecclésiæ Cenomanénsi epíscopum et Ecclésiæ Paderbornénsi patrónum dedísti, fac, ut intercessióne eius unitátem Ecclésiæ servémus et omnes inter pópulos discórdias superémus.^ORlV"
+          },
+          "ErsteV": {
+            "button": "1. Vesper zum Hochfest des hl. Liborius",
+            "hymn_1": 8723.401,
+            "hymn_2": 8723.402,
+            "hymn_3": 8723.403,
+            "ant1": "Liborius gelte der Jubel Frankreichs, das einen solchen Mann hervorgebracht; glücklicher schätze dich, deutsches Land: Sein kostbarer Leib ward dir anvertraut.",
+            "ant2": "Selig, dem beim Hinübergang Martin zur Seite stand; der Himmel selbst rief den Gottesmann.",
+            "ant3": "Du glückliche Stadt an der Pader, in dir erstrahlt heute, den des Himmels Güte Tag für Tag mit Wunderzeichen ziert.",
+            "les_buch": "Eph",
+            "les_stelle": "4,2-6",
+            "les_text": "Seid demütig, friedfertig und geduldig, ertragt einander in Liebe und bemüht euch, die Einheit des Geistes zu wahren durch das Band des Friedens! Ein Leib und ein Geist, wie ihr auch berufen seid zu einer Hoffnung in eurer Berufung: ein Herr, ein Glaube, eine Taufe, ein Gott und Vater aller, der über allem und durch alles und in allem ist.",
+            "resp1": "In eurem Herzen herrsche der Friede Christi:",
+            "resp2": "Dazu seid ihr berufen als Glieder des einen Leibes.",
+            "resp3": "Wo Frieden herrscht, wird von den Friedfertigen die Saat der Gerechtigkeit ausgestreut.",
+            "antev": "Die Größe dieses Heiligen und seine bleibende Fürbitte bewahre uns vor aller Verführung und verbinde uns in der Freude des Himmels.",
+            "bitten_e": "Lasst uns zu Jesus Christus beten, der unter uns weilt und unsere Hoffnung auf Herrlichkeit ist:",
+            "bitten_r": "Herr, gedenke deiner Kirche.",
+            "bitten": "Du hast den hl. Liborius der Kirche von Le Mans als Bischof geschenkt:^qSchenk ihr Wachstum im Glauben, in der Hoffnung und in der Liebe.^pDu hast den hl. Liborius der Kirche von Paderborn als Patron gegeben:^qSchütze unseren Erzbischof, die Weihbischöfe, die Priester, die Diakone, die Ordensleute und alle Gläubigen.^pDu hast den hl. Liborius zum Dienst der Einheit und des Friedens für die Völker bestellt:^qEine die Völker Europas und lass sie hilfreich einstehen für alle Menschen.^pDu hast den hl. Liborius zum Patron und Fürsprecher der Kranken gemacht:^qGib ihnen die Gesundheit des Leibes und der Seele und neue Hoffnung auf Leben.^pDu hast den hl. Liborius in die Schar deiner Heiligen aufgenommen:^qRufe alle Toten und auch uns am Ende unseres Lebens in die Herrlichkeit des Himmels.",
+            "ant1_lat": "Libório plaudat Gállia, quæ tantum virum édidit: felícior nunc Germánia, cui corpus illa crédidit.",
+            "ant2_lat": "Beátus cui Martínus ádfuit in dulci tránsitu, vocátus vir divínus cæli supérno mónitu.",
+            "ant3_lat": "Felix Páderæ cívitas, in qua refúlget hódie ille, quem cæli bónitas ornat signis cotídie.",
+            "resp1_lat": "Pax Christi dominétur in córdibus vestris;",
+            "resp2_lat": "ad quam et vocáti estis in uno córpore.",
+            "resp3_lat": "Fructus autem iustítiæ in pace seminátur faciéntibus pacem.",
+            "antev_lat": "Virtus viri tam célebris et iugis intervéntio nos salvet ab illécebris et cæli iungat gáudio.",
+            "bitten_e_lat": "Orémus Iesum Christum, qui est in nobis spes glóriæ.",
+            "bitten_r_lat": "Recordáre Ecclésiæ tuæ, Dómine.",
+            "bitten_lat": "Qui sanctum Libórium ecclésiæ Cenomanénsi epíscopum constituísti:^qauge in ea fidem, spem, caritátem.^pQui sanctum Libórium ecclésiæ Paderbornénsi patrónum dedísti:^qArchiepíscopum nostrum, auxiliáres eius totúmque clerum cum ómnibus fidélibus tuére.^pQui sanctum Libórium pópulis minístrum unitátis et pacis constituísti:^qconiúnge pópulos Európæ et fac, ut ómnibus adsint homínibus.^pQui sanctum Libórium patrónum et deprecatórem ægrotórum fecísti:^qda eis salútem et córporis et ánimæ novámque spem vitæ.^pQui sanctum Libórium inter Sanctos tuos suscepísti:^qnos quoque in fine vitæ nostræ ad glóriam cæléstem vocáre dignéris.",
+            "les_text_lat": "Digne ambulétis vocatióne, qua vocáti estis, cum omni humilitáte et mansuetúdine, cum longanimitáte, supportántes ínvicem in caritáte, sollíciti serváre unitátem spíritus in vínculo pacis; unum corpus et unus Spíritus, sicut et vocáti estis in una spe vocatiónis vestræ; unus Dóminus, una fides, unum baptísma; unus Deus et Pater ómnium; qui super omnes et per ómnia et in ómnibus."
+          },
+          "Lesehore": {
+            "hymn_1": 8723.1,
+            "versikel0": "",
+            "versikel1": "",
+            "les_buch": "Aus dem ersten Brief des Apostels Paulus an die Gemeinde in Thessaloniki.",
+            "les_stelle": "2,1–13",
+            "les_text": "^hDas Wort Gottes ist in den Gläubigen wirksam^pIhr wisst selbst, Brüder und Schwestern, dass wir nicht vergebens zu euch gekommen sind. Wir hatten vorher in Philippi viel zu leiden und wurden misshandelt, wie ihr wisst; dennoch haben wir im Vertrauen auf unseren Gott das Evangelium Gottes trotz harter Kämpfe freimütig bei euch verkündet.^pDenn wir predigen nicht, um euch irrezuführen und nicht in unlauterer oder betrügerischer Absicht, sondern wir tun es, weil Gott uns geprüft und uns das Evangelium anvertraut hat, nicht also um den Menschen, sondern um Gott zu gefallen, der unsere Herzen prüft.^pNie haben wir mit unseren Worten zu schmeicheln versucht, das wisst ihr, und nie haben wir aus versteckter Habgier gehandelt, dafür ist Gott Zeuge. Wir haben auch keine Ehre bei den Menschen gesucht, weder bei euch noch bei anderen, obwohl wir als Apostel Christi unser Ansehen hätten geltend machen können.^pIm Gegenteil, wir sind euch freundlich begegnet: Wie eine Mutter für ihre Kinder sorgt, so waren wir euch zugetan und wollten euch nicht nur am Evangelium Gottes teilhaben lassen, sondern auch an unserem Leben; denn ihr wart uns sehr lieb geworden.^pIhr erinnert euch, Brüder und Schwestern, wie wir uns gemüht und geplagt haben. Bei Tag und Nacht haben wir gearbeitet, um keinem von euch zur Last zu fallen, und haben euch so das Evangelium Gottes verkündet. Ihr seid Zeugen, und auch Gott ist Zeuge, wie gottgefällig, gerecht und untadelig wir uns euch, den Glaubenden, gegenüber verhalten haben. Ihr wisst auch, dass wir, wie ein Vater seine Kinder, jeden Einzelnen von euch ermahnt, ermutigt und beschworen haben zu leben, wie es Gottes würdig ist, der euch zu seinem Reich und zu seiner Herrlichkeit beruft.^pDarum danken wir Gott unablässig dafür, dass ihr das Wort Gottes, das ihr durch unsere Verkündigung empfangen habt, nicht als Menschenwort, sondern – was es in Wahrheit ist – als Gottes Wort angenommen habt; und jetzt ist es in euch, den Glaubenden, wirksam.",
+            "resp1": "Das Evangelium, das ich verkündigt habe, stammt nicht von Menschen.",
+            "resp2": "Ich habe es nicht von einem Menschen empfangen, sondern durch die Offenbarung Jesu Christi.",
+            "resp3": "Die Wahrheit Christi ist in mir, weil ich euch das Evangelium Gottes verkündigt habe.",
+            "patr_autor": "Konrad Martin (1812–1879)",
+            "patr_werk": "Aus einer Predigt zum Liborifest.",
+            "patr_text": "^hDie Bitte um Bewahrung unseres Glaubens^pGewiss haben wir alle Ursache, dem hl. Liborius unsere Verehrung zu erweisen; denn ist es billig und gerecht, alle Heiligen Gottes zu verehren, um wie viel mehr sollen wir dann den Tribut unserer Verehrung demjenigen darbringen, dessen besonderem Schutze wir anvertraut sind!^pSchon die bloße Pflicht der Dankbarkeit verpflichtet uns dazu. Denn wie reichliche Gnaden und Wohltaten, unter ihnen ganz besonders die Bewahrung des unschätzbaren Gutes unseres hl. Glaubens, verdanken wir nicht ihm, unserem himmlischen Schutzpatron!^pEs gab viele einst blühende, nunmehr völlig verschwundene Kirchen und Diözesen, in denen Gott zuließ, dass der Leuchter ihnen genommen ward. Aber der Stuhl des hl. Liborius, dessen hl. Reliquien unter dem zweiten Bischof der Diözese Paderborn, dem hl. Badurad, hierhergebracht wurden, dieser Stuhl, er steht noch immer unverrückt fest, wie am ersten Tage, wo er vor mehr als tausend Jahren gegründet ward. Er°steht noch fest trotz der ungeheuersten Stürme, die im Laufe der Zeit darüber hinweggebraust sind, ohne dass sie den katholischen Glauben, den Grund, worauf er gebaut worden, auch nur im mindesten hätten erschüttern können.^pStatten wir daher dem himmlischen Beschützer unserer Diözese für seinen mächtigen Schutz unseren herzlichsten Dank ab; aber fügen wir demselben heute zugleich eine demütige und fromme Bitte hinzu. Der hl. Liborius hat uns bisher beschützt, dass wir den hl. Glauben bewahrten; bitten wir ihn heute, er möge uns auch die andere noch größere Gnade erflehen, nämlich die Gnade, dass wir nach unserem hl. Glauben leben oder dass unser Glaube selbst ein lebendiger, ein in der Liebe und in guten Werken tatkräftiger sei.^pDies ist das eine Notwendige, im Vergleich zu dem alles andere überflüssig und entbehrlich, klein oder unnützt erscheint. Wie bald wird unser gebrechliches Leben vorübergerauscht sein; und wenn es vorüber ist, was liegt daran, ob ich es hingebracht in Entbehrungen und Leiden oder aber in Freuden und Annehmlichkeiten, in Ehren und Genüssen? Das eine und das andere ist vorüber.^pBittet also den hl. Liborius heute nicht um dasjenige, was klein oder unnütz ist. Wenn ihr ihn aber um die Güter der Erde, um Gesundheit, um Befreiung aus leiblichen Nöten, um Gedeihen eurer zeitlichen Unternehmungen bitten wollt, so bittet um diese Dinge wenigstens mit Ergebung in den Willen Gottes, verbindet hiermit die Bitte um das Größte und Beste, was es gibt, dass ihr nämlich treu bleibet im Glauben und in der hl. Liebe zu Gott, um dereinst dahin zu gelangen, wo ihr mit dem hl. Liborius Gott ewig loben und preisen könnt. Amen.",
+            "patr_resp1": "Durch den Glauben wohne Christus in euren Herzen. In der Liebe verwurzelt und auf sie gegründet, sollt ihr zusammen mit allen Heiligen dazu fähig sein, die Länge und Breite, die Höhe und Tiefe zu ermessen und die Liebe Christi zu verstehen, die alle Erkenntnis übersteigt.",
+            "patr_resp2": "So werdet ihr mehr und mehr von der ganzen Fülle Gottes erfüllt.",
+            "patr_resp3": "Singt Gott in eurem Herzen Psalmen, Hymnen und Lieder wie sie der Geist eingibt, denn ihr seid in Gottes Gnade!",
+            "ant1_lat": "Si quis vult primus esse, erit ómnium novíssimus et ómnium miníster.",
+            "ant2_lat": "Cum apparúerit princeps pastórum, percipiétis immarcescíbilem glóriæ corónam.",
+            "ant3_lat": "Serve bone et fidélis, intra in gáudium Dómini tui.",
+            "versikel0_lat": "Audies de ore meo verbum.",
+            "versikel1_lat": "Et annuntiábis eis ex me."
+          },
+          "Laudes": {
+            "button": "Hl. Liborius",
+            "hymn_1": 8723.2,
+            "ant1": "Gott preise in Liborius der Aussätzigen, Blinden und Lahmen Schar, die seine Hilfe gesunden, sehen und gehen ließ.",
+            "ant2": "Während der Himmel den Heiligen aufnahm, kündeten Wunderzeichen seinen seligen Heimgang.",
+            "ant3": "Groß sind die Wunder, die Gott auf die Fürsprache des heiligen Liborius gewirkt hat. Den Herrn wollen wir aus ganzem Herzen preisen.",
+            "les_buch": "Phil",
+            "les_stelle": "4,4-7",
+            "les_text": "Freut euch im Herrn zu jeder Zeit! Noch einmal sage ich: Freut euch! Eure Güte werde allen Menschen bekannt. Der Herr ist nahe. Sorgt euch um nichts, sondern bringt in jeder Lage betend und flehend eure Bitten mit Dank vor Gott! Und der Friede Gottes, der alles Verstehen übersteigt, wird eure Herzen und eure Gedanken in Christus Jesus bewahren.",
+            "resp1": "Das ist der Freund seiner Brüder,",
+            "resp2": "für das Heil seines Volkes tritt er ein vor Gott.",
+            "resp3": "Für seine Brüder gab er das Leben hin.",
+            "antev": "Die Fürsprache des heiligen Liborius erhalte den Liebesbund ewiger Bruderschaft und festige das Band der Einheit und des Friedens.",
+            "bitten_e": "Gepriesen sei Jesus Christus, der den heiligen Liborius erwählt und uns zum Schutzpatron gegeben hat.",
+            "bitten_r": "Herr, dich lobt die Schar der Heiligen.",
+            "bitten": "Wir danken dir für deine Kirche in unserem Land, die sich unter dem Schutz des hl. Liborius ausgebreitet hat;^qsie eine uns in der Lobpreisung und schenke uns Heil.^pWir danken dir für das Licht des Evangeliums, das Liborius unseren Vorfahren geschenkt hat;^qes erleuchte auch unsere Herzen und stärke unseren Glauben.^pWir danken dir für allen Segen, den Liborius durch die Spendung der Sakramente und seine Fürsprache erwirkt hat;^qer komme auch über uns und unsere Arbeit.^pWir danken dir für alle Werke der Liebe, die Liborius in seinem Leben vollbracht und als Auftrag hinterlassen hat;^qsie sollen uns in der Liebe zu unseren Brüdern und Schwestern stärken.^pWir danken dir für den Frieden, den uns Liborius über Jahrhunderte immer wieder fürbittend erwirkt hat;^qer beherrsche auch zu unserer Zeit die Herzen der Mächtigen.",
+            "ant1_lat": "Deum laudent in Libório leprósi, cæci, claudi, quos reddit adiutório salúti, luci, gréssui.",
+            "ant2_lat": "Dum sancti viri spíritum cæli súscipit cúria, felícem eius óbitum signa prǽdicant vária.",
+            "ant3_lat": "Magna sunt mirácula, quæ Deus précibus Sancti Libórii fecit. Dóminum toto corde laudémus.",
+            "resp1_lat": "Hic est fratrum amátor,",
+            "resp2_lat": "qui multum orat pro pópulo.",
+            "resp3_lat": "Et ánimam suam trádidit pro frátribus suis.",
+            "antev_lat": "Intercéssio sancti Libórii consérvet confraternitátem nostram caritátis et confírmet vínculum nostrum unitátis et pacis.",
+            "bitten_e_lat": "Benedíctus sit Iesus Christus, qui sanctum Libórium elégit nobísque dedit patrónum.",
+            "bitten_r_lat": "Te laudat sanctórum chorus, Dómine.",
+            "bitten_lat": "Grátias ágimus tibi pro Ecclésia tua, quæ est in terra nostra sancti Libórii præsídio aucta:^qqua in laude tua uniámur et salus nobis donétur.^pGrátias ágimus tibi pro lúmine evangélii a Libório pátribus nostris prædicáto:^qquod nostra quoque corda illúminet et fidem nostram confírmet.^pGrátias ágimus tibi pro ómnibus benedictiónibus Libório sacerdóte et deprecátore partis:^qquæ véniant étiam super nos et super ópera nostra.^pGrátias ágimus tibi pro ómnibus opéribus caritátis a Libório in vita sua perféctis nobísque ad imitándum relíctis:^qquibus confirmémur in caritáte erga omnes fratres et soróres.^pGrátias ágimus tibi pro pace a Libório nobis per sǽcula deprecatiónibus impetráta:^qnostris quoque tempóribus in ánimis poténtium dominétur.",
+            "les_text_lat": "Gaudéte in Dómino semper. Iterum dico: Gaudéte! Modéstia vestra nota sit ómnibus homínibus. Dóminus prope. Nihil sollíciti sitis, sed in ómnibus oratióne et obsecratióne cum gratiárum actióne petitiónes vestræ innotéscant apud Deum. Et pax Dei, quæ exsúperat omnem sensum, custódiet corda vestra et intellegéntias vestras in Christo Iesu."
+          },
+          "Terz": {
+            "hymn_1": 8723.3
+          },
+          "Sext": {
+            "hymn_1": 8723.3
+          },
+          "Non": {
+            "hymn_1": 8723.3
+          },
+          "Vesper": {
+            "hymn_1": 8723.4,
+            "hymn_2": 8723.403,
+            "ant1": "Liborius gelte der Jubel Frankreichs, das einen solchen Mann hervorgebracht; glücklicher schätze dich, deutsches Land: Sein kostbarer Leib ward dir anvertraut.",
+            "ant2": "Selig, dem beim Hinübergang Martin zur Seite stand; der Himmel selbst rief den Gottesmann.",
+            "ant3": "Du glückliche Stadt an der Pader, in dir erstrahlt heute, den des Himmels Güte Tag für Tag mit Wunderzeichen ziert.",
+            "les_buch": "Eph",
+            "les_stelle": "4,2-6",
+            "les_text": "Seid demütig, friedfertig und geduldig, ertragt einander in Liebe und bemüht euch, die Einheit des Geistes zu wahren durch das Band des Friedens! Ein Leib und ein Geist, wie ihr auch berufen seid zu einer Hoffnung in eurer Berufung: ein Herr, ein Glaube, eine Taufe, ein Gott und Vater aller, der über allem und durch alles und in allem ist.",
+            "resp1": "In eurem Herzen herrsche der Friede Christi:",
+            "resp2": "Dazu seid ihr berufen als Glieder des einen Leibes.",
+            "resp3": "Wo Frieden herrscht, wird von den Friedfertigen die Saat der Gerechtigkeit ausgestreut.",
+            "antev": "Du hast dir den heiligen Liborius als Freund erwählt und uns als Patron geschenkt.",
+            "bitten_e": "Gepriesen sei Jesus Christus, der Gute Hirt, der sein Leben hingegeben hat für die Seinen:",
+            "bitten_r": "Herr, sei du der Hirte deines Volkes.",
+            "bitten": "Du hast die Bischöfe und Gläubigen von Paderborn und Le Mans im Liebesbund ewiger Bruderschaft geeint.^qSchenke unseren Kirchen auch in Zukunft deinen Segen.^pDu hast die Menschen Europas auf die Fürsprache des heiligen Liborius zusammengeführt.^qLass sie nicht müde werden, für die Einheit der Völker Europas einzutreten.^pDu hast die Bitten der Kranken und Notleidenden am Grab des heiligen Liborius erhört.^qLass sie stets auf seine Fürsprache bauen.^pDu hast auf die Fürsprache des heiligen Liborius die Kirche von Paderborn erstarken lassen.^qLass uns Tag für Tag im Glauben, in der Hoffnung und in der Liebe wachsen.",
+            "ant1_lat": "Libório plaudat Gállia, quæ tantum virum édidit: felícior nunc Germánia, cui corpus illa crédidit.",
+            "ant2_lat": "Beátus cui Martínus ádfuit in dulci tránsitu, vocátus vir divínus cæli supérno mónitu.",
+            "ant3_lat": "Felix Páderæ cívitas, in qua refúlget hódie ille, quem cæli bónitas ornat signis cotídie.",
+            "resp1_lat": "Pax Christi dominétur in córdibus vestris;",
+            "resp2_lat": "ad quam et vocáti estis in uno córpore.",
+            "resp3_lat": "Fructus autem iustítiæ in pace seminátur faciéntibus pacem.",
+            "antev_lat": "Sanctum Libórium tibi amícum elegísti – et nobis patrónum dedísti.",
+            "bitten_e_lat": "Benedíctus sit Iesus Christus, pastor bonus, qui vitam suam trádidit pro amícis suis:",
+            "bitten_r_lat": "Dómine, tu esto pastor pópuli tui.",
+            "bitten_lat": "Dómine, qui epíscopos et fidéles Paderbornénses et Cenomanénses perpétua caritáte iunxísti,^qlargíre Ecclésiis nostris étiam in futúrum benedictiónem tuam.^pDómine, qui hómines Európæ sancti Libórii intercessióne coniunxísti,^qpræsta, ut non desístant pro unitáte populórum laboráre.^pDómine, qui ad sepúlcrum sancti Libórii preces ægrotórum et egenórum exaudísti,^qfac, ut semper eius intercessióni confídant.^pDómine, qui sancti Libórii intercessióne Ecclésiam Paderbornénsem roborásti,^qauge hódie in nobis fidem, spem, caritátem.",
+            "les_text_lat": "Digne ambulétis vocatióne, qua vocáti estis, cum omni humilitáte et mansuetúdine, cum longanimitáte, supportántes ínvicem in caritáte, sollíciti serváre unitátem spíritus in vínculo pacis; unum corpus et unus Spíritus, sicut et vocáti estis in una spe vocatiónis vestræ; unus Dóminus, una fides, unum baptísma; unus Deus et Pater ómnium; qui super omnes et per ómnia et in ómnibus."
+          }
+        }
+      },
+      "8": {
+        "oblig": {
+          "major": {
+            "oration_lat": "Omnípotens et miséricors Deus, qui beáti Kiliáni apostólico labóre christiánæ religiónis fundaménta in terra Francórum iácere dignátus es, fac, ut, eius intercessióne, in fídei stabilitáte firmémur.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Friedrich Jürgensmeier (1888–1946)",
+            "patr_werk": "Aus seinem Buch „Der°mystische°Leib°Christi“.",
+            "patr_text": "^hDas gläubige Glied der Kirche lebt von der Kirche und°für°die°Kirche^pEs ist ein wunderbares Gesetz übernatürlichen Lebens: Das Heilswerk Christi war das Samenkorn, aus dem alle übrige Heilstat der Glieder hervorwachsen sollte als Frucht, nämlich Frucht des Werkes Christi. Aber jedes Heiligungswerk, jeder übernatürliche Akt des Gliedes am mystischen Leibe ist zugleich auch Samenkorn, das irgendwie und irgendwo im Leben der Communio der Glieder des mystischen Leibes wieder zur Frucht wird. Das Leben und Beten, das Wirken und Leiden der Menschheit Christi wirkten Gnade und Erlösung für die gesamte Menschheit.^pNachdem die Menschheit Christi zum Haupte des mystischen Leibes erhöht ist und die Frucht ihres Verdienstes empfangen hat, übernimmt jedes auf Erden lebende Glied die Fortsetzung des Heilswerkes Christi. Nicht in einem Neuverdienst der Gnade – die ist ein für alle Mal von Christus verdient –, nicht in einer Neu-Erlösung – die ist ein für alle Mal durch Christus vollzogen –, aber in der Fruchtbarmachung der Gnade der Erlösung: Was der einzelne Gläubige in seinem übernatürlichen Leben wirkt, löst Gnade und Frucht aus; das einzelne Glied Christi wirkt ganz in Analogie der Menschheit Christi für die Gesamtheit und die einzelnen Glieder.^pSteht so das aszetische Streben und Leben des lebendigen Gliedes am mystischen Leibe Christi in einer organischen Wechselwirkung vom Leib zum Glied und vom Glied wieder zu dem mystischen Leibe Christi mit seinen Gliedern, so sollte auch die aszetische Haltung dieses Verhältnis anerkennen.^pGerade das bewusste Glied am mystischen Leibe Christi sieht sich nicht nur als Objekt der Kirche, als ob sie wesentlich Hierarchie wäre, sondern als Subjekt derselben, das in aufbauendem Wirken zu ihrem Leben mitwirkt. Es°verdankt zwar die Gesamtheit der Gnade, das ganze übernatürliche Leben der Kirche, ist sich aber auch wieder bewusst, dass es der Kirche auch Leben zurückgeben muss, d.°h., dass es Anteil nehmen muss an dem Wachsen der Kirche und deshalb auch an den Sorgen und Aufgaben der Kirche.^pDas gläubige Glied der Kirche lebt in seinem übernatürlichen Heiligungsstreben von der Kirche, aber es lebt auch für die Kirche. Es°ist nicht so, als ob der Gläubige in seinem Heiligungsstreben vollkommen sein könnte, wenn er nur sich sieht und die Interessen oder Bedürfnisse des eigenen Ich, während er von dem Wachsen des Reiches Gottes, dem Ringen und Kämpfen desselben fremd, uninteressiert, als unbeteiligter Dritter abseitsstände.",
+            "patr_resp1": "Wir, die vielen, sind ein Leib in Christus, als Einzelne aber sind wir Glieder.",
+            "patr_resp2": "Jeder von uns empfing die Gnade in dem Maß, wie Christus sie ihm geschenkt hat.",
+            "patr_resp3": "In dem einen Geist wurden wir durch die Taufe alle zu einem einzigen Leib."
+          },
+          "Laudes": {
+            "referenz": "AAA-7-8-n1",
+            "button": "Hll. Kilian und Gefährten",
+            "farbe": "r"
+          }
+        }
+      },
+      "21": {
+        "oblig": {
+          "Laudes": {
+            "referenz": "AAA-7-22-oblig",
+            "button": "Hl. Maria Magdalena"
+          }
+        }
+      },
+      "22": {
+        "oblig": {
+          "each": {
+            "comm_1": "Kirchw",
+            "oration": "^RUBRIn der Paderborner Kathedrale:^0RUBR^lGroßer und heiliger Gott, jedes Jahr feiern wir den Weihetag dieses heiligen Hauses. Höre auf die Bitten deines Volkes. Hilf uns, dass wir an diesem Ort in rechter Gesinnung den heiligen Dienst vollziehen und den Reichtum der Erlösungsgnade empfangen.^ORV^p^RUBRIn den übrigen Kirchen:^0RUBR^lErhabener Gott, du erbaust dir aus lebendigen und erlesenen Steinen ein ewiges Haus. Mache die Kirche reich an Früchten des Geistes, den du ihr geschenkt hast, und lass alle Gläubigen in der Gnade wachsen, bis das Volk, das dir gehört, im himmlischen Jerusalem vollendet wird.^ORV^ODERAllmächtiger Gott, du hast gewollt, dass dein Volk Kirche heiße, denn wir sind das Haus, in dem deine Herrlichkeit wohnt. Gib, dass die Gläubigen, die sich in deinem Namen versammeln, dich ehren, dich lieben und dir gehorchen damit sie unter deiner Führung das ewige Erbe erlangen.^ORV",
+            "oration_lat": "^RUBRIn Ecclesia cathedrali Paderbornensi:^0RUBR^lDeus, qui nobis per síngulos annos huius sancti templi tui consecratiónis réparas diem, exáudi preces pópuli tui, et præsta, ut fiat hic tibi semper purum servítium et nobis plena redémptio.^ORlV^p^RUBRIn aliis ecclesiis:^0RUBR^lDeus, qui de vivis et eléctis lapídibus ætérnum habitáculum tuæ prǽparas maiestáti, multíplica in Ecclésia tua spíritum grátiæ, quem dedísti, ut fidélis tibi pópulus in cæléstis ædificatiónem Ierúsalem semper accréscat.^ORlV^VELDeus, qui pópulum tuum Ecclésiam vocáre dignátus es, da, ut plebs in nómine tuo congregáta te tímeat, te díligat, te sequátur et ad cæléstia promíssa, te ducénte, pervéniat.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Hugo Aufderbeck (1909–1981)",
+            "patr_werk": "Aus einer Predigt im Dom zu Nordhausen.",
+            "patr_text": "^hDer Dom ist Bergung und Richtung, Erhöhung und Sammlung, Begnadigung und Verheißung.^pBergung, Ort der Geborgenheit für den Menschen, der von draußen kommt; der Boden trägt; das Gewölbe schützt; die Säulen stützen; der große Raum lässt frei atmen. – Christus ist der Fels, der nicht wankt; über uns ist Gottes schützende Hand; in unserer Mitte stehen die Apostel, Säulen der Wahrheit; wir sind hineingenommen in den Raum des lebenspendenden Geistes.^pWer in diesen Raum eintritt, wird in eine Richtung gedrängt. Unsere Kirchen sind oft nach Osten gerichtet, dorthin, wo die Sonne aufgeht. Hier wird das Wort verkündet, das wie eine helle Lampe leuchtet; hier geht dem wandernden Volk Gottes auf dem Weg durch die Zeit die lebendige Feuersäule voraus, die Sonne der Gerechtigkeit, eine Leuchte, die uns vor Irrlichtern und Irrwegen bewahrt.^pDer Dom ist Bergung für den ungeborgenen und Richtung für den richtungslosen Menschen, Stätte des Verweilens und Ort neuen Aufbruchs.^pIch trete in diesen Dom, ich, ein kleiner Mensch, in diese Halle Gottes. Das ist das Geheimnis des Domes: dass mein Ich in ihm ein Du wird, von Gott gemeint, mit göttlichem Licht angeleuchtet, mit Namen gerufen – wie Maria Magdalena am Ostermorgen von dem göttlichen Gärtner: „Maria“; wie der ungläubige Thomas: „Thomas“. Im Staunen darf ich antworten wie Maria Magdalena: „Rabbuni“, wie Thomas: „Mein Herr und Gott“.^pHier werde ich, kleiner Mensch, herausgenommen in die Begegnung mit dem Herrn der Welt, erhoben zu seiner Rechten, beglückt mit seiner Zusage: „Ich mache dich zu einer Säule im Dom meines Gottes; ich werde den Namen meines Gottes und die Stadt meines Gottes auf dich schreiben.“^pDer Dom ist Haus Gottes auf Erden und Tor zum Himmel. Hier wird die Seele mit Gnaden erfüllt und uns ein Unterpfand künftiger Herrlichkeit gegeben.^pAm Altar erleben wir den Atem der Heilsgeschichte. Hier wissen wir uns eins mit Noach, der nach der Sintflut dem Herrn einen Altar erbaute – mit Abraham, der auf einem Berge im Lande Morija einen Altar erbaute – mit Melchisedek, der Brot und Wein darbrachte – mit Mose, der den Altar mit dem Blute eines Lammes besprengte.^pHier wissen wir uns eins mit Christus, der am Altar des Kreuzes auf dem Berge Golgatha sich selbst mit freiem Willen darbrachte und damit alle unvollkommenen Opfer der Menschheit zur Vollendung und zur Erfüllung brachte.^pEins wissen wir uns mit den Priestern, die hier inmitten des glaubenden Volkes in ununterbrochener Reihenfolge das eine Opfer Christi gefeiert haben zu seinem Gedächtnis. – Und wir wissen uns eins mit allen Christen kommender Generationen, die das Geheimnis des Glaubens begehen, bis der Herr wiederkommt.",
+            "patr_resp1": "Wie liebenswert ist deine Wohnung, Herr der Heerscharen.",
+            "patr_resp2": "Meine Seele verzehrt sich in Sehnsucht nach dem Haus des Herrn.",
+            "patr_resp3": "Selig, die in deinem Hause wohnen, die dich allezeit loben."
+          },
+          "Laudes": {
+            "button": "Jahrestag der Weihe der Paderborner°Bischofskirche"
+          },
+          "Messe": {
+            "ms_aps_kv": "Kündet den Völkern die Herrlichkeit des Herrn!",
+            "ms_aps_text": "Singet dem HERRN ein neues Lied,^*singt dem HERRN, alle Lande,^psingt dem HERRN, preist seinen Namen!^*Verkündet sein Heil von Tag zu Tag!^KV^PErzählt bei den Nationen von seiner Herrlichkeit,^*bei allen Völkern von seinen Wundern!^pBringt dar dem HERRN, ihr Stämme der Völker,^*bringt dar dem HERRN Ehre und Macht!^KV^PBringt dar dem HERRN die Ehre seines Namens!^*Bringt Gaben und tretet ein in die Höfe seines Heiligtums!^pVerkündet bei den Nationen: Der HERR ist König!^+Fest ist der Erdkreis gegründet, er wird nicht wanken.^*Er°richtet die Völker so, wie es recht ist.",
+            "ms_ev_motto": "Ich vermache euch das Reich, wie es mein Vater mir vermacht hat",
+            "ms_ev_text": "In jener Zeit^l^EINZUGentstand unter den Aposteln ein Streit darüber,^l^EINZUGwer von ihnen wohl der Größte sei.^pDa sagte Jesus zu ihnen:^l^EINZUGDie Könige herrschen über ihre Völker^lund die Vollmacht über sie haben, lassen sich Wohltäter nennen.^lBei euch aber soll es nicht so sein,^lsondern der Größte unter euch soll werden wie der Jüngste^l^EINZUGund der Führende soll werden wie der Dienende.^lDenn wer ist größer:^lDer bei Tisch sitzt^l^EINZUGoder der bedient?^lIst es nicht der, der bei Tisch sitzt?^lIch aber bin unter euch wie der, der bedient.^pIhr aber habt in meinen Prüfungen bei mir ausgeharrt.^lDarum vermache ich euch das Reich,^l^EINZUGwie es mein Vater mir vermacht hat:^lIhr sollt in meinem Reich^l^EINZUGan meinem Tisch essen und trinken^lund ihr sollt auf Thronen sitzen^l^EINZUGund die zwölf Stämme Israels richten."
+          }
+        }
+      },
+      "24": {
+        "oblig": {
+          "Laudes": {
+            "referenz": "AAA-7-23-oblig",
+            "button": "Hl. Birgitta von Schweden"
+          }
+        }
+      }
+    },
+    "10": {
+      "25": {
+        "d1": {
+          "Lesehore": {
+            "les_buch": "Aus dem zweiten Brief des Apostels Paulus an die Gemeinde in Korinth.",
+            "les_stelle": "3,4–4,6",
+            "les_text": "^hWir verkündigen nicht uns, sondern°Jesus°Christus^pWir haben durch Christus so großes Vertrauen zu Gott. Doch sind wir dazu nicht von uns aus fähig, als ob wir uns selbst etwas zuschreiben könnten; unsere Befähigung stammt vielmehr von Gott. Er°hat uns fähig gemacht, Diener des Neuen Bundes zu sein, nicht des Buchstabens, sondern des Geistes. Denn der Buchstabe tötet, der Geist aber macht lebendig.^pWenn aber schon der Dienst des Todes, dessen Buchstaben in Stein gemeißelt waren, so herrlich war, dass die Israeliten das Gesicht des Mose nicht anschauen konnten, weil es eine Herrlichkeit ausstrahlte, die doch vergänglich war, wie sollte da der Dienst des Geistes nicht viel herrlicher sein?^pDenn wenn schon der Dienst der Verurteilung herrlich war, so ist der Dienst der Gerechtigkeit noch viel herrlicher. Eigentlich ist das Verherrlichte nämlich in diesem Fall gar nicht verherrlicht angesichts der überragenden Herrlichkeit. Wenn nämlich schon das Vergängliche in Herrlichkeit erschien: Die Herrlichkeit des Bleibenden wird es überstrahlen.^pWeil wir also eine solche Hoffnung haben, treten wir mit großem Freimut auf, nicht wie Mose, der über sein Gesicht eine Hülle legte, damit die Israeliten das Ende des Vergänglichen nicht sahen.^pDoch ihr Denken wurde verhärtet. Denn bis zum heutigen Tag liegt die gleiche Hülle auf dem Alten Bund, wenn daraus vorgelesen wird; sie wird nicht aufgedeckt, weil sie in Christus beseitigt wird. Bis heute liegt die Hülle auf ihrem Herzen, wenn Mose vorgelesen wird.^pSobald er aber zum Herrn zurückkehrt, wird die Hülle entfernt. Der Herr aber ist der Geist; wo aber der Geist des Herrn ist, da ist Freiheit. Wir alle aber schauen mit enthülltem Angesicht die Herrlichkeit des Herrn wie in einem Spiegel und werden so in sein eigenes Bild verwandelt, von Herrlichkeit zu Herrlichkeit, durch den Geist des Herrn.^pDaher erlahmt unser Eifer nicht in dem Dienst, der uns durch Gottes Erbarmen übertragen wurde. Wir haben uns von aller schimpflichen Arglist losgesagt; wir verhalten uns nicht hinterhältig und verfälschen das Wort Gottes nicht, sondern machen die Wahrheit offenbar. So empfehlen wir uns vor dem Angesicht Gottes jedem menschlichen Gewissen.^pWenn unser Evangelium dennoch verhüllt ist, ist es nur denen verhüllt, die verloren gehen; denn der Gott dieser Weltzeit hat das Denken der Ungläubigen verblendet. So strahlt ihnen der Glanz des Evangeliums von der Herrlichkeit Christi, der Gottes Bild ist, nicht auf.^pWir verkünden nämlich nicht uns selbst, sondern Jesus Christus als den Herrn, uns aber als eure Knechte um Jesu willen. Denn Gott, der sprach: Aus Finsternis soll Licht aufleuchten!, er ist in unseren Herzen aufgeleuchtet, damit aufstrahlt die Erkenntnis des göttlichen Glanzes auf dem Antlitz Christi.",
+            "resp1": "Wir predigen, weil Gott uns geprüft und uns das Evangelium anvertraut hat.",
+            "resp2": "Nicht um den Menschen zu gefallen, sondern Gott.",
+            "resp3": "Wir predigen nicht, um euch irrezuführen, in schmutziger Weise auszunutzen oder zu betrügen.",
+            "patr_autor": "Lorenz Kardinal Jaeger (1892–1975)",
+            "patr_werk": "Aus einer Predigt zum Liborifest 1956.",
+            "patr_text": "^hLiborius nahm an den Prüfungen und Leiden°Paderborns°teil^pLiborius hat vor 1600 Jahren, als eine neue Geschichtsepoche heraufstieg, inmitten einer von Untergangsstimmung geängstigten Welt das Reich Gottes aufgerichtet und damit am Aufstieg der neuen, christlichen Ära erfolgreich mitgearbeitet. Als man seinen heiligen Leib im Jahre 397 in der Apostelbasilika jenseits der Sarthe zu Le Mans zur letzten Ruhe bettete, da ahnte noch niemand, dass dieser Heilige an der Wiege eines jungen Bistums im Westfalenlande stehen würde.^pDas Domkapitel von Le Mans hat vor 750 Jahren nach Paderborn geschrieben, die Ankunft der Reliquien des heiligen Liborius hätte für das Sachsenland das Ende des heidnischen Winters und den Beginn des christlichen Frühlings bedeutet, und kein Geringerer als Johannes Bolandus hat 1648, im Jahre des Westfälischen Friedens, von einem Fatum Liborianum gesprochen, von einer schicksalhaften Verbindung Paderborns mit Liborius.^pDie Vorsehung hat die Schicksale, die Freuden und Leiden unseres Erzbistums auf eine besondere Weise mit dem heiligen Liborius verknüpft. An den großen Prüfungen wie an den Freuden der Stadt und des Bistums Paderborn nahm Liborius auf eine fast leibhafte Art in seinen Reliquien teil. Man denke nur an den Raub der Reliquien im Dreißigjährigen Krieg, an ihre Gefährdung und an ihre Unbilden in und nach dem letzten Krieg. Man denke aber auch an das Wachstum der Liboriusverehrung im Früh- und Hochmittelalter, an den glanzvollen Aufstieg dieser Verehrung im Barockzeitalter und in unserem Jahrhundert.^pEs wäre ein Zeichen der Dankbarkeit, wenn dem heiligen Liborius in unserem Erzbistum noch mehr Kirchen und Kapellen geweiht würden und wenn noch mehr Kinder bei der Taufe seinen Namen erhielten.^pLiborius war wie ein Hoffnungsstern inmitten der versinkenden Welt der Antike, er war der Schutzpatron unseres Erzbistums seit 1120 Jahren. Er°ist auch für uns das Symbol der Hoffnung inmitten einer den Untergang des Abendlandes fürchtenden Welt.^pIn Müh und Arbeit harrt’ er aus,^ldie Leiden wurden Freuden ihm,^ldurchs Irdische so strebte er^lzum Himmlischen hinan, zum Ziel.",
+            "patr_resp1": "Einst hast du, Herr, dein Land begnadet, Jakobs Unglück gewendet.",
+            "patr_resp2": "Richte uns wieder auf, Gott unsres Heils, lass von deinem Unmut gegen uns ab!",
+            "patr_resp3": "Du hast vergeben die Schuld deines Volkes, zugedeckt all ihre Sünden."
+          },
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Barmherziger Gott, du hast in Zeiten der Not und Gefahr die Kirche von Paderborn auf die Fürbitte des heiligen Liborius beschützt. Erneuere in unseren Tagen die Zeichen deines Heils. Stärke uns im Vertrauen auf deine helfende Hand und lehre uns deine Wege.^ORV",
+            "oration_lat": "Omnípotens et miséricors Deus, qui tempóribus advérsis Ecclésiam Paderbornénsem sancti Libórii intercessióne protexísti, quǽsumus, ut diébus nostris signa salútis tuæ renováre et nos in auxílium tuum confidéntes vias tuas docére dignéris.^ORlV"
+          },
+          "Laudes": {
+            "button": "Rückführung der Reliquien des°hl.°Bischofs°Liborius",
+            "genitiv": "des heiligen Liborius"
+          }
+        }
+      },
+      "3": {
+        "d1": {
+          "major": {
+            "comm_1": "MärtPl",
+            "oration": "Herr und Gott, du hast die beiden heiligen Brüder Ewald als Zeugen deines Wortes zu den Sachsen gesandt. Durch ihr Martyrium und auf ihre Fürsprache bewege auch uns, im Leben zu bezeugen, was wir im Glauben bekennen.^ORV",
+            "oration_lat": "Dómine Deus, qui sanctos fratres Ewáldos verbi tui testes ad Saxónas misísti, præsta, quǽsumus, eórum martýrio atque intercessióne, ut vita testificémur, quod fide confitémur.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Beda Venerabilis († 735)",
+            "patr_werk": "Aus der „Englischen°Kirchengeschichte“.",
+            "patr_text": "^hDas ruhmreiche Leiden der°Diener°Gottes^pAls die Brüder Ewald in das Land gekommen waren, kehrten sie bei einem Meier ein und baten ihn, er möge sie zu seinem Fürsten bringen; sie hätten eine Botschaft an ihn und müssten ihm eine nützliche Sache berichten. Der Meier nahm sie auf und versprach, sie zum Fürsten zu senden, wie sie es erbeten hatten, behielt sie aber einige Tage bei sich.^pAls die heidnische Bevölkerung sie als Bekenner einer anderen Religion erkannte – denn sie beteten und sangen Psalmen und brachten Gott täglich das Opfer des Heils dar, da sie die heiligen Geräte und einen zum Altar geweihten Tisch bei sich hatten –, kamen sie auf den Verdacht, sie würden den Fürsten, wenn sie mit ihm redeten, seinen Göttern abspenstig machen und zu der neuen Religion herüberziehen; sie fürchteten, dass so allmählich das ganze Land gezwungen würde, den alten Gottesdienst zu verlassen und den neuen anzunehmen.^pDeshalb überfielen sie die beiden und töteten sie. Der weiße Ewald fand einen raschen Tod durch das Schwert, der schwarze hingegen wurde langsam zu Tode gepeinigt, und seine Glieder wurden schrecklich verstümmelt. Ihre Leichname warf man in den Rhein.^pAls dies der Fürst, den sie hatten sehen wollen, vernahm, zürnte er sehr, dass Fremde, die zu ihm kommen wollten, nicht zu ihm gelassen worden waren. Er°schickte deshalb hin, ließ alle Bewohner jenes Dorfes töten und das Dorf selbst in Brand stecken.^pDie genannten Priester und Diener Gottes erlitten den Martertod am 3. Oktober.",
+            "patr_resp1": "Alle, die auf den Herrn vertrauen, werden die Wahrheit erkennen, und die Treuen werden bei ihm bleiben in Liebe. Denn Gnade und Erbarmen wird seinen Erwählten zuteil.",
+            "patr_resp2": "Die Gerechten werden Völker richten und über Nationen herrschen, und der Herr wird ihr König sein in Ewigkeit.",
+            "patr_resp3": "Fürchtet euch nicht vor denen, die den Leib töten, die Seele aber nicht töten können."
+          },
+          "Laudes": {
+            "button": "Die beiden hl. Ewalde",
+            "farbe": "r",
+            "genitiv": "der beiden heiligen Ewalde"
+          }
+        }
+      },
+      "5": {
+        "d11": {
+          "major": {
+            "comm_1": "Mann",
+            "oration": "Allmächtiger, ewiger Gott, der heilige Diakon Meinolf hat mit all seiner Kraft für den Aufbau der Kirche von Paderborn gewirkt; schütze auch in unserer Zeit die Kirche dieses Landes, und festige ihre gemeinschaftliche Verbindung mit dem Nachfolger des heiligen Petrus und mit der Schwesterkirche von Le Mans.^ORV",
+            "oration_lat": "Omnípotens, sempitérne Deus, cuius múnere beátus Meinúlphus archidiáconus primórdiis Ecclésiæ Paderbornénsis fovéndis totis víribus incúbuit, te súpplices exorámus, ut, ipso intercedénte, Ecclésiam huius loci nostris quoque diébus protégere eiúsque cum beáti Petri successóre et cum Ecclésia soróre Cenomanési communiónem firmáre dignéris."
+          },
+          "Lesehore": {
+            "patr_autor": "Diakon Erconrad (9. Jh.)",
+            "patr_werk": "Aus der „Translatio°des°hl.°Liborius“.",
+            "patr_text": "^hMeinolf verspricht die Gründung eines°Klosters^pAls der Archidiakon Meinolf die nach Gottes Fügung großen Wunderzeichen gesehen hatte, da gab er, erschüttert aus Gottesfurcht und Liebe zugleich, seinen ganzen Erbanteil hin zum hochheiligen Leib des seligen Liborius und machte das feierliche Gelübde, an einem Ort namens Böddeken ein Kloster zu bauen und dort zum Dienst der Gottesgebärerin und des heiligen Liborius eine Gemeinschaft von gottgeweihten Frauen zu sammeln.^pAls dann diese fromme und allen Augenzeugen wohlgefällige Übergabe angesichts des genannten Bischofs Aldrich erfolgt war, die Folodag, Bischof Badurads Vogt, vor den Gefährten jenes Meinolf, dem Priester Adalbert, dem Diakon Aldrich und dem Subdiakon Drudwin als Zeugen entgegengenommen hatte, da fielen sie auf ihr Angesicht vor dem Altar des Herrn nieder zu Füßen des (nun verewigten) Bischofs Aldrich mit der Bitte, heimkehren zu dürfen.^pDer Oberhirte gab den Segen und vertraute ihnen dann vor allem Klerus und Volk den kostbaren Schatz an, auf dass er immer gebührend in Ehren gehalten würde.",
+            "patr_resp1": "Wenn du vollkommen sein willst, verkaufe, was du hast, und gib es den Armen; so wirst du einen Schatz im Himmel haben.",
+            "patr_resp2": "Dann komm und folge mir nach.",
+            "patr_resp3": "Keiner von euch ist mein Jünger, wenn er nicht auf seinen Besitz verzichtet."
+          },
+          "Laudes": {
+            "button": "Hl. Meinolf von°Böddeken/Paderborn",
+            "nominativ": "Der heilige Meinolf",
+            "genitiv": "des heiligen Meinolf",
+            "genitiv_lat": "sancti Meinólfi"
+          }
+        }
+      }
+    },
+    "1": {
+      "21": {
+        "d1": {
+          "major": {
+            "comm_1": "MärtSg",
+            "oration": "Herr, schenke uns in Freude die Erfüllung unserer Gebete; am Jahrestag des Leidens des heiligen Märtyrers Patroklus bitten wir dich; lass uns seine Standhaftigkeit im Glauben erlangen und in der Liebe zu dir wachsen.^ORV",
+            "oration_lat": "Præsta, Dómine, précibus nostris cum exsultatióne provéntum, ut sancti mártyris Pátrocli, cuius diem passiónis ánnua devotióne recólimus, étiam fídei constántiam subsequámur et in amóre erga te crescámus.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Benedikt XVI. (†°2022)",
+            "patr_werk": "Aus der Enzyklika Spe salvi.",
+            "patr_text": "‎^hGott kann nicht leiden, aber er kann mitleiden^pLeiden mit dem anderen, für die anderen; leiden um der Wahrheit und der Gerechtigkeit willen; leiden aus Liebe und um ein wahrhaft Liebender zu werden – das sind grundlegende Elemente der Humanität, die abzustreifen den Menschen selbst zerstören würde.^pAber noch einmal erhebt sich die Frage: Können wir das? Ist der andere gewichtig genug, dass ich seinetwegen selbst ein Leidender werde? Ist mir die Wahrheit gewichtig genug, dass sie des Leidens lohnt? Und ist die Verheißung der Liebe so groß, dass sie die Gabe meiner selbst rechtfertigt?^pDem christlichen Glauben kommt in der Geschichte der Humanität gerade diese Bedeutung zu, dass er im Menschen auf neue Weise und in neuer Tiefe die Fähigkeit zu diesen für seine Menschlichkeit entscheidenden Weisen des Leidens entbunden hat. Er°hat uns gezeigt, dass Wahrheit, Gerechtigkeit, Liebe nicht bloß Ideale, sondern Wirklichkeit dichtester Art sind. Denn er hat uns gezeigt, dass Gott, die Wahrheit und die Liebe in Person, für uns und mit uns leiden wollte.^pBernhard von Clairvaux hat das großartige Wort geprägt: Impassibilis est Deus, sed non incompassibilis{1#Sermones in Cant., Serm. 26,5} – Gott kann nicht leiden, aber er kann mitleiden. Der Mensch ist Gott so viel wert, dass er selbst Mensch wurde, um mit dem Menschen mit-leiden zu können, ganz real in Fleisch und Blut, wie es uns in der Passionsgeschichte Jesu gezeigt wird. Von da aus ist in alles menschliche Leiden ein Mitleidender, Mittragender hineingetreten; in jedem Leiden ist von da aus die con-solatio, der Trost der mitleidenden Liebe Gottes anwesend und damit der Stern der Hoffnung aufgegangen.^pGewiss, in unseren verschiedenen Leiden und Prüfungen brauchen wir immer auch unsere kleinen oder großen Hoffnungen – auf einen freundlichen Besuch, auf Heilung innerer und äußerer Wunden, auf einen guten Ausgang aus einer Krise usw. In unbedeutenderen Prüfungen mögen diese Typen von Hoffnung auch genügen. Aber in wirklich schweren Prüfungen, in denen ich mich definitiv entscheiden muss, die Wahrheit dem Wohlbefinden, der Karriere, dem Besitz vorzuziehen, wird die Gewissheit der wahren, großen Hoffnung, von der wir gesprochen haben, nötig.^pDeswegen auch brauchen wir die Zeugen, die Märtyrer, die sich ganz gegeben haben, um es uns von ihnen zeigen zu lassen – Tag um Tag. Auch in den kleinen Alternativen des Alltags das Gute der Bequemlichkeit vorzuziehen – wissend, dass wir gerade so das Leben selber leben.^pSagen wir es noch einmal: Die Fähigkeit, um des Wahren willen zu leiden, ist Maß der Humanität. Aber diese Leidensfähigkeit hängt an der Weise und an dem Maß der Hoffnung, die wir in uns tragen und auf die wir bauen. Weil die Heiligen von der großen Hoffnung erfüllt waren, konnten sie den großen Weg des Menschseins gehen, wie ihn uns Christus vorangegangen ist.",
+            "patr_resp1": "Wir sind Erben Gottes und Miterben Christi, wenn wir mit ihm leiden,",
+            "patr_resp2": "um mit ihm auch verherrlicht zu werden.",
+            "patr_resp3": "Denn die Schöpfung wartet sehnsüchtig auf das Offenbarwerden der Söhne Gottes."
+          },
+          "Laudes": {
+            "button": "Hl. Patroklus",
+            "farbe": "r",
+            "genitiv": "des heiligen Patroklus"
+          }
+        }
+      },
+      "23": {
+        "d1": {
+          "major": {
+            "comm_1": "MärtSg",
+            "oration": "Gott, du hast dem seligen Märtyrer Nikolaus die Gnade geschenkt, seine Aufgabe in Familie und Gesellschaft aus christlichem Geist zu erfüllen. Auf dich hoffen auch wir: Mehre unseren Glauben, damit wir in rechter Weise den Anforderungen unserer Berufung entsprechen können.^ORV",
+            "oration_lat": "Deus qui beáto Nicoláo, mártyri, ad familiáre et públicum munus spíritu christiáno exercéndum grátiam contulísti, auge fidem in te sperántium, ut nostræ vocatiónis offícia digne persólvere meréamus.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Nikolaus Groß (1898–1945)",
+            "patr_werk": "Aus dem Abschiedsbrief an die Familie.",
+            "patr_text": "^hIch spüre, wie es durch das Gebet in mir still und friedlich geworden ist^pEs ist St.-Agnes-Tag, an dem ich diesen Brief schreibe, der, wenn er in Eure Hände kommt, zusammen mit einem anderen Brief, den ich im November schrieb, Euch künden wird, dass der Herr mich gerufen hat. Vor mir stehen Eure Bilder, und ich schaue jedem lange in das vertraute Angesicht. Wie viel hatte ich noch für Euch tun wollen – der Herr hat es anders gefügt. Der Name des Herrn sei gepriesen. Sein Wille soll an uns geschehen. ^pFürchtet nicht, dass angesichts des Todes großer Sturm und Unruhe in mir sei. Ich habe täglich immer wieder um die Kraft und Gnade gebetet, dass der Herr mich und Euch stark mache, alles geduldig und ergeben auf uns zu nehmen, was er für uns bestimmt oder zugelassen. Und ich spüre, wie es durch das Gebet in mir still und friedlich geworden ist.^pMit inniger Liebe und tiefer Dankbarkeit denke ich an Euch zurück. Wie gut ist doch Gott und wie reich hat er mein Leben gemacht. Er°gab mir seine Liebe und Gnade, und er gab mir eine herzensliebe Frau und gute Kinder. Bin ich ihm und Euch dafür nicht lebenslangen Dank schuldig? Habt Dank, Ihr Lieben, für alles, was Ihr mir erwiesen. Und verzeiht mir, wenn ich Euch weh tat oder meine Pflicht und Aufgabe an Euch schlecht erfüllte. ^pBesonders Dir, liebe Mutter, muss ich noch danken. Als wir uns vor einigen Tagen für dieses Leben verabschiedeten, da habe ich, in die Zelle zurückgekehrt, Gott aus tiefem Herzen gedankt für Deinen christlichen Starkmut. Durch Deinen tapferen Abschied hast Du ein helles Licht auf meine letzten Lebenstage gegossen. Schöner und glücklicher konnte der Abschluss unserer innigen Liebe nicht sein, als er durch Dein starkmütiges Verhalten geworden ist. Ich weiß: Es°hat Dir und mir große Kraft gekostet, aber dass uns der Herr diese Kraft geschenkt, dessen wollen wir dankbar eingedenk sein.^pManchmal habe ich mir in den langen Monaten meiner Haft Gedanken darüber gemacht, was wohl einmal aus Euch werden möge, wenn ich nicht mehr bei Euch sein könnte. Längst habe ich eingesehen, dass Euer Schicksal gar nicht von mir abhängt. Wenn Gott es so will, dass ich nicht mehr bei Euch sein soll, dann hat er auch für Euch eine Hilfe bereit, die ohne mich wirkt. Gott verlässt keinen, der ihm treu ist, und er wird auch Euch nicht verlassen, wenn Ihr Euch an ihn haltet.^pHabt keine Trauer um mich – ich hoffe, dass mich der Herr annimmt. Hat er nicht alles wunderbar gefügt? Er°ließ mich in einem Hause, in dem ich auch in der Gefangenschaft manche Liebe und menschliches Mitgefühl empfing. Er°gab mir über fünf Monate Zeit – wahrlich eine Gnadenzeit –, mich auf die Heimholung vorzubereiten. ^pJa, er tat viel mehr: Er°kam zu mir im Sakrament, oftmals, um bei mir zu sein in allen Stürmen und Nöten, besonders in der letzten Stunde. Alles das hätte ja auch anders sein können. Es°war nur ein Kleines dazu nötig, ich brauchte, wie viele andere nach dem Angriff vom 6.10. nur in ein anderes Haus verlegt werden, und ich hätte vieles Entscheidendes nicht empfangen. Muss ich nicht Gottes weise und gnädige Fügung preisen und ihm Dank sagen für seine Güte und väterliche Obhut? ^pSo menschlich schwer und schmerzlich mein frühes Scheiden auch sein mag – Gott hat mir damit gewiss eine große Gnade erwiesen. Darum weinet nicht und habt auch keine Trauer, betet für mich und danket Gott, der mich in Liebe gerufen und heimgeholt hat. Ich habe für jeden von Euch ein Spruch- oder Andachtsbildchen mit einem persönlichen letzten Wort versehen. Möge es jedem eine kleine Erinnerung sein, auch zu der Bitte, mich im Gebet nicht zu vergessen.^pEine große Freude waren mir das Sterbekreuz und der Rosenkranz, den Du, liebe Mutter, mir in die Zelle schicktest. Ich trage das Kreuz Tag und Nacht auf der Brust, und auch der Rosenkranz ist mein ständiger Begleiter. Ich werde Sorge tragen, dass beides in Deine Hände zurückkommt. Auch sie werden Dir Gegenstand lieber Erinnerung sein.^pNun habe ich meine irdischen Angelegenheiten geordnet. Die Tage und die Stunden, dir mir bleiben, will ich ganz dem Gebet hingeben. Gott möge sich meiner armen Seele erbarmen und Euch immerdar mit seinem Segen und seiner Gnade begleiten.^pIn der Liebe Christi, die uns erlöste und unsere ganze Hoffnung ist, segne ich Euch. Gott vergelte Euch, was Ihr mir Liebes und Gutes getan habt. Im Vertrauen auf seine Gnade und Güte hofft auf ein ewiges Wiedersehen in seinem Reiche des Friedens.",
+            "patr_resp1": "Wandelt euch durch ein neues Denken,",
+            "patr_resp2": "damit ihr prüfen und erkennen könnt, was der Wille Gottes ist: was ihm gefällt, was gut und vollkommen ist.",
+            "patr_resp3": "Erneuert euren Geist und Sinn und zieht den neuen Menschen an."
+          },
+          "Laudes": {
+            "button": "Sel. Nikolaus Groß",
+            "farbe": "r",
+            "genitiv": "des seligen Nikolaus"
+          }
+        }
+      },
+      "27": {
+        "d1": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Herr, unser Gott, du hast dem heiligen Bischof Julian den Geist des Rates und der Stärke verliehen, damit er die Kirche von Le Mans leite und im Glauben festige. Erleuchte auch uns, damit wir unsere Aufgabe erkennen und sie in der Kraft deines Geistes erfüllen.^ORV",
+            "oration_lat": "Dómine, Deus noster, qui sancto Iuliáno epíscopo spíritum consílii et fortitúdinis contulísti, ut Ecclésiam Cenomanénsem dirígeret et in fide firmáret, nos quoque, quǽsumus, illúmina, ut múnera nostra cognoscámus et virtúte Spíritus tui impleámus.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Paul Simon (1882–1946)",
+            "patr_werk": "Aus einem Vortrag.",
+            "patr_text": "^hKeine Predigt ohne Glaubenserfahrung^pDer Prediger kann nicht verkünden, wenn er nicht selbst glaubt, wenn er den Glauben  nicht erfahren hat. Seine Glaubenserfahrung ist also von äußerster Wichtigkeit, denn sie prägt seine Verkündigung, sie gibt ihr die Wärme oder Kälte, sie gibt ihr die Tiefe oder Oberflächlichkeit, sie gibt ihr die Anschaulichkeit und Wirklichkeitsnähe oder die Abstraktheit und Wirklichkeitsferne. ^pSelbst wenn einer eine Predigt von Bossuet oder Bourdalone auswendig lernt und sie vollendet wie Lacordaire vorträgt, empfängt die Predigt doch ihren Glaubensrhythmus und die geheime göttlich Musik nur durch das Medium des gläubig Vortragenden. Hat der Prediger die Wahrheit und Wirklichkeit des von ihm vorgetragenen Wortes nie erfahren, so fehlt etwas Ausschlaggebendes in seiner Predigt …^pDer Prediger hat es eigentlich nur mit Lebenswahrheiten zu tun. Wenn er von Gott ernsthaft spricht, dann ist das ja für den Menschen die wichtigste Wahrheit, die es überhaupt geben kann, also auch für die Prediger. ^pDenken Sie einen Augenblick, es steht jemand mit einer Waffe vor Ihnen, bereit, Sie sofort zu töten, falls Sie ihm auf seine Fragen nicht im Augenblick die richtige Antwort geben: Er°weiß die Antwort, aber Sie müssen sie sagen, und einige wenige Sekunden hängt Ihr Leben davon ab, ob Sie sofort die richtige Antwort finden: Ist nicht die Wahrheit vom Sein Gottes noch viel wichtiger als diese Antwort? ^pUnd dann stellen Sie sich auf die Kanzel oder einen Katheder und beweisen das Dasein Gottes: kühl, unvoreingenommen, voraussetzungslos, wissenschaftlich; wer kann das? Noch zittern wir ob der Größe der Tatsache, und schon sind wir voraussetzungslos? ^pGott ist nicht nur der Gegenstand – wie furchtbar ist dieses Wort – unseres Glaubens; wenn wir ihn glauben, wirklich glauben, dann erfahren wir mehr oder weniger, vielleicht schlicht und dauernd, vielleicht brennend und in besonders von Gott geschenkten Stunden, seine Wahrheit und seine Gegenwart.^pUnd wenn der Prediger von der Inkarnation spricht, so ist das doch die aufregendste Tatsache der menschlichen Geschichte – eine Sensation? Nein, das Wort ist ja viel zu schwach –, es ist eine so aufregende Wahrheit, dass, gemessen an all dem Geschwätz, das die Menschen beschäftigt, eigentlich von nichts anderem mehr die Rede sein könnte; und die Predigt über die Inkarnation, über Tod und Auferstehung Christi trägt die Farbe und innere Musik unserer Erfassung dieser Wahrheit.",
+            "patr_resp1": "Das Evangelium, das ich verkündigt habe, stammt nicht von Menschen.",
+            "patr_resp2": "Ich habe es nicht von einem Menschen empfangen, sondern durch die Offenbarung Jesu Christi.",
+            "patr_resp3": "Die Wahrheit Christi ist in mir, weil ich euch das Evangelium Gottes verkündigt habe."
+          },
+          "Laudes": {
+            "button": "Hl. Julian",
+            "genitiv": "des heiligen Julian"
+          }
+        }
+      }
+    },
+    "2": {
+      "9": {
+        "d1": {
+          "major": {
+            "comm_1": "Jgfr",
+            "oration": "Allmächtiger, gütiger Gott, der Glaube an die Gegenwart deines Sohnes im Sakrament des Altares hat die selige Jungfrau Maria Theresia gedrängt, die Nöte der Menschen ihrer Zeit wahrzunehmen und ohne Unterschied allen beizustehen, die ihrer Hilfe bedurften; erfülle auch uns mit dem Geist der Barmherzigkeit, damit wir dir in unseren notleidenden Schwestern und Brüdern dienen.^ORV",
+            "oration_lat": "Omnípotens et miséricors Deus, qui beátam Maríam Terésiam, vírginem, in sacramentálem Christi præséntiam fide íntegra succénsam, ad fratres in omni necessitáte remóto discrímine sublevándos roborásti, da nobis, eiúsdem spíritu caritátis, tibi in próximo indefésse ministráre.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Maria Theresia Bonzel (1830–1905)",
+            "patr_werk": "Aus ihren Schriften.",
+            "patr_text": "^hWeisungen über die Nachfolge Jesu Christi^pWir sind fest entschlossen, das Ziel unseres Lebens mit allen Kräften zu suchen. Doch sind wir blind und benötigen einen Führer, der uns sicher führt. Diesen finden wir in unserm Herrn und Heiland Jesus Christus, der uns so liebevoll zu seiner Nachfolge einlädt. Er°sagt: „Ich bin der Weg, die Wahrheit und das Leben.“^pEr ist uns in seinem Fleisch den Weg vorangegangen. In seinem Leben finden wir für alle unsere Verhältnisse ein Vorbild. Wenn wir den Weg einhalten, den der göttliche Heiland uns vorausgegangen ist, gelangen wir sicher zum Ziel! Er°ist das Vorbild aller Auserwählten. Wollen wir selig werden, müssen wir uns ihm eng anschließen, ihm gleichförmig werden und sein Leben zur Richtschnur des unseren machen. Sagt er ja selbst: „Niemand kommt zum Vater, denn durch mich.“^pLasst uns deshalb eingehen durch die Tür, die da ist Christus, unser Herr. Christus nachfolgen ist billig, es ist leicht, es ist notwendig.^pWie angemessen die Nachfolge ist, verstehen wir, wenn wir bedenken, wie es wohl in der Welt aussähe, wenn der Heiland, der Erlöser, nicht gekommen wäre.^pWelches Elend und welcher Jammer lägen auf uns! Das Leben auf der Welt wäre von Angst geprägt und der Tod erfüllt von Bitterkeit, weil wir keine Hoffnung auf den Himmel hegen könnten. Doch jetzt dürfen wir mit dem hl. Bernhard ausrufen: „O glückliche Schuld, die uns einen solchen Erlöser gebracht hat!“ Durch Jesus Christus ist uns die Bahn geebnet, ihm nachfolgend, stehen uns die Pforten des Himmels offen, und Scharen von Heiligen laden uns zur Nachfolge ein.^pJa, es ist leicht, Jesus nachzufolgen. Sagt er doch selbst: „Nehmet mein Joch auf euch, denn mein Joch ist süß und meine Bürde leicht.“^pDrei Dinge sind es, die mir die Nachfolge Jesu erleichtern, nämlich die innere Ruhe, die Freude und der Friede, womit Jesus schon hier auf Erden alle belohnt, die ihm folgen.",
+            "patr_resp1": "Christus ist der Weg und die Wahrheit und das Leben.",
+            "patr_resp2": "Niemand kommt zum Vater außer durch ihn.",
+            "patr_resp3": "Lasst uns deshalb eingehen durch die Tür, die da ist Christus."
+          },
+          "Laudes": {
+            "button": "Sel. Maria Theresia Bonzel",
+            "nominativ": "Die selige Maria Theresia",
+            "genitiv": "der seligen Maria Theresia",
+            "genitiv_lat": "beátæ Maríæ Terésiæ"
+          }
+        }
+      }
+    },
+    "4": {
+      "30": {
+        "d11": {
+          "major": {
+            "comm_1": "Jgfr",
+            "oration": "Allmächtiger Gott, du hast uns in der seligen Pauline von Mallinckrodt ein leuchtendes Zeichen deiner Güte gegeben. Entzünde auf ihre Fürsprache auch in uns das Feuer der Liebe, damit wir allezeit dich suchen und den Menschen deine Liebe bezeugen.^ORV",
+            "oration_lat": "Omnípotens, sempitérne Deus, qui in Beáta Paulína de Mallinckrodt præclárum benignitátis tuæ signum ostendísti, ipsa intercedénte, concéde, ut, igne caritátis succénsi, te semper quærámus atque tuæ dilectiónis testes efficiámur in mundo.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Pauline von Mallinckrodt (1817–1881)",
+            "patr_werk": "Aus ihren Exerzitienaufzeichnungen.",
+            "patr_text": "^hDu der Weinstock, ich die Rebe^pLieber Herr, du weißt besser, was mir frommt, als ich; du hast mich ja so lieb, du bist so gütig, bist allweise: Siehe, ich bin die Magd des Herrn, mir geschehe, wie du willst! Wohl, so lass mich denn fortan allzeit so zu dir reden – und mein Wandel soll die Zunge keiner Lüge strafen.^pBitte, Herr, hilf du dazu! Gib einzig und allein, was du willst: Gesundheit oder Krankheit, Leben oder Tod, Lob oder Tadel der Menschen, Einsamkeit oder Verkehr mit ihnen, trübe oder heitere Stimmung, Fortschritte der blinden Kinder oder fruchtlose Arbeit, schönes oder ärmliches Lokal für die Anstalten – gib, was du willst!^pNur eines, Herr, eines, das schlag mir nicht ab: Lass die Anstalten zu deiner höchsten Ehre sein! Lass nicht zu, dass ich verblendet an einem Werk arbeite, das dir missfällt – o, einem solchen Werk gib nimmer Gedeihen! – Aber gefällt es dir, dann lass mich nichts irremachen, Herr!^pVerwickelt sind die Verhältnisse; viele werden mich scharf beurteilen wegen des Arbeitens an einem (konfessionell) gemischten Institut. Herr, lass mir dann dein Urteil genügen! Hilf mir, dass allzeit der redlichste Wille und die richtige Erkenntnis in mir sei! Lass mich mit nachdrücklichem Ernst die Rechte deiner hl. Kirche wahren, aber zugleich mit der wärmsten Liebe gegen den Nächsten erfüllt sein!^pMach mit meinem ganzen Leben, was du willst! Es°sei mühselig oder ruhig und angenehm – Herr, das gilt gleich –, wenn ich dir nur gefalle. Alles gereicht dem, der Gott liebt, zum Besten; die ganze Welt ist zu seinem Dienste da …^pDir will ich allein dienen, das ist mein Ziel und Ende – zu dir hin soll mich alles Geschaffene geleiten, zu dir hin alles, was mir die Menschen zufügen: Gutes oder Übles. Lehre du mich sein eine Magd des Herrn, lass mir geschehen nach deinem Wort, damit ich meine Bestimmung, die du willst, erreiche!^pIch will dich lieben, Urquell alles Heils, von ganzem Herzen, von ganzer Seele, aus allen meinen Kräften, über alles – und aus Liebe zu dir den Nächsten wie mich selbst. Nur dann wird meine Nächstenliebe probehaltig sein, wenn sie aus dieser Quelle fließt. Wenn ich die Menschen nur um ihrer Talente, ihrer Liebenswürdigkeit willen liebte, das wäre nur natürliche Anhänglichkeit, und sie verdiente den Namen der christlichen Liebe nicht.^pAber wie stark muss denn die Nächstenliebe sein? – „Liebet euren Nächsten wie euch selbst“, spricht Jesus. „Liebet ihn, wie ich euch geliebt habe!“ – Er°liebte uns bis zum Tode des Kreuzes – also das ist der Maßstab!^pGib, Jesus, dass ich dein Bild in mir auspräge, dass ich nur aus dir und in dir und mit dir und durch dich lebe! Du der Weinstock, ich die Rebe! Hilf, dass meine Gesinnungen, meine Handlungen so den deinen gleichen, dass man gleichsam Christus in mir handeln sieht! Lass mich sein: geduldig wie Jesus, sanftmütig wie Jesus, demütig wie Jesus, liebevoll wie Jesus – denn in der Ähnlichkeit mit Jesus, unserm Vorbild, unserm Bruder, besteht alle Heiligkeit.",
+            "patr_resp1": "Ich bin der Weinstock, ihr seid die Reben.",
+            "patr_resp2": "Wer in mir bleibt und in wem ich bleibe, der bringt reiche Frucht.^HALLo",
+            "patr_resp3": "Wie mich der Vater geliebt hat, so habe auch ich euch geliebt. Bleibt in meiner Liebe!"
+          },
+          "Laudes": {
+            "button": "Sel. Pauline von Mallinckrodt",
+            "nominativ": "Die selige Pauline",
+            "genitiv": "der seligen Pauline",
+            "genitiv_lat": "beátæ Paulínæ"
+          }
+        }
+      }
+    },
+    "6": {
+      "7": {
+        "d1": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Allmächtiger Gott, gib, dass wir das Gedächtnis des heiligen Bischofs Erkanbert würdig feiern; du hast ihn erwählt, dein Volk mit Wort und Tat zu leiten; lass uns stets die Hilfe seiner Fürsprache erfahren.^ORV",
+            "oration_lat": "Da nobis, quǽsumus, omnípotens Deus, beáti Erkanbérti epíscopi digne memóriam venerári, et, sicut illum quibus prǽerat, verbo et exémplo prodésse voluísti, ita ipsíus apud te semper intercessiónis suffrágia sentiámus.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Paul VI. (†°1978)",
+            "patr_werk": "Aus dem Apostolischen Schreiben „Evangelii nuntiandi“.",
+            "patr_text": "^hEvangelisierung durch das Zeugnis der°Treue°zu°Jesus^pFür die Kirche ist das Zeugnis eines echt christlichen Lebens mit seiner Hingabe an Gott in einer Gemeinschaft, die durch nichts zerstört werden darf, und gleichzeitig mit einer Hingabe an den Nächsten in grenzenloser Einsatzbereitschaft der erste Weg der Evangelisierung.^p„Der heutige Mensch“, so sagten Wir kürzlich zu einer Gruppe von Laien, „hört lieber auf Zeugen als auf Gelehrte, und wenn er auf Gelehrte hört, dann deshalb, weil sie Zeugen sind.“{1#@Ansprache an die Mitglieder des Laienrates (2.10.1974), in: AAS 66, 1974, 568} Als der heilige Petrus das Bild eines reinen und ehrbaren Lebens zeichnete, brachte er das deutlich zum Ausdruck: „Ohne zu reden, gewannen sie diejenigen, welche sich weigerten, an das Wort zu glauben.“{2#vgl. 1 Petr 3,1}^pDie Evangelisierung der Welt geschieht also vor allem durch das Verhalten, durch das Leben der Kirche, das heißt durch das gelebte Zeugnis der Treue zu Jesus, dem Herrn, durch das gelebte Zeugnis der Armut und inneren Loslösung und der Freiheit gegenüber den Mächten dieser Welt, kurz, der Heiligkeit.^pSodann ist es nicht überflüssig, auf die Bedeutung und Notwendigkeit der Verkündigung hinzuweisen. „Wie sollen sie an den glauben, von dem sie nichts gehört haben? Wie sollen sie hören, wenn niemand verkündet? ... So gründet der Glaube in der Botschaft, die Botschaft im Wort Christi.“{3#Röm 10,14.17} Dieses Gesetz, einst vom Apostel Paulus aufgestellt, behält auch heute noch seine ganze Kraft. Ja, die Verkündigung, diese mündliche Proklamation einer Botschaft, ist nach wie vor unverzichtbar.^pWir wissen sehr wohl, dass der Mensch angesichts der Wortflut in unserer Zeit oft des Hörens müde wird und, schlimmer noch, dem Wort gegenüber abstumpft. Wir kennen auch die Gedanken zahlreicher Psychologen und Soziologen, die behaupten, der moderne Mensch habe die Zivilisation des Wortes, die nun unwirksam und „überflüssig“ geworden sei, hinter sich gelassen und lebe nun in einer Zivilisation des Bildes.^pDas müsste uns gewiss anspornen, die von dieser Zivilisation hervorgebrachten modernen Mittel für die Vermittlung der Botschaft des Evangeliums einzusetzen. Übrigens sind in dieser Richtung schon beachtliche Anstrengungen unternommen worden. Wir können das nur loben und dazu ermutigen, diese Bemühungen noch weiter zu verstärken und zu entfalten.^pDie Müdigkeit, die sich heute angesichts einer solchen Flut leerer Worte und der Aktualität ganz anderer Kommunikationsformen einstellt, darf indes die bleibende Kraft des Wortes nicht schwächen oder das Vertrauen zum Wort verlorengehen lassen. Das Wort bleibt immer aktuell, zumal wenn es die Macht Gottes in sich trägt{4#vgl. 1 Kor 2,1–5}. Darum bleibt auch heute der Grundsatz des hl. Paulus gültig: „Der Glaube gründet in der Botschaft.“{5#Röm 10,17} Es°ist also das vernommene Wort, das zum Glauben führt.",
+            "patr_resp1": "Geht hinaus in die ganze Welt und verkündet das Evangelium der ganzen Schöpfung!",
+            "patr_resp2": "Wer glaubt und sich taufen lässt, wird gerettet.^HALLo",
+            "patr_resp3": "Wenn jemand nicht aus dem Wasser und dem Geist geboren wird, kann er nicht in das Reich Gottes kommen."
+          },
+          "Laudes": {
+            "button": "Hl. Erkanbert",
+            "genitiv": "des heiligen Erkanbert"
+          }
+        }
+      },
+      "12": {
+        "d1": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Herr und Gott, der heilige Papst Leo hat die Anfänge des kirchlichen Lebens in unserem Erzbistum gefestigt. Schütze auch in unserer Zeit die Kirche von Paderborn, und stärke ihre Einheit mit dem Bischof von Rom.^ORV",
+            "oration_lat": "Dómine Deus, qui per sanctum Leónem exórdia Ecclésiæ Paderbornénsis confirmásti, súpplices te rogámus, ut nostro quoque témpore Ecclésiam Paderbornénsem protégere eiúsque uniónem cum Pontífice Románo firmáre dignéris.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Franz Stock (1904–1948)",
+            "patr_werk": "Aus einer Ansprache an deutsche Theologen in französischer Kriegsgefangenschaft.",
+            "patr_text": "^hDie von Gott gewollte Zahl Heiliger genügt, eine Zeit zu retten.^pWenn ein Erdbeben über eine Stadt kommt, fallen die Kirchtürme mit den Hallen und Häusern. Wenn eine wirtschaftliche und soziale Krise die Welt erschüttert, bleiben davon die Einrichtungen und das Leben der Kirche nicht verschont, die sich ja außerhalb der allgemeinen Geschichte nicht halten kann.^pJe tiefer die Krise, je mehr die Fundamentalwerte der menschlichen Existenz aufgewühlt werden, umso stärker rüttelt sie auch am Korpus der Kirche. Und heute ist vieles am Zergehen, am Bersten, nichts Festes und Sicheres ringsum. Die althergebrachten Meinungen, Werte seligen Angedenkens, schwinden dahin, und die bizarresten Hypothesen finden Glauben.^pUnter diesen Bedingungen wäre es seltsam, dass die inkarnierte und menschliche Kirche eine Oase der Ruhe am Rande der allgemeinen Auflösung bliebe. Wenn das, was in ihr göttlich und ewig ist, unveränderlich bleibt, so sieht man das, was an ihr menschlich ist, hinweggerissen wie in dem rasenden spanischen Tanz der Sarabande.^pUnsere Zeit ist aktivistisch, gereizt, ist erotisch, vertauscht das Geistige mit dem Zeitlichen. Unsere Zeit sieht den Triumph des Hasses, ist anarchistisch, revolutionär, katastrophisch, reiht Ruinen an Ruinen in den Städten wie in den Seelen. Unsere Zeit ist gespaltet, in Nationalismen aufgelöst, die so lächerlich sind wie das alte Bekleidungsstück eines Zuaven.^pSo hat unsere Zeit zwei Pole, der eine zieht uns zur Apostasie hin, der andere zur Heiligkeit, der eine stößt die Kirche zurück, der andere zieht sie an. Es°kommt darauf an, Kind seiner Zeit zu sein, die Kirche und die moderne Welt zusammenzubringen.^pDie von Gott gewollte Zahl Heiliger genügt, eine Zeit zu retten.^lHeilige, die sich selbst dieser Berufung verschreiben und die in Tugenden die Wirksamkeiten unserer Zeit verwandeln;^lHeilige, die, wenn sie auf die Liebe der Menschen verzichten, wissen, auf was sie verzichten, die durch das Schau- und Beispiel ihres Lebens den Weg der menschlichen Ordnung leben;^lHeilige, die keine Angst vor Katastrophen noch Revolutionen haben, die aber jede Gelegenheit benutzen und ihr ganzes Sein auf das zweite Kommen des Erlösers ausrichten;^lHeilige, die die Anhänglichkeit an ihr Vaterland mit der Liebe zur Menschheit in Einklang bringen, über die Grenzen der Nationen, Reiche, Rassen und Klassen.",
+            "patr_resp1": "Bemühe dich um Gerechtigkeit, Frömmigkeit, Glauben, Liebe, Standhaftigkeit und Sanftmut.",
+            "patr_resp2": "Kämpfe den guten Kampf des Glaubens. Ergreife das ewige Leben.^HALLo",
+            "patr_resp3": "Ertrage alle Menschen, wie der Herr dich erträgt."
+          },
+          "Laudes": {
+            "button": "Hl. Leo III.",
+            "genitiv": "des heiligen Papstes Leo"
+          }
+        }
+      }
+    },
+    "8": {
+      "7": {
+        "d11": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Verborgener Gott, durch das Wirken deines Geistes hast du die Bischöfe Hathumar, Badurad und Meinwerk zu Zeugen des Evangeliums erwählt. Als gute Hirten haben sie Sorge getragen für die Kirche von Paderborn. Lass uns in der Kraft des Geistes ihren Glauben nachahmen und Zeugen dieser Liebe werden.^ORV",
+            "oration_lat": "Omnípotens, sempitérne Deus, qui ecclésiam Paderbornénsem per sanctos Hathumárum et Badurádum atque beátum Meinwércum epíscopos ad evangélium perduxísti, da, quǽsumus, ut sanctis epíscopis intercedéntibus pópulus tuus et in fide crescat et fructum áfferat in caritáte.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Caspar Klein (1865–1941)",
+            "patr_werk": "Aus einem Hirtenbrief anlässlich der Erhebung des Bistums Paderborn zum Erzbistum.",
+            "patr_text": "^hGott ist der Schutz der Kirche^pAller Erfolg in der priesterlichen und oberhirtlichen Tätigkeit hängt von der Gnade Gottes ab; hier gilt der Ausspruch des großen Völkerlehrers: „Weder der, welcher pflanzt, ist etwas noch der, welcher begießt, sondern Gott, der das Gedeihen gibt.“ ^pDer Schlüssel zu den Gnadenschätzen Gottes aber ist das Gebet. „Bittet, und es wird euch gegeben werden.“ Betrachtet es deshalb als eine angenehme Pflicht, euren Oberhirten mit all seinen Anliegen der Liebe Gottes und der Fürbitte der Heiligen vertrauensvoll wieder und wieder zu empfehlen.^pUnterstützet ihn aber nicht bloß durch Gebet, sondern auch durch die Tat! Keine Hand darf müßig ruhen; die eine muss emsig schaffen am inneren Ausbau des Reiches Gottes auf Erden, die andere muss wehren dem Andrang der zahlreichen und hartnäckigen Feinde.^pFalsch ist es, wenn man euch sagt: „Fürchtet euch nicht, unsere Kirche kann nicht untergehen; auf euren Eifer kommt es nicht an; Gott ist ja der Kirche starker Schutz.“ Wenn diese Sprache, geliebte Erzdiözesanen, nicht Verrat an der Kirche ist, so ist sie doch Unwissenheit oder Glaubensschwäche.^pGewiss, die Kirche kann nicht untergehen. Aber könnt ihr nicht untergehen? In jedem einzelnen Lande kann die Kirche untergehen, nur nicht in allen Ländern auf dem ganzen Erdboden zugleich. Wie jeder einzelne Mensch den Glauben verlieren kann, so jedes einzelne Land. Das Wachstum und die Erhaltung der katholischen Kirche ist in jedem einzelnen Lande an den Eifer der Geistlichkeit und des Volkes derart gebunden, dass Gott selbst seinen Schutz versagen würde, wenn dieser Eifer fehlen sollte.^pWollt ihr als Sieger mit der Kirche aus dem Kampfe hervorgehen, so schart euch alle zusammen, ihr Priester und ihr Laien! Lasst euch führen zum heiligen Kampfe! Umgürtet eure Lenden mit der Wahrheit! Ziehet an den Panzer der Gerechtigkeit! Nehmt den Schild des Glaubens! Bekleidet das Haupt mit dem Helme des Heiles und ergreifet das Schwert des Geistes, das ist das Wort Gottes!^pIn der Lebensgeschichte des edlen Grafen Montalembert in Frankreich lesen wir die Worte: „In jenen Tagen, als das Kreuz von den Kuppeln der Pariser Kirchen herabgestürzt, in den Straßen herumgeschleift und unter dem Beifalljauchzen eines verirrten Volkes in die Seine geworfen wurde, damals sammelte ich die Trümmer dieses entweihten Kreuzes in meinem Herzen und schwur, ihm zu dienen und es zu verteidigen. Und was ich damals angelobt, habe ich seitdem gehalten und werde es mit Gottes Hilfe halten mein Leben lang.“^pSammeln auch wir unseren uralten, allein wahren, vielgeschmähten Glauben in unserem Herzen! Umfassen auch wir unsere vielgelästerte und verfolgte katholische Kirche mit inniger Liebe; schwören auch wir, ihr ewig treu zu bleiben und sie zu verteidigen, bis unser Herz stille steht im Tode!",
+            "patr_resp1": "Christus hat die Kirche geliebt und sich für sie hingegeben.",
+            "patr_resp2": "Sagt Gott dem Vater allezeit Dank im Namen unseres Herrn Jesus Christus.",
+            "patr_resp3": "Selig das Volk, dessen Gott der Herr ist."
+          },
+          "Laudes": {
+            "button": "Hl. Hathumar und hl. Badurad und sel.°Meinwerk",
+            "genitiv": "der heiligen Hathumar und Badurad und des seligen Meinwerk"
+          }
+        }
+      }
+    },
+    "9": {
+      "4": {
+        "d1": {
+          "major": {
+            "comm_1": "Frau",
+            "oration": "Vater im Himmel, du hast uns die heilige Ida zur Fürsprecherin gegeben. Als Frau und Mutter war sie ihrer Familie Vorbild im Glauben, als Witwe gab sie ein Beispiel der Frömmigkeit und Nächstenliebe. Gib auch uns die Kraft, dir in unserem Stand und Beruf treu zu dienen.^ORV",
+            "oration_lat": "Deus, qui beátam Idam famíliæ suæ fídei et matérnæ dilectiónis exémplar dedísti eámque viduátam exímia pietáte et erga próximos caritáte ornásti, præsta, quǽsumus, nobis, ut, de cuius patrocínio lætámur, eius méritis et intercessióne tibi fidéliter servíre valeámus.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Friedrich Normann (1924–1983)",
+            "patr_werk": "Aus einem aszetischen Beitrag.",
+            "patr_text": "^hHeilige haben das stärkere Sündenbewusstsein^pEs bleibt eine letzte, jedoch wesentliche Frage. Ist denn das eine gültige, menschenwürdige Darstellung christlichen Lebens? Sich dauernd vor Gott ducken zu müssen, weil man in uns ein erbärmliches Schuldbewusstsein züchtet? Übt die Kirche so nicht eine unheimliche Macht aus über das menschliche Gewissen? Lebt sie vielleicht nur von der Sündenangst?^pDie Antwort wissen die Heiligen. Sie ist ablesbar an ihrem Leben. Je lebendiger ihr Kontakt mit Gott wurde, umso größer wurde er für sie, aber auch umso herrlicher, umso liebenswerter.^pJe tiefer sie sich freuten an seiner Lebensfülle, umso mehr auch erfuhren sie ihre eigene Unzulänglichkeit. Darum haben die Heiligen auch das stärkere Sündenbewusstsein, nicht etwa die Schwerverbrecher, die Gott kaum kennen, oder die gedankenlosen Menschen, welche „die Sünde trinken wie Wasser“{#vgl. Ijob 15,16}. Je mehr ich Gott erlebe, umso mehr muss mich alles schmerzen, was mich von ihm trennt.^pSolches Leid wird mich dann nicht niederknüppeln, es soll mir vielmehr einen Aufschwung geben zur Bekehrung. Unser Glück besteht darin, dass Gott uns „trotzdem liebt“. Er°ist in Jesus Christus sogar mit unwiderruflicher Liebe auf mich zugekommen, er ist allezeit offen für mich geworden. Wenn ich mich „berge in seinen Wunden“, bleibt mein Leben nicht steril, vielmehr sind dann auch meine Werke fruchtbar, „denn sie sind in Gott getan“.",
+            "patr_resp1": "Alle haben gesündigt und die Herrlichkeit Gottes verloren.",
+            "patr_resp2": "Ohne es verdient zu haben, werden sie gerecht durch die Erlösung in Christus Jesus.",
+            "patr_resp3": "Ihn hat Gott dazu bestimmt, Sühne zu leisten mit seinem Blut."
+          },
+          "Laudes": {
+            "button": "Hl. Ida von Herzfeld",
+            "genitiv": "der heiligen Ida",
+            "genitiv_lat": "sanctæ Idæ"
+          }
+        }
+      },
+      "25": {
+        "d11": {
+          "major": {
+            "comm_1": "Mann_Ord",
+            "oration": "Gott, in deiner unaussprechlichen Barmherzigkeit hat der heiligen Adalhard den unergründlichen Reichtum der Liebe Christi verkündet; lass uns auf seine Fürsprache in deiner Erkenntnis wachsen, Frucht bringen in guten Werken und in der Wahrheit des Evangeliums treu vor dir wandeln.^ORV",
+            "oration_lat": "Deus, cuius ineffábili misericórdia beátus Adalhárdus evangelizávit investigábiles divítias Christi, da nos, eius intercessióne, créscere in sciéntia tua, et, in omni ópere bono fructificántes, secúndum Evangélii veritátem coram te fidéliter ambuláre.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Benedikt von Nursia († 547)",
+            "patr_werk": "Aus dem Prolog der°Benediktusregel.",
+            "patr_text": "^hNeige das Ohr deines Herzens^pHöre, mein Sohn, auf die Weisung des Meisters, neige das Ohr deines Herzens, nimm den Zuspruch des gütigen Vaters willig an und erfülle ihn durch die Tat! So kehrst du durch die Mühe des Gehorsams zu dem zurück, den du durch die Trägheit des Ungehorsams verlassen hast.^pAn dich also richte ich jetzt mein Wort, wer immer du bist, wenn du nur dem Eigenwillen widersagst, für Christus, den Herrn und wahren König, kämpfen willst und den starken und glänzenden Schild des Gehorsams ergreifst.^pVor allem: wenn du etwas Gutes beginnst, bestürme ihn beharrlich im Gebet, er möge es vollenden. Dann muss er, der uns jetzt zu seinen Söhnen zählt, einst nicht über unser böses Tun traurig sein.^pWeil er Gutes in uns wirkt, müssen wir ihm jederzeit gehorchen; dann wird er uns einst nicht enterben wie ein erzürnter Vater seine Söhne; er wird auch nicht wie ein furchterregender Herr über unsere Bosheit ergrimmt sein und uns wie verkommene Knechte der ewigen Strafe preisgeben, da wir ihm in die Herrlichkeit nicht folgen wollten.^pStehen wir also endlich einmal auf! Die Schrift rüttelt uns wach und ruft: „Die Stunde ist da, vom Schlaf aufzustehen.“{1#Röm 13,11} Öffnen wir unsere Augen dem göttlichen Licht, und hören wir mit aufgeschrecktem Ohr, wozu uns die Stimme Gottes täglich mahnt und aufruft: „Heute, wenn ihr seine Stimme hört, verhärtet eure Herzen nicht!“{2#Ps 95,8} Und wiederum: „Wer Ohren hat zu hören, der höre, was der Geist den Gemeinden sagt!“{3#Offb 2,7}^pUnd was sagt er? „Kommt, ihr Söhne, hört auf mich! Die Furcht des Herrn will ich euch lehren. Lauft, solange ihr das Licht des Lebens habt, damit die Schatten des Todes euch nicht überwältigen.“{4#Ps 34,12; Joh 12,35}^pUnd der Herr sucht in der Volksmenge, der er dies zuruft, einen Arbeiter für sich und sagt wieder: „Wer ist der Mensch, der das Leben liebt und gute Tage zu sehen wünscht?“{5#Ps 34,13}^pWenn du das hörst und antwortest: „Ich“, dann sagt Gott zu dir: „Willst du wahres und unvergängliches Leben, bewahre deine Zunge vor Bösem und deine Lippen vor falscher Rede! Wende dich ab vom Bösen und tu das Gute; suche den Frieden und jage ihm nach! Wenn ihr das tut, blicken meine Augen auf euch, und meine Ohren hören auf eure Gebete; und noch bevor ihr zu mir ruft, sage ich euch: Seht, ich bin da.“{6#vgl. Ps 34,14.16; Jes 65,24; Jes 58,9}^pLiebe Brüder, was kann beglückender für uns sein als dieses Wort des Herrn, der uns einlädt? Seht, in seiner Güte zeigt uns der Herr den Weg des Lebens.{7#vgl. Ps 16,11}",
+            "patr_resp1": "Ihr seid Licht im Herrn. Lebt als Kinder des Lichts!",
+            "patr_resp2": "Das Licht bringt lauter Güte, Gerechtigkeit und Wahrheit hervor.",
+            "patr_resp3": "Ihr seid das Licht der Welt. Euer Licht soll vor den Menschen leuchten."
+          },
+          "Laudes": {
+            "button": "Hl. Adalbert von Corvey",
+            "nominativ": "Der heilige Adalbert von Corvey",
+            "genitiv": "des heiligen Adalbert von Corvey",
+            "genitiv_lat": "sancti Adalbérti"
+          }
+        }
+      }
+    },
+    "11": {
+      "7": {
+        "d11": {
+          "major": {
+            "comm_1": "MärtSg",
+            "comm_2": "Hirten"
+          },
+          "Laudes": {
+            "referenz": "Köln-11-7-oblig",
+            "button": "Hl. Engelbert"
+          }
+        }
+      },
+      "25": {
+        "d11": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Gott, unser Vater, du Ursprung alles Guten, dem seligen Bischof Niels Stensen hast du die Gnade geschenkt, deine wunderbare Weisheit in der Schöpfung zu erkennen und von der Hingabe deines Sohnes am Kreuz ganz erfüllt zu werden. Hilf uns auf seine Fürsprache, dass wir in unserer irdischen Pilgerschaft Christus, unserem einzigen Hirten, folgen und in der ewigen Vollendung dein Angesicht schauen dürfen.^ORV",
+            "oration_lat": "Deus, qui beáto Nicoláo epíscopo tuam in creátis sapiéntiam mirabíliter contemplári ac Fílii tui cruce inebriári donásti, eius, quǽsumus, intercessióne concéde, ut adhuc in terris peregrinántes Christum Pastórem únicum sequámur tuúmque in cælis vultum intuéri mereámur.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Niels Stensen (1638–1686)",
+            "patr_werk": "Aus der Schrift „Hirtenpflicht“.",
+            "patr_text": "^hDie Liebe zu jedem Menschen^pDie Worte Christi, womit er den hl.°Petrus nach der Auferstehung das letzte Mal anspricht, betonen ganz klar die individuelle Seelsorge, wenn er ihn fragt, ob er ihn liebe, und dann hinzufügt: Weide meine Schafe. Ferner:°Folge°mir°nach.^pDaraus ersieht man nicht bloß das Werk des Weidens selbst, sondern auch das Motiv zum Handeln, die Liebe, und die Art und Weise des Werkes, das Beispiel Christi.^pWas anders heißt es denn, Jesus zu lieben, als ihm alles Gute wollen, was er sich selbst wünscht? Was anders aber wünscht sich Jesus als das Heil der einzelnen sowohl als aller Seelen, wenn er jene Sorge seine Speise nennt und bezeugt, in der Absicht gekommen zu sein, um dieser einzigen Ursache willen Armut, Schmähungen, Schmerzen und den Tod zu erleiden?^pWenn wir ihn also lieben, müssen auch wir diesen Willen anziehen. Die beiden Sätze hängen also gegenseitig voneinander ab: „Wenn du mich liebst, weide meine Schafe“, das heißt: „Wenn du mich liebst, liebe auch die, die ich geliebt habe, und liebe sie in derselben Ordnung wie ich. Ich aber habe nach meinem Vater nichts so geliebt wie meine Schafe.^pIch habe ihnen meine Liebe ja nicht bloß durch die natürlichen Gnaden bewiesen, indem ich sie schuf und sie erhalte, sondern auch durch die übernatürlichen Gnaden, indem ich sie von jeder Befleckung der Sünde reinigte, sie mit aller Wissenschaft und aller Tugend erfüllte und sie bis ans Ende erhalte.^pWenn du mich also ebenso nach den dir gewährten oder noch zu gewährenden Kräften liebst, dann wirke dahin, dass den einzelnen dir anvertrauten Seelen die Tugend der Gerechtigkeit beständig zufließe, indem du an ihnen die Werke der leiblichen und geistigen Barmherzigkeit übst.^pUnd zwar nicht bloß an den Reichen oder Mächtigen oder den dir durch Bande der Freundschaft Verbundenen, sondern auch am armseligsten Bettler, ja auch an den Feinden. Ich verkehrte ja auch selbst mit den Armen und Sündern, und selbst unter meinen Kreuzigern fand ich solche, die ich retten konnte.^pWenn du die Methode wissen willst, dann sieh auf mich. Folge mir nach. Ich habe ja selbst alle Orte durchwandert, spendete allen Wohltaten, predigte vielen auf dem Berge, vom Schiffe, im Tempel, in der Synagoge und bei Gastmählern.^pIch predigte auch den Einzelnen persönlich: dem Zachäus, indem ich mich überdies bei ihm einlud, Maria Magdalene, die zu meinen Füßen saß, dem Nikodemus zu nächtlicher Zeit, der Samaritanerin, die ich zur Mittagszeit aufsuchte, dem Andreas und seinem Begleiter, die mich den ganzen Tag fragten, dem Räuber am Kreuz, verschiedenen Menschen an verschiedenen Orten und zu verschiedenen Zeiten, persönlich oder durch Entsendung meiner Schüler, damit die Wahrheit allen kundgetan werde.^pIch lehrte die Freunde, ich lehrte die Feinde, die Verfolger, den Verräter und meine Mörder. Ich habe niemanden gescheut, bin bis zum Kreuze vor keiner Todesgefahr geflohen, ja habe selbst am Kreuz bis zum Tode das Werk des Weidens fortgesetzt.“^pWer immer also einen Teil der Gottesherde anvertraut erhielt und sie annahm, muss Christus nachahmen, der die Einzelnen kannte und von den Einzelnen gekannt war und bereit, für jeden sein eigenes Leben einzusetzen und jedenfalls für alle eifrige Sorge zu tragen.",
+            "patr_resp1": "Weidet die Herde Gottes bei euch, aber nicht, weil ihr dazu gezwungen seid, sondern freiwillig,",
+            "patr_resp2": "wie°Gott°es°will.",
+            "patr_resp3": "Wenn dann der höchste Hirte erscheint, werdet ihr den nie verwelkenden Kranz der Herrlichkeit empfangen,"
+          },
+          "Laudes": {
+            "button": "Sel. Niels Stensen",
+            "genitiv": "des seligen Nils Stensen"
+          }
+        }
+      }
+    },
+    "12": {
+      "4": {
+        "d11": {
+          "Laudes": {
+            "referenz": "AAA-12-4-n3",
+            "button": "Sel. Adolph Kolping"
+          }
+        }
+      },
+      "16": {
+        "d1": {
+          "major": {
+            "comm_1": "Mann_Ord",
+            "oration": "Herr und Gott, durch das Wirken des heiligen Abtes Sturmius hast du unsere Heimat zum Glauben berufen. Lass seine Fürsprache, die er sterbend seinen Brüdern zugesagt hat, auch uns zugutekommen, damit unser Glaube zunehme und fruchtbar werde in der Liebe.^ORV",
+            "oration_lat": "Deus, qui per beátum Stúrmium abbátem patres nostros vocásti ad fidem, præsta, quǽsumus, ut ipsíus intercéssio, quam frátribus ex hac vita migratúrus promísit, nobis profíciat ad augméntum fídei in caritáte fecúndæ.^ORlV"
+          },
+          "Lesehore": {
+            "patr_autor": "Eigil († 822)",
+            "patr_werk": "Aus der Lebensbeschreibung des°heiligen°Sturmius.",
+            "patr_text": "^hDie Gründung des Klosters Fulda^pDer heilige Sturmius nahm sieben Brüder mit sich und wanderte an den Ort, wo jetzt das heilige Kloster gelegen ist. Und im 744.°Jahr der Menschwerdung Christi, am 12.°März, betrat er den heiligen und von Gott schon lange vorherbestimmten Ort.^pDen Herrn Christus flehten sie an, er möge ihn immer beschützen und mit seiner unbesiegbaren Macht verteidigen. Sie dienten dem Herrn mit heiligen Psalmengesängen, Fasten, Wachen und Gebeten Tag und Nacht, bemühten sich aber auch, mit eigener Arbeit, soweit sie konnten, den Wald zu roden und den Ort zu reinigen.^pNachdem zwei Monate verflossen waren, kam der verehrungswürdige Erzbischof Bonifatius mit einer großen Schar von Leuten zu ihnen. Als er alle Vorteile dieses Ortes sah und den unermesslichen Nutzen erkannte, jubelte er im Heiligen Geist und brachte Christus Dank und Lob dar, dass er seinen Knechten eine solche Stätte in der Wildnis zu gewähren sich würdigte. Den Leuten aber, die mit ihm gekommen waren, befahl er, an der Stelle, wo es ihm und zusammen mit ihm den Knechten Gottes gut erschien, eine Kirche zu errichten, den Wald und alles Gesträuch abzuhauen.^pIm nächsten Jahr jedoch eilte der heilige Bischof erneut dorthin und kam zu seinem neuen Kloster, das man schon damals nach dem Fluss „Fulda“ zu nennen begonnen hatte. Er°sah und begrüßte die Brüder und verbrachte mehrere Tage bei ihnen, in denen er seine neuen Mönche zu unterweisen suchte. Nicht lange danach, nach einem geheimen Gespräch mit Sturmius, in dem er ihn darüber belehrte, wie er den anderen vorstehen müsse, reiste er von dort ab. In dieser Weise pflegte sie der Bischof oft zu besuchen.^pDa nun die Brüder begierig darauf waren, die Regel des heiligen Vaters Benedikt zu beobachten, fassten sie den heilsamen Entschluss, dass einige von ihnen in große Klöster anderswo geschickt werden sollten, um die Übereinkunft und das reguläre Leben der Brüder dort genau kennenzulernen.^pAls dies dem heiligen Bischof kundgetan wurde, lobte er klug ihren Entschluss und beauftragte mit dieser Gesandtschaft den eifrigen Sturmius. Nach den notwendigen Reisevorbereitungen fuhr dieser in Begleitung von zwei Brüdern nach Rom.^pEr besuchte in jenem Land alle Klöster und lernte das Leben der dort wohnenden Brüder und die Überlieferungen der Klöster gründlich kennen. Ein ganzes Jahr hielt er sich in jenen Mönchsgemeinschaften auf und kehrte im zweiten Jahr, erfüllt von den Tugenden, die er gesehen hatte, von dort zurück und zog weiter zum Bischof Bonifatius.^pDer Bischof freute sich sehr, als er ihn sah, und dankte dem Herrn für seine Ankunft. Und als er erkannte, wie klug er die Ordnungen der Mönche darlegte, meinte er: „Geh und richte das neue Kloster Fulda so weit wie möglich nach dem Vorbild jener Mönche ein, deren Leben du dir angesehen hast.“^pSogleich begab sich der selige Mann Sturmius, nachdem er den Bischof um sein Gebet ersucht hatte, in die Wildnis und gelangte dort am vierten Tag an, voll Dankbarkeit, seine Brüder wiederzusehen.^pWas er in Italien und in den Klöstern der Provinz Tuszien von den heiligen Vätern gelernt hatte, legte er ihnen in klugen Worten dar und zeigte es beispielhaft an sich selbst. Denn in jeder Regelung, die er den Brüdern vorlegte, war er bestrebt, zunächst sich selbst zu üben, damit nicht einer über ihn sagen konnte: Warum tust du nicht selbst, was du lehrst?^pDamals herrschte unter den Brüdern ein ungeheures Verlangen, allem, was ihnen gesagt und durch das Beispiel der Heiligen gezeigt war, mit ganzer Hingabe zu entsprechen; die Regel des heiligen Benedikt, die sie zu erfüllen gelobt hatten, beobachteten sie in allem.",
+            "patr_resp1": "Herr, umschirme diese Stadt und lass deine Engel ihre Mauern bewachen.",
+            "patr_resp2": "Erhöre dein Volk in deinem Erbarmen.",
+            "patr_resp3": "Herr, wende deinen Zorn ab von deinem Volk und von deiner heiligen Stadt."
+          },
+          "Laudes": {
+            "button": "Hl. Sturmius",
+            "nominativ": "Der heilige Sturmius",
+            "genitiv": "des heiligen Sturmius",
+            "genitiv_lat": "sancti Stúrmii"
+          }
+        }
+      }
+    }
+  },
+  "Speyer": {
+    "8": {
+      "15": {
+        "oblig": {
+          "Invitatorium": {
+            "ant0": "Heute wurde die Mutter Christi, Unsere Liebe Frau und Patronin, in den Himmel erhoben; kommt, wir beten ihren Sohn an, den König der Könige!"
+          },
+          "Lesehore": {
+            "patr_text": "REF&Speyer-08-15"
+          },
+          "Laudes": {
+            "referenz": "AAA-8-15-oblig",
+            "bitten_e": "Gepriesen sei Jesus Christus, der seine Mutter mit Leib und Seele in den Himmel erhoben hat. Ihr, der Königin im Himmelreich, ist unser Bistum geweiht. Am Fest ihrer Aufnahme in die ewige Herrlichkeit rufen wir zu ihrem Sohn:",
+            "bitten_r": "Höre auf die Fürsprache deiner Mutter.",
+            "bitten": "Jesus, Gott von Gott, den Namen Gottes hat Maria „heilig“ genannt, und von der Sorge um seine Heiligung war ihr Leben erfüllt;^qgib, dass in der Kirche von Speyer der Name Gottes immer mehr geheiligt wird.^pJesus, als Sonne der Gerechtigkeit bist du aus Maria aufgestrahlt;^qstrahle auf in unserem Bistum und in deiner ganzen Kirche.^pJesus, Sohn des Ewigen Vaters und Sohn der Jungfrau Maria;^qschenke unserem Bistum gläubige Mütter, die ihre Kinder in selbstloser Liebe auf dich hin erziehen.^pJesus, König der Ewigkeit, deine Mutter hat stets gesucht, „was im Himmel ist“ (Kol 3, 1-3);^qgib in unserem Bistum allen den aufrichtigen Willen, hochherzig das Himmlische zu suchen und das Irdische maßvoll zu gebrauchen."
+          },
+          "Vesper": {
+            "bitten_e": "Am Fest Mariä Aufnahme in den Himmel schauen wir voll Vertrauen auf zur erhöhten Gottesmutter, der Schutzherrin unseres Bistums, die bei Gott für uns eintritt und beten zum Vater:",
+            "bitten_r": "Höre auf die Fürbitte der seligen Jungfrau.",
+            "bitten": "Du hast Maria die Fülle der Gnade geschenkt;^qgieße deine Gnade in Fülle aus über die Kirche von Speyer.^pDu hast Maria bei der Botschaft des Engels die Antwort ins Herz gelegt: Siehe, ich bin die Magd des Herrn;^qhilf den Getauften, dir in allen Lebenslagen, besonders in schweren Entscheidungen, zu antworten wie sie.^pDu hast Maria zur Hilfe der Christen bestellt;^qerhalte unserem Bistum immer ihren mütterlichen Schutz und erbarme dich aller Bedrängten, die im Namen Mariens zu dir flehen.^pDu hast Maria durch Kreuz und Leid mit Leib und Seele in die Verklärung geführt;^qführe auch uns durch die Leiden dieser Zeit mit Leib und Seele in die ewige Verklärung.^pDu hast Maria zur Königin voll Herrlichkeit gekrönt;^qschenke allen heimgegangenen Hirten und Gläubigen unseres Bistums und den Stiftern des Domes die Krone der Herrlichkeit."
+          }
+        }
+      },
+      "1": {
+        "d1": {
+          "major": {
+            "comm_1": "Mann_Ord",
+            "oration": "Allmächtiger Gott, du schenkst uns in deinen Heiligen ein Vorbild zu einem vollkommeneren Leben aus dem Glauben. Lehre uns, nach dem Beispiel des heiligen Petrus Faber dich über alles zu lieben und den Brüdern aufrichtig zu dienen.^ORV"
+          },
+          "Lesehore": {
+            "patr_text": "Speyer-08-01"
+          },
+          "Laudes": {
+            "button": "Hl. Petrus Faber",
+            "nominativ": "Der heilige Petrus Faber",
+            "genitiv": "des heiligen Petrus Faber",
+            "genitiv_lat": "sancti Petri Faber"
+          }
+        }
+      },
+      "9": {
+        "oblig": {
+          "each": {
+            "oration": "Gott, unser Vater, du hast die heilige Märtyrin Teresia Benedicta vom Kreuz ^(Edith Stein^) zur Erkenntnis deines gekreuzigten Sohnes geführt und in seine Nachfolge bis zum Tode gerufen. Auf ihre Fürsprache lass alle Menschen im Gekreuzigten den Erlöser erkennen und durch ihn zur ewigen Schau deiner Herrlichkeit gelangen.^ORV"
+          },
+          "Lesehore": {
+            "patr_text": "Speyer-08-09"
+          },
+          "Laudes": {
+            "referenz": "AAA-8-9-oblig",
+            "button": "Hl. Teresia Benedicta vom Kreuz (Edith°Stein)",
+            "farbe": "r"
+          }
+        }
+      }
+    },
+    "10": {
+      "5": {
+        "oblig": {
+          "Invitatorium": {
+            "ant0": "Christus, den König der Könige, durch den die Herrscher herrschen – kommt,°wir°beten°ihn°an!"
+          },
+          "Lesehore": {
+            "les_buch": "Aus der Offenbarung des Johannes.",
+            "les_stelle": "21,9-27",
+            "les_text": "^hEr°zeigte mir die heilige Stadt Jerusalem^pEs kam einer von den sieben Engeln, die die sieben Schalen mit den sieben letzten Plagen getragen hatten. Er°sagte zu mir: Komm, ich will dir die Braut zeigen, die Frau des Lammes.^pDa entrückte er mich in der Verzückung auf einen großen, hohen Berg und zeigte mir die heilige Stadt Jerusalem, wie sie von Gott her aus dem Himmel herabkam, erfüllt von der Herrlichkeit Gottes. Sie glänzte wie ein kostbarer Edelstein, wie ein kristallklarer Jaspis. Die Stadt hat eine große und hohe Mauer mit zwölf Toren und zwölf Engeln darauf. Auf die Tore sind Namen geschrieben: die Namen der zwölf Stämme der Söhne Israels. Im Osten hat die Stadt drei Tore und im Norden drei Tore und im Süden drei Tore und im Westen drei Tore. Die Mauer der Stadt hat zwölf Grundsteine; auf ihnen stehen die zwölf Namen der zwölf Apostel des Lammes.^pUnd der Engel, der zu mir sprach, hatte einen goldenen Messstab, mit dem die Stadt, ihre Tore und ihre Mauer gemessen wurden. Die Stadt war viereckig angelegt und ebenso lang wie breit. Er°maß die Stadt mit dem Messstab; ihre Länge, Breite und Höhe sind gleich: zwölftausend Stadien. Und er maß ihre Mauer; sie ist hundertvierundvierzig Ellen hoch nach Menschenmaß, das der Engel benutzt hatte. Ihre Mauer ist aus Jaspis gebaut und die Stadt ist aus reinem Gold, wie aus reinem Glas.^pDie Grundsteine der Stadtmauer sind mit edlen Steinen aller Art geschmückt; der erste Grundstein ist ein Jaspis, der zweite ein Saphir, der dritte ein Chalzedon, der vierte ein Smaragd, der fünfte ein Sardonyx, der sechste ein Sardion, der siebte ein Chrysolith, der achte ein Beryll, der neunte ein Topas, der zehnte ein Chrysopras, der elfte ein Hyazinth, der zwölfte ein Amethyst. Die zwölf Tore sind zwölf Perlen; jedes der Tore besteht aus einer einzigen Perle. Die Straße der Stadt ist aus reinem Gold, wie aus klarem Glas.^pEinen Tempel sah ich nicht in der Stadt. Denn der Herr, ihr Gott, der Herrscher über die ganze Schöpfung, ist ihr Tempel, er und das Lamm. Die Stadt braucht weder Sonne noch Mond, die ihr leuchten. Denn die Herrlichkeit Gottes erleuchtet sie, und ihre Leuchte ist das Lamm. Die Völker werden in diesem Licht einhergehen, und die Könige der Erde werden ihre Pracht in die Stadt bringen.^pIhre Tore werden den ganzen Tag nicht geschlossen – Nacht wird es dort nicht mehr geben. Und man wird die Pracht und die Kostbarkeiten der Völker in die Stadt bringen. Aber nichts Unreines wird hineinkommen, keiner, der Gräuel verübt und lügt. Nur die, die im Lebensbuch des Lammes eingetragen sind, werden eingelassen.",
+            "resp1": "Deine Plätze, Jerusalem, sind aus reinem Gold; sie hallen wider von Lobgesängen.",
+            "resp2": "Auf all deinen Straßen erschallt der Ruf: Halleluja.",
+            "resp3": "Als strahlendes Licht erleuchtest du alle Länder der Erde.",
+            "patr_text": "Speyer-10-05"
+          },
+          "Laudes": {
+            "bitten_e": "Gepriesen sei Jesus Christus, der jeden Ort heiligt, wo er wohnt, und dem die Mutterkirche unseres Bistums eine heilige Stätte ist. Zu ihm lasst uns beten:",
+            "bitten_r": "Herr, gedenke deiner Kirche.",
+            "bitten": "Du hast gebetet, dass alle eins seien;^qerhalte die Kirche von Speyer unerschütterlich in der Einheit mit Petrus, dem Felsen.^pDie Kirche ist dein geheimnisvoller Leib;^qdurchströme alle Zellen dieses Leibes mit der Kraft deines Blutes und dem Feuer deiner Liebe.^pDie Mutterkirche unseres Bistums bezeugt machtvoll den Glauben unserer Vorfahren;^qstärke uns, damit auch wir in unserer Zeit standhaft den Glauben bewahren und bezeugen.^pDeine Kirche ist die lebendige Herberge in der Fremde der Welt;^qmach uns selber zu einem Ort der Geborgenheit, zur Heimat und Zuflucht für andere.",
+            "button": "Jahrestag der Weihe des Domes zu Speyer"
+          },
+          "Vesper": {
+            "bitten_e": "Am Fest der Weihe unseres Domes lasst uns zu Jesus Christus beten, dessen Freude es ist, bei uns Menschen zu wohnen.",
+            "bitten_r": "O lass im Hause dein uns all geborgen sein.",
+            "bitten": "Du bist der lebendige Grundstein;^qsegne das Bistum Speyer und erbaue es dir immer neu zu deiner lebendigen Kirche.^pAuf dem Grundriss des Kreuzes erhebt sich unser Dom;^qstärke uns, dass wir im Aufblick zu dir unsere Kreuze tragen und dass so unser Leben zu einem Haus des Geistes wird.^pAuf den Glauben haben die Stifter des Domes ihre staatliche Ordnung gegründet;^qschenke den Regierenden wahre Weisheit und gib, dass der Glaube auch heute das Fundament unserer staatlichen Ordnung sei.^pMaria, der Mutter der Kirche, sind Dom und Bistum geweiht;^qlass uns mit ihrem Beistand den guten Kampf kämpfen, bis wir für immer beim Vater geborgen sind.^pDeine Kirche ist Zeichen des himmlischen Jerusalem;^qöffne allen Heimgegangenen, besonders den Erbauern des Domes, den Hirten und Gläubigen des Bistums, die Tore zur Stadt des lebendigen Gottes."
+          },
+          "each": {
+            "comm_1": "Kirchw",
+            "oration": "^RUBRIm Dom zu Speyer:^0RUBR^lGroßer und heiliger Gott, jedes Jahr feiern wir den Weihetag dieses heiligen Hauses. Höre auf die Bitten deines Volkes. Hilf uns, dass wir an diesem Ort in rechter Gesinnung den heiligen Dienst vollziehen und den Reichtum der Erlösungsgnade empfangen.^ORV^p^RUBRIn den übrigen Kirchen:^0RUBR^lErhabener Gott, du erbaust dir aus lebendigen und erlesenen Steinen ein ewiges Haus. Mache die Kirche reich an Früchten des Geistes, den du ihr geschenkt hast, und lass alle Gläubigen in der Gnade wachsen, bis das Volk, das dir gehört, im himmlischen Jerusalem vollendet wird.^ORV"
+          }
+        }
+      }
+    },
+    "1": {
+      "27": {
+        "d1": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Gütiger Gott, du hast den seligen Priester Paul Josef in deiner Kirche zu einem selbstlosen Hirten und zu einem Vater der Armen gemacht; wir bitten dich: Lass uns nach seinem Beispiel und auf seine Fürsprache immer tiefer in dir verwurzelt werden und immer mehr wachsen in der Liebe zu unseren Nächsten.^ORV"
+          },
+          "Lesehore": {
+            "patr_text": "Speyer-01-27"
+          },
+          "Laudes": {
+            "button": "Sel. Paul Josef Nardini",
+            "genitiv": "des seligen Paul Josef Nardini"
+          }
+        }
+      }
+    },
+    "5": {
+      "4": {
+        "d11": {
+          "major": {
+            "comm_1": "Mann_Ord",
+            "oration": "Herr, unser Gott, voll Freude begehen wir den Tag, an dem du der Kirche von Speyer den Leib des seligen Abtes Guido anvertraut hast. Seine Gegenwart in unserer Mitte sei uns Ansporn und Hilfe, dass wir nicht müde werden, uns selbst zu erneuern und dich über alles zu lieben.^ORV"
+          },
+          "Lesehore": {
+            "patr_text": "Speyer-04-05"
+          },
+          "Laudes": {
+            "button": "Hl. Guido von Pomposa",
+            "nominativ": "Der heilige Guido von Pomposa",
+            "genitiv": "des heiligen Guido von Pomposa",
+            "genitiv_lat": "sancti Guidónis",
+            "antev": "Der gute Herrscher schenkte Speyer die Gebeine des Seligen zu würdiger Verehrung. Geht, ihr Gläubigen, lauft eilends, nehmt sie entgegen wie eine große Gnade!^HALLo"
+          },
+          "Vesper": {
+            "antev": "Heute ist Jahrestag der göttlichen Schenkung; gläubiges Speyer, gedenke seiner! Alles Erbetene wird dir der selige Guido gewähren.^HALLo"
+          }
+        }
+      },
+      "5": {
+        "d11": {
+          "major": {
+            "comm_1": "Hirten",
+            "oration": "Gott, du hast deinem Diener, dem Priester Philipp, die Gnade geschenkt, den Glanz der Welt zu verachten, um dir in einsamer Zelle zu dienen und deine Geschöpfe zu lieben. Wir bitten dich: Gib, dass wir dir in deiner Schöpfung mit Ehrfurcht begegnen und dich selbst über alles lieben.^ORV"
+          },
+          "Lesehore": {
+            "patr_text": "Speyer-05-05"
+          },
+          "Laudes": {
+            "button": "Hl. Philipp von Zell",
+            "genitiv": "des heiligen Philipp von Zell"
+          }
+        }
+      }
+    },
+    "6": {
+      "30": {
+        "d11": {
+          "Lesehore": {
+            "patr_text": "Speyer-06-30"
+          },
+          "Laudes": {
+            "referenz": "AAA-6-30-n2",
+            "button": "Hl. Otto"
+          }
+        }
+      }
+    },
+    "7": {
+      "8": {
+        "d1": {
+          "Lesehore": {
+            "patr_text": "Speyer-07-08"
+          },
+          "Laudes": {
+            "referenz": "Trier-7-8-d1",
+            "button": "Hl. Disibod",
+            "antev": "O staunenswertes Wunder! Ein Bild, das tief verborgen, leuchtet auf, ragt hoch empor in herrlicher Gestalt, wo die lebendige Gottheit Geheimnisvolles kündet. Darum wirst du, o Disibod, am Ende dich erheben, wenn du erst auferstanden bist in Kraft der Blüte aller Zweige dieser Welt."
+          },
+          "Vesper": {
+            "antev": "Disibod, du Auserwählter, selig deine Kindheit war, so von Gott erleuchtet, dass aus Gottes wunderbarer Kraft du später heilige Werke hast vollbracht, duftend süß wie Balsam."
+          }
+        }
+      },
+      "15": {
+        "d1": {
+          "major": {
+            "comm_1": "Mann",
+            "oration": "Allmächtiger Gott, du hast dem seligen Markgrafen Bernhard von Baden die Kraft gegeben, sich selbstlos für dein Volk einzusetzen. Gib, dass auch wir die Aufgaben der Zeit erkennen und für Gerechtigkeit, Freiheit und Frieden in der Welt eintreten.^ORV"
+          },
+          "Lesehore": {
+            "patr_text": "Speyer-07-15"
+          },
+          "Laudes": {
+            "button": "Sel. Bernhard von Baden",
+            "nominativ": "Der selige Bernhard von Baden",
+            "genitiv": "des seligen Bernhard von Baden",
+            "genitiv_lat": "beáti Bernárdi"
+          }
+        }
+      }
+    },
+    "9": {
+      "10": {
+        "d1": {
+          "major": {
+            "comm_1": "Hirten",
+            "comm_2": "MärtSg",
+            "oration": "Allmächtiger Gott, du hast dem heiligen Theodard Starkmut und Tapferkeit geschenkt, so dass er sein Leben für Recht und Gerechtigkeit hingab. Gib auch uns die Bereitschaft, unser Leben in dieser Welt um Christi willen zu verlieren, damit wir es wiederfinden im Himmel.^ORV"
+          },
+          "Lesehore": {
+            "patr_text": "Speyer-09-10"
+          },
+          "Laudes": {
+            "button": "Hl. Theodard",
+            "farbe": "r",
+            "genitiv": "des heiligen Theodard"
+          }
+        }
+      },
+      "17": {
+        "d1": {
+          "Lesehore": {
+            "patr_text": "Speyer-09-17"
+          },
+          "Laudes": {
+            "referenz": "AAA-9-17-n1",
+            "button": "Hl. Hildegard von Bingen",
+            "antev": "O würdevolle Braut Christi! Als Licht der Weissagung leuchtete sie, apostolischer Eifer entflammte sie, die Krone der Jungfrauen schmückte sie, das Feuer der göttlichen Liebe verzehrte sie."
+          },
+          "Vesper": {
+            "antev": "Die Prophetin Hildegard, erleuchtet vom Heiligen Geist, wies uns die Wege des Herrn."
+          }
+        }
+      }
+    },
+    "11": {
+      "3": {
+        "d1": {
+          "Lesehore": {
+            "patr_text": "Speyer-11-03"
+          },
+          "Laudes": {
+            "referenz": "AAA-11-3-n2",
+            "button": "Hl. Pirmin",
+            "antev": "Er°zog weg aus seinem Vaterhaus und aus seiner Verwandtschaft und kam in das Land, das Gott ihm gezeigt hatte."
+          },
+          "Vesper": {
+            "antev": "Ihr habt alles verlassen und seid mir nachgefolgt: Das Hundertfache werdet ihr dafür erhalten und das ewige Leben gewinnen."
+          }
+        },
+        "d2": {
+          "Lesehore": {
+            "patr_autor": "Julius Kardinal Döpfner († 1976)"
+          },
+          "Laudes": {
+            "referenz": "AAA-11-3-n4",
+            "button": "Sel. Rupert Mayer"
+          }
+        }
+      }
+    },
+    "12": {
+      "4": {
+        "d11": {
+          "Laudes": {
+            "referenz": "AAA-12-4-n3",
+            "button": "Sel. Adolph Kolping"
+          }
+        }
+      }
+    }
+  },
   "Trier": {
     "2": {
       "24": {
@@ -17192,1843 +19047,6 @@ export const calendarData: CalendarData = {
           "Laudes": {
             "referenz": "Köln-11-12-oblig",
             "button": "Hl. Kunibert"
-          }
-        }
-      }
-    }
-  },
-  "Berlin": {
-    "4": {
-      "27": {
-        "oblig": {
-          "Lesehore": {
-            "les_buch": "Aus dem ersten Brief an die Korinther.",
-            "les_stelle": "2,1–16",
-            "les_text": "^hPaulus, Verkünder der Weisheit Gottes^pAls ich zu euch kam, Brüder, kam ich nicht, um glänzende Reden oder gelehrte Weisheit vorzutragen, sondern um euch das Zeugnis Gottes zu verkündigen. Denn ich hatte mich entschlossen, bei euch nichts zu wissen außer Jesus Christus, und zwar als den Gekreuzigten. Zudem kam ich in Schwäche und in Furcht, zitternd und bebend zu euch.^pMeine Botschaft und Verkündigung war nicht Überredung durch gewandte und kluge Worte, sondern war mit dem Erweis von Geist und Kraft verbunden, damit sich euer Glaube nicht auf Menschenweisheit stützte, sondern auf die Kraft Gottes.^pUnd doch verkündigen wir Weisheit unter den Vollkommenen, aber nicht Weisheit dieser Welt oder der Machthaber dieser Welt, die einst entmachtet werden. Vielmehr verkündigen wir das Geheimnis der verborgenen Weisheit Gottes, die Gott vor allen Zeiten vorausbestimmt hat zu unserer Verherrlichung.^pKeiner der Machthaber dieser Welt hat sie erkannt; denn hätten sie die Weisheit Gottes erkannt, so hätten sie den Herrn der Herrlichkeit nicht gekreuzigt. Nein, wir verkündigen, wie es in der Schrift heißt, was kein Auge gesehen und kein Ohr gehört hat, was keinem Menschen in den Sinn gekommen ist: das Große, das Gott denen bereitet hat, die ihn lieben. Denn uns hat es Gott enthüllt durch den Geist.^pDer Geist ergründet nämlich alles, auch die Tiefen Gottes. Wer von den Menschen kennt den Menschen, wenn nicht der Geist des Menschen, der in ihm ist? So erkennt auch keiner Gott – nur der Geist Gottes.^pWir aber haben nicht den Geist der Welt empfangen, sondern den Geist, der aus Gott stammt, damit wir das erkennen, was uns von Gott geschenkt worden ist. Davon reden wir auch, nicht mit Worten, wie menschliche Weisheit sie lehrt, sondern wie der Geist sie lehrt, indem wir den Geisterfüllten das Wirken des Geistes deuten.^pDer irdisch gesinnte Mensch aber lässt sich nicht auf das ein, was vom Geist Gottes kommt. Torheit ist es für ihn, und er kann es nicht verstehen, weil es nur mit Hilfe des Geistes beurteilt werden kann. Der geisterfüllte Mensch urteilt über alles, ihn aber vermag niemand zu beurteilen. Denn wer begreift den Geist des Herrn? Wer kann ihn belehren? Wir aber haben den Geist Christi.",
-            "resp1": "Gott hat beschlossen, alle, die glauben, durch die Torheit der Verkündigung zu retten.",
-            "resp2": "Wir verkündigen Christus als den Gekreuzigten.^HALLo",
-            "resp3": "Denn das Törichte an Gott ist weiser als die Menschen, und das Schwache an Gott ist stärker als die Menschen."
-          },
-          "Laudes": {
-            "referenz": "AAA-4-27-n1"
-          }
-        }
-      },
-      "17": {
-        "d1": {
-          "major": {
-            "comm_1": "MärtSg",
-            "comm_2": "Hirten",
-            "oration": "Gott, unser Licht und unsere Stärke, du hast die Stunde der Finsternis durch das Zeugnis deines Dieners, des Priesters und Märtyrers Max Josef, erhellt. Gib, dass wir nach seinem Beispiel die Einheit der Kirche bewahren und der Welt Christus, den König des Friedens, verkünden.^ORR",
-            "oration_lat": "Deus, lux et fortitúdo nostra, qui tenebrárum horam illustrásti per testimónium servi tui Maximiliáni, presbýteri et mártyris, præsta, quǽsumus, ut, eius exémplo inspiráti, unitátem Ecclésiæ custodiámus et Christum, pacis Regem, univérso mundo nuntiáre valeámus.^ORlR"
-          },
-          "Lesehore": {
-            "patr_autor": "Max Josef Metzger (1887–1944)",
-            "patr_werk": "Aus einem Brief an Bruder Ambrosius, einen Mitbruder der Societas Christi Regis (Christkönigsgesellschaft) vom Allerseelentag 1943",
-            "patr_text": "^hWie es der Herr will^p Wenn ich vielleicht in wenigen Tagen dieses Leben verlassen muss – ganz bereit gegenüber Gottes heiligem Willen und doch nicht leichten Herzens, weil ich noch so große Aufgaben vor mir sehe und unerhörte Schaffenskräfte in mir verspüre –, so erfüllt mich bis zum letzten Augenblick die Sorge um die Zukunft der Societas Christi Regis.^pAls ich mich zu dem Werk gerufen fühlte, da war es wahrlich nicht der Ehrgeiz, zu den ungezählten geistlichen Genossenschaften eine neue hinzuzufügen, auch nicht der gewiss vorhandene Drang, ein Instrument für die großen praktischen Pläne zu schaffen, die mir am Herzen lagen. Der wesentliche Ausgangspunkt der Gründung war das Wissen um die Not der Kirche Christi, auf die zu einem großen Teil die Not der Welt, die mich bewegte, zurückgeht.^pDie Veräußerlichung und Vergesetzlichung der Kirche, das Verlassen des urchristlichen Geistes der Buße, der Gemeinschaft des Dienstes und der Liebe, die Selbstgerechtigkeit gerade bei den zur Führung Berufenen, der Methodismus einer Leistungsgerechtigkeit, der Mangel an lebendigem, zündendem Geist, die nicht zuletzt in diesem inneren Mangel begründete Spaltung der Kirche,^pdiese ganze Not der Kirche verlangte eine Erneuerungsbewegung und für sie in der Societas Christi Regis das notwendige Werkzeug, die vorbildliche, stellvertretende und dienende innerkirchliche Gemeinschaft, deren Ziele sein müssten:^pplanmäßige Arbeit in der Erziehung einer wesentlichen Christusjüngerschaft, urchristliche Opfer- und Liebesbewegung, geisterfüllte Apostolatsbewegung, und dies alles auf dem Grund einer Neubesinnung auf das Gotteswort und das Sakrament des Herrn, also biblisch-liturgische Bewegung,^pauf diesem Grund dann Mitarbeit an der Lösung der großen Weltaufgaben bei der Begründung einer wahrhaften innerstaatlichen und zwischenstaatlichen sozialen Ordnung,^pnicht zuletzt durch all das Verwirklichung der Una Sancta, wie sie der Herr will, wie sie die Welt braucht.^pIch weiß, wie so ganz unzureichend, fast lächerlich unbedeutend im Hinblick auf das große Ziel das ist, was ich hinterlasse. Vielleicht muss ich dazu mein Leben opfern, um als Weizenkorn in den Boden gelegt zu werden, damit erst die Frucht erwachsen kann, die durch mein zeitliches Leben noch verhindert wurde.^pIch bin überzeugt davon, dass auch ohne diese meine Bemühung nicht unfruchtbar bleiben wird, was nicht ich, sondern der Herr grundgelegt hat.",
-            "patr_resp1": "Wer sein Leben liebt, verliert es.",
-            "patr_resp2": "Wenn das Weizenkorn nicht in die Erde fällt und stirbt, bleibt es allein; wenn es aber stirbt, bringt es reiche Frucht. Halleluja, halleluja.",
-            "patr_resp3": "Wer sein Leben in dieser Welt gering achtet, wird es bewahren bis ins ewige Leben."
-          },
-          "Laudes": {
-            "button": "Sel. Max Josef Metzger",
-            "farbe": "r",
-            "genitiv": "des seligen Max Josef"
-          }
-        }
-      },
-      "23": {
-        "oblig": {
-          "Laudes": {
-            "referenz": "AAA-4-23-n1",
-            "button": "Hl. Adalbert"
-          }
-        }
-      }
-    },
-    "6": {
-      "30": {
-        "oblig": {
-          "Invitatorium": {
-            "ant0": "Christus, der uns Otto als Boten des Glaubens gesandt hat – kommt,°wir°beten°ihn°an!"
-          },
-          "Lesehore": {
-            "les_buch": "Aus dem ersten Thessalonicherbrief.",
-            "les_stelle": "2,1-13.19-20",
-            "les_text": "^h^pIhr wisst selbst, Brüder, dass wir nicht vergebens zu euch gekommen sind.^pWir hatten vorher in Philippi viel zu leiden und wurden misshandelt, wie ihr wisst; dennoch haben wir im Vertrauen auf unseren Gott das Evangelium Gottes trotz harter Kämpfe freimütig und furchtlos bei euch verkündet. Denn wir predigen nicht, um euch irrezuführen, in schmutziger Weise auszunutzen oder zu betrügen, sondern wir tun es, weil Gott uns geprüft und uns das Evangelium anvertraut hat, nicht also um den Menschen, sondern um Gott zu gefallen, der unsere Herzen prüft. Nie haben wir mit unseren Worten schmeicheln versucht, das wisst ihr, und nie haben wir aus versteckter Habgier gehandelt, dafür ist Gott Zeuge.^pWir haben auch keine Ehre bei den Menschen gesucht, weder bei euch noch bei anderen, obwohl wir als Apostel Christi unser Ansehen hätten geltend machen können. Im Gegenteil, wir sind euch freundlich begegnet: Wie eine Mutter für ihre Kinder sorgt, so waren wir euch zugetan und wollten euch nicht nur am Evangelium Gottes teilhaben lassen, sondern auch an unserem eigenen Leben; denn ihr wart uns sehr lieb geworden.^pIhr erinnert euch, Brüder, wie wir uns gemüht und geplagt haben. Bei Tag und Nacht haben wir gearbeitet, um keinem von euch zur Last zu fallen, und haben euch so das Evangelium Gottes verkündet. Ihr seid Zeugen, und auch Gott ist Zeuge, wie gottgefällig, gerecht und untadelig wir uns euch, den Gläubigen, gegenüber verhalten haben. Ihr wisst auch, dass wir, wie ein Vater seine Kinder, jeden einzelnen von euch ermahnt, ermutigt und beschworen haben zu leben, wie es Gottes würdig ist, der euch zu seinem Reich und zu seiner Herrlichkeit beruft.^pDarum danken wir Gott unablässig dafür, dass ihr das Wort Gottes, das ihr durch unsere Verkündigung empfangen habt, nicht als Menschenwort, sondern – was es in Wahrheit ist – als Gottes Wort angenommen habt; und jetzt ist es in euch, den Gläubigen, wirksam.^pDenn, Brüder, ihr seid den Gemeinden Gottes in Judäa gleich geworden, die sich zu Christus Jesus bekennen. Ihr habt von euren Mitbürgern das gleiche erlitten wie jene von den Juden. Diese haben sogar Jesus, den Herrn, und die Propheten getötet; auch uns haben sie verfolgt. Sie missfallen Gott und sind Feinde aller Menschen; sie hindern uns daran, den Heiden das Evangelium zu verkünden und ihnen so das Heil zu bringen. Dadurch machen sie unablässig das Maß ihrer Sünden voll. Aber der ganze Zorn ist schon über sie gekommen.^pFür kurze Zeit, Brüder, sind wir verwaist, weil ihr uns fern seid, den Augen fern, nicht dem Herzen; deshalb haben wir uns in größter Sehnsucht umso eifriger bemüht, euch wiederzusehen. Ja, wir hatten uns fest vorgenommen, zu euch zu kommen, und das wollte ich, Paulus, schon einige Male; aber der Satan hat uns daran gehindert.^pDenn wer ist unsere Hoffnung, unsere Freude, der Kranz unseres Ruhmes vor Jesus, unserem Herrn, wenn er kommen wird? Nicht etwa auch ihr? Ja, ihr seid unsere Ehre und Freude.",
-            "resp1": "Gebt acht auf die ganze Herde, in der euch der Heilige Geist zu Bischöfen bestellt hat;",
-            "resp2": "sorgt wie Hirten für die Kirche Gottes, die er sich durch das Blut seines eigenen Sohnes erworben hat.",
-            "resp3": "Von Verwaltern verlangt man, dass sie sich treu erweisen.",
-            "patr_autor": "Herbord († 1168)",
-            "patr_werk": "Aus einer Rede zum Gedenken an den heiligen Otto.",
-            "patr_text": "^hOtto verwirklichte das Beispiel Christi^pIn der großen Schar der Gerechten, die im Buch des Lebens verzeichnet sind und deren Gedächtnis die Kirche ehrfurchtsvoll pflegt, ragt der Bischof Otto wegen seines Lebens und seines Charakters besonders hervor. Die Braut Christi, die Kirche, zu schmücken, galt sein Bemühen, durch Wort und Beispiel wollte er allen voranleuchten. Er°liebte Gott und suchte seine Verehrung auszubreiten. Gott hat ihn zum Bischofsamt berufen, und er trachtete danach, mehr Diener als Vorsteher zu sein. Er°wollte nicht über den Klerus herrschen. Er°passte sich seiner Aufgabe so sehr an, dass er mit ihnen vertraut war wie ein Vater mit seinen Söhnen. Mit großer Umsicht und klugem Eifer achtete er darauf, dass es dem Bedürftigen weder an der geistigen Speise der Lehre noch an leiblicher Nahrung fehle: so stark war sein Mitleid, so groß seine Liebe!^pDie Bamberger Kirche war ihm anvertraut. Er°leitete sie aber so, dass er sich über diese seine besondere Sorge hinaus auch für die entlegenen Teile der Erde wie ein guter Hausvater verantwortlich fühlte. Zweimal zog er in das Gebiet der Pommern und gewann durch das Wort seiner Predigt und das Bad der Wiedergeburt für Christus eine neue Familie. Viele tausend Menschen führte er in den Schoß der heiligen Mutter Kirche. So freue sich unser Bischof Otto! Wie ein guter Landmann hat er im Schweiße seines Angesichtes das Land unermüdlich bebaut: die Dornen und das Unkraut des Unglaubens hat er ausgerodet, in der Zeit der Verfolgung den Samen des Wortes Gottes beharrlich und geduldig ausgestreut und dann eine so reiche Frucht des Glaubens geerntet, eine so reiche Ernte an Gläubigen gesammelt! Wahrlich, dessen Hände Werk ist gesegnet, durch den der Gute Hirt die Zahl seiner Schafe vermehrt, die Grenzen seines Besitzes erweitert hat. Jenes Besitzes meine ich, von dem der Vater zum Sohn gesagt hat: „Fordere von mir, und ich gebe dir die Heiden zum Erbe, die Enden der Erde zum Eigentum.“^pEine besondere Liebe hegte er zu den Mönchen, deren Klöster er mit großem Aufwand an verschiedenen Orten errichtet hatte und die er unterstützte, damit das Lob Gottes Tag für Tag erklinge. Mit vollem Recht nennt man ihn daher „Vater der Mönche“.^pAls kluger und treuer Verwalter auf Erden wurde er himmlischen Lohnes würdig und über viele Güter des Herrn gesetzt. Mit großer Sorge nahm er sich auch der Not der Armen an. Es°freute ihn, die erquickt zu sehen, die er auf seine Kosten gespeist; die bekleidet zu sehen, deren Blöße er zuvor bedeckt hatte. Seine Güte und Menschenfreundlichkeit bekamen sie alle zu spüren: die Kranken in ihrer Krankheit, die Schwachen in ihrer Schwäche, die Verbannten in ihren Schwierigkeiten, die Waisen in ihrer Not, die Witwen in ihrer Einsamkeit und Klage. Ihnen allen ließ er Wohlwollen und Unterstützung besonders zuteilwerden. – Die sechs Werke der Barmherzigkeit: den Hungernden speisen, dem Durstigen Trank reichen, den Fremdling aufnehmen, den Nackten bekleiden, den Kranken besuchen und zu dem Gefangenen gehen, übte er mit großem Eifer.^pDenn in allen, denen er seinen Dienst erwies, sah er den Herrn gegenwärtig. Diese guten Werke der Gerechtigkeit und Barmherzigkeit übte der von Gott und den Menschen geliebte Mann in so reichem Maße, dass daran „wie an Fett und Mark satt seine Seele“ wurde. Die Tugend der Nächstenliebe ist wichtig. Nimmst du sie aus dem Leben des Menschen weg, ist es, als ob du der Welt die Sonne entziehst. Aus Nächstenliebe zeigt einer einem Reisenden den richtigen Weg, ruft einen Verirrten zurück, erweist einem Fremden Gastfreundschaft. – Zu den sechs Werken der Barmherzigkeit fügte der Gottes würdige Bischof Otto, den wir heute verehren, aus dem vollen Schatz seines Herzens noch die übrigen Tugenden hinzu. So gereicht er der Kirche zur Zierde und hinterlässt der Welt das Beispiel seines Lebens als bleibende Erinnerung an ihn. Nachdem er das mühevolle Werk der Wanderung auf Erden beendet hatte, ging er glücklich in die ewige Ruhe ein, um den wahren Sabbat des Volkes Gottes zu feiern.",
-            "patr_resp1": "Ich habe gepflanzt, Gott ließ wachsen.",
-            "patr_resp2": "Wir sind Gottes Mitarbeiter.",
-            "patr_resp3": "So ist weder der, welcher pflanzt, noch der, welcher begießt, etwas – nur Gott, der wachsen ließ."
-          },
-          "Laudes": {
-            "referenz": "AAA-6-30-n2",
-            "les_buch": "2 Kor",
-            "les_stelle": "4,1–2.5",
-            "les_text": "Unser Eifer erlahmt nicht in dem Dienst, der uns von Gottes Barmherzigkeit übertragen wurde. Wir handeln nicht hinterhältig und verfälschen das Wort Gottes nicht, sondern lehren offen die Wahrheit. Wir verkündigen nicht uns selbst, sondern Christus als den Herrn, uns aber als eure Knechte um Jesu willen.",
-            "resp1": "Alles kommt von Gott, der uns durch Christus mit sich versöhnt",
-            "resp2": "und uns den Dienst der Versöhnung aufgetragen hat.",
-            "resp3": "Gott ist es also, der durch uns mahnt",
-            "antev": "Von Gottes Liebe getrieben, brachte der heilige Bischof Otto durch das Wort seiner Predigt unserem Volk das Licht des Glaubens.^l^RUBROder, wenn die Laudes mit der Gemeinde gesungen werden:^0RUBR^lDie Liebe Gottes trieb ihn, uns Glauben und Heil zu bringen.",
-            "bitten_e": "Gepriesen sei Jesus Christus, der Gute Hirt, der sein Leben hingegeben hat für die Seinen. Zu ihm lasst uns am Fest des heiligen Otto beten:",
-            "bitten_r": "Herr, sei du der Hirt deines Volkes.",
-            "bitten": "Du hast den heiligen Otto unserem Bistum als himmlischen Schutzpatron gegeben;^qlass uns auf seine Fürbitte im Glauben wachsen, aus der Hoffnung leben und in der Liebe handeln.^pDu hast uns den heiligen Otto als ein Beispiel unermüdlichen Wirkens für das Gottesreich geschenkt;^qgib uns die Kraft, die Frohe Botschaft in Wort und Tat zu bezeugen.^pDu gabst dem heiligen Otto großen Eifer in der Reform deiner Kirche;^qschenke uns und unseren Gemeinden immer wieder die Gnade geistlicher Erneuerung.^pDu hast den heiligen Otto mit Sorge für die Armen und Kranken erfüllt;^qmache uns heute bereit, die Not unserer Mitmenschen zu sehen und zu lindern.^pDu hast den heiligen Otto nach einem gesegneten Wirken zur Vollendung geführt;^qleite uns durch sein Vorbild und schenke uns mit ihm die ewige Gemeinschaft in deiner Herrlichkeit."
-          },
-          "Vesper": {
-            "les_buch": "1 Thess",
-            "les_stelle": "1,3.5",
-            "les_text": "Unablässig erinnern wir uns vor Gott, unserem Vater, an das Werk eures Glaubens, an die Opferbereitschaft eurer Liebe und an die Standhaftigkeit eurer Hoffnung auf Jesus Christus, unseren Herrn. Denn wir haben euch das Evangelium nicht nur mit Worten verkündet, sondern auch mit Macht und mit dem Heiligen Geist.",
-            "resp1": "Wir haben das Evangelium unter großer Anstrengung verkündigt,",
-            "resp2": "nicht um Menschen, sondern um Gott zu gefallen.",
-            "resp3": "Wir predigen, weil Gott uns das Evangelium anvertraut hat.",
-            "antev": "Als guter Hirte brachte Otto unserem Volk die Botschaft vom ewigen Heil und half ihm auch in irdischer Not.^l^RUBROder, wenn die Vesper mit der Gemeinde gesungen wird:^0RUBR^lAls guter Hirt brachte der Heilige Otto uns das Heil und half in vieler Not.",
-            "bitten_e": "Christus, du Ruhm deiner Heiligen, bei dir erfreut sich der heilige Otto ewiger Herrlichkeit. An seinem Festtag rufen wir zu dir:",
-            "bitten_r": "Erhöre uns, Christus.",
-            "bitten": "Du hast uns den heiligen Otto als Boten des Glaubens gesandt;^qschenke unserem Bistum allezeit gute Hirten und Seelsorger.^pDu hast den heiligen Otto mit unermüdlichem Eifer für die Verkündigung des Glaubens erfüllt;^qlass den Glauben dort, wo er ihn verkündete, auch in Zukunft bestehen und weiter wachsen.^pDu hast das Wirken des heiligen Otto weit über die Grenzen seines Bistums gesegnet und ihn zum Apostel der Pommern bestimmt;^qführe die Völker zusammen, die durch sein Zeugnis den christlichen Glauben empfingen.^pDu hast dem heiligen Otto die Gabe der Versöhnung geschenkt;^qlass uns alle immer dem Frieden und der Versöhnung dienen.^pDu hast den Bischof Otto in die Schar deiner Heiligen aufgenommen;^qnimm unsere verstorbenen Bischöfe und Priester auf in dein ewiges Reich."
-          }
-        }
-      },
-      "16": {
-        "oblig": {
-          "Laudes": {
-            "referenz": "AAA-6-16-n1",
-            "button": "Hl. Benno"
-          }
-        }
-      }
-    },
-    "11": {
-      "6": {
-        "oblig": {
-          "each": {
-            "comm_1": "Kirchw",
-            "oration": "^RUBRIn der St.-Hedwigs-Kathedrale:^0RUBR^lGroßer und heiliger Gott, jedes Jahr feiern wir den Weihetag dieses heiligen Hauses. Höre auf die Bitten deines Volkes. Hilf uns, dass wir an diesem Ort in rechter Gesinnung den heiligen Dienst vollziehen und den Reichtum der Erlösungsgnade empfangen.^ORV^p^RUBRIn den übrigen Kirchen:^0RUBR^lErhabener Gott, du erbaust dir aus lebendigen und erlesenen Steinen ein ewiges Haus. Mache die Kirche reich an Früchten des Geistes, den du ihr geschenkt hast, und lass alle Gläubigen in der Gnade wachsen, bis das Volk, das dir gehört, im himmlischen Jerusalem vollendet wird.^ORV"
-          },
-          "Lesehore": {
-            "les_buch": "Aus dem zweiten Buch der Chronik.",
-            "les_stelle": "7,12.15.16.19-22",
-            "les_text": "^hGottes Verheißung für den neuen Tempel^pNach der Weihe des Tempels erschien der Herr dem Salomo des Nachts und sprach zu ihm: „Ich habe dein Gebet erhört und diesen Ort mir zur Opferstätte erwählt. Nun sollen meine Augen offen stehen und meine Ohren aufmerken auf das Gebet an dieser Stätte. Denn jetzt erwähle ich dieses Haus und weihe es, auf dass mein Name hierfür immer sei und meine Augen und mein Herz hier für immer weilen. Doch fallt ihr ab und verlasset meine Vorschriften und Satzungen, die ich euch vorgelegt, und dienet anderen Göttern und werft euch vor sie hin, dann reiße ich sie weg von meiner Scholle, die ich ihnen einst verliehen, und weg von meinem Angesicht verwerfe ich das Haus, das ich meinem Namen geweiht, und mache es zum Hohn und Spott für alle Völker. Und über dieses Haus, das so erhaben war, entsetzt sich jeder, der daran vorübergeht, und fragt dann: ,Weswegen hat der Herr diesem Land und diesem Hause so getan?‘, dann sagen sie: ,Weil sie den Herrn, ihrer Väter Gott, verlassen und sich alsdann an andere Götter hielten und sie anbeteten und ihnen dienten, deswegen hat der Herr all dieses Unheil über sie gebracht.‘“",
-            "resp1": "Herr, segne dieses Haus, das deinem Namen erbaut ist. Wenn dein Volk an diese Stätte kommt,",
-            "resp2": "erhöre seine Bitten auf dem hohen Throne deiner Herrlichkeit.",
-            "resp3": "Herr, wenn dein Volk sich zu dir wendet und betet in deinem Heiligtum,",
-            "patr_text": "Berlin-11-06"
-          },
-          "Laudes": {
-            "button": "Jahrestag der Weihe der Kathedrale°zur°heiligen°Hedwig",
-            "antev": "Herr, ich liebe den Ort, wo dein Tempel steht, die Stätte, wo deine Herrlichkeit wohnt.^l^RUBROder, wenn die Laudes mit der Gemeinde gesungen werden:^0RUBR^l^ANTIch liebe die Stätte: Gottes Herrlichkeit wohnt dahier.",
-            "bitten_e": "Gepriesen sei unser Herr Jesus Christus, dessen Freude es ist, bei den Menschen zu sein. Zu ihm lasst uns beten:",
-            "bitten_r": "Herr, bleibe bei uns.",
-            "bitten": "Du hast uns in deiner Kirche zusammengeführt,^qbewahre uns in der Treue zu Bischof und Papst.^pDu hast deine Kirche zum Zeugnis für die Welt berufen,^qgib uns den Mut, tapfer für dein Reich einzutreten.^pDu hast unserem Bistum in der Kathedrale einen Mittelpunkt gegeben,^qschenke und erhalte uns die Einheit im Glauben und in der Liebe.^pDu hast uns die Kathedrale als Stätte der Verehrung und der Verkündigung gegeben,^qgib, dass alle Gläubigen unseres Bistums dich immer im Geist und in der Wahrheit anbeten.^pDu hast unserer Kathedrale die heilige Hedwig als Patronin bestellt,^qlass ihr heiliges Leben uns lehren, dir in allen Situationen des Lebens geduldig zu folgen."
-          },
-          "Vesper": {
-            "antev": "Der Herr hat den Zion erwählt, ihn zu seinem Wohnsitz erkoren. „Das ist für immer der Ort meiner Ruhe, hier will ich wohnen, ich hab’ ihn erkoren.“^l^RUBROder, wenn die Vesper mit der Gemeinde gesungen wird:^0RUBR^ANTDas ist der Ort, den der Herr erkor, immer will er bei uns wohnen.",
-            "bitten_e": "Lasset uns beten zu Jesus Christus, unserem Herrn, der als der Auferstandene unter uns wohnt:",
-            "bitten_r": "Herr, behüte dein Volk.",
-            "bitten": "Du hast deine Kirche auf das Fundament der Apostel gebaut,^qsteh unserem Erzbischof ^NB bei, dass er uns immer wieder stärke.^pWir bitten dich für unsere Priester,^qlass sie unseren Gemeinden allezeit gute Seelsorger sein.^pDu hast gewollt, dass die ewige Herrlichkeit uns entgegenleuchte in einem Leben nach den Räten des Evangeliums,^qerhalte auch in unserem Bistum das Zeugnis der Ordensleute.^pWir bitten dich für die Familien,^qbewahre sie als Hort der Liebe und Geborgenheit, damit auch die Kinder und Jugendlichen fähig werden, den Glauben in die Zukunft zu tragen.^pDu hast dich auf Erden über Not und Krankheit erbarmt,^qlass die Einsamen, die Alten und Kranken deine Liebe durch unsere Gemeinden erfahren.^pWir bitten dich für alle, die noch nicht an dich glauben,^qhilf, dass durch das Beispiel deiner Gläubigen ihre Herzen für deine Botschaft geöffnet werden.^pDu willst alle Menschen in deinem ewigen Reich vereinen,^qlass alle Verstorbenen dein Angesicht schauen."
-          }
-        }
-      },
-      "8": {
-        "oblig": {
-          "each": {
-            "comm_1": "MärtPl",
-            "oration": "Herr, unser Gott, du hast zu allen Zeiten Glieder deiner Kirche befähigt, durch ihr Leben und Sterben Zeugnis von dir abzulegen. Wir gedenken heute aller Märtyrer unseres Bistums. Lass auch uns dir Tag für Tag in ungebrochener Treue dienen.^ORV"
-          },
-          "Lesehore": {
-            "patr_text": "Berlin-11-08"
-          },
-          "Laudes": {
-            "button": "Gedächtnis aller Märtyrer des°Bistums",
-            "farbe": "r",
-            "genitiv": "der heiligen Blutzeugen unseres Bistums",
-            "antev": "Wer sich vor den Menschen zu mir bekennt, zu dem werde ich mich vor meinem Vater im Himmel bekennen.",
-            "bitten_e": "Gepriesen sei Jesus Christus, der treue Zeuge. Zu ihm lasst uns beten:",
-            "bitten_r": "Erhöre uns, Christus.",
-            "bitten": "Deine Märtyrer haben freiwillig den Tod auf sich genommen;^qschenke uns die wahre Freiheit und die Bereitschaft zum Zeugnis.^pDeine Märtyrer haben den Glauben bekannt bis in den Tod;^qhilf unserem Unglauben.^pDeine Märtyrer haben ihr Kreuz auf sich genommen und sind dir nachgefolgt;^qgib uns Kraft in den Stunden der Entscheidung.^pDeine Märtyrer haben ihre Hoffnung allein auf dich gestellt;^qlass nicht zu, dass wir den Verführungen der Welt erliegen.^pDeine Märtyrer haben für Glauben und Gewissen ihr Leben hingegeben;^qlass ihr Blutzeugnis für unser Bistum reiche Frucht bringen, heute und in aller Zukunft."
-          },
-          "Vesper": {
-            "antev": "Im Leben haben sie Christus geliebt, im Tode sind sie ihm nachgefolgt; deshalb herrschen sie mit ihm auf ewig."
-          }
-        }
-      },
-      "19": {
-        "oblig": {
-          "Lesehore": {
-            "les_buch": "Aus dem ersten Johannesbrief.",
-            "les_stelle": "4,7–21",
-            "les_text": "^hWer Gott liebt, soll°auch°seinen°Bruder°lieben^pLiebe Brüder, wir wollen einander lieben; denn die Liebe ist aus Gott, und jeder, der liebt, stammt von Gott und erkennt Gott. Wer nicht liebt, hat Gott nicht erkannt; denn Gott ist die Liebe.^pDie Liebe Gottes wurde unter uns dadurch offenbart, dass Gott seinen einzigen Sohn in die Welt gesandt hat, damit wir durch ihn leben. Nicht darin besteht die Liebe, dass wir Gott geliebt haben, sondern dass er uns geliebt und seinen Sohn als Sühne für unsere Sünden gesandt hat.^pLiebe Brüder, wenn Gott uns so geliebt hat, müssen auch wir einander lieben. Niemand hat Gott je geschaut; wenn wir einander lieben, bleibt Gott in uns, und seine Liebe ist in uns vollendet.^pDaran erkennen wir, dass wir in ihm bleiben und er in uns bleibt: Er°hat uns von seinem Geist gegeben. Wir haben gesehen und bezeugen, dass der Vater den Sohn gesandt hat als den Retter der Welt. Wer bekennt, dass Jesus der Sohn Gottes ist, in dem bleibt Gott, und er bleibt in Gott.^pWir haben die Liebe, die Gott zu uns hat, erkannt und gläubig angenommen. Gott ist die Liebe, und wer in der Liebe bleibt, bleibt in Gott, und Gott bleibt in ihm.^pDarin ist unter uns die Liebe vollendet, dass wir am Tag des Gerichts Zuversicht haben. Denn wie er, so sind auch wir in dieser Welt. Furcht gibt es in der Liebe nicht, sondern die vollkommene Liebe vertreibt die Furcht. Denn die Furcht rechnet mit Strafe, und wer sich fürchtet, dessen Liebe ist nicht vollendet.^pWir wollen lieben, weil er uns zuerst geliebt hat. Wenn jemand sagt: Ich liebe Gott!, aber seinen Bruder hasst, ist er ein Lügner. Denn wer seinen Bruder nicht liebt, den er sieht, kann Gott nicht lieben, den er nicht sieht. Und dieses Gebot haben wir von ihm: Wer Gott liebt, soll auch seinen Bruder lieben.",
-            "resp1": "Ein neues Gebot gebe ich euch: Liebt einander!",
-            "resp2": "Wie ich euch geliebt habe, so sollt auch ihr einander lieben.",
-            "resp3": "Die Armen habt ihr immer bei euch und könnt ihnen Gutes tun, so oft ihr wollt."
-          },
-          "Laudes": {
-            "referenz": "AAA-11-19-oblig",
-            "button": "Hl. Elisabeth"
-          }
-        }
-      },
-      "5": {
-        "oblig": {
-          "major": {
-            "comm_1": "MärtSg",
-            "oration": "Gott und Vater aller Menschen, in Treue zu dir widerstand der selige Bernhard Lichtenberg ungerechter Gewalt. In den Tod getrieben, hat er als Märtyrer bereitwillig sein Leben eingesetzt für die Würde des Menschen. Lass auch uns stets nach deinem Willen fragen und dem Anruf unseres Gewissens folgen.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Bernhard Lichtenberg († 1943)",
-            "patr_werk": "Aus seinen Aufzeichnungen während°der°Haft.",
-            "patr_text": "^hWir sollen alles im Lichte der Ewigkeit ansehen, beurteilen und°danach°handeln^pFange also an, meine Seele, am Morgen beim Erwachen langsam und bedächtig zu sagen: „Heute will ich alles im Lichte der Ewigkeit ansehen, alles, was mir widerfährt, Freudiges und Schmerzliches, Erhebendes und Niederdrückendes.“^pVielleicht werde ich schon nach einigen Wochen einen zweiten Vorsatz hinzunehmen, ja hinzunehmen müssen, denn ich bin schon gewahr geworden, was mich hindert: Es°ist meine Ungeduld. Also werde ich in Zukunft nach dem ersten Vorsatz langsam und bedächtig sagen: „Heute will ich meine Seele besitzen in meiner Geduld.“ Ich weiß, ich werde tausendmal die Geduld verlieren, aber ich werde immer wieder den Vorsatz der Geduld erneuern.^pVielleicht werde ich nach einigen Monaten wissen, warum ich so schnell die Geduld verliere: Ich spreche zu schnell, das Herz liegt mir auf der Zunge, ich mache meinem Unwillen zu schnell Luft – und ich werde einen dritten Vorsatz hinzunehmen: „Heute will ich in keinem Worte sündigen.“^pUnd weil ein Wort immer einen Gedanken voraussetzt, werde ich den dritten Vorsatz so formulieren: „Heute will ich in keinem Gedanken und in keinem Worte sündigen.“^pJetzt scheint der Zirkel geschlossen. Jetzt werde ich ein paar Jahre nach diesem Rezepte handeln, und wenn ich merke, dass ich immer noch nicht „amor et deliciæ“{1#@Anspielung auf den sel.°Papst Innozenz°XI. (†°1689), den man „amor et deliciæ generis humani“ nannte} meiner Umgebung, meiner Familie, meiner Kollegen geworden bin, da werde ich wieder einmal innehalten und der Sache noch tiefer auf den Grund gehen: „Wer und was hindert mich?“^pUnd ich werde finden: Trotzdem und alledem, mir fehlt die rechte übernatürliche Gesinnung. Ich will mich bloß lieb Kind bei den Menschen machen und nicht beim lieben Gott. Ich möchte gern gelobt und anerkannt werden. Es°ärgert mich, wenn ich getadelt, kritisiert, hämisch beurteilt werde, und so werde ich einen vierten Vorsatz hinzunehmen: „Heute will ich alles aus Liebe tun und alles aus Liebe leiden.“^pJetzt will ich ein paar Jahre treu nach diesem Rezepte handeln und dann sehen, wie weit ich komme, und der liebe Gott möge mich recht dabei in seine Kur nehmen. Und das tut der liebe Gott schon: „Wen der Herr liebt, den züchtigt er.“{2#Spr 3,12} „Er°schlägt mit der Rute jeden Sohn, den er gern hat.“{3#Hebr 12,6}^pWie oft habe ich mich{4#@Hier wählte Bernhard Lichtenberg die Bezeichnung „Fridolin“ – wohl nach dem hl.°Fridolin von Säckingen (†°7.°Jh.). Der folgende Text ist dementsprechend verändert.} in der praktischen Seelsorge davon überzeugen können.^pIn der St.^-Michael-Gemeinde lag eine ganze Familie mit Ausnahme des Vaters, der ein schlichter Postbeamter war, auf dem Sterbebett: Mutter und drei Kinder; die jüngste Tochter erkrankte schwer am Tage nach der ersten hl.°Kommunion. Monatlich empfingen alle vier die hl.°Kommunion. Der älteste Sohn Georg starb zuerst, dann folgte die Mutter, dann die vierzehnjährige Tochter.^pJetzt wartete der siebzehnjährige Franz auf den Tod, nachdem er gesehen hatte, wie die anderen starben. Aber wie erwartete er den Tod? Ich hatte ihm das Neue Testament mitgebracht, in dem er fleißig las. Als ich ihn einmal besuchte, rief mir Franz, der siebzehnjährige Berliner Jüngling, leuchtenden Auges, von seinem Krankenlager aus zu: „Bei all unserer Trübsal strömt unser Herz über vor Freude.“{5#vgl. 2 Kor 7,4} Dieses paulinische Wort hatte es ihm angetan, das musste er loswerden. So ist er gestorben.",
-            "patr_resp1": "Christus Jesus sitzt zur Rechten Gottes und tritt für uns ein.",
-            "patr_resp2": "Was kann uns scheiden von der Liebe Christi? Bedrängnis oder Not, Verfolgung oder das Schwert?",
-            "patr_resp3": "All das überwinden wir durch den, der uns geliebt hat."
-          },
-          "Laudes": {
-            "button": "Sel. Bernhard Lichtenberg",
-            "farbe": "r",
-            "genitiv": "des seligen Bernhard"
-          }
-        }
-      },
-      "14": {
-        "d1": {
-          "major": {
-            "comm_1": "Jgfr",
-            "oration": "Allmächtiger und barmherziger Gott, du hast der seligen Jungfrau Maria Louise die Gnade geschenkt, Christus im Dienst an den Armen und Kranken nachzufolgen. Gib, dass wir nach ihrem Beispiel und auf ihre Fürsprache den Willen des himmlischen Vaters treu erfüllen, gerne die Werke der Liebe ausüben und so mit den Heiligen teilhaben können an deinem Reich.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Maria Louise Merkert (1817–1872)",
-            "patr_werk": "Aus den Rundbriefen.",
-            "patr_text": "^hAllen nur Gutes tun und°alle°in°Gott°lieben^pGott möge mein unwürdiges Gebet erhören und Ihnen, liebe Schwestern, alles Gute in reichem Maße verleihen. Vor allem wünsche ich Ihnen den Frieden mit Gott, mit sich selbst und dem Nächsten, und sind Sie so glücklich diesen Frieden zu besitzen, dann bitten Sie Gott, dass er Ihnen dauernd bleiben möge.^pSollten Sie aber so unglücklich sein, denselben oft nicht zu besitzen, o dann möge sich Gott Ihrer erbarmen und in Ihr Herz eine heiße Sehnsucht nach diesem kostbaren höchsten Erdengut legen, damit Sie alle das göttliche Kind so lange mit Bitten bestürmen, bis es Sie erhört und Ihnen den Frieden gegeben hat.^pWieder ist ein Jahr vorübergegangen mit seinen Sorgen, Freuden und Leiden, mehr oder minder haben sie auch unseren Lebensweg berührt, aber niemals geschah es, ohne dass wir mit gläubigem Herzen und lebendigem Vertrauen die liebende Vaterhand Gottes erkannt hätten, die alle unsere Geschicke führt und leitet.^pWenn wir heute noch einmal dankbaren Herzens darauf zurückblicken, müssen wir bekennen, dass es für uns ein recht gesegnetes Jahr war. Gar manches ist geschehen, was unsere Kongregation für die Zukunft noch mehr befestigt, namentlich sind durch die neuen Konstitutionen die Wege angebahnt worden, welche uns unter dem Schütze und dem Segen der Kirche immer mehr und mehr zu einem gemeinsameren und gleichförmigeren Leben leiten und die Tugenden des Ordenslebens herrlicher zu erblühen verheißen. Möchten wir alle uns nur recht ernstlich bemühen, den Konstitutionen gemäß zu leben, davon hängt nicht nur unser zeitliches, sondern auch unser ewiges Wohl ab.^pLegen wir unser ferneres Geschick vertrauensvoll in die Vaterhand Gottes, versprechen wir ihm aber auch zugleich, unsere schwachen Kräfte nur allein seinem Dienste zu weihen und allzeit dahin zu streben, in unserer Kongregation die Tugenden immer mehr und mehr erblühen zu lassen, die unsere heiligen Gelübde von uns fordern, und in echter Gottes- und Nächstenliebe, in Frieden und Eintracht, liebevollem Mitleid mit den Armen und Kranken, in wechselseitiger Geduld, in liebevoller Ertragung der geistlichen und leiblichen Gebrechen, in immer größerer Selbstverleugnung nach dem Worte des Herrn zu leben, dass nur diejenigen, welche mit Gewalt das Himmelreich an sich reißen, es auch erben werden.^pFliehen wir die Freundschaft der Welt, üben wir uns im Stillschweigen, besonders bei lieblosen Urteilen über andere.^pBitten und flehen wir, dass wir als eine echte, treue Braut unseres himmlischen Bräutigams uns erweisen und einst teilnehmen können an dem ewigen Hochzeitsmahl.^pDie Hauptaufgabe unseres Lebens ist es, aus Liebe zu Gott treu und gewissenhaft unsere Pflichten zu erfüllen (...) Deshalb bitte ich Sie inständig, die Kranken mit Liebe und Geduld zu pflegen und sich überhaupt um nichts zu kümmern, was außerhalb Ihrer Pflicht liegt.^pDie Welt liegt wahrhaft im Argen, und die Not derselben ist in geistiger und weltlicher Beziehung so groß, dass wir, die wir aus freier Wahl den Beruf gewählt haben, welcher uns zwingt, mit ihr zu verkehren, doppelt, ja dreifach verpflichtet sind zu zeigen: Wir wollen allen nur Gutes tun, alle in Gott lieben, und wenn wir ihnen nichts anderes tun können, so wollen wir wenigstens für sie beten.^pAuch möge jede Schwester täglich während der hl.°Messe für den hl.°Vater und die hartbedrängte Kirche beten.^pWenn Sie sich nach Kräften mühen, meinen Wünschen und Bitten nachzukommen, dann wird der liebe Gott Ihr Wirken segnen und Sie können einst, wenn der Herr sie abberufen wird, was bei vielen von uns eher geschehen kann, als wir glauben und denken, mit festem Vertrauen auf das Erbarmen Gottes hinübergehen in die Ewigkeit.^pBeten Sie, dass auch ich meiner Pflicht treu nachkomme und dadurch meine Seele rette. Könnte ich doch einst zu Gott sagen: Herr, hier sind alle, die du mir gegeben, ich habe keine verloren.^pGott beschütze uns alle und helfe uns in allen Lagen dieses armseligen Lebens. Gottes heiligster Segen helfe uns allen!",
-            "patr_resp1": "Kommt her, die ihr von meinem Vater gesegnet seid.",
-            "patr_resp2": "Ich war hungrig, und ihr habt mir zu essen gegeben; ich war nackt, und ihr habt mir Kleidung gegeben; ich war krank, und ihr habt mich besucht.",
-            "patr_resp3": "Amen, ich sage euch: Was ihr für einen meiner geringsten Brüder getan habt, das habt ihr mir getan."
-          },
-          "Laudes": {
-            "button": "Sel. Maria Louise Merkert",
-            "nominativ": "Die selige Maria Louise",
-            "genitiv": "der seligen Maria Louise",
-            "genitiv_lat": "beátæ Maríæ Luísæ"
-          }
-        }
-      }
-    },
-    "2": {
-      "7": {
-        "d1": {
-          "major": {
-            "comm_1": "MärtSg",
-            "oration": "Gott, von dir kommt die Festigkeit im Glauben und die Kraft in der Schwachheit. Auf die Fürsprache des seligen Märtyrers und Priesters Petrus gewähre uns, nach seinem Beispiel und in Frieden verbunden nach der Einheit aller zu streben, die an Christus glauben. Er,^ORR"
-          },
-          "Lesehore": {
-            "patr_werk": "Aus dem Dekret des Zweiten Vatikanischen Ökumenischen Konzils über die katholischen Ostkirchen („Orientalium Ecclesiarum“, Nrn. 2, 3, 5 und 6)",
-            "patr_text": "^hDas geistige Erbe der katholischen Ostkirchen^p2. Die heilige katholische Kirche ist der mystische Leib Christi und besteht aus den Gläubigen, die durch denselben Glauben, dieselben Sakramente und dieselbe oberhirtliche Führung im Heiligen Geist organisch geeint sind. Durch ihre Hierarchie zu verschiedenen Gemeinschaften zusammengeschlossen, bilden sie „Teilkirchen“ oder „Riten“. Unter diesen herrscht eine wunderbare Verbundenheit, so dass ihre Vielfalt in der Kirche keinesfalls der Einheit Abbruch tut, sondern im Gegenteil diese Einheit deutlich aufzeigt. Das ist nämlich das Ziel der katholischen Kirche: dass die Überlieferungen jeder einzelnen Teilkirche oder eines jeden Ritus unverletzt erhalten bleiben; zugleich soll sich der Lebensstil dieser Kirchen den verschiedenen zeitlichen und örtlichen Notwendigkeiten anpassen.^p3. Diese Teilkirchen – seien es die östlichen oder westlichen – unterscheiden sich in gewissem Grade durch ihre sogenannten Riten, d. h. durch ihre Liturgie, ihr kirchliches Recht und ihr geistiges Erbgut; aber alle sind sie in gleicher Weise der Hirtenführung des Bischofs von Rom anvertraut, der nach göttlichem Recht dem hl. Petrus im Primat über die ganze Kirche nachfolgt. Alle nehmen sie daher die gleiche Würde ein, so dass auf Grund ihres Ritus keine von ihnen einen Vorrang vor den anderen hat. Alle genießen dieselben Rechte und haben dieselben Verpflichtungen, auch bezüglich der unter Oberleitung des Bischofs von Rom auszuübenden Verkündigung des Evangeliums an die ganze Welt (vgl. Mk 16,15).^p5. Die Geschichte, die Überlieferungen und zahlreiche kirchliche Einrichtungen legen ein glänzendes Zeugnis für die großen Verdienste der Ostkirchen um die Gesamtkirche ab. Darum begnügt sich das Heilige Konzil nicht damit, diesem kirchlichen und geistigen Erbgut schuldige Achtung und gebührendes Lob zu zollen. Es°betrachtet all das darüber hinaus als echtes Erbgut der gesamten Kirche Christi. Daher erklärt es feierlich: Die Kirchen des Ostens wie auch des Westens haben das volle Recht und die Pflicht, sich jeweils nach ihren eigenen Grundsätzen zu richten, die sie durch ihr ehrwürdiges Alter empfehlen, den Gewohnheiten ihrer Gläubigen angemessener erscheinen.^p6. Alle Ostchristen sollen wissen und davon überzeugt sein, dass sie ihre rechtmäßigen liturgischen Bräuche und die ihnen eigene Ordnung bewahren dürfen und müssen, es sei denn dass aus eigenständigem und organischem Fortschritt Änderungen eingeführt werden sollten. Über das alles sollen also die Orientalen selbst mit größter Gewissenhaftigkeit wachen. Sie sollen auch immer tiefer eindringen in die Kenntnis dieser Dinge und sich immer mehr vervollkommnen in deren praktischer Verwirklichung. Wenn sie aber wegen besonderer Zeitumstände oder persönlicher Verhältnisse ungebührlich von ihren östlichen Gebräuchen abgekommen sind, sollen sie sich befleißigen, zu den Überlieferungen ihrer Väter zurückzukehren. Indessen sollen sich alle, die durch ihr Amt oder ihren apostolischen Dienst in engere Berührung mit den Ostkirchen oder ihren Gläubigen kommen, angesichts ihrer verantwortungsschweren Aufgabe in der Kenntnis und Ausübung ostkirchlicher Gebräuche, in ostkirchlicher Ordnung, Lehre, Geschichte und charakterlicher Eigenart gründlich unterrichten lassen. Den Orden und Genossenschaften des lateinischen Ritus aber, die in ostkirchlichen Gebieten oder unter ostkirchlichen Gläubigen seelsorglich tätig sind, wird dringend empfohlen, dass sie nach Möglichkeit, um ihr Apostolat wirksamer zu machen, Häuser oder auch Provinzen des östlichen Ritus errichten.",
-            "patr_resp1": "Ihr seid jetzt nicht mehr Fremde ohne Bürgerrecht, sondern Mitbürger der Heiligen und Hausgenossen Gottes.",
-            "patr_resp2": "Ihr seid auf das Fundament der Apostel und Propheten gebaut. Der Schlussstein ist Christus Jesus selbst.",
-            "patr_resp3": "Durch ihn wird der ganze Bau zusammengehalten und wächst zu einem heiligen Tempel im Herrn."
-          },
-          "Laudes": {
-            "button": "Sel. Petro Werhun",
-            "farbe": "r",
-            "genitiv": "des seligen Petro"
-          }
-        }
-      }
-    },
-    "3": {
-      "22": {
-        "d1": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Allmächtiger, ewiger Gott, dein Diener Clemens August hat als Bischof unerschrocken deine Ehre, den Glauben der Kirche und das Leben der Schwachen verteidigt; gib uns auf seine Fürsprache, dass wir dir immer mit ganzem Herzen dienen und die Menschen so lieben, wie du sie liebst.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Bischof Clemens August Graf von Galen († 1946)",
-            "patr_werk": "Aus einer Predigt von Bischof Clemens August Graf von Galen (vom 3. August 1941 in der Lambertikirche zu Münster; in: Domkapitel Münster (Hg.), Clemens August Kardinal von Galen: Predigten in dunkler Zeit, Münster 1993, 39-42)",
-            "patr_text": "^hVerteidiger des Glaubens und Anwalt der Rechte des Menschen^pAm 3. August 1941 klagt Bischof Clemens August in der Lambertikirche das nationalsozialistische Regime des Mordes an geistig kranken Menschen an. Er°weist darauf hin, dass seine schriftlichen Einsprüche und Proteste nichts genutzt haben und fährt fort: „So müssen wir damit rechnen, dass die armen, wehrlosen Kranken über kurz oder lang umgebracht werden. Warum? ... weil sie nach dem Urteil irgendeines Amtes, nach dem Gutachten irgendeiner Kommission ,lebensunwert' geworden sind, weil sie nach diesem Gutachten zu ,unproduktiven Volksgenossen' gehören! Man urteilt: Sie können nicht mehr Güter produzieren, sie sind wie eine alte Maschine, die nicht mehr läuft, sie sind wie ein altes Pferd, das unheilbar lahm geworden ist, sie sind wie eine Kuh, die nicht mehr Milch gibt. Was tut man mit solch alter Maschine? Sie wird verschrottet. Was tut man mit einem lahmen Pferd, mit solch einem unproduktiven Stück Vieh? Nein, ich will den Vergleich nicht zu Ende führen, so furchtbar seine Berechtigung ist und seine Leuchtkraft! ... Wenn einmal zugegeben wird, dass Menschen das Recht haben, ,unproduktive' Menschen zu töten – und wenn es jetzt zunächst auch nur arme, wehrlose Geisteskranke trifft –, dann ist grundsätzlich der Mord an allen unproduktiven Menschen, also den unheilbar Kranken, den arbeitsunfähigen Krüppeln, den Invaliden der Arbeit und des Krieges, dann ist der Mord an uns allen, wenn wir alt und altersschwach und damit unproduktiv werden, freigegeben. ... Dann ist keiner von uns seines Lebens mehr sicher. Irgend eine Kommission kann ihn auf die Liste der ,Unproduktiven' setzen, die nach ihrem Urteil ,lebensunwert' geworden sind. Wehe den Menschen, wehe unserem deutschen Volk, wenn das heilige Gottesgebot: ,Du sollst nicht töten!' dass der Herr unter Donner und Blitz auf Sinai verkündet hat, dass Gott, unser Schöpfer, von Anfang an in das Gewissen der Menschen geschrieben hat, nicht nur übertreten wird, sondern wenn diese Übertretung sogar geduldet und ungestraft ausgeübt wird! ... ,Du sollst nicht töten!' Dieses Gebot Gottes, des einzigen Herrn, der das Recht hat über Leben und Tod zu bestimmen, war von Anfang an in die Herzen der Menschen geschrieben, längst bevor Gott den Kindern Israels am Berg Sinai sein Sittengesetz mit jenem lapidaren, in Stein gehauenen kurzen Sätzen verkündet hat, die uns in der Heiligen Schrift aufgezeichnet sind, die wir als Kinder aus dem Katechismus auswendig gelernt haben. ,Ich bin der Herr, dein Gott!' So hebt dieses unabänderliche Gesetz an: ,Du sollst keine fremden Götter neben mir haben!' Der einzige, überweltliche, allmächtige, allwissende, unendlich heilige und gerechte Gott hat diese Gebote gegeben, unser Schöpfer und einstiger Richter! Aus Liebe zu uns hat er diese Gebote unserem Herzen eingeschrieben und sie uns verkündet; denn sie entsprechen dem Bedürfnis unserer von Gott geschaffenen Natur; sie sind die unabdingbaren Normen eines vernunftmäßigen, eines Gott gefälligen, eines Heil bringenden und heiligen Menschenlebens und Gemeinschaftslebens.“",
-            "patr_resp1": "Gebt acht auf die ganze Herde, in der euch der Heilige Geist zu Bischöfen bestellt hat.",
-            "patr_resp2": "Sorgt wie Hirten für die Kirche Gottes, die er sich durch das Blut seines eigenen Sohnes erworben hat.",
-            "patr_resp3": "Von Verwaltern verlangt man, dass sie sich treu erweisen."
-          },
-          "Laudes": {
-            "button": "Sel. Clemens August von Galen",
-            "genitiv": "des seligen Clemens August"
-          }
-        }
-      }
-    },
-    "8": {
-      "17": {
-        "d1": {
-          "major": {
-            "comm_1": "Mann_Ord",
-            "oration": "Allmächtiger Gott, du hast den heiligen Hyazinth berufen, durch seine Predigt den Glauben vieler Völker Osteuropas zu erneuern und durch die Errichtung von Kirchen und Klöstern zu festigen. Vermehre auf seine Fürsprache auch unseren Glauben, damit wir dich verherrlichen und dem Heil der Menschen dienen.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "II. Vatikanisches Konzil (1962–1965)",
-            "patr_werk": "Aus der dogmatischen Konstitution über die Kirche.",
-            "patr_text": "^hDie Bedeutung der Ordensleute für Kirche und Welt^pDie Ordensleute sollen sorgfältig darauf achten, dass durch sie die Kirche wirklich von Tag zu Tag mehr den Gläubigen wie den Ungläubigen Christus sichtbar mache: wie Er°auf dem Berg in der Beschattung weilt oder wie Er°den Scharen das Reich Gottes verkündigt oder wie Er°die Kranken und Schwachen heilt und die Sünder zu guter Frucht der Umkehr bringt oder wie Er°die Kinder segnet und Wohltaten erweist, immer aber dem Willen des Vaters gehorsam ist, der Ihn gesandt hat.^pAlle sollen einsehen, dass das Gelöbnis der evangelischen Räte, wenn es auch Verzicht auf zweifellos sehr wertvolle Güter mit sich bringt, dennoch der wahren Entfaltung der menschlichen Person nicht entgegensteht, sondern aus ihrem Wesen heraus sie aufs höchste fördert.^pDie Räte tragen nämlich, da sie entsprechend der persönlichen Berufung eines jeden freiwillig übernommen werden, nicht wenig zur Reinigung des Herzens und zur geistlichen Freiheit bei, fachen ständig die Glut der Liebe an und vermögen den Christen vor allem der jungfräulichen und armen Lebensweise, die sich Christus, der Herr, erwählt und die seine jungfräuliche Mutter umfangen hat, mehr gleichförmig zu machen. Das beweist das Beispiel so vieler heiliger Ordensgründer.^pEs soll auch keiner meinen, die Ordensleute würden durch ihre Weihe den Menschen fremd oder für die irdische Gesellschaft unnütz. Denn wenn sie auch zuweilen mit ihren Zeitgenossen nicht unmittelbar umgehen, haben sie sie doch auf tiefere Weise im Inneren Christi gegenwärtig und wirken geistlich mit ihnen zusammen, dass der Aufbau der irdischen Gesellschaft immer in Gott gründe und auf ihn ausgerichtet sei und seine Erbauer nicht vergeblich arbeiten.",
-            "patr_resp1": "Ich diene der Kirche durch das Amt, das Gott mir übertragen hat, damit ich das Wort Gottes bei euch zur Vollendung führe.",
-            "patr_resp2": "Auf jede Weise wird Christus verkündigt, und darüber freue ich mich.",
-            "patr_resp3": "Wenn ich das Evangelium verkündige, kann ich mich deswegen nicht rühmen; denn ein Zwang liegt auf mir. Wehe mir, wenn ich das Evangelium nicht verkündige."
-          },
-          "Laudes": {
-            "button": "Hl. Hyazinth",
-            "nominativ": "Der heilige Hyzinth",
-            "genitiv": "des heiligen Hyazinth",
-            "genitiv_lat": "sancti Hyacínthi"
-          }
-        }
-      }
-    },
-    "9": {
-      "17": {
-        "oblig": {
-          "Laudes": {
-            "referenz": "AAA-9-17-n1",
-            "button": "Hl. Hildegard von Bingen"
-          }
-        }
-      }
-    },
-    "10": {
-      "9": {
-        "d1": {
-          "major": {
-            "comm_1": "Mann_Ord",
-            "oration": "Herr, unser Gott, du hast den heiligen Gunther in der Einsamkeit reifen lassen, unseren Vorfahren die Botschaft des Heiles zu künden und der Versöhnung zwischen Menschen und Völkern zu dienen. Erfülle uns mit gleicher Gesinnung, damit wir unseren Brüdern in selbstloser Liebe dienen und für Verständigung und Frieden untereinander wirken.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Emmanuel Maria Heufelder OSB, Abt°von°Niederaltaich°(1949–1968)",
-            "patr_werk": "Aus einer Festschrift zum Guntherjubiläum°1955.",
-            "patr_text": "^hGunthers Bedeutung für unsere Zeit^pSt. Gunther zeigt, wie man Wege baut und wie man Frieden stiftet. Er°zeigt vor allem, in welchem Geist allein ein wirklich gangbarer Weg gebaut und echter Friede gestiftet werden kann: im Geist eines radikalen Christentums, wie er es lebte.^pGunther drang von seiner Gründung in Rinchnach aus in den damals noch kaum erschlossenen Nordwald ein. Er°baute Wege von Bayern nach Böhmen, die zum ersten Male einen ungestörten friedlichen Verkehr zwischen Ost und West ermöglichten.^pGunther sprach die Sprache der slawischen Völker, er war mit ihrer Eigenart vertraut, er achtete ihre Kultur. In all dem ist er beispielgebend, wie eine dauernde Verständigung möglich werden kann. So konnte er immer wieder zum Friedensstifter zwischen den Völkern des Ostens und des Westens werden.^pDer Ruhm des Wegebauers und Friedensstifters im bayerischen Grenzland verbreitete sich bis nach Ungarn. König Stephan der Heilige rief ihn in sein Land als Helfer bei der Missionsarbeit. Der hl. Kaiser Heinrich II. übertrug ihm die Glaubenspredigt bei den Liutizen.^pGunther entwirft kein Reformprogramm zur Erneuerung der Welt. Er°lebte sein Christsein radikal in der Form, in der Gottes Ruf es ihn tun heißt: Als Fünfzigjähriger verlässt er seine hohe politische Stellung, ein gesichertes Standesleben und wird Mönch. Dadurch wird er nicht nur durch sein Werk, sondern mehr noch durch seine Entscheidung zum „Zeichen“ für unsere Zeit.^pDarüber hinaus ist Gunther auch darin wegweisend, dass er ein konkretes soziales Werk vollbringt: Er°legt bäuerliche Siedlungen an für die nachgeborenen Bauernsöhne. Er°erschließt Rodungsland. Der Mensch der „neuen Zeit“ wird der „soziale Mensch“ sein. So wird Gunther auch für unsere Zeit ein Zeichen.",
-            "patr_resp1": "Bahnt für den Herrn einen Weg! Baut eine Straße für unseren Gott! Dann offenbart sich die Herrlichkeit des Herrn, und alle Menschen werden ihn schauen.",
-            "patr_resp2": "Selig, die Frieden stiften, denn sie werden Söhne Gottes genannt werden.",
-            "patr_resp3": "Wie ist der Freudenbote willkommen, der durch das Bergland eilt, der den Frieden ankündigt, gute Nachricht bringt und Rettung verheißt."
-          },
-          "Laudes": {
-            "button": "Hl. Gunther",
-            "nominativ": "Der heilige Gunther",
-            "genitiv": "des heiligen Gunther",
-            "genitiv_lat": "sancti Gunthéri"
-          }
-        }
-      },
-      "16": {
-        "oblig": {
-          "Laudes": {
-            "referenz": "AAA-10-16-n2",
-            "button": "Hl. Hedwig",
-            "antev": "Auch uns soll gefallen, was immer unserem Herrn gefällt."
-          },
-          "Vesper": {
-            "antev": "Heil’ge Hedwig, im Himmel gekrönt, führ uns zur Freude des Himmels."
-          }
-        }
-      },
-      "22": {
-        "d1": {
-          "major": {
-            "comm_1": "Mann",
-            "oration": "Allmächtiger Gott, du hast dem seligen Contardo Ferrini die Fähigkeit geschenkt, Menschen um sich zu sammeln, sie im Glauben zu festigen und zu tätiger Nächstenliebe anzuleiten. Erwecke und erhalte auch in uns diese Gesinnung, damit wir deine Wahrheit tiefer erkennen und dir in den Brüdern dienen.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Contardo Ferrini (1859–1902)",
-            "patr_werk": "Aus einem Brief an seinen Freund Vittorio°Mapelli.",
-            "patr_text": "^hVon Gott stammen Naturgesetz und°die°Regeln°der°Moral^pIn dem einen Wort „Liebe“ fasst die Kirche ihr höchstes Ziel zusammen; so wie in dem Begriff „Hass“ alles Trennende, das von Menschenherzen Besitz ergreift, eingeschlossen ist.^pWenn du daran denkst, dass Liebe nichts anderes ist als die Bewegung des Geistes hin zum geliebten Objekt, wirst du dich nicht wundern, dass die Menschen von demselben Gesetz geleitet werden, nach dem auch die Planeten die Sonne und diese wieder ein anderes Gestirn umkreisen und so fort. Sie kreisen in gleicher Weise um jene uns unbekannte Mitte, die der unsichtbare Gott als innersten Zusammenhalt des ganzen Universums gesetzt hat.^pDieser hohe Gedankengang soll dir, bitte, nicht als zu schwierig erscheinen. Gehst du nämlich das Buch der Weisheit aufmerksam durch, findest du, dass die ungeschaffene Weisheit, „der Widerschein des ewigen Lichts, der ungetrübte Spiegel von Gottes Kraft, das Bild Seiner Vollkommenheit“{#vgl. Weish 7,26}, das Wort des Vaters, nicht nur die Normen der Gerechtigkeit und Heiligkeit festgelegt hat, sondern auch die Grundfesten des unermesslichen Weltalls verankert, das Firmament mit Sternen geschmückt und den Meeren ihre Grenzen zugewiesen hat.^pDenn alle Naturgesetze, die das ganze sichtbare All zusammenhalten, und die Regeln der Moral, die das Verhalten der Menschen ordnen, stammen aus ein und derselben Quelle. Dementsprechend ist es auch kein Wunder, dass die Natur ein gutes Mittel ist, dem Menschen den Weg des Heiles zu weisen.^pDies ist in der Tat der Hauptinhalt dessen, was die Kirche uns vorlegt. Der Apostel Paulus, der jedem und besonders jedem jungen Menschen vertraut sein sollte, drückt dies in einer umfassenden, gewaltigen Zusammenschau mit den Worten aus: „Vor allem, Brüder: was immer wahrhaft, edel, recht, was lauter, liebenswert, ansprechend ist, darauf seid bedacht …, das tut! Und der Gott des Friedens wird mit euch sein.“{#Phil 4,8-9}^pVersuchen wir darum, diese göttlichen Lehren klug zu durchforschen; denn auch unser liebster Heiland gibt uns kein anderes Gebot. Er, der Schatz, Hoffnung und Freude unserer Seelen ist, will, dass wir vollkommen seien, wie unser Vater im Himmel vollkommen ist{#vgl. Mt 5,48}. Der Jünger, den Jesus liebte, fasst dies in dem schönen Wort zusammen: „Gott ist die Liebe.“{#1 Joh 4,16}^pBitten wir darum Gott, der die Liebe ist, inständig, dass Er°jenes Feuer der Liebe, von dem gesagt ist, dass Christus kam, um es auf die Erde zu bringen{#vgl. Lk 12,49}, in unseren Herzen entzünde.^pBitten wir den Heiligen Geist, den Tröster, die ewige wesenhafte Liebe zwischen Vater und Sohn, dass Er°uns jene Liebe einhauche, die niemals sagt, es ist genug.^pBitten wir schließlich Gott, dass wir die Gestalt dieser Welt hintansetzen und Ihm mit der glühenden Liebe der himmlischen Geister anhangen.",
-            "patr_resp1": "Gott ist die Liebe,",
-            "patr_resp2": "und wer in der Liebe bleibt, bleibt in Gott und Gott in ihm.",
-            "patr_resp3": "Wir haben die Liebe erkannt und der Liebe geglaubt, die Gott zu uns hat."
-          },
-          "Laudes": {
-            "button": "Sel. Contardo Ferrini",
-            "nominativ": "Der selige Contardo",
-            "genitiv": "des seligen Contardo",
-            "genitiv_lat": "beáti Contárdi Ferrini",
-            "antev": "Eure Liebe werde überreich an aller Erkenntnis, damit ihr nach dem Höheren strebt, damit ihr rein und makellos dasteht am Tage Christi."
-          },
-          "Vesper": {
-            "antev": "Die Weisen werden strahlen, wie der Himmel strahlt. Sie haben viele zum rechten Tun geführt; darum werden sie leuchten wie die Sterne, auf immer und ewig."
-          }
-        }
-      },
-      "30": {
-        "d1": {
-          "major": {
-            "comm_1": "Jgfr",
-            "oration": "Allmächtiger und barmherziger Gott, du hast die selige Maria Teresa mit einer wunderbaren Sorge erfüllt, deinem Volk in Ausdauer durch Gebet und Arbeit zu dienen; gewähre uns auf ihre Fürsprache, dass auch wir in allen Schwierigkeiten mit derselben Liebe wirken und mit Einsatz dem Aufbau deiner Kirche dienen.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Maria Teresa vom hl. Josef (Anna°Maria°Tauscher°van°den°Bosch) (1855–1938)",
-            "patr_werk": "Aus der Selbstbiographie.",
-            "patr_text": "^hBerufungsvision^pEs war am 21. Januar 1890, als ich ein ergreifendes Traumgesicht hatte. Ich sah ein lebendes, lebensgroßes Kruzifix. Den ganzen Körper entlang, von den Händen bis zu den Füßen, waren an beiden Seiten Dornenranken, in derselben Weise, wie man die Dornenranken zu flechten pflegt, fest eingedrückt. Und auf der linken Seite, auf dem Herzen, war ein Dornengeflecht in Herzform fest eingepresst. Das Haupt war nicht mit Dornen gekrönt; die Arme auch nicht gesenkt, sondern ganz gerade ausgestreckt als Zeichen des Lebens. –^pEin Anblick, so erschütternd und Mitleid erweckend so schrecklich und ergreifend, dass es keine Worte gibt, ihn zu beschreiben. Während meine Augen darauf ruhten, erzitterte mein Herz vor Schmerz.^pDer göttliche Heiland ist das Haupt, das im Himmel ohne Schmerz und Dornenkrone lebt. Die Glieder, der Leib ist die heilige Kirche, die nicht nur von Staatsgewalten an das Kreuz gefesselt ist, sondern von lauen und abtrünnigen Katholiken tief verwundet wird. Diese deuten die Dornen an dem Leibe an, während die Dornen auf dem Herzen die lauen und untreuen Gottgeweihten (Priester und Ordensleute) bedeuten.^pIch erwachte, und da es Morgen war, eilte ich alsbald zur Kirche. Mein Herz war von Schmerz und Mitleid tief bewegt, nein, verwundet. Nun war mir klar geworden, was Gott von mir verlangte: Beten und Sühnen! Gnade erflehen für die Bekehrung der Sünder! Ringen mit Gott für die Freiheit der heutigen Kirche.^pVon diesem Morgen an ist mein Herz erfüllt mit neuem „Hunger und Durst“ nicht nur nach Gottes Wohlgefallen, nach Vollkommenheit, sondern mit Hunger und Durst, mit glühendem Verlangen, dem göttlichen Herzen Seelen zu gewinnen.^pDies Kruzifix stand und steht vor meinen Augen wie an jenem Morgen, so noch heut, und hält meinen Eifer, für die Rettung der Seelen zu flehen und an der Rettung derselben zu arbeiten, nicht nur immer wach, sondern macht ihn immer brennender und lässt mich nach meinem Ende seufzen, um vor Gottes Thron mein glühendes Verlangen, meinen Durst nach Seelen, stillen zu können.",
-            "patr_resp1": "Jetzt freue ich mich in den Leiden, die ich für euch ertrage.",
-            "patr_resp2": "Für den Leib Christi, die Kirche, ergänze ich in meinem irdischen Leben, was an den Leiden Christi noch fehlt.",
-            "patr_resp3": "Das Kreuz hielt ich stets für den größten Beweis der göttlichen Liebe."
-          },
-          "Laudes": {
-            "button": "Sel. Maria Teresa vom hl. Josef",
-            "nominativ": "Die selige Maria Teresa",
-            "genitiv": "der seligen Maria Teresa",
-            "genitiv_lat": "beátæ Maríæ Terésæ"
-          }
-        }
-      }
-    }
-  },
-  "Köln": {
-    "5": {
-      "21": {
-        "oblig": {
-          "Laudes": {
-            "hymn_1": 8521.2,
-            "hymn_2": 1248.0,
-            "referenz": "AAA-5-21-n1",
-            "button": "Hl. Hermann Josef"
-          },
-          "Lesehore": {
-            "hymn_1": 8521.1
-          },
-          "Vesper": {
-            "hymn_1": 8521.1
-          }
-        }
-      }
-    },
-    "7": {
-      "23": {
-        "d1": {
-          "major": {
-            "oration": "Gott, du Licht aller Völker, du hast den Weisen aus dem Morgenland auf ihrem Weg zu deinem Sohn dein Licht aufleuchten lassen. Gib auch uns die Fülle dieses Lichtes und allen Völkern das Glück deines Friedens.^ORV"
-          },
-          "Invitatorium": {
-            "ant0": "Den Herrn, den König der Könige, kommt,°wir°beten°ihn°an!"
-          },
-          "Lesehore": {
-            "hymn_1": 3244.1,
-            "patr_autor": "Leo der Große (†°461)",
-            "patr_werk": "Aus einer Predigt am Fest der Erscheinung des Herrn.",
-            "patr_text": "^hDer Glaube der Weisen erleuchtet unseren°Glauben^pGeliebte! Als die Weisen, geführt von dem voranziehenden Stern, nach Bethlehem kamen, „wurden sie von sehr großer Freude erfüllt“, wie der Evangelist erzählt. „Sie gingen in das Haus und sahen das Kind und Maria, seine Mutter; da fielen sie nieder und huldigten ihm. Dann holten sie ihre Schätze hervor und brachten ihm Gold, Weihrauch und Myrrhe als Gaben dar“ {1#Mt 2,10-11}.^pAußer dem Glanz des Sterns, der den Blick ihrer leiblichen Augen auf sich zog, erleuchtete der noch strahlendere Glanz der Wahrheit ihr Herz. So erkannten sie schon, ehe sie ihre mühevolle Wanderung begannen, durch dieses Zeichen jenen, den das Gold als König ehren sollte, der Weihrauch als Gott anbeten und die Myrrhe als sterblichen Menschen bekennen.^pDiese Überzeugung, diese Erkenntnis hätte schon genügt, um in ihnen das Licht des Glaubens zu entzünden. Sie brauchten also nicht erst mit leiblichem Auge das zu suchen, in was ihr Geist bereits einen so tiefen Einblick gewonnen hatte. Aber in ihrem Pflichteifer und Scharfsinn ruhten sie nicht eher, bis sie den Knaben wirklich gesehen hatten. Dadurch stellten sie sich in den Dienst der künftigen Völker und der jetzt lebenden Menschen.^pWie es für uns alle von Nutzen war, dass die Hand des Apostels Thomas nach der Auferstehung des Herrn die Wundmale an seinem Leib erkundete, so sollte es für uns auch von Vorteil sein, wenn durch das, was die Magier gesehen hatten, die Kindheit des Herrn bestätigt würde.^pSo sahen denn die Weisen den aus dem Stamm Juda hervorgegangenen Knaben und huldigten ihm, „der dem Fleisch nach geboren ist als Nachkomme Davids“{2#Röm 1,3}, „geboren von einer Frau und dem Gesetz unterstellt“{3#Gal 4,4}, das er durch seine Ankunft nicht aufheben, sondern erfüllen wollte{4#vgl. Mt 5,17}. Sie sahen und verehrten den Knaben, der noch klein und fremder Hilfe bedürftig war, der noch nicht sprechen konnte und sich in nichts von der Kindesnatur, wie sie allen Menschen eigen ist, unterschied.^pGenauso wie jene Zeugnisse zuverlässig waren, die in ihm die Majestät der unsichtbaren Gottheit bestätigen sollten, so musste es auch ganz sicher sein, dass das Wort Fleisch geworden war{5#vgl. Joh 1,14}, dass die ewige Wesenheit des Gottessohnes die wahre menschliche Natur angenommen hatte.",
-            "patr_resp1": "Drei kostbare Geschenke bringen die Weisen dem Herrn am heutigen Tag; sie haben eine geheimnisvolle, heilige Bedeutung:",
-            "patr_resp2": "Im Gold wird uns die Macht des Königs dargestellt, im Weihrauch erkenne den Hohenpriester, in der Myrrhe aber das Begräbnis des Herrn.",
-            "patr_resp3": "Die Könige von Tarschisch und von den Inseln bringen Geschenke, die Könige von Saba und Seba kommen mit Gaben."
-          },
-          "Laudes": {
-            "button": "Übertragung der Reliquien der°Heiligen°Drei°Könige",
-            "farbe": "LuV",
-            "hymn_1": 8723.502,
-            "ant1": "Drei Geschenke brachten die Weisen dem Herrn, dem Sohne Gottes, dem großen König: Gold, Weihrauch, Myrrhe.",
-            "ant2": "Mit großer Freude schauten die Weisen den Stern. Sie traten in das Haus und taten ihre Schätze auf: Gold, Weihrauch und Myrrhe.",
-            "ant3": "Dieser Stern leuchtet auf wie loderndes Feuer. Er°zeigt Gott an, den König der Könige. Die Weisen sahen den Stern und brachten dem König ihre Gaben dar.",
-            "les_buch": "Jes",
-            "les_stelle": "65,1",
-            "les_text": "Ich war zu erreichen für die, die nicht nach mir fragten; ich war zu finden für die, die nicht nach mir suchten. Ich sagte: Hier bin ich, hier bin ich! zu einem Volk, das meinen Namen nicht anrief.",
-            "resp1": "Die Könige von Tarschisch und von den Inseln,",
-            "resp2": "sie°bringen°Geschenke.",
-            "resp3": "Die Könige von Saba und Seba kommen mit Gaben.",
-            "antev": "Die Weisen aus dem Morgenland kamen nach Betlehem, um dem Herrn zu huldigen. Sie taten ihre Schätze auf und brachten ihm ihre Gaben dar: Gold dem König, Weihrauch dem wahren Gott und Myrrhe für sein Begräbnis.",
-            "bitten_e": "Lasset uns beten zu unserem Erlöser, den die Weisen angebetet haben:",
-            "bitten_r": "Du Licht vom Licht, erhelle unseren Tag.",
-            "bitten": "Christus, geoffenbart im Fleisch,^qheilige die Welt durch dein Wort.^pChristus, gerechtfertigt im Geist,^qschenke uns deinen Heiligen Geist.^pChristus, geschaut von den Engeln,^qlass uns die Freuden des Himmels erfahren.^pChristus, verkündet unter den Heiden,^qöffne die Herzen der Menschen für dein Wort.^pChristus, geglaubt in der Welt,^qerneuere den Glauben in allen, die sich zu dir bekennen.^pChristus, aufgenommen in die Herrlichkeit,^qentzünde in uns die Sehnsucht nach deinem Reich.",
-            "genitiv_lat": "translatiónis reliquiárum sanctórum Magórum"
-          },
-          "Vesper": {
-            "comm_1": "Mann",
-            "hymn_1": 8723.504,
-            "ant1": "Drei Geschenke brachten die Weisen dem Herrn, dem Sohne Gottes, dem großen König: Gold, Weihrauch, Myrrhe.",
-            "ant2": "Mit großer Freude schauten die Weisen den Stern. Sie traten in das Haus und taten ihre Schätze auf: Gold, Weihrauch und Myrrhe",
-            "ant3": "Dieser Stern leuchtet auf wie loderndes Feuer. Er°zeigt Gott an, den König der Könige. Die Weisen sahen den Stern und brachten dem König ihre Gaben dar.",
-            "les_buch": "Jes",
-            "les_stelle": "2,2-3",
-            "les_text": "Am Ende der Tage wird es geschehen: Der Berg mit dem Haus des Herrn steht fest gegründet als höchster der Berge; er überragt alle Hügel. Zu ihm strömen alle Völker. Viele Nationen machen sich auf den Weg; sie sagen: Kommt, wir ziehen hinauf zum Berg des Herrn und zum Haus des Gottes Jakobs. Er°zeigt uns seine Wege, auf seinen Pfaden wollen wir gehen. Denn von Zion kommt die Weisung des Herrn, aus Jerusalem sein Wort.",
-            "resp1": "Die Könige von Tarschisch und von den Inseln,",
-            "resp2": "sie°bringen°Geschenke.",
-            "resp3": "Die Könige von Saba und Seba kommen mit Gaben.",
-            "antev": "Wir haben seinen Stern im Osten gesehen und sind mit Geschenken gekommen, um dem Herrn zu huldigen.",
-            "bitten_e": "Lasset uns beten zu unserem Erlöser, dem die Weisen gehuldigt haben:",
-            "bitten_r": "Rette, o Herr, alle, die an dich glauben.",
-            "bitten": "König der Völker, du hast die Weisen als Erstlinge aus den Heiden berufen, dich anzubeten;^qschenke uns den Geist der Anbetung.^pKönig des Friedens, du richtest dein Volk in Gerechtigkeit;^qgib der Welt den Frieden.^pKönig der Ewigkeit, dein Reich überdauert alle Geschlechter;^qlass dein Wort unser Herz durchdringen, wie der Regen in die Erde dringt.^pKönig der Gerechtigkeit, du befreist den Armen, der keinen Helfer hat;^qerbarme dich der Entrechteten und Unterdrückten.^pKönig des Lebens, dein Name sei gepriesen auf ewig;^qführe die Verstorbenen zur ewigen Vollendung."
-          }
-        },
-        "d2": {
-          "major": {
-            "comm_1": "MärtSg",
-            "comm_2": "Hirten",
-            "oration": "Gütiger Gott, du belohnst die Treue deiner Diener. Du hast den heutigen Tag durch das Blutzeugnis des heiligen Apollinaris geheiligt; auf seine Fürsprache schenke uns bei dieser Feier deine versöhnende Liebe.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Hippolyt von Rom († um 235)",
-            "patr_werk": "Aus der „Apostolischen°Tradition“.",
-            "patr_text": "^hAltchristliche Bischofsweihe^pZum Bischof soll geweiht werden, wer vom ganzen Volk erwählt ist. Wenn er ernannt ist und allen gefallen hat, soll sich das Volk mit dem Presbyterium und den anwesenden Bischöfen am Herrentag versammeln. Unter Zustimmung aller sollen die Bischöfe ihm die Hände auflegen, während das Presbyterium ruhig dabeistehe. Alle mögen still für sich um die Herabkunft des Heiligen Geistes beten. Einer der anwesenden Bischöfe soll dann, von allen darum gebeten, dem, der zum Bischof geweiht wird, die Hände auflegen und beten:^p„Gott, du Vater unseres Herrn Jesus Christus, du Vater der Barmherzigkeit und Gott allen Trostes, du wohnst in der Höhe und schaust herab auf das Niedrige, du weißt alles, ehe es geschieht.^pDu hast der Kirche Ordnungen gesetzt durch das Wort deiner Gnade, hast das von Anbeginn bestehende Geschlecht der Gerechten seit Abraham vorherbestimmt, hast Vorsteher und Priester eingesetzt und dein Heiligtum nicht ohne Dienst gelassen; du hast seit Grundlegung der Welt Gefallen daran gehabt, von denen, die du erwählt hast, gepriesen zu werden.^pSo gieße nun aus die Kraft, die von dir stammt: den Geist des Vorsteheramtes, den du durch deinen geliebten Sohn Jesus Christus deinen heiligen Aposteln geschenkt hast, welche die Kirche an den einzelnen Orten deines Heiligtums begründet haben zum Preis und unaufhörlichen Lob deines Namens.^pGib, aller Herzen kundiger, diesem deinem Diener, den du zum Bischofsamt erwählt hast, die Kraft, deine heilige Herde zu weiden, dir Hohepriesterdienst zu leisten, tadellos bei Tag und Nacht, unaufhörlich dein Antlitz zu versöhnen, die Opfergaben deiner heiligen Kirche darzubringen, im hohepriesterlichen Geist die Gewalt der Sündenvergebung gemäß deinem Gebot auszuüben, Stellen zu vergeben nach deinem Befehl, jedes Band zu lösen nach der Vollmacht, die du den Aposteln verliehen hast.^pEr soll dir wohlgefällig sein in Sanftmut und mit reinem Herzen, indem er dir lieblichen Wohlgeruch darbringt.^pDurch deinen Knecht Jesus Christus, unseren Herrn, durch den dir Ruhm und Macht und Ehre ist mit dem Heiligen Geist – jetzt, immerdar und in alle Ewigkeit. Amen.“^pDann geben alle dem Neugeweihten den Friedensgruß und grüßen ihn, der nun würdig geworden ist.",
-            "patr_resp1": "Komm, du guter und treuer Knecht, du bist im Kleinen ein treuer Verwalter gewesen, darum will ich dir eine große Aufgabe übertragen.",
-            "patr_resp2": "Komm, nimm teil an der Freude deines Herrn.",
-            "patr_resp3": "Herr, fünf Talente hast du mir gegeben; siehe, ich habe noch fünf dazugewonnen."
-          },
-          "Laudes": {
-            "button": "Hl. Apollinaris",
-            "farbe": "r",
-            "genitiv": "des heiligen Apollinaris"
-          }
-        }
-      },
-      "8": {
-        "d1": {
-          "major": {
-            "comm_1": "MärtSg",
-            "oration": "Herr, unser Gott, du hast uns in den heiligen Blutzeugen Johannes und seinen Gefährten ein strahlendes Vorbild des Glaubens und der Tapferkeit geschenkt. Lass uns durch ihre Predigt und ihr Beispiel den Anfechtungen der Welt mutig widerstehen und den wahren Glauben unerschütterlich bekennen.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Origenes (†°253/54)",
-            "patr_werk": "Aus der Schrift „Aufforderung°zum°Blutzeugnis“.",
-            "patr_text": "^hWer am Leiden Christi teilhat, der°hat°auch°teil°am°Trost^pWir wissen, dass wir aus dem Tod in das Leben hinübergegangen sind{1#1 Joh 3,14}, dadurch, dass wir vom Unglauben zum Glauben gekommen sind. Darum dürfen wir uns nicht wundern, dass die Welt uns hasst.{2#vgl. 1 Joh 3,1} Denn keiner, der den Übergang vom Tod zum Leben nicht vollzogen hat, sondern im Tod verharrt, kann die Menschen lieben, die sozusagen vom finsteren Haus des Todes zum Palast des Lichtes und des Lebens gegangen sind, der aus lebendigen Steinen gefertigt ist.^pJesus „hat sein Leben für uns hingegeben“{3#vgl. 1 Joh 3,16}. So wollen auch wir es geben, ich will nicht einmal sagen: für ihn, sondern: für uns, ich denke für die, welche durch unser Zeugnis erbaut werden sollen.^pDie Zeit ist gekommen, da die Christen sich rühmen dürfen. Es°heißt: „Mehr noch, wir rühmen uns ebenso unserer Bedrängnis; denn wir wissen, Bedrängnis bewirkt Geduld, Geduld aber Bewährung, die Bewährung Hoffnung. Die Hoffnung aber lässt nicht zugrunde gehen; denn die Liebe Gottes ist ausgegossen in unsere Herzen durch den Heiligen Geist, der uns gegeben ist“{4#Röm 5,3-5}…^p„Wie uns nämlich die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil.“{5#2 Kor 1,7} Wenn wir so die Leiden Christi mit höchster Bereitwilligkeit annehmen, sollen sie uns überreich zuteilwerden, wenn wir nach überreichem Trost verlangen, mit dem alle Leidenden getröstet werden, vielleicht nicht in gleichem Maß; denn wenn der Trost gleich groß wäre, dann hieße es in der heiligen Schrift nicht: „Wie uns die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil“. In dem Maß, in dem uns die Leiden Christi zuteilwerden, in demselben Maß wird uns auch der Trost zuteil. Das lernt von dem, der in voller Zuversicht gesagt hat: „Wir sind sicher, dass ihr mit uns nicht nur an den Leiden teilhabt, sondern auch am Trost.“{6#2 Kor 1,7}^pDurch den Propheten sagt Gott: „Zur Zeit der Gnade will ich dich erhören, am Tag der Rettung dir helfen.“{7#Jes 49,8; 2 Kor 6,2} Welche Zeit ist aber mehr ‚Zeit der Gnade‘ als diese, da wir um unserer christlichen Gottesliebe willen unter Bewachung im Triumphzug dieser Welt mitziehen müssen, dabei aber selber eher triumphieren als im Triumphzug der Welt gefangen geführt werden?^pDie Märtyrer in Christus berauben mit Christus die Herrschaften und Mächte, mit Christus triumphieren sie über sie; denn wie die Märtyrer an den Leiden teilhatten, so auch an der Tapferkeit des Leidens. Welcher Tag ist also so sehr Tag des Heils wie der, an dem wir aus diesem Leben scheiden?^pDoch ich ermahne euch: Gebt niemand den geringsten Anstoß, „damit unser Dienst nicht getadelt werden kann“{8#2 Kor 6,3}, sondern erweist euch in allem als Gottes Diener durch große Standhaftigkeit und sprecht: „Und nun, Herr, worauf soll ich hoffen? Auf dich allein will ich harren.“{9#Ps 39,8}",
-            "patr_resp1": "Wir haben nicht gegen Menschen von Fleisch und Blut zu kämpfen, sondern gegen die Fürsten und Gewalten.",
-            "patr_resp2": "Seid standhaft, gürtet euch mit der Wahrheit.",
-            "patr_resp3": "Darum legt die Rüstung Gottes an, damit ihr am Tag des Unheils bestehen könnt."
-          },
-          "Laudes": {
-            "button": "Hl. Johannes von Köln",
-            "farbe": "r",
-            "genitiv": "des heiligen Johannes von Köln"
-          }
-        }
-      },
-      "9": {
-        "d1": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Gott, du Hirt deiner Gläubigen, du hast den heiligen Agilolf zum Bischof in der Kirche bestellt, dass er deiner Herde die frohe Botschaft künde und die Priester durch eigenes Beispiel in der Treue festige. Seine Fürsprache helfe uns, den Glauben zu bewahren, den er verkündet hat, und dem Weg der Liebe zu folgen, den er vorangegangen ist.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Papst Zacharias (†°752)",
-            "patr_werk": "Aus einem Brief an die Bischöfe des fränkischen Reiches.",
-            "patr_text": "^hEinheit der Ortskirchen mit°dem°Stuhl°Petri^pIch danke Gott, dem allmächtigen Vater, seinem Sohn, dem Herrn Jesus Christus, und dem Heiligen Geist, der über euch seine Gnade ausgegossen und euer Herz entflammt hat, damit ihr euren Weg geht in der Einheit des Glaubens und im Band des Friedens.^pMeine Lieben, der Lichtglanz des Herrn, unseres Gottes, sei über euch und die Gnadenfülle des Friedens und der Liebe, damit ihr seid der eine Leib eurer geistlichen Mutter, der heiligen, katholischen und apostolischen Kirche Gottes, der wir nach seinem Willen vorstehen.^pErfüllt so das prophetische Wort: „Seht doch, wie gut und schön es ist, wenn Brüder miteinander in Eintracht leben!“ {#Ps 133,1}.^pObwohl wir wegen der weiten Entfernung leiblich abwesend sind, so weilen wir doch im Geist der Liebe immer unter euch, haben euch ins Herz geschlossen und beten unablässig für euch, dass unser Gott und Herr Jesus Christus euer Herz noch mehr stärke und festige für die Verkündigung des Evangeliums in dem Amt, das ihr ausübt.^pSo soll das euch anvertraute Volk durch eure gläubige Predigt mit Gottes Hilfe frei werden von allem Satansbetrug und sein Heil finden, ihr aber sollt für seine Seelen am Tag Christi den Lohn erhalten. Denn es steht geschrieben: „Die Söhne der Weisheit bilden die Gemeinde der Gerechten; Gehorsam und Liebe sind ihre Kinder“ {#Sir 3,1 Vg}.^pIch bitte euch also, Geliebte, ein Leben zu führen, das des Rufes würdig ist, der an euch erging, wie es sich für Heilige geziemt: Seid geduldig, ertragt einander in Liebe und bemüht euch, die Einheit des Geistes zu wahren durch den Frieden und die Liebe{#vgl. Eph 4,1-3}, denn das Ziel der Unterweisung ist Liebe aus reinem Herzen, gutem Gewissen und ungeheucheltem Glauben {#1 Tim 1,5}.^pIch freue mich über euch, ihr Lieben, weil eure Treue zu uns und eure Einheit mit uns kostbar sind und offenkundig nicht nur vor Gott, sondern auch vor allen Menschen, seit ihr euch eurem gottgesetzten Gönner und Lehrer, dem Apostelfürsten Petrus, wohlwollend zugewandt habt. Löblich sind euer Glaube und euer guter Ruf, weil ihr das erkannt habt, was man erkennen soll.^pJetzt ist dank Gottes Werk eure Heiligkeit unserer Gemeinschaft in der einen Herde zugestellt, und wir haben den einen Hirten, der von dem Hirten aller Hirten, dem Herrn, unserem Gott und Erlöser, als erster der Apostel und als unser Lehrer eingesetzt worden ist. An unserer Stelle habt ihr den heiligsten und ehrwürdigen Erzbischof Bonifatius, Legat des Apostolischen Stuhls und unseren persönlichen Vertreter, der euch in der Liebe stärkt und mit euch arbeitet bei der Verkündigung des Evangeliums Christi.^pSeid also standhaft gegen alle Anfechtungen durch jene, die Feindliches sinnen und nicht das, was von Gott kommt. Dann wird eure Standhaftigkeit fester sein als Felsen, wie geschrieben steht: „Erschreckt nicht und fürchtet euch nicht vor denen, die den Leib töten, die Seele aber nicht töten können“ {#vgl. Mt 10,28}.^pUnser Gott und Herr Jesus Christus schenke euch Frieden und Gnade in reichem Maße! Als wären wir anwesend, umarmen und küssen wir euch, ihr Lieben, in der Einheit des Geistes, im Band des Friedens und der Liebe Christi. Gott behüte euch, Geliebte!",
-            "patr_resp1": "Wir waren euch zugetan und wollten euch nicht nur am Evangelium Gottes teilhaben lassen, sondern auch an unserem eigenen Leben;",
-            "patr_resp2": "denn ihr wart uns sehr lieb geworden.",
-            "patr_resp3": "Für euch, meine Kinder, erleide ich von neuem Geburtswehen, bis Christus in euch Gestalt gewinnt."
-          },
-          "Laudes": {
-            "button": "Hl. Agilolf",
-            "genitiv": "des heiligen Agilolf"
-          }
-        }
-      }
-    },
-    "10": {
-      "10": {
-        "d1": {
-          "Laudes": {
-            "referenz": "Köln-10-10-oblig",
-            "button": "Hl. Gereon und Gefährten (in°der°Stadt°Köln)",
-            "ant2": "Das heilige Köln ist geweiht durch das Blut der Märtyrer, zum Heil für das heutige, zum Schutz für das kommende Geschlecht.",
-            "ant3": "Freu dich, glückliches Köln, und lobe Gott: Er°hat dir so viele Heilige gegeben als Bollwerk gegen die Feinde."
-          },
-          "Vesper": {
-            "ant2": "Das heilige Köln ist geweiht durch das Blut der Märtyrer, zum Heil für das heutige, zum Schutz für das kommende Geschlecht.",
-            "ant3": "Freu dich, glückliches Köln, und lobe Gott: Er°hat dir so viele Heilige gegeben als Bollwerk gegen die Feinde."
-          }
-        },
-        "d2": {
-          "each": {
-            "comm_1": "MärtPl",
-            "oration": "Gott, du hast den Grund zur Festfreude des heutigen Tages geschenkt, an dem wir das Blutzeugnis der heiligen Cassius und Florentius feiern. Du hast sie durch den Sieg des Martyriums zur ewigen Freude geführt, so schenke auch uns ewigen Lohn bei dir.^ORV"
-          },
-          "major": {
-            "oration": "Gott, du hast den Grund zur Festfreude des heutigen Tages geschenkt, an dem wir das Blutzeugnis der heiligen Cassius und Florentius feiern. Du hast sie durch den Sieg des Martyriums zur ewigen Freude geführt, so schenke auch uns ewigen Lohn bei dir.^ORV"
-          },
-          "ErsteV": {
-            "hymn_1": 9010.1,
-            "ant1": "Der Herr Jesus Christus, siegreich in seinem Leiden, hat die thebäische Legion erwählt, seinen Namen zu verherrlichen.",
-            "ant2": "Diese Männer, berühmt durch Tapferkeit, berühmter noch durch Glaubenskraft, befolgen auch als Soldaten des Evangeliums Gebote.",
-            "ant3": "Die Schar der Heiligen war entschlossen, lieber zu sterben als Christus zu verlassen und dem heilbringenden Glauben zu entsagen.",
-            "les_buch": "1 Petr",
-            "les_stelle": "4,13-14",
-            "les_text": "Freut euch, dass ihr Anteil an den Leiden Christi habt; denn so könnt ihr auch bei der Offenbarung seiner Herrlichkeit voll Freude jubeln. Wenn ihr wegen des Namens Christi beschimpft werdet, seid ihr selig zu preisen; denn der Geist der Herrlichkeit, der Geist Gottes, ruht auf euch.",
-            "resp1": "Freut euch im Herrn",
-            "resp2": "und jauchzet, ihr Gerechten.",
-            "resp3": "Jubelt alle, ihr Menschen mit redlichem Herzen.",
-            "antev": "Selig die Leiber der Märtyrer: Für Christus wurden sie niedergeworfen, nun ruhen sie hier. Ihre Seelen siegten mit ihm; er hat sie aufgenommen zu sich, nun herrschen sie im Himmel mit den Engeln."
-          },
-          "Laudes": {
-            "referenz": "Köln-10-10-oblig",
-            "button": "Hl. Cassius und hl.°Florentinus (Hochfest°in°Bonn)",
-            "farbe": "rLuVTSN",
-            "genitiv": "der Heiligen Cassius und Florentinus"
-          },
-          "Terz": {
-            "ant0": "Der Herr Jesus Christus, siegreich in seinem Leiden, hat die thebäische Legion erwählt, seinen Namen zu verherrlichen.",
-            "les_buch": "Weish",
-            "les_stelle": "3,5-6",
-            "les_text": "Gott hat sie geprüft und fand sie seiner würdig. Wie Gold im Schmelzofen hat er sie erprobt und sie angenommen als ein vollgültiges Opfer.",
-            "resp0": "Freut euch im Herrn und jauchzet, ihr Gerechten.",
-            "resp1": "Jubelt alle, ihr Menschen mit redlichem Herzen."
-          },
-          "Sext": {
-            "ant0": "Diese Männer, berühmt durch Tapferkeit, berühmter noch durch Glaubenskraft, befolgen auch als Soldaten des Evangeliums Gebote.",
-            "les_buch": "Weish",
-            "les_stelle": "10,17",
-            "les_text": "Gott gab den Heiligen den Lohn ihrer Mühen und geleitete sie auf wunderbarem Weg. Er°wurde ihnen am Tag zum Schutz und in der Nacht zum Sternenlicht.",
-            "resp0": "Die Gerechten leben in Ewigkeit.",
-            "resp1": "Für immer wird der Herr ihr Lohn sein."
-          },
-          "Non": {
-            "ant0": "Die Schar der Heiligen war entschlossen, lieber zu sterben als Christus zu verlassen und dem heilbringenden Glauben zu entsagen.",
-            "les_buch": "Weish",
-            "les_stelle": "3,7-8",
-            "les_text": "Beim Endgericht werden sie aufleuchten, als ob Funken durch ein Stoppelfeld sprühen. Sie werden Völker richten und über Nationen herrschen, und der Herr wird ihr König sein in Ewigkeit.",
-            "resp0": "In festlichem Glanz frohlocken die Heiligen.",
-            "resp1": "Sie freuen sich an der Stätte ihrer Ruhe."
-          }
-        },
-        "oblig": {
-          "major": {
-            "comm_1": "MärtPl",
-            "oration": "Gott, du hast den Grund zur Festfreude des heutigen Tages geschenkt, an dem wir das Blutzeugnis des heiligen Gereon und seiner Gefährten feiern. Du hast sie durch den Sieg des Martyriums zur ewigen Freude geführt, so schenke auch uns ewigen Lohn bei dir.^ORV"
-          },
-          "Invitatorium": {
-            "ant0": "Den Herrn, den König der Märtyrer, kommt,°wir°beten°ihn°an!"
-          },
-          "Lesehore": {
-            "hymn_1": 9010.1,
-            "resp1": "Dir, dem König der Könige, huldigen wir, denn du wirkst Wunder in deinen Heiligen. Dich, Christus, loben wir, denn du vollbringst machtvolle Taten.",
-            "resp2": "Von dir her strömt wie aus frischer Quelle der Ruhm deiner Heiligen.",
-            "resp3": "Dein Volk ehrt und preist dich, denn von dir kommt all seine Kraft.",
-            "patr_autor": "Helinand († nach 1229)",
-            "patr_werk": "Prolog zur Passio der°thebäischen°Märtyrer.",
-            "patr_text": "^hFröhlich in der Hoffnung, geduldig°in°der°Bedrängnis^pDieser Tag lädt uns ein, die heilige Legion der thebäischen Märtyrer festlich zu preisen, der Tag, an dem wir die kostbaren Vertreter dieser Gemeinschaft, Gereon, Victor, Cassius, Florentius und ihre Gefährten verehren. Denn in der Freude des ewigen Lohnes sind sie vereint, die gemeinsam standhaft geblieben sind in ihrem siegreichen Leiden.^pDenn obgleich sie nicht an dem selben Tag und an dem selben Ort die Herrlichkeit des Märtyrertodes erlangten, hatten sie doch nach dem Wort des Apostels den einen Herrn, den einen Glauben, die eine Taufe, den einen Gott und Vater aller{1#vgl. Eph 4,5 f}, den Gott, der in Ewigkeit gepriesen wird.^pIhm dienten sie alle mit gleicher Absicht, gleicher Hingabe und fruchtbarer Ausdauer; so erfüllten sie das Wort des Psalmensängers: „Gott nahe zu sein, ist mein Glück; ich setze auf Gott, den Herrn, mein Vertrauen“{2#Ps 73,28}. Standhaft und einmütig bedachten sie die höchste Liebe, die Gott ist, mit dem Herzen glaubend zur Gerechtigkeit, mit dem Mund bekennend zum Heil{3#vgl. Röm 10,10}, und bereiteten sich mit Willen und Tat vor auf die unerschrockene Haltung des Apostels: „Was kann uns scheiden von der Liebe Christi? Bedrängnis oder Not oder Verfolgung, Hunger oder Kälte, Gefahr oder Schwert?“{4#Röm 8,35}. Sie fügten auch den Grund ihres sicheren Vertrauens hinzu: „Doch all das überwinden wir durch den, der uns geliebt hat“{5#Röm 8,37}.^pEs soll sich niemand daran stören, dass wir in dieser unserer Aufzählung die Taten der einzelnen thebäischen Märtyrer und ihren heiligen Kampf für den Christusglauben nicht vollständig nach Art der Historiker darlegen.^pDenn mit dieser Rede haben wir uns vorgenommen, die Herzen der Zuhörer mit uns zusammen zur geistlichen Freude hinzuführen; sie sollen durch die Sehnsucht nach himmlischen Dingen entflammt werden und so mehr danach streben, durch aufbauende Liebe auf dem Weg zur Gemeinschaft mit den Märtyrern vorwärts zu kommen, als durch aufgeblasenes Wissen den Genuss der ewigen Freude zu verlieren.^pNach dem siegreichen Leiden des seligen Mauritius (Wallis) hat die wunderbare Vorsehung des allmächtigen Gottes diese berühmten Sieger noch eine Weile aufbewahrt – fröhlich in der Hoffnung, geduldig in der Bedrängnis. Soweit es menschlichem Forschen gegeben ist, können wir vermuten, dass sie umso glücklicher die Frucht der ewigen Freude ernten sollten, je mehr sie in Tränen gesät hatten{6#vgl. Ps 127,5}.^pUnd je länger sie das Beispiel der um Christi Namen willen übernommenen Mühe ausdehnen, umso mehr Menschen sollten sie zur Nachahmung ihrer Standhaftigkeit und Großherzigkeit anspornen, da sie selbst doch endlich, die Herzen zum Himmel erhoben, in jenem Wunsch des Apostels erglühten: „Ich sehne mich danach, aufzubrechen und bei Christus zu sein – um wie viel besser wäre das!“{7#Phil 1,23}.^pTatsächlich blieben schon kurze Zeit nach ihrem Martyrium in der Provinz, in der sie gelitten hatten, nur noch wenige zurück, die nicht glühend dasselbe ersehnten, was ihnen früher Schrecken eingeflößt hätte, so als ob der enge Weg vorher nicht begehbar gewesen wäre, der nun durch die Fußspuren so vieler Vorangehender gebahnt war.",
-            "patr_resp1": "Dem Kaiser geben wir, was dem Kaiser gehört, und Gott, was Gott gehört. Christus verehren wir, keinem anderen Gott können wir dienen als ihm allein.",
-            "patr_resp2": "Denn er ist Gott, gepriesen in Ewigkeit.",
-            "patr_resp3": "Die heilige Schar wollte ihr Haupt nicht beugen vor Göttern, sie betete Christus an."
-          },
-          "Laudes": {
-            "button": "Hl. Gereon und Gefährten",
-            "farbe": "rLuV",
-            "genitiv": "des heiligen Gereon",
-            "hymn_1": 9010.2,
-            "hymn_2": 9010.1,
-            "psalm1": 63.0,
-            "psalm2": 160.0,
-            "psalm3": 149.0,
-            "ant1": "Der Herr Jesus Christus, siegreich in seinem Leiden, hat die thebäische Legion erwählt, seinen Namen zu verherrlichen.",
-            "ant2": "Diese Männer, berühmt durch Tapferkeit, berühmter noch durch Glaubenskraft, befolgen auch als Soldaten des Evangeliums Gebote.",
-            "ant3": "Die Schar der Heiligen war entschlossen, lieber zu sterben als Christus zu verlassen und dem heilbringenden Glauben zu entsagen.",
-            "les_buch": "2 Kor",
-            "les_stelle": "1,3-5",
-            "les_text": "Gepriesen sei der Gott und Vater unseres Herrn Jesus Christus, der Vater des Erbarmens und der Gott allen Trostes. Er°tröstet uns in aller Not, damit auch wir die Kraft haben, alle zu trösten, die in Not leben, durch den Trost, mit dem auch wir von Gott getröstet werden. Wie uns nämlich die Leiden Christi überreich zuteil geworden sind, so wird uns durch Christus auch überreicher Trost zuteil.",
-            "resp1": "Die Gerechten leben in Ewigkeit,",
-            "resp2": "für immer wird der Herr ihr Lohn sein.",
-            "resp3": "Sie empfangen das Reich der Herrlichkeit und die Krone der Schönheit.",
-            "antev": "Das Himmelreich gehört den Zeugen Christi, die ihre Kleider wuschen im Blut des Lammes. Das Leben dieser Welt verschmähten sie und gewannen als Preis das ewige Leben."
-          },
-          "Vesper": {
-            "hymn_1": 9010.1,
-            "ant1": "Der Herr Jesus Christus, siegreich in seinem Leiden, hat die thebäische Legion erwählt, seinen Namen zu verherrlichen.",
-            "ant2": "Diese Männer, berühmt durch Tapferkeit, berühmter noch durch Glaubenskraft, befolgen auch als Soldaten des Evangeliums Gebote.",
-            "ant3": "Die Schar der Heiligen war entschlossen, lieber zu sterben als Christus zu verlassen und dem heilbringenden Glauben zu entsagen.",
-            "les_buch": "1 Petr",
-            "les_stelle": "4,13-14",
-            "les_text": "Freut euch, dass ihr Anteil an den Leiden Christi habt; denn so könnt ihr auch bei der Offenbarung seiner Herrlichkeit voll Freude jubeln. Wenn ihr wegen des Namens Christi beschimpft werdet, seid ihr selig zu preisen; denn der Geist der Herrlichkeit, der Geist Gottes, ruht auf euch.",
-            "resp1": "Freut euch im Herrn",
-            "resp2": "und jauchzet, ihr Gerechten.",
-            "resp3": "Jubelt alle, ihr Menschen mit redlichem Herzen.",
-            "antev": "Selig die Leiber der Märtyrer: Für Christus wurden sie niedergeworfen, nun ruhen sie hier. Ihre Seelen siegten mit ihm; er hat sie aufgenommen zu sich, nun herrschen sie im Himmel mit den Engeln."
-          }
-        }
-      },
-      "21": {
-        "oblig": {
-          "major": {
-            "comm_1": "Jgfr",
-            "oration": "Gott, du hast der heiligen Ursula und ihren Gefährtinnen Kraft und Standhaftigkeit im Martyrium gegeben und sie so zur Schau deiner Herrlichkeit geführt. Wir bitten dich für die Gläubigen der Kirche von Köln, wo die Jungfrauen ihr Leben für Christus geopfert haben, und für alle Christen: Stärke ihr Hoffnung auf die Auferstehung und gib ihnen ewige Gemeinschaft mit den Heiligen.^ORV"
-          },
-          "ErsteV": {
-            "hymn_1": 9021.4,
-            "ant1": "Die heilige Ursula und ihre Gefährtinnen gelobten Gott unversehrte Jungfräulichkeit.",
-            "ant2": "Die heilige Jungfrau Ursula führte ihre ganze Schar zur himmlischen Siegeskrone.",
-            "ant3": "Lieber wollten sie sterben, als von Christus, ihrem Bräutigam, getrennt zu werden.",
-            "les_buch": "Offb",
-            "les_stelle": "12,11-12",
-            "les_text": "Sie haben gesiegt durch das Blut des Lammes und durch das Wort ihres Zeugnisses. Sie hielten ihr Leben nicht fest, bis hinein in den Tod. Darum jubelt, ihr Himmel, und alle, die in ihm wohnen!",
-            "resp1": "Mein Anteil ist der Herr,",
-            "resp2": "auf ihm ruht mein Vertrauen.",
-            "resp3": "Der Herr ist gütig zur Seele, die ihn sucht.",
-            "antev": "Selig die Leiber der Jungfrauen: Für Christus wurden sie niedergeworfen, nun ruhen sie hier. Ihre Seelen siegten mit ihm; er hat sie aufgenommen zu sich, nun herrschen sie im Himmel mit den Engeln.",
-            "bitten_e": "Lasst uns beten zu Jesus Christus, denn er ist die Freude und die Hoffnung der Menschen, die jungfräulich leben um des Himmelreiches willen:",
-            "bitten_r": "Christus, du König der Jungfrauen, erhöre uns.",
-            "bitten": "Du hast dir die Kirche zur Braut erwählt;^qheilige sie, damit sie ohne Makel vor dir stehe.^pDurch deine Gnade hat deine Braut, die Kirche, dir die Treue gehalten;^qgib allen Christen die Gnade, den Glauben unverfälscht zu bewahren.^pDu schenkst der Kölner Kirche die Freude, das Fest der heiligen Ursula und ihrer Gefährtinnen zu feiern;^qlass uns Hilfe und Trost finden durch ihr fürbittendes Gebet.^pDir gingen die heiligen Jungfrauen mit brennenden Lampen entgegen;^qgib, dass die Ordensfrauen in deinem Dienst ausharren.^pDu hast die heiligen Jungfrauen aufgenommen zum Hochzeitsmahl des ewigen Lebens;^qlass auch unsere Verstorbenen teilhaben am himmlischen Mahl."
-          },
-          "Invitatorium": {
-            "ant0": "Den König der Könige, den Herrn, kommt, wir beten ihn an: denn er ist die Krone der heiligen Jungfrauen."
-          },
-          "Lesehore": {
-            "hymn_1": 9021.1,
-            "ant1": "Sie gaben ihren Leib hin in den Tod; nun dürfen sie ewige Kronen tragen.",
-            "ant2": "Die Schar der heiligen Jungfrauen blieb nach Gottes Willen ihrem Stand treu bis in den blutigen Tod.",
-            "ant3": "Erhaben ist die Jungfräulichkeit: Sie strahlt in den Märtyrern, sie selbst bringt Märtyrer hervor.",
-            "versikel0": "Du zeigst mir den Pfad zum Leben.",
-            "versikel1": "Vor deinem Angesicht herrscht Freude in Fülle.",
-            "les_buch": "Aus dem zweiten Korintherbrief.",
-            "les_stelle": "4,6-18",
-            "les_text": "^hLeidensgemeinschaft mit Christus^pGott, der sprach: Aus Finsternis soll Licht aufleuchten, er ist in unseren Herzen aufgeleuchtet, damit wir erleuchtet werden zur Erkenntnis des göttlichen Glanzes auf dem Antlitz Christi. Diesen Schatz tragen wir in zerbrechlichen Gefäßen; so wird deutlich, dass das Übermaß der Kraft von Gott und nicht von uns kommt. Von allen Seiten werden wir in die Enge getrieben und finden doch noch Raum; wir wissen weder aus noch ein und verzweifeln dennoch nicht; wir werden gehetzt und sind doch nicht verlassen; wir werden niedergestreckt und doch nicht vernichtet. Wohin wir auch kommen, immer tragen wir das Todesleiden Jesu an unserem Leib, damit auch das Leben Jesu an unserem Leib sichtbar wird. Denn immer werden wir, obgleich wir leben, um Jesu willen dem Tod ausgeliefert, damit auch das Leben Jesu an unserem sterblichen Fleisch offenbar wird.^pSo erweist an uns der Tod, an euch aber das Leben seine Macht. Doch haben wir den gleichen Geist des Glaubens, von dem es in der Schrift heißt: Ich habe geglaubt, darum habe ich geredet. Auch wir glauben, darum reden wir. Denn wir wissen, dass der, welcher Jesus, den Herrn, auferweckt hat, auch uns mit Jesus auferwecken und uns zusammen mit euch vor sein Angesicht stellen wird.^pAlles tun wir euretwegen, damit immer mehr Menschen aufgrund der überreich gewordenen Gnade den Dank vervielfachen, Gott zur Ehre.^pDarum werden wir nicht müde; wenn auch unser äußerer Mensch aufgerieben wird, der innere wird Tag für Tag erneuert. Denn die kleine Last unserer gegenwärtigen Not schafft uns in maßlosem Übermaß ein ewiges Gewicht an Herrlichkeit, uns, die wir nicht auf das Sichtbare starren, sondern nach dem Unsichtbaren ausblicken; denn das Sichtbare ist vergänglich, das Unsichtbare ist ewig.",
-            "resp1": "Wir sind Erben Gottes und Miterben Christi,",
-            "resp2": "wenn wir mit ihm leiden, um mit ihm auch verherrlicht zu werden.",
-            "resp3": "Die Leiden der gegenwärtigen Zeit bedeuten nichts im Vergleich zu der Herrlichkeit, die an uns offenbar werden soll.",
-            "patr_text": "Köln-10-21"
-          },
-          "Laudes": {
-            "button": "Hl. Ursula und Gefährtinnen",
-            "farbe": "rLuV",
-            "hymn_1": 9021.2,
-            "hymn_2": 9021.1,
-            "hymn_3": 9021.4,
-            "ant1": "Die heilige Ursula und ihre Gefährtinnen gelobten Gott unversehrte Jungfräulichkeit.",
-            "ant2": "Die heilige Ursula führte ihre ganze Schar zur himmlischen Siegeskrone.",
-            "ant3": "Lieber wollten sie sterben, als von Christus, ihrem Bräutigam, getrennt zu werden.",
-            "les_buch": "Röm",
-            "les_stelle": "8,38-39",
-            "les_text": "Ich bin gewiss: Weder Tod noch Leben, weder Engel noch Mächte, weder Gegenwärtiges noch Zukünftiges, weder Gewalten der Höhe oder Tiefe noch irgendeine andere Kreatur können uns scheiden von der Liebe Gottes, die offenbart ist in Christus Jesus, unserem Herrn.",
-            "resp1": "Mein Herz denkt an dein Wort:",
-            "resp2": "„Suchet°mein°Antlitz!“",
-            "resp3": "Dein Angesicht, Herr, will ich suchen.",
-            "antev": "Ihr Chöre der Märtyrer, lobt den Herrn im Himmel.",
-            "bitten_e": "Lasst uns beten zu Jesus Christus, denn er ist der Ruhm und die Krone der Jungfrauen:",
-            "bitten_r": "Christus, du Krone der heiligen Jungfrauen, erhöre uns.",
-            "bitten": "Dir, ihrem Bräutigam, haben sich die heiligen Jungfrauen geweiht;^qgib, dass auch uns nichts von deiner Liebe trenne.^pDu hast Maria, deine Mutter, zur Königin der Jungfrauen erhoben;^qauf ihre Fürsprache hin schenke uns die Reinheit des Herzens.^pDie heiligen Jungfrauen haben dir mit ungeteiltem Herzen gedient;^qgib, dass auch uns nichts in dieser vergänglichen Welt hindere auf dem Weg zu dir.^pDu bist der Bräutigam, auf dessen Ankunft die klugen Jungfrauen gewartet haben;^qgib, dass wir stets wachsam deine Wiederkunft erwarten.^pDu hast den heiligen Jungfrauen Ursula und ihren Gefährtinnen Weisheit und Klugheit geschenkt;^qschenke auch uns auf ihre Fürsprache Weisheit und reines Leben.",
-            "genitiv_lat": "sanctæ Ursulæ et sociárum eius"
-          },
-          "Terz": {
-            "ant0": "Die heilige Ursula und ihre Gefährtinnen gelobten Gott unversehrte Jungfräulichkeit.",
-            "les_buch": "1 Petr",
-            "les_stelle": "5,10-11",
-            "les_text": "Der Gott aller Gnade, der euch durch Christus zu seiner ewigen Herrlichkeit berufen hat, wird euch, die ihr kurze Zeit leiden müsst, wieder aufrichten, stärken, kräftigen und auf festen Grund stellen. Sein ist die Macht in Ewigkeit. Amen.",
-            "resp0": "Herr, du hast sie gekrönt mit Herrlichkeit und Ehre.",
-            "resp1": "Du hast sie eingesetzt als Herrscher über das Werk deiner Hände."
-          },
-          "Sext": {
-            "ant0": "Die heilige Jungfrau Ursula führte ihre ganze Schar zur himmlischen Siegeskrone.",
-            "les_buch": "Offb",
-            "les_stelle": "7,14",
-            "les_text": "Das sind die, die aus der großen Bedrängnis kommen; sie haben ihre Gewänder gewaschen und im Blut des Lammes weiß gemacht.",
-            "resp0": "Judas Töchter freuen sich.",
-            "resp1": "Weil du ihnen Gerechtigkeit schenkst, o Herr."
-          },
-          "Non": {
-            "ant0": "Lieber wollten sie sterben, als von Christus, ihrem Bräutigam, getrennt zu werden.",
-            "les_buch": "Weish",
-            "les_stelle": "4,1",
-            "les_text": "Wie schön ist ein keusches Geschlecht voll Tugend! Unsterblich ist sein Ruhm; es steht in Ehren bei Gott und bei den Menschen.",
-            "resp0": "Der Herr hat sie erwählt, vor allen hat er sie erkoren.",
-            "resp1": "In seinem Zelt lässt er sie wohnen."
-          },
-          "Vesper": {
-            "hymn_1": 9021.4,
-            "ant1": "Die heilige Ursula und ihre Gefährtinnen gelobten Gott unversehrte Jungfräulichkeit.",
-            "ant2": "Die heilige Jungfrau Ursula führte ihre ganze Schar zur himmlischen Siegeskrone.",
-            "ant3": "Lieber wollten sie sterben, als von Christus, ihrem Bräutigam, getrennt zu werden.",
-            "les_buch": "Offb",
-            "les_stelle": "12,11-12",
-            "les_text": "Sie haben gesiegt durch das Blut des Lammes und durch das Wort ihres Zeugnisses. Sie hielten ihr Leben nicht fest, bis hinein in den Tod. Darum jubelt, ihr Himmel, und alle, die in ihm wohnen!",
-            "resp1": "Mein Anteil ist der Herr,",
-            "resp2": "auf ihm ruht mein Vertrauen.",
-            "resp3": "Der Herr ist gütig zur Seele, die ihn sucht.",
-            "antev": "Selig die Leiber der Jungfrauen: Für Christus wurden sie niedergeworfen, nun ruhen sie hier. Ihre Seelen siegten mit ihm; er hat sie aufgenommen zu sich, nun herrschen sie im Himmel mit den Engeln.",
-            "bitten_e": "Lasst uns beten zu Jesus Christus, denn er ist die Freude und die Hoffnung der Menschen, die jungfräulich leben um des Himmelreiches willen:",
-            "bitten_r": "Christus, du König der Jungfrauen, erhöre uns.",
-            "bitten": "Du hast dir die Kirche zur Braut erwählt;^qheilige sie, damit sie ohne Makel vor dir stehe.^pDurch deine Gnade hat deine Braut, die Kirche, dir die Treue gehalten;^qgib allen Christen die Gnade, den Glauben unverfälscht zu bewahren.^pDu schenkst der Kölner Kirche die Freude, das Fest der heiligen Ursula und ihrer Gefährtinnen zu feiern;^qlass uns Hilfe und Trost finden durch ihr fürbittendes Gebet.^pDir gingen die heiligen Jungfrauen mit brennenden Lampen entgegen;^qgib, dass die Ordensfrauen in deinem Dienst ausharren.^pDu hast die heiligen Jungfrauen aufgenommen zum Hochzeitsmahl des ewigen Lebens;^qlass auch unsere Verstorbenen teilhaben am himmlischen Mahl."
-          }
-        }
-      },
-      "3": {
-        "d1": {
-          "major": {
-            "comm_1": "MärtPl",
-            "oration": "Herr und Gott, du hast die heiligen Brüder Ewald als Zeugen deines Wortes zu den Sachsen gesandt. Durch ihr Martyrium und auf ihre Fürsprache bewege auch uns, im Leben zu bezeugen, was wir im Glauben bekennen.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Paul VI. (†°1978)",
-            "patr_werk": "Aus dem Apostolischen Schreiben „Evangelii°nuntiandi“.",
-            "patr_text": "^hMission in der Kraft des°Heiligen°Geistes^pOhne das Wirken des Heiligen Geistes wird die Evangelisierung niemals möglich sein. Auf Jesus von Nazaret kommt der Heilige Geist bei der Taufe herab, als die Stimme des Vaters mit den Worten: „Das ist mein geliebter Sohn, an dem ich Gefallen gefunden habe“{#Mt 3,17}, vernehmbar seine Auserwählung und Mission offenbart. „Vom Geist geführt“{#Mt 4,1}, durchlebt er in der Wüste die entscheidende Auseinandersetzung und letzte Prüfung vor Beginn dieser Sendung.^p„Erfüllt von der Kraft des Geistes kehrte er nach Galiläa zurück“{#Lk 4,14} und setzt in Nazaret den Anfang seiner Predigt, indem er auf sich selbst die Jesaja-Stelle anwendet: „Der Geist des Herrn ruht auf mir“{#Jes 61,1}. „Heute“, so verkündet er, „hat sich das Schriftwort, das ihr eben gehört habt, erfüllt“{#Lk 4,21}.^pBei der Sendung der Jünger hauchte er sie an und sprach: „Empfangt den Heiligen Geist“{#Joh 20,22}. Erst nachdem der Heilige Geist am Pfingstfest auf sie herabgekommen war, brachen die Apostel zu den Grenzen der Erde auf, um mit dem großen Evangelisierungswerk der Kirche zu beginnen. Petrus deutet dieses Ereignis als die Verwirklichung der Weissagung des Joël: „Ich werde von meinem Geist ausgießen“{#Apg 2,17; Joël 3,1}.^pPetrus ist vom Heiligen Geist erfüllt, um vor dem Volk von Jesus, dem Sohne Gottes, zu sprechen{#vgl. Apg 4,8}. Auch Paulus wird vom Heiligen Geist erfüllt, ehe er sich dem apostolischen Dienst hingibt{#vgl. Apg 9,17}; ebenso Stephanus, als er für das Diakonat erwählt wird und später zum Blutzeugnis{#vgl. Apg 6,5.10; 7,55}. Der Geist, der Petrus, Paulus und die Zwölf sprechen lässt und ihnen die Worte eingibt, die sie verkünden sollen, kommt auch „auf alle herab, die das Wort hören“{#Apg 10,44}.^pIm Trost des Heiligen Geistes geschieht es, dass die Kirche sich auferbaut{#vgl. Apg 9,31}. Der Heilige Geist ist die Seele dieser Kirche. Er°ist es, der den Gläubigen den tiefen Sinn der Lehre Jesu und seiner Geheimnisse erklärt. Er°ist derjenige, der heute wie in den Anfängen der Kirche in jedem Verkünder handelt, der sich von ihm ergreifen und führen lässt; er legt ihm die Worte in den Mund, die er allein niemals finden könnte, und disponiert zugleich die Seele des Hörers, dass er offen sei und die Frohbotschaft und das ausgerufene Gottesreich annehme.^pMan könnte sagen, der Heilige Geist ist der Erstbeweger der Evangelisierung, er ist es, der jeden antreibt, das Evangelium zu verkünden, und er ist es auch, der die Heilsbotschaft in den Tiefen des Bewusstseins annehmen und verstehen lässt. Doch könnte man ebenso gut sagen, er sei das Ziel der Evangelisierung: er allein bewirkt die Neuschöpfung, die neue Menschheit, zu der die Evangelisierung führen soll.",
-            "patr_resp1": "Geht hinaus in die ganze Welt und verkündet das Evangelium allen Geschöpfen!",
-            "patr_resp2": "Wer glaubt und sich taufen lässt, wird gerettet.",
-            "patr_resp3": "Wenn jemand nicht aus Wasser und Geist geboren wird, kann er nicht in das Reich Gottes kommen."
-          },
-          "Laudes": {
-            "button": "Die heiligen Brüder Ewald",
-            "farbe": "r",
-            "genitiv": "der heiligen Brüder Ewald"
-          }
-        }
-      },
-      "6": {
-        "d1": {
-          "Laudes": {
-            "referenz": "AAA-10-6-n1",
-            "button": "Hl. Bruno der Kartäuser"
-          }
-        }
-      },
-      "11": {
-        "oblig": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Gott, du Licht deiner Heiligen, du hast den heiligen Bischof Bruno als Boten des Friedens in Staat und Kirche gesandt. Auf seine Fürsprache gib, dass alle, die in Eintracht leben, den Frieden bewahren, und alle, die entzweit sind, durch deine friedensstiftende Liebe versöhnt werden.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Bruno (†°965)",
-            "patr_werk": "Abschiedsworte vor seinem Tod in°Reims.",
-            "patr_text": "^hDreifaches Bekenntnis^pDrei Arten von Bekenntnis scheint es mir zu geben, durch die sich das Herz des Menschen für seinen Herrn und Gott öffnet, der die Herzen und heimlichen Gedanken kennt und durchforscht{#vgl. Weish 1,6}; nicht um es ihm, dem Allwissenden, klarer zu offenbaren, sondern damit jener, der sich allzu wenig kennt, sich selbst wahrhaftiger erkennt und entweder Gott wegen seiner Wohltaten lobt oder sich seiner eigenen Missetaten wegen anklagt.^pWenn man dies auch immer tun soll – so wird uns nämlich geboten zu wachen, damit der Dieb nicht komme zu einer Stunde, da er sich einschleichen und Schaden stiften kann, weil wir nicht wachsam sind –, so ist es doch dann, wenn der Herr des Hauses anklopft durch beschwerliche Krankheit, notwendig, dass der Geist sich mit aller Kraft aufrichte, sich mit ganzer Bereitwilligkeit zu seinem nahenden Richter erhebe, alle irdischen Wünsche in sich ertöte und in der Hoffnung auf das Überirdische entbrenne, an den ewigen Gütern, auch wenn er sie nicht verdient hat, keineswegs verzweifle, sich selbst misstraue, dem Herrn aber vertraue.^pSeht, geliebte Brüder, wie ihr erkennt, klopft es an der Pforte meines Herzens, ich werde gerufen, um über mein Werk Rechenschaft abzulegen. Wenn ihr etwas vermögt, so bitte ich euch: leiht mir euren Beistand, reicht mir die Hand eures Gebetes. Unsicher schwanke ich zwischen Furcht und Hoffnung, und ich muss darauf achten, mich nach keiner Seite allzu bereitwillig zu neigen. Aber was für Kräfte habe ich denn? Ich harre auf das Heilmittel der Barmherzigkeit, ich bin in der Hand meines Schöpfers, ich erwarte, dass mit mir geschehe, was ihm gefällt.^pWie schön ist es, den Herrn zu preisen{#vgl. Ps 92,2}; er waltet in Hoheit und Pracht{#vgl. Ps 111,3}. Denn nichts Gutes kann getan werden, ohne dass er es wirkt.^pEs gibt aber eine Art des Bekenntnisses, das nicht die Sünden beweint, dennoch aber das Erbarmen anfleht; von ihm sagt Gott in der Person des Psalmisten: „Wer Opfer des Lobes bringt, ehrt mich; wer rechtschaffen lebt, dem zeig ich mein Heil“{#Ps 50,23}. Dieses Heil, das heißt den Herrn Jesus, bekenne ich mit dem Munde, und an ihn glaube ich mit dem Herzen{#vgl. Röm 10,10}, weil Gott ihn von den Toten erweckte.^pIch erkenne an, dass hier alle Schätze der Weisheit und Erkenntnis verborgen sind{#vgl. Kol 2,3}. Ihn kann niemand den Herrn Jesus nennen, wenn er nicht aus dem Heiligen Geist redet{#vgl. 1 Kor 12,3}.^pVor ihm liegt all mein Sehnen offen, mein Seufzen ist ihm nicht verborgen{#vgl. Ps 38,5}. Ich sagte, ich will dem Herrn mein Unrecht bekennen{#vgl. Ps 32,5}; das ist die zweite Art des Bekenntnisses, zu klagen über seine Sünden.^pDie dritte Art des Bekenntnisses, die der heilige Apostel Jakobus empfiehlt, wenn er sagt: „Bekennt einander eure Sünden und betet füreinander, damit ihr geheilt werdet“{#Jak 5,16}, die will ich mit euch zusammen, meine Herren und Brüder, vollziehen; um dieses bitte ich angsterfüllt. Ich hoffe aber, dass wir einen Beistand haben beim Vater, Jesus Christus, den Gerechten, und dass er selbst die Sühne für unsere Sünden ist{#vgl. 1 Joh 2,1-2}.",
-            "patr_resp1": "Bekennt einander eure Sünden und betet füreinander, damit ihr geheilt werdet.",
-            "patr_resp2": "Viel vermag das inständige Gebet eines Gerechten.",
-            "patr_resp3": "Christus Jesus ist unser Friede; er versöhnte uns durch das Kreuz mit Gott, er hat in seiner Person die Feindschaft getötet."
-          },
-          "Laudes": {
-            "button": "Hl. Bruno von Köln",
-            "genitiv": "des heiligen Bruno"
-          }
-        }
-      },
-      "23": {
-        "oblig": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Starker Gott, der heilige Bischof Severin hat in den Wirren seiner Zeit seine Herde nicht verlassen und die Heiden zum Glauben bekehrt. Im Vertrauen auf seine Fürsprache bitten wir dich für alle Diener deiner Kirche: Lass sie durch keinerlei Verwirrung des Geistes je von dir getrennt werden, sondern in Treue dir verbunden bleiben.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Hilarius von Poitiers (†°367)",
-            "patr_werk": "Aus dem Buch über die Dreifaltigkeit.",
-            "patr_text": "^hDie Lehre sei Zier seines Lebens und°das°Leben Zier°seiner°Lehre^pDer heilige Paulus hat das Bild eines Mannes gezeichnet, der zum Bischof eingesetzt werden soll; er hat damit eine neue Art eines kirchlich gesinnten Mannes durch seine Weisungen aufgezeigt. Denn dies hat er als die wichtigsten Tugenden genannt, die ein Bischof besitzen soll: „Er°muss ein Mann sein, der sich an das wahre Wort der Lehre hält; dann kann er mit der gesunden Lehre die Gemeinde ermahnen und die Gegner widerlegen. Denn es gibt viele Ungehorsame, Schwätzer und Schwindler“{1#Tit 1,9-10}.^pDamit deutet er an, dass Lebenszucht und Gesittung dem Priester dann zum Nutzen sein werden, wenn auch das nicht fehlt, was zum Lehren und zum Schutz der Glaubenserkenntnis notwendig ist. Denn es ist nicht ohne weiteres Kennzeichen für einen guten und tüchtigen Priester, entweder nur ein tadelloses Leben zu führen oder nur in gelehrter Weise den Glauben zu verkünden. Denn ein rechtschaffener Priester hat für sich selbst nur dann Gewinn, wenn er auch ein geistig Gebildeter ist; ein Hochgebildeter aber bleibt mit seiner Lehre ohne Einfluss, wenn er nicht auch rechtschaffen lebt.^pDas Apostelwort stellt mit seinen Forderungen nach Rechtschaffenheit und Ehrbarkeit den Mann nicht nur auf die Seite der Welt, um zum Leben hinzuführen; er setzt anderseits auch nicht um des gelehrten Wissens willen die Schriftgelehrten der Synagoge ein, um das Gesetz zu lehren. Den vollkommenen Vorsteher der Kirche bestimmt er vielmehr als einen Mann mit den Gütern eines ganz hoch stehenden Lebens, damit die Lehre Zier seines Lebens sei und das Leben Zier seiner Lehre.^pEndlich hat er den Titus, an den der Brief gerichtet war, mit folgender Anordnung über die vollkommene Religion belehrt: „Gib selbst ein Beispiel durch gute Werke. Lehre die Wahrheit unverfälscht und mit Würde, mit gesunden, unanfechtbaren Worten; so wird der Gegner beschämt und kann nichts Schlechtes über uns sagen“{2#Tit 2,7-8}.^pDer Völkerapostel und erwählte Lehrmeister der Kirche erkannte hier aus dem Bewusstsein, dass Christus in ihm sprach und wohnte, sehr wohl, dass die Seuche kranker Lehre um sich fressen würde; dass wider die gesunde Lehre der Gläubigen die Verderbnis todbringender Lehre wüten würde, die das Gift ihrer ungläubigen Auslegung sogar bis in die Tiefen der Seele hinabträufeln und mit böser Krankheit schleichend durchdringen würde. Daher sagt er: „Ihre Lehre wird um sich fressen wie ein Krebsgeschwür“{3#2 Tim 2,17}, das mit versteckter und unheimlich wuchernder Ansteckung die Gesundheit des Geistes anfrisst, in den es eingedrungen ist.^pDeshalb fordert er, dass der Bischof die Lehre gesunden Wortes besitzt, Wissen um den Glauben, Verständnis zur Aufmunterung, das sich gegen die ungläubigen, lügnerischen und wahnwitzigen Widersprüche behauptet.^pDenn viele gibt es, die Glauben vortäuschen, sich aber dem Glauben nicht unterwerfen; die eher sich selbst den Glauben zusammenstellen als ihn anzunehmen, aufgeblasen in der Denkweise menschlicher Hoheit, indem sie nur das für ihr Denken annehmen, was sie selbst wollen, nicht aber das annehmen wollen, was wahr ist. Denn dies ist doch erst die wahre Weisheit, zuweilen auch das im Denken hinzunehmen, was man nicht will. Die Folge solcher Weisheit des eigenen Willens sind aber törichte Worte, denn törichtes Denken wird notwendig auch zu törichter Lehre.",
-            "patr_resp1": "Komm, du guter und treuer Knecht, du bist im Kleinen ein treuer Verwalter gewesen, darum will ich dir eine große Aufgabe übertragen.",
-            "patr_resp2": "Komm, nimm teil an der Freude deines Herrn.",
-            "patr_resp3": "Herr, fünf Talente hast du mir gegeben; siehe, ich habe noch fünf dazugewonnen."
-          },
-          "Laudes": {
-            "button": "Hl. Severin",
-            "genitiv": "des heiligen Severin"
-          }
-        }
-      },
-      "24": {
-        "d1": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Gott, du hast den heiligen Bischof Evergislus berufen, das religiöse Leben zu erneuern und den kirchlichen Frieden zu festigen. Auf seine Fürsprache belebe in uns Glaube und Liebe und mach uns bereit, die Einigkeit in der Kirche zu fördern.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Ignatius von Antiochien († nach 107)",
-            "patr_werk": "Aus dem Brief an die Epheser.",
-            "patr_text": "^hEinheit mit dem Bischof – Einheit°mit°Gott^pDie Liebe lässt mich um euretwillen nicht schweigen. Darum habe ich mir vorgenommen, euch zuzureden, dass ihr mit Gottes Willen einig geht. Denn auch Jesus Christus, unser unvergängliches Leben, ist die Stimme des Vaters, wie auch die Bischöfe, die bis in die fernsten Länder eingesetzt sind, mit dem Willen Jesu Christi übereinstimmen.^pDeshalb ziemt es sich für euch, mit dem Willen des Bischofs übereinzukommen, was ihr ja auch tut. Denn euer Presbyterium, das Gottes würdig ist und seinen Namen mit Recht trägt, ist so mit dem Bischof verbunden wie die Saiten mit der Zither. Deshalb erklingt Jesu Christi Lied in eurer Eintracht und einmütigen Liebe.^pAuch jeder von euch soll zum Chor beitragen, damit ihr einmütig zusammen klingt, die Melodie Gottes in Einheit aufnehmt und einstimmig durch Jesus Christus dem Vater lobsingt, damit er euch höre und an eurem Tun als Glieder seines Sohnes erkenne. Es°ist also gut, wenn ihr in vollkommener Einheit verbleibt, damit ihr auch an Gott allzeit Anteil habt.^pDenn wenn ich mit eurem Bischof schon in so kurzer Zeit in so enge – menschliche und auch geistliche – Beziehung eingetreten bin, um wie viel mehr muss ich euch glücklich preisen, die ihr so fest mit ihm verbunden seid wie die Kirche mit Jesus Christus und wie Jesus Christus mit dem Vater, damit alles in Einheit zusammenklinge.^pNiemand lasse sich täuschen: Wer nicht innerhalb des Altarraumes bleibt, verliert die Teilhabe am Brot Gottes. Denn wenn schon das Gebet eines einzelnen oder zweier Menschen eine solche Kraft hat, wie viel mehr das Gebet des Bischofs mit der ganzen Kirche!^pWer also nicht zur Versammlung kommt, der ist hochmütig und hat sich damit bereits das Urteil gesprochen. Denn es steht geschrieben: „Den Hochmütigen widersteht Gott“{1#Spr 3,34}. Hüten wir uns also davor, uns mit dem Bischof zu entzweien, damit wir Gott unterstellt bleiben.^pUnd je mehr einer den Bischof schweigen sieht, umso größere Ehrfurcht soll er vor ihm haben. Gilt es doch, den der Herr des Hauses zur Verwaltung seines Hauswesens schickt, so aufzunehmen wie den, der ihn gesandt hat. Es°ist also offenbar, dass wir den Bischof ehren müssen wie den Herrn selbst.",
-            "patr_resp1": "Kommt zum Herrn, dem lebendigen Stein.",
-            "patr_resp2": "Lasst euch als lebendige Steine aufbauen zu einem geistigen Haus, zu einer heiligen Priesterschaft, um durch Jesus Christus geistige Opfer darzubringen, die Gott gefallen.",
-            "patr_resp3": "Dies ist der Stein, der zum Eckstein geworden ist."
-          },
-          "Laudes": {
-            "button": "Hl. Evergislus",
-            "genitiv": "des heiligen Evergislus"
-          }
-        }
-      }
-    },
-    "1": {
-      "23": {
-        "d1": {
-          "Laudes": {
-            "referenz": "Paderborn-1-23-d1",
-            "button": "Sel. Nikolaus Groß"
-          }
-        }
-      }
-    },
-    "2": {
-      "5": {
-        "d1": {
-          "major": {
-            "comm_1": "Frau_Liebe",
-            "oration": "Barmherziger Gott, in der heiligen Äbtissin Adelheid hast du uns ein leuchtendes Beispiel der Liebe gegeben und durch sie das Ordensleben zu neuer Blüte gebracht. Hilf uns auf ihre Fürsprache, die Werke der Liebe zu vollbringen, und reiche uns ein unter die Gesegneten in deinem Reich.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Johannes Chrysostomus (†°407)",
-            "patr_werk": "Aus den Predigten des hl. Johannes Chrysostomus über den Römerbrief (21,1-2: PG 60,603-604)",
-            "patr_text": "^hGib deine Gabe mit Freudigkeit^pEs genügt nicht, Werke der Barmherzigkeit zu tun, man muss es auch freigebig und ohne Traurigkeit tun, ja noch mehr: nicht nur ohne Traurigkeit, sondern geradezu mit Heiterkeit und Freude. Denn sich freuen ist mehr als nicht traurig sein.^pDiesen Gedanken führt der Apostel im Brief an die Korinther sehr sorgfältig aus. Um zur Freigebigkeit anzuspornen, sagt er dort: „Wer kärglich sät, wird auch kärglich ernten; wer reichlich sät, wird reichlich ernten“{1#2 Kor 9,6}. Um die Absicht beim Geben richtig zu lenken, fügt er hinzu: „Nicht in Traurigkeit und nicht unter Zwang“{2#2 Kor 9,7}. Beides soll bei einem Werk der Barmherzigkeit vereint sein: Freigebigkeit und Freudigkeit.^pWarum machst du ein weinerliches Gesicht beim Almosengeben? Was bist du betrübt bei Werken der Barmherzigkeit und bringst dich so um den Lohn des guten Werkes? Wenn du dabei betrübt bist, tust du kein Werk der Barmherzigkeit, sondern bist roh und gefühllos; denn wenn du betrübt bist, wie kannst du dann jemanden, der in Trauer ist, aufmuntern? Man kann ja nur wünschen, dass ein Beschenkter, auch wenn ihm die Gabe freudig gegeben worden ist, nicht trotzdem Böses vermutet; denn weil dem Menschen nichts so unangenehm ist, als von anderen empfangen zu müssen, so wirst du den Empfänger deiner Gabe eher niederdrücken als aufrichten, wenn du nicht durch sehr große Freundlichkeit seinen Verdacht beseitigst und dich mehr als Empfänger denn als Geber zeigst. Darum heißt es: „Wer Barmherzigkeit übt, der tue es freudig“{3#Röm 12,8}.^pHalte dir nicht die Geldausgabe vor, sondern den Gewinn, den du durch die Ausgabe erzielst! Denn wenn ein Bauer, der Samen ausstreut, sich freut, obwohl er doch ohne Gewissheit auf Erfolg sät, dann muss sich umso mehr freuen, wer das Ackerfeld des Himmels bebaut. Wenn du mit Freudigkeit nur wenig gibst, gibst du dennoch viel; anderseits wenn du mit grämlicher Miene gibst, auch das Viele, das du gibst, zu einem Wenig. So hat die arme Witwe durch ihre zwei kleinen Münzen viele Talente aufgewogen, denn sie war freigebig ihrer inneren Absicht nach.^pWie kann aber jemand, so fragst du, der selbst in äußerster Armut lebt und alles hingeben soll, dies auch noch mit Bereitwilligkeit tun? Frage nur die arme Witwe, und du wirst hören; du wirst erfahren, dass Armut nicht notwendig die Engherzigkeit nach sich zieht, sondern dass es der freie Wille ist, der diese oder auch ihr Gegenteil schafft. Man kann auch in Armut großmütig und im Reichtum engherzig sein. Darum fordert der Apostel Einfalt beim Spenden, Freudigkeit bei den Werken der Barmherzigkeit und Eifer beim Vorsteheramt. Er°will, dass wir den Bedürftigen nicht nur mit Geld unter die Arme greifen, sondern auch durch Wort und Tat, durch körperliche Hilfeleistungen und auf alle möglichen Weisen.",
-            "patr_resp1": "Ich war hungrig, und ihr habt mir zu essen gegeben; ich war durstig, und ihr habt mir zu trinken gegeben; ich war fremd und obdachlos, und ihr habt mich aufgenommen.",
-            "patr_resp2": "Amen, ich sage euch: Was ihr für einen meiner geringsten Brüder getan habt, das habt ihr mir getan.",
-            "patr_resp3": "Wer sich des Armen erbarmt, der liebt den Herrn."
-          },
-          "Laudes": {
-            "button": "Hl. Adelheid von Vilich",
-            "genitiv": "der heiligen Adelheid",
-            "genitiv_lat": "sænctæ Adelheid"
-          }
-        }
-      }
-    },
-    "8": {
-      "30": {
-        "oblig": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Heiliger Gott, dich finden wir, wenn wir Gutes tun, dich erkennen wir, wenn wir in Stille beten. So hat der heilige Bischof Heribert politische Aufgaben erfüllt und Klöster als Stätten des Gebetes gegründet. Hilf uns auf seine Fürsprache, dass wir der Menschheit mit Hingabe dienen und dir im Gebet allzeit verbunden bleiben.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Rupert von Deutz (†°1129)",
-            "patr_werk": "Aus der Lebensbeschreibung des°heiligen°Heribert.",
-            "patr_text": "^hDenkt an die Armen!^pAls Heribert, ermüdet durch seinen langen Pilgerweg auf Erden, voll Sehnsucht Ausschau hielt nach der ewigen Bleibe im himmlischen Vaterland, wurde er vom Fieber befallen. Und siehe, der Diener Gottes, immer wachsam in dieser Erwartung, glaubte, der Herr komme bereits und klopfe an.^pEr weilte damals in einem Gut seiner Diözese in Neuss. Als er durch heftige und wachsende Beschwerden geplagt wurde, sandte er einen Eilboten nach Köln und ließ Abt Elias herbeirufen. Nach dessen Ankunft empfing er gemäß der Weisung des Apostels die heilige Salbung im Namen des Herrn.^pDann trug man ihn auf ein Schiff, um ihn nach Köln zu bringen. Auf seine Anordnung hin trug man ihn in die Kirche des Apostelfürsten und legte ihn vor dem Kreuzaltar in deren Mitte nieder. Lange betete er und hielt dabei Haupt, Augen und Hände zum Himmel erhoben, soweit seine Kräfte das zuließen.^pAls die Krankheit sich verschlimmerte und sein Tod schon sicher war, stimmten seine Brüder auf seinen Wunsch hin die Sterbepsalmen an. Er°selbst, mühsam atmend, strengte seine Stimme an, so gut er es noch vermochte, und sang den Psalm mit: „Zum Hause Gottes will ich ziehen in festlicher Schar, mit Jubel und Dank in feiernder Menge“{#Ps 42,5}.^pInzwischen bemerkte er in der Schar der Trauernden den Armenpfleger, dem er selbst dieses Amt anvertraut hatte, ganz nah bei sich stehen und fragte ihn: „Was werden jetzt meine Brüder machen? Fehlt irgendetwas für den Dienst an ihnen?“ Er°meinte die Armen, denn in seiner Demut war er gewohnt, sie als seine Brüder ja sogar als seine Herren und Fürsprecher bei Gott anzusehen.^pAls jener antwortete, er habe alles verteilt, was er erhalten habe, nichts sei mehr übrig geblieben, rief Heribert sofort den Dompropst und den Stadtvogt zu sich und sagte ihnen: „Ihr habt es gehört, Geliebte, und ihr müsst sehr wachsam auf die Schrift hören, die sagt: ‚Wer Erbarmen hat mit dem Armen, leiht dem Herrn’ {#Spr 19,17}, und: ‚Wie Wasser loderndes Feuer löscht, so sühnt Mildtätigkeit Sünde‘ {#Sir 3,30}.^pWenn ich euch diesen Worten gemäß ein wenig an gutem Beispiel gegeben habe, wenn ich einiges bei den Armen gesät habe, so wird jetzt bald der zurückgelegte Gewinn aufgerechnet und die Ernte, die ich erworben habe, eingeholt, wie auch geschrieben steht: ‚Wer kärglich sät, wird kärglich ernten; wer reichlich sät, wird reichlich ernten‘ {#1 Kor 9,6}. Denn ich werde nicht mehr lange unter euch sein hier, wo noch gesät wird.^pEuch also, geliebte Söhne, spreche ich mit diesem letzten Zeugnis an, ich, der Vater, der in den letzten Atemzügen liegt und bald sterben wird: Denkt an die Armen, gebt meiner Seele diesen Trost, dass bis zur Wahl eines neuen Bischofs den Armen die von mir verfügten Gaben durch eure helfenden Hände nicht fehlen.“^pAls sie dies hörten, waren sie tief betroffen und gelobten, diesen Auftrag sehr gern auszuführen. Sie betrauerten den Dahinscheidenden umso mehr, als sie bedachten, wie sehr diese seine letzten Worte seinen früheren Taten entsprachen, als ihnen aufging, wer er war, wie er gelebt hatte, wie oft und eifrig er sie mit Gnadenerweisen überhäuft hatte. So sahen sie die Notwendigkeit und das Ziel der bevorstehenden Stunde, in der alles Lob gesungen wird, wie er es weise vorausgeschaut hatte.",
-            "patr_resp1": "Komm, du guter und treuer Knecht; du bist im Kleinen ein treuer Verwalter gewesen, darum will ich dir eine große Aufgabe übertragen.",
-            "patr_resp2": "Komm, nimm teil an der Freude deines Herrn.",
-            "patr_resp3": "Herr, fünf Talente hast du mir gegeben; siehe, ich habe noch fünf dazugewonnen."
-          },
-          "Laudes": {
-            "button": "Hl. Heribert",
-            "genitiv": "des heiligen Heribert"
-          }
-        }
-      }
-    },
-    "9": {
-      "4": {
-        "d1": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Ewiger Gott, durch die Predigt des heiligen Bischofs Swidbert hast du viele Menschen aus der Finsternis in das Licht der Wahrheit gerufen. Lass uns auf seine Fürsprache im Glauben treu bleiben und die Hoffnung bewahren, die uns das Evangelium gibt.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Radbod (†°917)",
-            "patr_werk": "Aus einer Predigt.",
-            "patr_text": "^hFür alles, was er lehrte, gab°er°zuvor persönliches°Beispiel^pLiebe Brüder! Mit großer Freude beginnen wir den Tag, an dem wir das Andenken an unseren heiligen Patron Swidbert feiern. Da ziemt es sich, bereit zu sein zu jedem guten Werk und sich auch innerlich zu bereiten, auf Gottes heiliges Gesetz zu hören, das Gehörte dann in die Tat umzusetzen, soweit wir es vermögen, und schließlich auch andere zu belehren. So hat es auch unser Herr Jesus Christus getan, von dem geschrieben steht: Jesus vollbrachte Werke und lehrte{#vgl. Apg 1,1}.^pLasst uns also den Spuren unseres Erlösers folgen, unser Ohr willig allem Guten öffnen und das, was wir hören, durch entsprechendes Tun erfüllen; lasst uns dann zu den Nächsten hingehen, sie zu unterweisen, ihnen zu helfen im Guten durch Wort und Beispiel.^pDamit dies ohne Zögern geschehen kann, soll uns das Lebenswerk unseres Vaters, den wir eben genannt haben, in Erinnerung gerufen werden. Von ihm gilt, dass er seinen Hörern für alle seine Lehren zuvor das eigene gute Beispiel gab; nie hat er in der Kirche eine Forderung gestellt, in deren Ausführung er nicht vorangegangen wäre.^pZur Zeit des heiligen Willibrord, des Bischofs von Utrecht, wählten die Friesenmissionare aus ihrer Mitte einen bescheidenen und friedliebenden Mann, Swidbert, der für sie zum Bischof geweiht werden sollte. Sie schickten ihn nach Britannien; auf ihre Bitte hin weihte ihn dort der hochwürdigste Bischof Wilfried (York), der damals aus seinem Land vertrieben war und sich in der Gegend der Mercier aufhielt. Denn Kent hatte zu dieser Zeit nach dem Tod von Theodor keinen Bischof; dessen Nachfolger Bertwald, der über das Meer gereist war zur Bischofsweihe, war zu seinem Sitz noch nicht zurückgekehrt.^pSwidbert empfing die Bischofsweihe, kehrte aus Britannien zurück und ging wenig später zum Stamm der Brukterer. Durch seine Predigt führte er viele Menschen auf den Weg der Wahrheit. Aber nach einiger Zeit wurden die Brukterer im Kampf durch die Sachsen bezwungen, und alle, die das Wort empfangen hatten, wurden zerstreut.^pDer Bischof und einige Begleiter wandten sich an Pippin. Dieser gab ihm auf Drängen seiner Frau Plektrud eine Bleibe auf einer Rheininsel, die in der dortigen Sprache „Am Ufer“ genannt wird. Hier erbaute er ein Kloster, das seine Erben heute noch besitzen, und vollendete seine Tage.^pWir können nicht bezweifeln, dass dieser Mann eine umfassende Ausbildung in der christlichen Religion erhalten hat, er der unter den Leuchten der Kirche Gottes, die damals bei den Angeln und Galliern wunderbar strahlten, als Hirt der Schafe Christi von so heiligen Männern geweiht zu werden verdiente. Denn wäre er nicht im pastoralen Dienst gut geschult gewesen, hätte man seiner Wachsamkeit nicht eine so große Herde Christi anvertraut.^pSo lasst uns also dem allmächtigen Gott Dank sagen am Fest dieses heiligen Bischofs und beten, dass wir, die wir auf Erden sein ruhmreiches Leben verkünden, im Himmel seine Fürbitte erfahren dürfen.",
-            "patr_resp1": "Geht hinaus in die ganze Welt und verkündet das Evangelium allen Geschöpfen!",
-            "patr_resp2": "Wer glaubt und sich taufen lässt, wird gerettet.",
-            "patr_resp3": "Wenn jemand nicht aus Wasser und Geist geboren wird, kann er nicht in das Reich Gottes kommen."
-          },
-          "Laudes": {
-            "button": "Hl. Swidbert",
-            "genitiv": "des heiligen Swidbert"
-          }
-        }
-      },
-      "11": {
-        "oblig": {
-          "each": {
-            "comm_1": "Hirten",
-            "oration": "Allmächtiger Gott, du hast den heiligen Bischof Maternus berufen, den wahren Glauben zu verkünden und für die Einheit der Kirche zu wirken. Höre auf seine Fürsprache und gib, dass alle, die durch die eine Taufe miteinander verbunden sind, deine Heilstaten den Völkern bezeugen.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Eusebius von Cäsarea (†°339)",
-            "patr_werk": "Aus der Kirchengeschichte.",
-            "patr_text": "^hAlle sollen eins sein^pAbschrift des Briefes, durch den der Kaiser eine Bischofsversammlung in Rom anordnet, um die Einheit und Eintracht der Kirchen wieder herzustellen:^p„Kaiser Konstantin an Miltiades, den Bischof der Römer, und an Markus.^pVon Anylinus, dem erlauchten Prokonsul Afrikas, sind mir mehrere Schriftstücke zugesandt worden; aus ihnen geht hervor, dass Cäcilianus, Bischof von Karthago, von einigen seiner Amtsgenossen in Afrika vieler Dinge beschuldigt wird.^pEs erscheint mir als eine sehr wichtige Angelegenheit, dass in diesen stark bevölkerten Provinzen, welche die göttliche Vorsehung meiner Ergebenheit ohne mein Zutun anvertraut hat, das Volk gespalten ist und sich auf schlimmem Weg befindet, dass vor allem die Bischöfe unter sich uneins sind.^pDeshalb hielt ich es für gut, dass Cäcilianus persönlich mit zehn Bischöfen aus den Reihen seiner Ankläger und zehn anderen, die er seinem eigenen Urteil als für seine Verteidigung nötig erachtet, sich per Schiff nach Rom begebe. Dort soll er vor euch sowie vor euren Amtsbrüdern Reticius (Autun), Maternus (Köln) und Marinus (Arles), denen ich Befehl erteilte, zu diesem Zweck eilends nach Rom zu reisen, verhört werden.^pIhr sollt genauen Einblick gewinnen, um dem ehrwürdigsten Gesetz entsprechen zu können. Damit ihr euch aber über die ganze hier vorliegende Frage gut unterrichten könnt, habe ich meinem Brief Abschriften der mir von Anylinus zugeschickten Schriftstücke beigefügt und sie auch an eure oben genannten Amtsbrüder abgesandt.^pWenn ihr sie in aller Strenge lest, werdet ihr genau überlegen, auf welche Weise die erwähnte Streitsache gewissenhaft zu untersuchen und nach Gerechtigkeit beizulegen ist. Denn eurer Sorgfalt ist es ja nicht verborgen, welch große Ehrfurcht ich der anerkannten katholischen Kirche entgegenbringe, und dass ich daher nicht will, dass auch nur eine Spur von Spaltung oder Uneinigkeit an irgendeinem Ort durch euch belassen werde.^pDie Göttlichkeit des großen Gottes möge euch, Hochgeehrter, erhalten auf viele Jahre!“",
-            "patr_resp1": "Bemüht euch, die Einheit des Geistes zu wahren durch den Frieden, der euch zusammenhält.",
-            "patr_resp2": "EIN Leib und EIN Geist, wie euch auch durch eure Berufung EINE gemeinsame Hoffnung gegeben ist.",
-            "patr_resp3": "EIN Herr, Ein Glaube, EINE Taufe, EIN Gott und Vater aller, der über allem und durch alles und in allem ist."
-          },
-          "Laudes": {
-            "button": "Hl. Maternus",
-            "genitiv": "des heiligen Maternus"
-          }
-        }
-      },
-      "27": {
-        "oblig": {
-          "each": {
-            "comm_1": "Kirchw",
-            "oration": "^RUBRIm Kölner Dom:^0RUBR^lGroßer und heiliger Gott, jedes Jahr feiern wir den Weihetag dieses heiligen Hauses. Höre auf die Bitten deines Volkes. Hilf uns, dass wir an diesem Ort in rechter Gesinnung den heiligen Dienst vollziehen und den Reichtum der Erlösungsgnade empfangen.^ORV^p^RUBRIn den übrigen Kirchen:^0RUBR^lErhabener Gott, du erbaust dir aus lebendigen und erlesenen Steinen ein ewiges Haus. Mache die Kirche reich an Früchten des Geistes, den du ihr geschenkt hast, und lass alle Gläubigen in der Gnade wachsen, bis das Volk, das dir gehört, im himmlischen Jerusalem vollendet wird.^ORV"
-          },
-          "Lesehore": {
-            "patr_text": "Köln-09-27"
-          },
-          "Laudes": {
-            "button": "Weihefest der Kölner Domkirche"
-          }
-        }
-      }
-    },
-    "11": {
-      "7": {
-        "oblig": {
-          "major": {
-            "comm_1": "Hirten",
-            "comm_2": "MärtSg",
-            "oration": "Gott, du Hoffnung der Schwachen, zu deiner Ehre hat der heilige Bischof Engelbert sein Leben eingesetzt, um die Unterdrückten zu schützen. Gewähre allen, die seine Hilfe erflehen, dass sie die Macht seiner Fürsprache erfahren.^ORV",
-            "oration_lat": "Deus, spes imbecillórum, in cuius honórem beátus póntifex Engelbértus tuéndo oppréssos vitam suam impéndit; præsta, quǽsumus, ut omnes, qui eius implórant auxílium, petitiónis suæ virtútem consequántur.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Augustinus (†°430)",
-            "patr_werk": "Aus dem Psalmenkommentar.",
-            "patr_text": "^hUnsere Mühe ist vergeblich, wenn°er°nicht°wacht^p„Der Herr baut sein Haus“: Der Herr Jesus Christus baut sein Haus. Viele mühen sich bei diesem Bauen ab, aber „wenn nicht der Herr das Haus baut, müht sich jeder umsonst, der daran baut“{1#Ps 127,1}.^pWer sind jene, die unter Mühen bauen? Es°sind alle, die in der Kirche das Wort Gottes verkünden, die Diener der Geheimnisse Gottes.^pWir also reden außen, er baut innen. Wir merken, wie ihr zuhört; aber was ihr denkt, weiß er allein, der eure Gedanken sieht. Er°ist es, der baut, der ermahnt, der aufschreckt, der die Einsicht auftut, der euer Verständnis dem Glauben anpasst. Und doch arbeiten auch wir wie Werkleute; aber „wenn nicht der Herr das Haus baut, müht sich jeder umsonst, der daran baut.“^pWie die Kirche ihre Bauleute hat, so hat sie auch ihre Wächter. Dazu sind die Bischöfe da. Und darum ist der Platz der Bischöfe erhöht, damit sie einen Überblick haben und gleichsam über dem Volke wachen. Denn das griechische Wort „Episkopos“ bedeutet in unserer Sprache „Aufseher“.^pUnd über diesen erhöhten Platz wird eine gefährliche Rechenschaft gefordert, wenn wir nicht mit solchem Herzen hier stehen, dass wir in Demut euch zu Füßen sind und für euch beten, dass er, der eure Seelen kennt, selbst die Wache übernehme.^pDenn wir können euch nur herein- und hinausgehen sehen, aber was ihr in eurem Herzen denkt, das wissen wir so wenig, wie wir auch nicht sehen können, was ihr in euren Häusern tut. Wie also halten wir Wache? Nach Art von Menschen: so gut wie wir es können und so weit wir es empfangen haben.^pDa wir also nur auf Menschenweise Aufsicht halten, vollkommene Wache aber nicht halten können – bleibt ihr deshalb ohne Aufsicht? Keineswegs! Denn wo ist der, von dem es heißt: „Wenn nicht der Herr die Stadt bewacht, wacht der Wächter umsonst“?^pWir bemühen uns, Aufsicht zu halten, aber unser Bemühen ist umsonst, wenn nicht er die Aufsicht führt, der eure Gedanken kennt. Er°hält Wache, wenn ihr wach seid; er hält auch Wache, wenn ihr schlaft.^pWir wachen über euch gemäß unserem Amt der Ausspendung;{#vgl.°1°Kor°4,1; vgl.°2°Kor°5,18} aber wir möchten mit euch zusammen behütet werden. Wir sind eure Hirten, aber unter jenem Hirten sind wir mit euch zusammen Schafe. Wir sind für euch von diesem Platz der Lehrer, aber unter dem einen Lehrer sind wir in dieser Schule mit euch zusammen Schüler.",
-            "patr_resp1": "Kommt zum Herrn, dem lebendigen Stein.",
-            "patr_resp2": "Lasst euch als lebendige Steine aufbauen zu einem geistigen Haus, zu einer heiligen Priesterschaft, um durch Jesus Christus geistige Opfer darzubringen, die Gott gefallen.",
-            "patr_resp3": "Dies ist der Stein, der zum Eckstein geworden ist."
-          },
-          "Laudes": {
-            "button": "Hl. Engelbert",
-            "farbe": "r",
-            "genitiv": "des heiligen Engelbert"
-          }
-        }
-      },
-      "8": {
-        "d1": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Herr, unser Gott, Quelle aller Weisheit, du hast uns den seligen Johannes Duns Scotus, einen unermüdlichen Verteidiger der unbefleckten Empfängnis Mariens, zum Lehrer des Lebens und der Erkenntnis gegeben. Lass uns, durch sein Beispiel und durch seine Lehre genährt, Christus in Treue nachfolgen,^ORR"
-          },
-          "Lesehore": {
-            "patr_autor": "Johannes Duns Scotus",
-            "patr_werk": "Aus dem Traktat „Ordinatio“.",
-            "patr_text": "^hÜber das Wesen und die Einzigartigkeit der°göttlichen°Liebe°(Caritas)^pDie Tugend der göttlichen Liebe ist ein Verhalten, durch das Gott geliebt wird.^pGott könnte mit einer ausschließenden Liebe geliebt werden, bei der der Liebende keinen Partner haben möchte (wie Eifersüchtige ihre Frauen lieben). Aber diese Haltung wäre ungeordnet und unvollkommen.^pSie ist ungeordnet, weil Gott das Gut aller ist und nicht will, dass ein Einzelner sich dieses als privates Gut aneignet. Nach rechtem Verständnis darf sich niemand dieses Gut, das für alle da ist, aneignen wollen. Jene Liebe also, die dieses Gut als Eigentum erstrebt, das kein anderer mitlieben und mitbesitzen darf, wäre ungeordnet.^pSie wäre auch unvollkommen, weil die vollkommene Liebe wünscht, dass der Geliebte geliebt wird. Gott, der der Seele den Wunsch eingießt, in einer geordneten und vollkommenen Weise zu ihm zu streben, schenkt uns also eine Haltung, durch die er geliebt wird als einer, der auch von anderen geliebt werden soll.^pWie jene Haltung den Menschen bewegt, Gott in einer geordneten und vollkommenen Weise zu lieben, so weckt sie in ihm den Wunsch, dass Gott nicht nur von ihm selbst, sondern auch von jedem anderen Menschen, mit dem er freundschaftlich verbunden ist, geliebt wird.^pSo wird deutlich, dass die Tugend der göttlichen Liebe etwas Einzigartiges ist. Denn sie richtet ihr Begehren erstens nicht auf mehrere Gegenstände, sondern ihr erstes Ziel ist Gott allein, der in sich das erste Gute ist.^lDann will sie, dass er von jedem geliebt und durch die Liebe zu Eigen wird, wie er in sich ist. Denn dies ist die vollkommene und geordnete Liebe.^pWer so liebt, liebt sich und den Nächsten mit der Tugend der göttlichen Liebe, indem er für sich und den anderen Gott, wie er in sich ist, erstrebt und durch Liebe besitzen will.^pEs ist somit offensichtlich dasselbe Verhalten, das mich Gott lieben lässt und den Wunsch in mir weckt, dass er von dir geliebt wird. Diese Liebe entspringt der Tugend der göttlichen Liebe; denn auf Grund dieser Liebe wünsche ich für dich das Gute, das dir rechtmäßig zusteht.^pUnd aus diesem Grund darf man den Nächsten nicht als zweites Ziel der Liebe betrachten, sondern als ein Ziel, das ganz und gar mitbezogen ist, nämlich als einen, der fähig ist, den Geliebten vollkommen und in der rechten Weise mit mir mitzulieben. Ich liebe ihn deshalb, dass er mitliebt. Ich liebe ihn gleichsam als einen, der miteinbezogen ist, d.h. nicht um seiner selbst willen, sondern wegen des Gegenstandes meiner Liebe, den er mit mir mitlieben soll. Da ich wünsche, dass dieser von ihm geliebt wird, wünsche ich ihm zugleich das Gute, das ihm rechtmäßig zukommt.",
-            "patr_resp1": "Gott hat uns zuerst geliebt und seinen Sohn als Sühne für unsere Sünden gesandt.",
-            "patr_resp2": "Wenn Gott uns so geliebt hat, müssen auch wir einander lieben.",
-            "patr_resp3": "Wir haben die Liebe erkannt und an die Liebe geglaubt, die Gott zu uns hat."
-          },
-          "Laudes": {
-            "button": "Sel. Johannes Duns Scotus",
-            "genitiv": "des seligen Johannes Duns Scotus"
-          }
-        }
-      },
-      "12": {
-        "oblig": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Gütiger Gott, du hast den heiligen Bischof Kunibert erwählt, das religiöse Leben von Grund auf zu erneuern und Gemeinschaften tätiger Liebe zu gründen. Erneuere auch uns im Glauben und in der Liebe, und führe uns zusammen mit den Brüdern und Schwestern in dein ewiges Reich.^ORV"
-          },
-          "Lesehore": {
-            "patr_autor": "Albert der Große (†°1280)",
-            "patr_werk": "Aus dem Kommentar zum Lukasevangelium.",
-            "patr_text": "^hDer Führende soll dem Dienenden gleich°werden^pJesus sagte zu den Jüngern: „Wer unter euch allen der Kleinste ist, der ist groß“{1#Lk 9, 48}, als wollte er sagen: Anstatt über die Größe im Reich Gottes zu streiten, solltet ihr wetteifern, wer von euch der Demütigste ist. Denn wer in der Gesinnung der Demut in seinen Augen der Geringste ist, der ist groß im Reich Gottes, also in der kirchlichen und göttlichen Würde.^pDemgemäß ist ein von stolzer Überheblichkeit Aufgeblasener, selbst wenn er auf dem Thron Christi säße, ein Niemand im Reich Gottes: „Die Könige herrschen über ihre Völker, und die Mächtigen lassen sich Wohltäter nennen. Bei euch aber soll es nicht so sein, sondern der Größte unter euch soll werden wie der Kleinste, und der Führende soll werden wie der Dienende.“{2#Lk 22,25–26}^pDenn dies ist der Maßstab Christi zur Erlangung der Gnade, zur Nachahmung Christi, für die Zulassung zu kirchlicher Weihe, zum Gewinn ewiger Ehre, für die Rangordnung der Heiligen. Gnade nämlich empfängt nur der Demütige, und größere Gnaden kann empfangen, wer demütiger ist: „Den Hochmütigen widersteht Gott, den Demütigen erweist er seine Gunst“{3#Spr 3,34}.^pJener Frau aber, welche die Demütigste war, hat er die Fülle der Gnaden eingegossen: der Jungfrau Maria, ähnlich wie die tieferen Schalen auch mehr Wasser aufnehmen. Darum sagt der Philosoph Ptolemäus: „Wer unter den Weisen der Demütigste ist, ist der Weiseste unter den Weisen, wie auch die tieferen Becken das meiste Wasser aufnehmen können.“^pDarin liegt ferner Nachahmung Christi: „Seid untereinander so gesinnt, wie es dem Leben in Christus Jesus entspricht: Er°war Gott gleich, hielt aber nicht daran fest, wie Gott zu sein, sondern er entäußerte sich und wurde wie ein Sklave.“{4#Phil 2,5–6}^pDas macht auch würdig, zum kirchlichen Amt erhoben zu werden: „Weil du gering von dir gedacht hast, bist du das Haupt der Stämme Israels geworden“{5#vgl. 1 Sam 15,17}; „ich will tanzen und mich gering machen vor den Augen des Herrn, der mich erwählt hat mehr als das Haus deines Vaters“{6#vgl. 2 Sam 6,21–22}, des überheblichen Saul.^pDas erhebt zu ewiger Ehre: „Setz dich auf den untersten Platz; dann wird der Gastgeber zu dir kommen und sagen: Mein Freund, rücke weiter hinauf! Das wird für dich eine Ehre sein vor allen anderen Gästen.“{7#Lk 14,10}^pDas ist auch maßgebend für die Rangordnung der Heiligen: „Der Kleinste im Himmelreich ist größer als der, welcher der Größte war unter allen von einer Frau Geborenen.“{8#vgl. Mt 11,11}",
-            "patr_resp1": "Komm, du guter und treuer Knecht, du bist im Kleinen ein treuer Verwalter gewesen, darum will ich dir eine große Aufgabe übertragen.",
-            "patr_resp2": "Komm, nimm teil an der Freude deines Herrn.",
-            "patr_resp3": "Herr, fünf Talente hast du mir gegeben; siehe, ich habe noch fünf dazugewonnen."
-          },
-          "Laudes": {
-            "button": "Hl. Kunibert",
-            "genitiv": "des heiligen Kunibert"
-          }
-        }
-      }
-    }
-  },
-  "Paderborn": {
-    "7": {
-      "23": {
-        "oblig": {
-          "each": {
-            "comm_1": "Hirten",
-            "oration": "Gott, du Herr aller Völker, du hast den heiligen Liborius der Kirche von Le Mans als Bischof und der Kirche von Paderborn als Patron gegeben. Hilf uns, auf seine Fürsprache die Einheit der Kirche zu wahren und alle Uneinigkeit zwischen den Völkern zu überwinden.^ORV",
-            "oration_lat": "Dómine ómnium populórum, Deus noster, qui sanctum Libórium Ecclésiæ Cenomanénsi epíscopum et Ecclésiæ Paderbornénsi patrónum dedísti, fac, ut intercessióne eius unitátem Ecclésiæ servémus et omnes inter pópulos discórdias superémus.^ORlV"
-          },
-          "ErsteV": {
-            "button": "1. Vesper zum Hochfest des hl. Liborius",
-            "hymn_1": 8723.401,
-            "hymn_2": 8723.402,
-            "hymn_3": 8723.403,
-            "ant1": "Liborius gelte der Jubel Frankreichs, das einen solchen Mann hervorgebracht; glücklicher schätze dich, deutsches Land: Sein kostbarer Leib ward dir anvertraut.",
-            "ant2": "Selig, dem beim Hinübergang Martin zur Seite stand; der Himmel selbst rief den Gottesmann.",
-            "ant3": "Du glückliche Stadt an der Pader, in dir erstrahlt heute, den des Himmels Güte Tag für Tag mit Wunderzeichen ziert.",
-            "les_buch": "Eph",
-            "les_stelle": "4,2-6",
-            "les_text": "Seid demütig, friedfertig und geduldig, ertragt einander in Liebe und bemüht euch, die Einheit des Geistes zu wahren durch das Band des Friedens! Ein Leib und ein Geist, wie ihr auch berufen seid zu einer Hoffnung in eurer Berufung: ein Herr, ein Glaube, eine Taufe, ein Gott und Vater aller, der über allem und durch alles und in allem ist.",
-            "resp1": "In eurem Herzen herrsche der Friede Christi:",
-            "resp2": "Dazu seid ihr berufen als Glieder des einen Leibes.",
-            "resp3": "Wo Frieden herrscht, wird von den Friedfertigen die Saat der Gerechtigkeit ausgestreut.",
-            "antev": "Die Größe dieses Heiligen und seine bleibende Fürbitte bewahre uns vor aller Verführung und verbinde uns in der Freude des Himmels.",
-            "bitten_e": "Lasst uns zu Jesus Christus beten, der unter uns weilt und unsere Hoffnung auf Herrlichkeit ist:",
-            "bitten_r": "Herr, gedenke deiner Kirche.",
-            "bitten": "Du hast den hl. Liborius der Kirche von Le Mans als Bischof geschenkt:^qSchenk ihr Wachstum im Glauben, in der Hoffnung und in der Liebe.^pDu hast den hl. Liborius der Kirche von Paderborn als Patron gegeben:^qSchütze unseren Erzbischof, die Weihbischöfe, die Priester, die Diakone, die Ordensleute und alle Gläubigen.^pDu hast den hl. Liborius zum Dienst der Einheit und des Friedens für die Völker bestellt:^qEine die Völker Europas und lass sie hilfreich einstehen für alle Menschen.^pDu hast den hl. Liborius zum Patron und Fürsprecher der Kranken gemacht:^qGib ihnen die Gesundheit des Leibes und der Seele und neue Hoffnung auf Leben.^pDu hast den hl. Liborius in die Schar deiner Heiligen aufgenommen:^qRufe alle Toten und auch uns am Ende unseres Lebens in die Herrlichkeit des Himmels.",
-            "ant1_lat": "Libório plaudat Gállia, quæ tantum virum édidit: felícior nunc Germánia, cui corpus illa crédidit.",
-            "ant2_lat": "Beátus cui Martínus ádfuit in dulci tránsitu, vocátus vir divínus cæli supérno mónitu.",
-            "ant3_lat": "Felix Páderæ cívitas, in qua refúlget hódie ille, quem cæli bónitas ornat signis cotídie.",
-            "resp1_lat": "Pax Christi dominétur in córdibus vestris;",
-            "resp2_lat": "ad quam et vocáti estis in uno córpore.",
-            "resp3_lat": "Fructus autem iustítiæ in pace seminátur faciéntibus pacem.",
-            "antev_lat": "Virtus viri tam célebris et iugis intervéntio nos salvet ab illécebris et cæli iungat gáudio.",
-            "bitten_e_lat": "Orémus Iesum Christum, qui est in nobis spes glóriæ.",
-            "bitten_r_lat": "Recordáre Ecclésiæ tuæ, Dómine.",
-            "bitten_lat": "Qui sanctum Libórium ecclésiæ Cenomanénsi epíscopum constituísti:^qauge in ea fidem, spem, caritátem.^pQui sanctum Libórium ecclésiæ Paderbornénsi patrónum dedísti:^qArchiepíscopum nostrum, auxiliáres eius totúmque clerum cum ómnibus fidélibus tuére.^pQui sanctum Libórium pópulis minístrum unitátis et pacis constituísti:^qconiúnge pópulos Európæ et fac, ut ómnibus adsint homínibus.^pQui sanctum Libórium patrónum et deprecatórem ægrotórum fecísti:^qda eis salútem et córporis et ánimæ novámque spem vitæ.^pQui sanctum Libórium inter Sanctos tuos suscepísti:^qnos quoque in fine vitæ nostræ ad glóriam cæléstem vocáre dignéris.",
-            "les_text_lat": "Digne ambulétis vocatióne, qua vocáti estis, cum omni humilitáte et mansuetúdine, cum longanimitáte, supportántes ínvicem in caritáte, sollíciti serváre unitátem spíritus in vínculo pacis; unum corpus et unus Spíritus, sicut et vocáti estis in una spe vocatiónis vestræ; unus Dóminus, una fides, unum baptísma; unus Deus et Pater ómnium; qui super omnes et per ómnia et in ómnibus."
-          },
-          "Lesehore": {
-            "hymn_1": 8723.1,
-            "versikel0": "",
-            "versikel1": "",
-            "les_buch": "Aus dem ersten Brief des Apostels Paulus an die Gemeinde in Thessaloniki.",
-            "les_stelle": "2,1–13",
-            "les_text": "^hDas Wort Gottes ist in den Gläubigen wirksam^pIhr wisst selbst, Brüder und Schwestern, dass wir nicht vergebens zu euch gekommen sind. Wir hatten vorher in Philippi viel zu leiden und wurden misshandelt, wie ihr wisst; dennoch haben wir im Vertrauen auf unseren Gott das Evangelium Gottes trotz harter Kämpfe freimütig bei euch verkündet.^pDenn wir predigen nicht, um euch irrezuführen und nicht in unlauterer oder betrügerischer Absicht, sondern wir tun es, weil Gott uns geprüft und uns das Evangelium anvertraut hat, nicht also um den Menschen, sondern um Gott zu gefallen, der unsere Herzen prüft.^pNie haben wir mit unseren Worten zu schmeicheln versucht, das wisst ihr, und nie haben wir aus versteckter Habgier gehandelt, dafür ist Gott Zeuge. Wir haben auch keine Ehre bei den Menschen gesucht, weder bei euch noch bei anderen, obwohl wir als Apostel Christi unser Ansehen hätten geltend machen können.^pIm Gegenteil, wir sind euch freundlich begegnet: Wie eine Mutter für ihre Kinder sorgt, so waren wir euch zugetan und wollten euch nicht nur am Evangelium Gottes teilhaben lassen, sondern auch an unserem Leben; denn ihr wart uns sehr lieb geworden.^pIhr erinnert euch, Brüder und Schwestern, wie wir uns gemüht und geplagt haben. Bei Tag und Nacht haben wir gearbeitet, um keinem von euch zur Last zu fallen, und haben euch so das Evangelium Gottes verkündet. Ihr seid Zeugen, und auch Gott ist Zeuge, wie gottgefällig, gerecht und untadelig wir uns euch, den Glaubenden, gegenüber verhalten haben. Ihr wisst auch, dass wir, wie ein Vater seine Kinder, jeden Einzelnen von euch ermahnt, ermutigt und beschworen haben zu leben, wie es Gottes würdig ist, der euch zu seinem Reich und zu seiner Herrlichkeit beruft.^pDarum danken wir Gott unablässig dafür, dass ihr das Wort Gottes, das ihr durch unsere Verkündigung empfangen habt, nicht als Menschenwort, sondern – was es in Wahrheit ist – als Gottes Wort angenommen habt; und jetzt ist es in euch, den Glaubenden, wirksam.",
-            "resp1": "Das Evangelium, das ich verkündigt habe, stammt nicht von Menschen.",
-            "resp2": "Ich habe es nicht von einem Menschen empfangen, sondern durch die Offenbarung Jesu Christi.",
-            "resp3": "Die Wahrheit Christi ist in mir, weil ich euch das Evangelium Gottes verkündigt habe.",
-            "patr_autor": "Konrad Martin (1812–1879)",
-            "patr_werk": "Aus einer Predigt zum Liborifest.",
-            "patr_text": "^hDie Bitte um Bewahrung unseres Glaubens^pGewiss haben wir alle Ursache, dem hl. Liborius unsere Verehrung zu erweisen; denn ist es billig und gerecht, alle Heiligen Gottes zu verehren, um wie viel mehr sollen wir dann den Tribut unserer Verehrung demjenigen darbringen, dessen besonderem Schutze wir anvertraut sind!^pSchon die bloße Pflicht der Dankbarkeit verpflichtet uns dazu. Denn wie reichliche Gnaden und Wohltaten, unter ihnen ganz besonders die Bewahrung des unschätzbaren Gutes unseres hl. Glaubens, verdanken wir nicht ihm, unserem himmlischen Schutzpatron!^pEs gab viele einst blühende, nunmehr völlig verschwundene Kirchen und Diözesen, in denen Gott zuließ, dass der Leuchter ihnen genommen ward. Aber der Stuhl des hl. Liborius, dessen hl. Reliquien unter dem zweiten Bischof der Diözese Paderborn, dem hl. Badurad, hierhergebracht wurden, dieser Stuhl, er steht noch immer unverrückt fest, wie am ersten Tage, wo er vor mehr als tausend Jahren gegründet ward. Er°steht noch fest trotz der ungeheuersten Stürme, die im Laufe der Zeit darüber hinweggebraust sind, ohne dass sie den katholischen Glauben, den Grund, worauf er gebaut worden, auch nur im mindesten hätten erschüttern können.^pStatten wir daher dem himmlischen Beschützer unserer Diözese für seinen mächtigen Schutz unseren herzlichsten Dank ab; aber fügen wir demselben heute zugleich eine demütige und fromme Bitte hinzu. Der hl. Liborius hat uns bisher beschützt, dass wir den hl. Glauben bewahrten; bitten wir ihn heute, er möge uns auch die andere noch größere Gnade erflehen, nämlich die Gnade, dass wir nach unserem hl. Glauben leben oder dass unser Glaube selbst ein lebendiger, ein in der Liebe und in guten Werken tatkräftiger sei.^pDies ist das eine Notwendige, im Vergleich zu dem alles andere überflüssig und entbehrlich, klein oder unnützt erscheint. Wie bald wird unser gebrechliches Leben vorübergerauscht sein; und wenn es vorüber ist, was liegt daran, ob ich es hingebracht in Entbehrungen und Leiden oder aber in Freuden und Annehmlichkeiten, in Ehren und Genüssen? Das eine und das andere ist vorüber.^pBittet also den hl. Liborius heute nicht um dasjenige, was klein oder unnütz ist. Wenn ihr ihn aber um die Güter der Erde, um Gesundheit, um Befreiung aus leiblichen Nöten, um Gedeihen eurer zeitlichen Unternehmungen bitten wollt, so bittet um diese Dinge wenigstens mit Ergebung in den Willen Gottes, verbindet hiermit die Bitte um das Größte und Beste, was es gibt, dass ihr nämlich treu bleibet im Glauben und in der hl. Liebe zu Gott, um dereinst dahin zu gelangen, wo ihr mit dem hl. Liborius Gott ewig loben und preisen könnt. Amen.",
-            "patr_resp1": "Durch den Glauben wohne Christus in euren Herzen. In der Liebe verwurzelt und auf sie gegründet, sollt ihr zusammen mit allen Heiligen dazu fähig sein, die Länge und Breite, die Höhe und Tiefe zu ermessen und die Liebe Christi zu verstehen, die alle Erkenntnis übersteigt.",
-            "patr_resp2": "So werdet ihr mehr und mehr von der ganzen Fülle Gottes erfüllt.",
-            "patr_resp3": "Singt Gott in eurem Herzen Psalmen, Hymnen und Lieder wie sie der Geist eingibt, denn ihr seid in Gottes Gnade!",
-            "ant1_lat": "Si quis vult primus esse, erit ómnium novíssimus et ómnium miníster.",
-            "ant2_lat": "Cum apparúerit princeps pastórum, percipiétis immarcescíbilem glóriæ corónam.",
-            "ant3_lat": "Serve bone et fidélis, intra in gáudium Dómini tui.",
-            "versikel0_lat": "Audies de ore meo verbum.",
-            "versikel1_lat": "Et annuntiábis eis ex me."
-          },
-          "Laudes": {
-            "button": "Hl. Liborius",
-            "hymn_1": 8723.2,
-            "ant1": "Gott preise in Liborius der Aussätzigen, Blinden und Lahmen Schar, die seine Hilfe gesunden, sehen und gehen ließ.",
-            "ant2": "Während der Himmel den Heiligen aufnahm, kündeten Wunderzeichen seinen seligen Heimgang.",
-            "ant3": "Groß sind die Wunder, die Gott auf die Fürsprache des heiligen Liborius gewirkt hat. Den Herrn wollen wir aus ganzem Herzen preisen.",
-            "les_buch": "Phil",
-            "les_stelle": "4,4-7",
-            "les_text": "Freut euch im Herrn zu jeder Zeit! Noch einmal sage ich: Freut euch! Eure Güte werde allen Menschen bekannt. Der Herr ist nahe. Sorgt euch um nichts, sondern bringt in jeder Lage betend und flehend eure Bitten mit Dank vor Gott! Und der Friede Gottes, der alles Verstehen übersteigt, wird eure Herzen und eure Gedanken in Christus Jesus bewahren.",
-            "resp1": "Das ist der Freund seiner Brüder,",
-            "resp2": "für das Heil seines Volkes tritt er ein vor Gott.",
-            "resp3": "Für seine Brüder gab er das Leben hin.",
-            "antev": "Die Fürsprache des heiligen Liborius erhalte den Liebesbund ewiger Bruderschaft und festige das Band der Einheit und des Friedens.",
-            "bitten_e": "Gepriesen sei Jesus Christus, der den heiligen Liborius erwählt und uns zum Schutzpatron gegeben hat.",
-            "bitten_r": "Herr, dich lobt die Schar der Heiligen.",
-            "bitten": "Wir danken dir für deine Kirche in unserem Land, die sich unter dem Schutz des hl. Liborius ausgebreitet hat;^qsie eine uns in der Lobpreisung und schenke uns Heil.^pWir danken dir für das Licht des Evangeliums, das Liborius unseren Vorfahren geschenkt hat;^qes erleuchte auch unsere Herzen und stärke unseren Glauben.^pWir danken dir für allen Segen, den Liborius durch die Spendung der Sakramente und seine Fürsprache erwirkt hat;^qer komme auch über uns und unsere Arbeit.^pWir danken dir für alle Werke der Liebe, die Liborius in seinem Leben vollbracht und als Auftrag hinterlassen hat;^qsie sollen uns in der Liebe zu unseren Brüdern und Schwestern stärken.^pWir danken dir für den Frieden, den uns Liborius über Jahrhunderte immer wieder fürbittend erwirkt hat;^qer beherrsche auch zu unserer Zeit die Herzen der Mächtigen.",
-            "ant1_lat": "Deum laudent in Libório leprósi, cæci, claudi, quos reddit adiutório salúti, luci, gréssui.",
-            "ant2_lat": "Dum sancti viri spíritum cæli súscipit cúria, felícem eius óbitum signa prǽdicant vária.",
-            "ant3_lat": "Magna sunt mirácula, quæ Deus précibus Sancti Libórii fecit. Dóminum toto corde laudémus.",
-            "resp1_lat": "Hic est fratrum amátor,",
-            "resp2_lat": "qui multum orat pro pópulo.",
-            "resp3_lat": "Et ánimam suam trádidit pro frátribus suis.",
-            "antev_lat": "Intercéssio sancti Libórii consérvet confraternitátem nostram caritátis et confírmet vínculum nostrum unitátis et pacis.",
-            "bitten_e_lat": "Benedíctus sit Iesus Christus, qui sanctum Libórium elégit nobísque dedit patrónum.",
-            "bitten_r_lat": "Te laudat sanctórum chorus, Dómine.",
-            "bitten_lat": "Grátias ágimus tibi pro Ecclésia tua, quæ est in terra nostra sancti Libórii præsídio aucta:^qqua in laude tua uniámur et salus nobis donétur.^pGrátias ágimus tibi pro lúmine evangélii a Libório pátribus nostris prædicáto:^qquod nostra quoque corda illúminet et fidem nostram confírmet.^pGrátias ágimus tibi pro ómnibus benedictiónibus Libório sacerdóte et deprecátore partis:^qquæ véniant étiam super nos et super ópera nostra.^pGrátias ágimus tibi pro ómnibus opéribus caritátis a Libório in vita sua perféctis nobísque ad imitándum relíctis:^qquibus confirmémur in caritáte erga omnes fratres et soróres.^pGrátias ágimus tibi pro pace a Libório nobis per sǽcula deprecatiónibus impetráta:^qnostris quoque tempóribus in ánimis poténtium dominétur.",
-            "les_text_lat": "Gaudéte in Dómino semper. Iterum dico: Gaudéte! Modéstia vestra nota sit ómnibus homínibus. Dóminus prope. Nihil sollíciti sitis, sed in ómnibus oratióne et obsecratióne cum gratiárum actióne petitiónes vestræ innotéscant apud Deum. Et pax Dei, quæ exsúperat omnem sensum, custódiet corda vestra et intellegéntias vestras in Christo Iesu."
-          },
-          "Terz": {
-            "hymn_1": 8723.3
-          },
-          "Sext": {
-            "hymn_1": 8723.3
-          },
-          "Non": {
-            "hymn_1": 8723.3
-          },
-          "Vesper": {
-            "hymn_1": 8723.4,
-            "hymn_2": 8723.403,
-            "ant1": "Liborius gelte der Jubel Frankreichs, das einen solchen Mann hervorgebracht; glücklicher schätze dich, deutsches Land: Sein kostbarer Leib ward dir anvertraut.",
-            "ant2": "Selig, dem beim Hinübergang Martin zur Seite stand; der Himmel selbst rief den Gottesmann.",
-            "ant3": "Du glückliche Stadt an der Pader, in dir erstrahlt heute, den des Himmels Güte Tag für Tag mit Wunderzeichen ziert.",
-            "les_buch": "Eph",
-            "les_stelle": "4,2-6",
-            "les_text": "Seid demütig, friedfertig und geduldig, ertragt einander in Liebe und bemüht euch, die Einheit des Geistes zu wahren durch das Band des Friedens! Ein Leib und ein Geist, wie ihr auch berufen seid zu einer Hoffnung in eurer Berufung: ein Herr, ein Glaube, eine Taufe, ein Gott und Vater aller, der über allem und durch alles und in allem ist.",
-            "resp1": "In eurem Herzen herrsche der Friede Christi:",
-            "resp2": "Dazu seid ihr berufen als Glieder des einen Leibes.",
-            "resp3": "Wo Frieden herrscht, wird von den Friedfertigen die Saat der Gerechtigkeit ausgestreut.",
-            "antev": "Du hast dir den heiligen Liborius als Freund erwählt und uns als Patron geschenkt.",
-            "bitten_e": "Gepriesen sei Jesus Christus, der Gute Hirt, der sein Leben hingegeben hat für die Seinen:",
-            "bitten_r": "Herr, sei du der Hirte deines Volkes.",
-            "bitten": "Du hast die Bischöfe und Gläubigen von Paderborn und Le Mans im Liebesbund ewiger Bruderschaft geeint.^qSchenke unseren Kirchen auch in Zukunft deinen Segen.^pDu hast die Menschen Europas auf die Fürsprache des heiligen Liborius zusammengeführt.^qLass sie nicht müde werden, für die Einheit der Völker Europas einzutreten.^pDu hast die Bitten der Kranken und Notleidenden am Grab des heiligen Liborius erhört.^qLass sie stets auf seine Fürsprache bauen.^pDu hast auf die Fürsprache des heiligen Liborius die Kirche von Paderborn erstarken lassen.^qLass uns Tag für Tag im Glauben, in der Hoffnung und in der Liebe wachsen.",
-            "ant1_lat": "Libório plaudat Gállia, quæ tantum virum édidit: felícior nunc Germánia, cui corpus illa crédidit.",
-            "ant2_lat": "Beátus cui Martínus ádfuit in dulci tránsitu, vocátus vir divínus cæli supérno mónitu.",
-            "ant3_lat": "Felix Páderæ cívitas, in qua refúlget hódie ille, quem cæli bónitas ornat signis cotídie.",
-            "resp1_lat": "Pax Christi dominétur in córdibus vestris;",
-            "resp2_lat": "ad quam et vocáti estis in uno córpore.",
-            "resp3_lat": "Fructus autem iustítiæ in pace seminátur faciéntibus pacem.",
-            "antev_lat": "Sanctum Libórium tibi amícum elegísti – et nobis patrónum dedísti.",
-            "bitten_e_lat": "Benedíctus sit Iesus Christus, pastor bonus, qui vitam suam trádidit pro amícis suis:",
-            "bitten_r_lat": "Dómine, tu esto pastor pópuli tui.",
-            "bitten_lat": "Dómine, qui epíscopos et fidéles Paderbornénses et Cenomanénses perpétua caritáte iunxísti,^qlargíre Ecclésiis nostris étiam in futúrum benedictiónem tuam.^pDómine, qui hómines Európæ sancti Libórii intercessióne coniunxísti,^qpræsta, ut non desístant pro unitáte populórum laboráre.^pDómine, qui ad sepúlcrum sancti Libórii preces ægrotórum et egenórum exaudísti,^qfac, ut semper eius intercessióni confídant.^pDómine, qui sancti Libórii intercessióne Ecclésiam Paderbornénsem roborásti,^qauge hódie in nobis fidem, spem, caritátem.",
-            "les_text_lat": "Digne ambulétis vocatióne, qua vocáti estis, cum omni humilitáte et mansuetúdine, cum longanimitáte, supportántes ínvicem in caritáte, sollíciti serváre unitátem spíritus in vínculo pacis; unum corpus et unus Spíritus, sicut et vocáti estis in una spe vocatiónis vestræ; unus Dóminus, una fides, unum baptísma; unus Deus et Pater ómnium; qui super omnes et per ómnia et in ómnibus."
-          }
-        }
-      },
-      "8": {
-        "oblig": {
-          "major": {
-            "oration_lat": "Omnípotens et miséricors Deus, qui beáti Kiliáni apostólico labóre christiánæ religiónis fundaménta in terra Francórum iácere dignátus es, fac, ut, eius intercessióne, in fídei stabilitáte firmémur.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Friedrich Jürgensmeier (1888–1946)",
-            "patr_werk": "Aus seinem Buch „Der°mystische°Leib°Christi“.",
-            "patr_text": "^hDas gläubige Glied der Kirche lebt von der Kirche und°für°die°Kirche^pEs ist ein wunderbares Gesetz übernatürlichen Lebens: Das Heilswerk Christi war das Samenkorn, aus dem alle übrige Heilstat der Glieder hervorwachsen sollte als Frucht, nämlich Frucht des Werkes Christi. Aber jedes Heiligungswerk, jeder übernatürliche Akt des Gliedes am mystischen Leibe ist zugleich auch Samenkorn, das irgendwie und irgendwo im Leben der Communio der Glieder des mystischen Leibes wieder zur Frucht wird. Das Leben und Beten, das Wirken und Leiden der Menschheit Christi wirkten Gnade und Erlösung für die gesamte Menschheit.^pNachdem die Menschheit Christi zum Haupte des mystischen Leibes erhöht ist und die Frucht ihres Verdienstes empfangen hat, übernimmt jedes auf Erden lebende Glied die Fortsetzung des Heilswerkes Christi. Nicht in einem Neuverdienst der Gnade – die ist ein für alle Mal von Christus verdient –, nicht in einer Neu-Erlösung – die ist ein für alle Mal durch Christus vollzogen –, aber in der Fruchtbarmachung der Gnade der Erlösung: Was der einzelne Gläubige in seinem übernatürlichen Leben wirkt, löst Gnade und Frucht aus; das einzelne Glied Christi wirkt ganz in Analogie der Menschheit Christi für die Gesamtheit und die einzelnen Glieder.^pSteht so das aszetische Streben und Leben des lebendigen Gliedes am mystischen Leibe Christi in einer organischen Wechselwirkung vom Leib zum Glied und vom Glied wieder zu dem mystischen Leibe Christi mit seinen Gliedern, so sollte auch die aszetische Haltung dieses Verhältnis anerkennen.^pGerade das bewusste Glied am mystischen Leibe Christi sieht sich nicht nur als Objekt der Kirche, als ob sie wesentlich Hierarchie wäre, sondern als Subjekt derselben, das in aufbauendem Wirken zu ihrem Leben mitwirkt. Es°verdankt zwar die Gesamtheit der Gnade, das ganze übernatürliche Leben der Kirche, ist sich aber auch wieder bewusst, dass es der Kirche auch Leben zurückgeben muss, d.°h., dass es Anteil nehmen muss an dem Wachsen der Kirche und deshalb auch an den Sorgen und Aufgaben der Kirche.^pDas gläubige Glied der Kirche lebt in seinem übernatürlichen Heiligungsstreben von der Kirche, aber es lebt auch für die Kirche. Es°ist nicht so, als ob der Gläubige in seinem Heiligungsstreben vollkommen sein könnte, wenn er nur sich sieht und die Interessen oder Bedürfnisse des eigenen Ich, während er von dem Wachsen des Reiches Gottes, dem Ringen und Kämpfen desselben fremd, uninteressiert, als unbeteiligter Dritter abseitsstände.",
-            "patr_resp1": "Wir, die vielen, sind ein Leib in Christus, als Einzelne aber sind wir Glieder.",
-            "patr_resp2": "Jeder von uns empfing die Gnade in dem Maß, wie Christus sie ihm geschenkt hat.",
-            "patr_resp3": "In dem einen Geist wurden wir durch die Taufe alle zu einem einzigen Leib."
-          },
-          "Laudes": {
-            "referenz": "AAA-7-8-n1",
-            "button": "Hll. Kilian und Gefährten",
-            "farbe": "r"
-          }
-        }
-      },
-      "21": {
-        "oblig": {
-          "Laudes": {
-            "referenz": "AAA-7-22-oblig",
-            "button": "Hl. Maria Magdalena"
-          }
-        }
-      },
-      "22": {
-        "oblig": {
-          "each": {
-            "comm_1": "Kirchw",
-            "oration": "^RUBRIn der Paderborner Kathedrale:^0RUBR^lGroßer und heiliger Gott, jedes Jahr feiern wir den Weihetag dieses heiligen Hauses. Höre auf die Bitten deines Volkes. Hilf uns, dass wir an diesem Ort in rechter Gesinnung den heiligen Dienst vollziehen und den Reichtum der Erlösungsgnade empfangen.^ORV^p^RUBRIn den übrigen Kirchen:^0RUBR^lErhabener Gott, du erbaust dir aus lebendigen und erlesenen Steinen ein ewiges Haus. Mache die Kirche reich an Früchten des Geistes, den du ihr geschenkt hast, und lass alle Gläubigen in der Gnade wachsen, bis das Volk, das dir gehört, im himmlischen Jerusalem vollendet wird.^ORV^ODERAllmächtiger Gott, du hast gewollt, dass dein Volk Kirche heiße, denn wir sind das Haus, in dem deine Herrlichkeit wohnt. Gib, dass die Gläubigen, die sich in deinem Namen versammeln, dich ehren, dich lieben und dir gehorchen damit sie unter deiner Führung das ewige Erbe erlangen.^ORV",
-            "oration_lat": "^RUBRIn Ecclesia cathedrali Paderbornensi:^0RUBR^lDeus, qui nobis per síngulos annos huius sancti templi tui consecratiónis réparas diem, exáudi preces pópuli tui, et præsta, ut fiat hic tibi semper purum servítium et nobis plena redémptio.^ORlV^p^RUBRIn aliis ecclesiis:^0RUBR^lDeus, qui de vivis et eléctis lapídibus ætérnum habitáculum tuæ prǽparas maiestáti, multíplica in Ecclésia tua spíritum grátiæ, quem dedísti, ut fidélis tibi pópulus in cæléstis ædificatiónem Ierúsalem semper accréscat.^ORlV^VELDeus, qui pópulum tuum Ecclésiam vocáre dignátus es, da, ut plebs in nómine tuo congregáta te tímeat, te díligat, te sequátur et ad cæléstia promíssa, te ducénte, pervéniat.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Hugo Aufderbeck (1909–1981)",
-            "patr_werk": "Aus einer Predigt im Dom zu Nordhausen.",
-            "patr_text": "^hDer Dom ist Bergung und Richtung, Erhöhung und Sammlung, Begnadigung und Verheißung.^pBergung, Ort der Geborgenheit für den Menschen, der von draußen kommt; der Boden trägt; das Gewölbe schützt; die Säulen stützen; der große Raum lässt frei atmen. – Christus ist der Fels, der nicht wankt; über uns ist Gottes schützende Hand; in unserer Mitte stehen die Apostel, Säulen der Wahrheit; wir sind hineingenommen in den Raum des lebenspendenden Geistes.^pWer in diesen Raum eintritt, wird in eine Richtung gedrängt. Unsere Kirchen sind oft nach Osten gerichtet, dorthin, wo die Sonne aufgeht. Hier wird das Wort verkündet, das wie eine helle Lampe leuchtet; hier geht dem wandernden Volk Gottes auf dem Weg durch die Zeit die lebendige Feuersäule voraus, die Sonne der Gerechtigkeit, eine Leuchte, die uns vor Irrlichtern und Irrwegen bewahrt.^pDer Dom ist Bergung für den ungeborgenen und Richtung für den richtungslosen Menschen, Stätte des Verweilens und Ort neuen Aufbruchs.^pIch trete in diesen Dom, ich, ein kleiner Mensch, in diese Halle Gottes. Das ist das Geheimnis des Domes: dass mein Ich in ihm ein Du wird, von Gott gemeint, mit göttlichem Licht angeleuchtet, mit Namen gerufen – wie Maria Magdalena am Ostermorgen von dem göttlichen Gärtner: „Maria“; wie der ungläubige Thomas: „Thomas“. Im Staunen darf ich antworten wie Maria Magdalena: „Rabbuni“, wie Thomas: „Mein Herr und Gott“.^pHier werde ich, kleiner Mensch, herausgenommen in die Begegnung mit dem Herrn der Welt, erhoben zu seiner Rechten, beglückt mit seiner Zusage: „Ich mache dich zu einer Säule im Dom meines Gottes; ich werde den Namen meines Gottes und die Stadt meines Gottes auf dich schreiben.“^pDer Dom ist Haus Gottes auf Erden und Tor zum Himmel. Hier wird die Seele mit Gnaden erfüllt und uns ein Unterpfand künftiger Herrlichkeit gegeben.^pAm Altar erleben wir den Atem der Heilsgeschichte. Hier wissen wir uns eins mit Noach, der nach der Sintflut dem Herrn einen Altar erbaute – mit Abraham, der auf einem Berge im Lande Morija einen Altar erbaute – mit Melchisedek, der Brot und Wein darbrachte – mit Mose, der den Altar mit dem Blute eines Lammes besprengte.^pHier wissen wir uns eins mit Christus, der am Altar des Kreuzes auf dem Berge Golgatha sich selbst mit freiem Willen darbrachte und damit alle unvollkommenen Opfer der Menschheit zur Vollendung und zur Erfüllung brachte.^pEins wissen wir uns mit den Priestern, die hier inmitten des glaubenden Volkes in ununterbrochener Reihenfolge das eine Opfer Christi gefeiert haben zu seinem Gedächtnis. – Und wir wissen uns eins mit allen Christen kommender Generationen, die das Geheimnis des Glaubens begehen, bis der Herr wiederkommt.",
-            "patr_resp1": "Wie liebenswert ist deine Wohnung, Herr der Heerscharen.",
-            "patr_resp2": "Meine Seele verzehrt sich in Sehnsucht nach dem Haus des Herrn.",
-            "patr_resp3": "Selig, die in deinem Hause wohnen, die dich allezeit loben."
-          },
-          "Laudes": {
-            "button": "Jahrestag der Weihe der Paderborner°Bischofskirche"
-          },
-          "Messe": {
-            "ms_aps_kv": "Kündet den Völkern die Herrlichkeit des Herrn!",
-            "ms_aps_text": "Singet dem HERRN ein neues Lied,^*singt dem HERRN, alle Lande,^psingt dem HERRN, preist seinen Namen!^*Verkündet sein Heil von Tag zu Tag!^KV^PErzählt bei den Nationen von seiner Herrlichkeit,^*bei allen Völkern von seinen Wundern!^pBringt dar dem HERRN, ihr Stämme der Völker,^*bringt dar dem HERRN Ehre und Macht!^KV^PBringt dar dem HERRN die Ehre seines Namens!^*Bringt Gaben und tretet ein in die Höfe seines Heiligtums!^pVerkündet bei den Nationen: Der HERR ist König!^+Fest ist der Erdkreis gegründet, er wird nicht wanken.^*Er°richtet die Völker so, wie es recht ist.",
-            "ms_ev_motto": "Ich vermache euch das Reich, wie es mein Vater mir vermacht hat",
-            "ms_ev_text": "In jener Zeit^l^EINZUGentstand unter den Aposteln ein Streit darüber,^l^EINZUGwer von ihnen wohl der Größte sei.^pDa sagte Jesus zu ihnen:^l^EINZUGDie Könige herrschen über ihre Völker^lund die Vollmacht über sie haben, lassen sich Wohltäter nennen.^lBei euch aber soll es nicht so sein,^lsondern der Größte unter euch soll werden wie der Jüngste^l^EINZUGund der Führende soll werden wie der Dienende.^lDenn wer ist größer:^lDer bei Tisch sitzt^l^EINZUGoder der bedient?^lIst es nicht der, der bei Tisch sitzt?^lIch aber bin unter euch wie der, der bedient.^pIhr aber habt in meinen Prüfungen bei mir ausgeharrt.^lDarum vermache ich euch das Reich,^l^EINZUGwie es mein Vater mir vermacht hat:^lIhr sollt in meinem Reich^l^EINZUGan meinem Tisch essen und trinken^lund ihr sollt auf Thronen sitzen^l^EINZUGund die zwölf Stämme Israels richten."
-          }
-        }
-      },
-      "24": {
-        "oblig": {
-          "Laudes": {
-            "referenz": "AAA-7-23-oblig",
-            "button": "Hl. Birgitta von Schweden"
-          }
-        }
-      }
-    },
-    "10": {
-      "25": {
-        "d1": {
-          "Lesehore": {
-            "les_buch": "Aus dem zweiten Brief des Apostels Paulus an die Gemeinde in Korinth.",
-            "les_stelle": "3,4–4,6",
-            "les_text": "^hWir verkündigen nicht uns, sondern°Jesus°Christus^pWir haben durch Christus so großes Vertrauen zu Gott. Doch sind wir dazu nicht von uns aus fähig, als ob wir uns selbst etwas zuschreiben könnten; unsere Befähigung stammt vielmehr von Gott. Er°hat uns fähig gemacht, Diener des Neuen Bundes zu sein, nicht des Buchstabens, sondern des Geistes. Denn der Buchstabe tötet, der Geist aber macht lebendig.^pWenn aber schon der Dienst des Todes, dessen Buchstaben in Stein gemeißelt waren, so herrlich war, dass die Israeliten das Gesicht des Mose nicht anschauen konnten, weil es eine Herrlichkeit ausstrahlte, die doch vergänglich war, wie sollte da der Dienst des Geistes nicht viel herrlicher sein?^pDenn wenn schon der Dienst der Verurteilung herrlich war, so ist der Dienst der Gerechtigkeit noch viel herrlicher. Eigentlich ist das Verherrlichte nämlich in diesem Fall gar nicht verherrlicht angesichts der überragenden Herrlichkeit. Wenn nämlich schon das Vergängliche in Herrlichkeit erschien: Die Herrlichkeit des Bleibenden wird es überstrahlen.^pWeil wir also eine solche Hoffnung haben, treten wir mit großem Freimut auf, nicht wie Mose, der über sein Gesicht eine Hülle legte, damit die Israeliten das Ende des Vergänglichen nicht sahen.^pDoch ihr Denken wurde verhärtet. Denn bis zum heutigen Tag liegt die gleiche Hülle auf dem Alten Bund, wenn daraus vorgelesen wird; sie wird nicht aufgedeckt, weil sie in Christus beseitigt wird. Bis heute liegt die Hülle auf ihrem Herzen, wenn Mose vorgelesen wird.^pSobald er aber zum Herrn zurückkehrt, wird die Hülle entfernt. Der Herr aber ist der Geist; wo aber der Geist des Herrn ist, da ist Freiheit. Wir alle aber schauen mit enthülltem Angesicht die Herrlichkeit des Herrn wie in einem Spiegel und werden so in sein eigenes Bild verwandelt, von Herrlichkeit zu Herrlichkeit, durch den Geist des Herrn.^pDaher erlahmt unser Eifer nicht in dem Dienst, der uns durch Gottes Erbarmen übertragen wurde. Wir haben uns von aller schimpflichen Arglist losgesagt; wir verhalten uns nicht hinterhältig und verfälschen das Wort Gottes nicht, sondern machen die Wahrheit offenbar. So empfehlen wir uns vor dem Angesicht Gottes jedem menschlichen Gewissen.^pWenn unser Evangelium dennoch verhüllt ist, ist es nur denen verhüllt, die verloren gehen; denn der Gott dieser Weltzeit hat das Denken der Ungläubigen verblendet. So strahlt ihnen der Glanz des Evangeliums von der Herrlichkeit Christi, der Gottes Bild ist, nicht auf.^pWir verkünden nämlich nicht uns selbst, sondern Jesus Christus als den Herrn, uns aber als eure Knechte um Jesu willen. Denn Gott, der sprach: Aus Finsternis soll Licht aufleuchten!, er ist in unseren Herzen aufgeleuchtet, damit aufstrahlt die Erkenntnis des göttlichen Glanzes auf dem Antlitz Christi.",
-            "resp1": "Wir predigen, weil Gott uns geprüft und uns das Evangelium anvertraut hat.",
-            "resp2": "Nicht um den Menschen zu gefallen, sondern Gott.",
-            "resp3": "Wir predigen nicht, um euch irrezuführen, in schmutziger Weise auszunutzen oder zu betrügen.",
-            "patr_autor": "Lorenz Kardinal Jaeger (1892–1975)",
-            "patr_werk": "Aus einer Predigt zum Liborifest 1956.",
-            "patr_text": "^hLiborius nahm an den Prüfungen und Leiden°Paderborns°teil^pLiborius hat vor 1600 Jahren, als eine neue Geschichtsepoche heraufstieg, inmitten einer von Untergangsstimmung geängstigten Welt das Reich Gottes aufgerichtet und damit am Aufstieg der neuen, christlichen Ära erfolgreich mitgearbeitet. Als man seinen heiligen Leib im Jahre 397 in der Apostelbasilika jenseits der Sarthe zu Le Mans zur letzten Ruhe bettete, da ahnte noch niemand, dass dieser Heilige an der Wiege eines jungen Bistums im Westfalenlande stehen würde.^pDas Domkapitel von Le Mans hat vor 750 Jahren nach Paderborn geschrieben, die Ankunft der Reliquien des heiligen Liborius hätte für das Sachsenland das Ende des heidnischen Winters und den Beginn des christlichen Frühlings bedeutet, und kein Geringerer als Johannes Bolandus hat 1648, im Jahre des Westfälischen Friedens, von einem Fatum Liborianum gesprochen, von einer schicksalhaften Verbindung Paderborns mit Liborius.^pDie Vorsehung hat die Schicksale, die Freuden und Leiden unseres Erzbistums auf eine besondere Weise mit dem heiligen Liborius verknüpft. An den großen Prüfungen wie an den Freuden der Stadt und des Bistums Paderborn nahm Liborius auf eine fast leibhafte Art in seinen Reliquien teil. Man denke nur an den Raub der Reliquien im Dreißigjährigen Krieg, an ihre Gefährdung und an ihre Unbilden in und nach dem letzten Krieg. Man denke aber auch an das Wachstum der Liboriusverehrung im Früh- und Hochmittelalter, an den glanzvollen Aufstieg dieser Verehrung im Barockzeitalter und in unserem Jahrhundert.^pEs wäre ein Zeichen der Dankbarkeit, wenn dem heiligen Liborius in unserem Erzbistum noch mehr Kirchen und Kapellen geweiht würden und wenn noch mehr Kinder bei der Taufe seinen Namen erhielten.^pLiborius war wie ein Hoffnungsstern inmitten der versinkenden Welt der Antike, er war der Schutzpatron unseres Erzbistums seit 1120 Jahren. Er°ist auch für uns das Symbol der Hoffnung inmitten einer den Untergang des Abendlandes fürchtenden Welt.^pIn Müh und Arbeit harrt’ er aus,^ldie Leiden wurden Freuden ihm,^ldurchs Irdische so strebte er^lzum Himmlischen hinan, zum Ziel.",
-            "patr_resp1": "Einst hast du, Herr, dein Land begnadet, Jakobs Unglück gewendet.",
-            "patr_resp2": "Richte uns wieder auf, Gott unsres Heils, lass von deinem Unmut gegen uns ab!",
-            "patr_resp3": "Du hast vergeben die Schuld deines Volkes, zugedeckt all ihre Sünden."
-          },
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Barmherziger Gott, du hast in Zeiten der Not und Gefahr die Kirche von Paderborn auf die Fürbitte des heiligen Liborius beschützt. Erneuere in unseren Tagen die Zeichen deines Heils. Stärke uns im Vertrauen auf deine helfende Hand und lehre uns deine Wege.^ORV",
-            "oration_lat": "Omnípotens et miséricors Deus, qui tempóribus advérsis Ecclésiam Paderbornénsem sancti Libórii intercessióne protexísti, quǽsumus, ut diébus nostris signa salútis tuæ renováre et nos in auxílium tuum confidéntes vias tuas docére dignéris.^ORlV"
-          },
-          "Laudes": {
-            "button": "Rückführung der Reliquien des°hl.°Bischofs°Liborius",
-            "genitiv": "des heiligen Liborius"
-          }
-        }
-      },
-      "3": {
-        "d1": {
-          "major": {
-            "comm_1": "MärtPl",
-            "oration": "Herr und Gott, du hast die beiden heiligen Brüder Ewald als Zeugen deines Wortes zu den Sachsen gesandt. Durch ihr Martyrium und auf ihre Fürsprache bewege auch uns, im Leben zu bezeugen, was wir im Glauben bekennen.^ORV",
-            "oration_lat": "Dómine Deus, qui sanctos fratres Ewáldos verbi tui testes ad Saxónas misísti, præsta, quǽsumus, eórum martýrio atque intercessióne, ut vita testificémur, quod fide confitémur.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Beda Venerabilis († 735)",
-            "patr_werk": "Aus der „Englischen°Kirchengeschichte“.",
-            "patr_text": "^hDas ruhmreiche Leiden der°Diener°Gottes^pAls die Brüder Ewald in das Land gekommen waren, kehrten sie bei einem Meier ein und baten ihn, er möge sie zu seinem Fürsten bringen; sie hätten eine Botschaft an ihn und müssten ihm eine nützliche Sache berichten. Der Meier nahm sie auf und versprach, sie zum Fürsten zu senden, wie sie es erbeten hatten, behielt sie aber einige Tage bei sich.^pAls die heidnische Bevölkerung sie als Bekenner einer anderen Religion erkannte – denn sie beteten und sangen Psalmen und brachten Gott täglich das Opfer des Heils dar, da sie die heiligen Geräte und einen zum Altar geweihten Tisch bei sich hatten –, kamen sie auf den Verdacht, sie würden den Fürsten, wenn sie mit ihm redeten, seinen Göttern abspenstig machen und zu der neuen Religion herüberziehen; sie fürchteten, dass so allmählich das ganze Land gezwungen würde, den alten Gottesdienst zu verlassen und den neuen anzunehmen.^pDeshalb überfielen sie die beiden und töteten sie. Der weiße Ewald fand einen raschen Tod durch das Schwert, der schwarze hingegen wurde langsam zu Tode gepeinigt, und seine Glieder wurden schrecklich verstümmelt. Ihre Leichname warf man in den Rhein.^pAls dies der Fürst, den sie hatten sehen wollen, vernahm, zürnte er sehr, dass Fremde, die zu ihm kommen wollten, nicht zu ihm gelassen worden waren. Er°schickte deshalb hin, ließ alle Bewohner jenes Dorfes töten und das Dorf selbst in Brand stecken.^pDie genannten Priester und Diener Gottes erlitten den Martertod am 3. Oktober.",
-            "patr_resp1": "Alle, die auf den Herrn vertrauen, werden die Wahrheit erkennen, und die Treuen werden bei ihm bleiben in Liebe. Denn Gnade und Erbarmen wird seinen Erwählten zuteil.",
-            "patr_resp2": "Die Gerechten werden Völker richten und über Nationen herrschen, und der Herr wird ihr König sein in Ewigkeit.",
-            "patr_resp3": "Fürchtet euch nicht vor denen, die den Leib töten, die Seele aber nicht töten können."
-          },
-          "Laudes": {
-            "button": "Die beiden hl. Ewalde",
-            "farbe": "r",
-            "genitiv": "der beiden heiligen Ewalde"
-          }
-        }
-      },
-      "5": {
-        "d11": {
-          "major": {
-            "comm_1": "Mann",
-            "oration": "Allmächtiger, ewiger Gott, der heilige Diakon Meinolf hat mit all seiner Kraft für den Aufbau der Kirche von Paderborn gewirkt; schütze auch in unserer Zeit die Kirche dieses Landes, und festige ihre gemeinschaftliche Verbindung mit dem Nachfolger des heiligen Petrus und mit der Schwesterkirche von Le Mans.^ORV",
-            "oration_lat": "Omnípotens, sempitérne Deus, cuius múnere beátus Meinúlphus archidiáconus primórdiis Ecclésiæ Paderbornénsis fovéndis totis víribus incúbuit, te súpplices exorámus, ut, ipso intercedénte, Ecclésiam huius loci nostris quoque diébus protégere eiúsque cum beáti Petri successóre et cum Ecclésia soróre Cenomanési communiónem firmáre dignéris."
-          },
-          "Lesehore": {
-            "patr_autor": "Diakon Erconrad (9. Jh.)",
-            "patr_werk": "Aus der „Translatio°des°hl.°Liborius“.",
-            "patr_text": "^hMeinolf verspricht die Gründung eines°Klosters^pAls der Archidiakon Meinolf die nach Gottes Fügung großen Wunderzeichen gesehen hatte, da gab er, erschüttert aus Gottesfurcht und Liebe zugleich, seinen ganzen Erbanteil hin zum hochheiligen Leib des seligen Liborius und machte das feierliche Gelübde, an einem Ort namens Böddeken ein Kloster zu bauen und dort zum Dienst der Gottesgebärerin und des heiligen Liborius eine Gemeinschaft von gottgeweihten Frauen zu sammeln.^pAls dann diese fromme und allen Augenzeugen wohlgefällige Übergabe angesichts des genannten Bischofs Aldrich erfolgt war, die Folodag, Bischof Badurads Vogt, vor den Gefährten jenes Meinolf, dem Priester Adalbert, dem Diakon Aldrich und dem Subdiakon Drudwin als Zeugen entgegengenommen hatte, da fielen sie auf ihr Angesicht vor dem Altar des Herrn nieder zu Füßen des (nun verewigten) Bischofs Aldrich mit der Bitte, heimkehren zu dürfen.^pDer Oberhirte gab den Segen und vertraute ihnen dann vor allem Klerus und Volk den kostbaren Schatz an, auf dass er immer gebührend in Ehren gehalten würde.",
-            "patr_resp1": "Wenn du vollkommen sein willst, verkaufe, was du hast, und gib es den Armen; so wirst du einen Schatz im Himmel haben.",
-            "patr_resp2": "Dann komm und folge mir nach.",
-            "patr_resp3": "Keiner von euch ist mein Jünger, wenn er nicht auf seinen Besitz verzichtet."
-          },
-          "Laudes": {
-            "button": "Hl. Meinolf von°Böddeken/Paderborn",
-            "nominativ": "Der heilige Meinolf",
-            "genitiv": "des heiligen Meinolf",
-            "genitiv_lat": "sancti Meinólfi"
-          }
-        }
-      }
-    },
-    "1": {
-      "21": {
-        "d1": {
-          "major": {
-            "comm_1": "MärtSg",
-            "oration": "Herr, schenke uns in Freude die Erfüllung unserer Gebete; am Jahrestag des Leidens des heiligen Märtyrers Patroklus bitten wir dich; lass uns seine Standhaftigkeit im Glauben erlangen und in der Liebe zu dir wachsen.^ORV",
-            "oration_lat": "Præsta, Dómine, précibus nostris cum exsultatióne provéntum, ut sancti mártyris Pátrocli, cuius diem passiónis ánnua devotióne recólimus, étiam fídei constántiam subsequámur et in amóre erga te crescámus.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Benedikt XVI. (†°2022)",
-            "patr_werk": "Aus der Enzyklika Spe salvi.",
-            "patr_text": "‎^hGott kann nicht leiden, aber er kann mitleiden^pLeiden mit dem anderen, für die anderen; leiden um der Wahrheit und der Gerechtigkeit willen; leiden aus Liebe und um ein wahrhaft Liebender zu werden – das sind grundlegende Elemente der Humanität, die abzustreifen den Menschen selbst zerstören würde.^pAber noch einmal erhebt sich die Frage: Können wir das? Ist der andere gewichtig genug, dass ich seinetwegen selbst ein Leidender werde? Ist mir die Wahrheit gewichtig genug, dass sie des Leidens lohnt? Und ist die Verheißung der Liebe so groß, dass sie die Gabe meiner selbst rechtfertigt?^pDem christlichen Glauben kommt in der Geschichte der Humanität gerade diese Bedeutung zu, dass er im Menschen auf neue Weise und in neuer Tiefe die Fähigkeit zu diesen für seine Menschlichkeit entscheidenden Weisen des Leidens entbunden hat. Er°hat uns gezeigt, dass Wahrheit, Gerechtigkeit, Liebe nicht bloß Ideale, sondern Wirklichkeit dichtester Art sind. Denn er hat uns gezeigt, dass Gott, die Wahrheit und die Liebe in Person, für uns und mit uns leiden wollte.^pBernhard von Clairvaux hat das großartige Wort geprägt: Impassibilis est Deus, sed non incompassibilis{1#Sermones in Cant., Serm. 26,5} – Gott kann nicht leiden, aber er kann mitleiden. Der Mensch ist Gott so viel wert, dass er selbst Mensch wurde, um mit dem Menschen mit-leiden zu können, ganz real in Fleisch und Blut, wie es uns in der Passionsgeschichte Jesu gezeigt wird. Von da aus ist in alles menschliche Leiden ein Mitleidender, Mittragender hineingetreten; in jedem Leiden ist von da aus die con-solatio, der Trost der mitleidenden Liebe Gottes anwesend und damit der Stern der Hoffnung aufgegangen.^pGewiss, in unseren verschiedenen Leiden und Prüfungen brauchen wir immer auch unsere kleinen oder großen Hoffnungen – auf einen freundlichen Besuch, auf Heilung innerer und äußerer Wunden, auf einen guten Ausgang aus einer Krise usw. In unbedeutenderen Prüfungen mögen diese Typen von Hoffnung auch genügen. Aber in wirklich schweren Prüfungen, in denen ich mich definitiv entscheiden muss, die Wahrheit dem Wohlbefinden, der Karriere, dem Besitz vorzuziehen, wird die Gewissheit der wahren, großen Hoffnung, von der wir gesprochen haben, nötig.^pDeswegen auch brauchen wir die Zeugen, die Märtyrer, die sich ganz gegeben haben, um es uns von ihnen zeigen zu lassen – Tag um Tag. Auch in den kleinen Alternativen des Alltags das Gute der Bequemlichkeit vorzuziehen – wissend, dass wir gerade so das Leben selber leben.^pSagen wir es noch einmal: Die Fähigkeit, um des Wahren willen zu leiden, ist Maß der Humanität. Aber diese Leidensfähigkeit hängt an der Weise und an dem Maß der Hoffnung, die wir in uns tragen und auf die wir bauen. Weil die Heiligen von der großen Hoffnung erfüllt waren, konnten sie den großen Weg des Menschseins gehen, wie ihn uns Christus vorangegangen ist.",
-            "patr_resp1": "Wir sind Erben Gottes und Miterben Christi, wenn wir mit ihm leiden,",
-            "patr_resp2": "um mit ihm auch verherrlicht zu werden.",
-            "patr_resp3": "Denn die Schöpfung wartet sehnsüchtig auf das Offenbarwerden der Söhne Gottes."
-          },
-          "Laudes": {
-            "button": "Hl. Patroklus",
-            "farbe": "r",
-            "genitiv": "des heiligen Patroklus"
-          }
-        }
-      },
-      "23": {
-        "d1": {
-          "major": {
-            "comm_1": "MärtSg",
-            "oration": "Gott, du hast dem seligen Märtyrer Nikolaus die Gnade geschenkt, seine Aufgabe in Familie und Gesellschaft aus christlichem Geist zu erfüllen. Auf dich hoffen auch wir: Mehre unseren Glauben, damit wir in rechter Weise den Anforderungen unserer Berufung entsprechen können.^ORV",
-            "oration_lat": "Deus qui beáto Nicoláo, mártyri, ad familiáre et públicum munus spíritu christiáno exercéndum grátiam contulísti, auge fidem in te sperántium, ut nostræ vocatiónis offícia digne persólvere meréamus.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Nikolaus Groß (1898–1945)",
-            "patr_werk": "Aus dem Abschiedsbrief an die Familie.",
-            "patr_text": "^hIch spüre, wie es durch das Gebet in mir still und friedlich geworden ist^pEs ist St.-Agnes-Tag, an dem ich diesen Brief schreibe, der, wenn er in Eure Hände kommt, zusammen mit einem anderen Brief, den ich im November schrieb, Euch künden wird, dass der Herr mich gerufen hat. Vor mir stehen Eure Bilder, und ich schaue jedem lange in das vertraute Angesicht. Wie viel hatte ich noch für Euch tun wollen – der Herr hat es anders gefügt. Der Name des Herrn sei gepriesen. Sein Wille soll an uns geschehen. ^pFürchtet nicht, dass angesichts des Todes großer Sturm und Unruhe in mir sei. Ich habe täglich immer wieder um die Kraft und Gnade gebetet, dass der Herr mich und Euch stark mache, alles geduldig und ergeben auf uns zu nehmen, was er für uns bestimmt oder zugelassen. Und ich spüre, wie es durch das Gebet in mir still und friedlich geworden ist.^pMit inniger Liebe und tiefer Dankbarkeit denke ich an Euch zurück. Wie gut ist doch Gott und wie reich hat er mein Leben gemacht. Er°gab mir seine Liebe und Gnade, und er gab mir eine herzensliebe Frau und gute Kinder. Bin ich ihm und Euch dafür nicht lebenslangen Dank schuldig? Habt Dank, Ihr Lieben, für alles, was Ihr mir erwiesen. Und verzeiht mir, wenn ich Euch weh tat oder meine Pflicht und Aufgabe an Euch schlecht erfüllte. ^pBesonders Dir, liebe Mutter, muss ich noch danken. Als wir uns vor einigen Tagen für dieses Leben verabschiedeten, da habe ich, in die Zelle zurückgekehrt, Gott aus tiefem Herzen gedankt für Deinen christlichen Starkmut. Durch Deinen tapferen Abschied hast Du ein helles Licht auf meine letzten Lebenstage gegossen. Schöner und glücklicher konnte der Abschluss unserer innigen Liebe nicht sein, als er durch Dein starkmütiges Verhalten geworden ist. Ich weiß: Es°hat Dir und mir große Kraft gekostet, aber dass uns der Herr diese Kraft geschenkt, dessen wollen wir dankbar eingedenk sein.^pManchmal habe ich mir in den langen Monaten meiner Haft Gedanken darüber gemacht, was wohl einmal aus Euch werden möge, wenn ich nicht mehr bei Euch sein könnte. Längst habe ich eingesehen, dass Euer Schicksal gar nicht von mir abhängt. Wenn Gott es so will, dass ich nicht mehr bei Euch sein soll, dann hat er auch für Euch eine Hilfe bereit, die ohne mich wirkt. Gott verlässt keinen, der ihm treu ist, und er wird auch Euch nicht verlassen, wenn Ihr Euch an ihn haltet.^pHabt keine Trauer um mich – ich hoffe, dass mich der Herr annimmt. Hat er nicht alles wunderbar gefügt? Er°ließ mich in einem Hause, in dem ich auch in der Gefangenschaft manche Liebe und menschliches Mitgefühl empfing. Er°gab mir über fünf Monate Zeit – wahrlich eine Gnadenzeit –, mich auf die Heimholung vorzubereiten. ^pJa, er tat viel mehr: Er°kam zu mir im Sakrament, oftmals, um bei mir zu sein in allen Stürmen und Nöten, besonders in der letzten Stunde. Alles das hätte ja auch anders sein können. Es°war nur ein Kleines dazu nötig, ich brauchte, wie viele andere nach dem Angriff vom 6.10. nur in ein anderes Haus verlegt werden, und ich hätte vieles Entscheidendes nicht empfangen. Muss ich nicht Gottes weise und gnädige Fügung preisen und ihm Dank sagen für seine Güte und väterliche Obhut? ^pSo menschlich schwer und schmerzlich mein frühes Scheiden auch sein mag – Gott hat mir damit gewiss eine große Gnade erwiesen. Darum weinet nicht und habt auch keine Trauer, betet für mich und danket Gott, der mich in Liebe gerufen und heimgeholt hat. Ich habe für jeden von Euch ein Spruch- oder Andachtsbildchen mit einem persönlichen letzten Wort versehen. Möge es jedem eine kleine Erinnerung sein, auch zu der Bitte, mich im Gebet nicht zu vergessen.^pEine große Freude waren mir das Sterbekreuz und der Rosenkranz, den Du, liebe Mutter, mir in die Zelle schicktest. Ich trage das Kreuz Tag und Nacht auf der Brust, und auch der Rosenkranz ist mein ständiger Begleiter. Ich werde Sorge tragen, dass beides in Deine Hände zurückkommt. Auch sie werden Dir Gegenstand lieber Erinnerung sein.^pNun habe ich meine irdischen Angelegenheiten geordnet. Die Tage und die Stunden, dir mir bleiben, will ich ganz dem Gebet hingeben. Gott möge sich meiner armen Seele erbarmen und Euch immerdar mit seinem Segen und seiner Gnade begleiten.^pIn der Liebe Christi, die uns erlöste und unsere ganze Hoffnung ist, segne ich Euch. Gott vergelte Euch, was Ihr mir Liebes und Gutes getan habt. Im Vertrauen auf seine Gnade und Güte hofft auf ein ewiges Wiedersehen in seinem Reiche des Friedens.",
-            "patr_resp1": "Wandelt euch durch ein neues Denken,",
-            "patr_resp2": "damit ihr prüfen und erkennen könnt, was der Wille Gottes ist: was ihm gefällt, was gut und vollkommen ist.",
-            "patr_resp3": "Erneuert euren Geist und Sinn und zieht den neuen Menschen an."
-          },
-          "Laudes": {
-            "button": "Sel. Nikolaus Groß",
-            "farbe": "r",
-            "genitiv": "des seligen Nikolaus"
-          }
-        }
-      },
-      "27": {
-        "d1": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Herr, unser Gott, du hast dem heiligen Bischof Julian den Geist des Rates und der Stärke verliehen, damit er die Kirche von Le Mans leite und im Glauben festige. Erleuchte auch uns, damit wir unsere Aufgabe erkennen und sie in der Kraft deines Geistes erfüllen.^ORV",
-            "oration_lat": "Dómine, Deus noster, qui sancto Iuliáno epíscopo spíritum consílii et fortitúdinis contulísti, ut Ecclésiam Cenomanénsem dirígeret et in fide firmáret, nos quoque, quǽsumus, illúmina, ut múnera nostra cognoscámus et virtúte Spíritus tui impleámus.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Paul Simon (1882–1946)",
-            "patr_werk": "Aus einem Vortrag.",
-            "patr_text": "^hKeine Predigt ohne Glaubenserfahrung^pDer Prediger kann nicht verkünden, wenn er nicht selbst glaubt, wenn er den Glauben  nicht erfahren hat. Seine Glaubenserfahrung ist also von äußerster Wichtigkeit, denn sie prägt seine Verkündigung, sie gibt ihr die Wärme oder Kälte, sie gibt ihr die Tiefe oder Oberflächlichkeit, sie gibt ihr die Anschaulichkeit und Wirklichkeitsnähe oder die Abstraktheit und Wirklichkeitsferne. ^pSelbst wenn einer eine Predigt von Bossuet oder Bourdalone auswendig lernt und sie vollendet wie Lacordaire vorträgt, empfängt die Predigt doch ihren Glaubensrhythmus und die geheime göttlich Musik nur durch das Medium des gläubig Vortragenden. Hat der Prediger die Wahrheit und Wirklichkeit des von ihm vorgetragenen Wortes nie erfahren, so fehlt etwas Ausschlaggebendes in seiner Predigt …^pDer Prediger hat es eigentlich nur mit Lebenswahrheiten zu tun. Wenn er von Gott ernsthaft spricht, dann ist das ja für den Menschen die wichtigste Wahrheit, die es überhaupt geben kann, also auch für die Prediger. ^pDenken Sie einen Augenblick, es steht jemand mit einer Waffe vor Ihnen, bereit, Sie sofort zu töten, falls Sie ihm auf seine Fragen nicht im Augenblick die richtige Antwort geben: Er°weiß die Antwort, aber Sie müssen sie sagen, und einige wenige Sekunden hängt Ihr Leben davon ab, ob Sie sofort die richtige Antwort finden: Ist nicht die Wahrheit vom Sein Gottes noch viel wichtiger als diese Antwort? ^pUnd dann stellen Sie sich auf die Kanzel oder einen Katheder und beweisen das Dasein Gottes: kühl, unvoreingenommen, voraussetzungslos, wissenschaftlich; wer kann das? Noch zittern wir ob der Größe der Tatsache, und schon sind wir voraussetzungslos? ^pGott ist nicht nur der Gegenstand – wie furchtbar ist dieses Wort – unseres Glaubens; wenn wir ihn glauben, wirklich glauben, dann erfahren wir mehr oder weniger, vielleicht schlicht und dauernd, vielleicht brennend und in besonders von Gott geschenkten Stunden, seine Wahrheit und seine Gegenwart.^pUnd wenn der Prediger von der Inkarnation spricht, so ist das doch die aufregendste Tatsache der menschlichen Geschichte – eine Sensation? Nein, das Wort ist ja viel zu schwach –, es ist eine so aufregende Wahrheit, dass, gemessen an all dem Geschwätz, das die Menschen beschäftigt, eigentlich von nichts anderem mehr die Rede sein könnte; und die Predigt über die Inkarnation, über Tod und Auferstehung Christi trägt die Farbe und innere Musik unserer Erfassung dieser Wahrheit.",
-            "patr_resp1": "Das Evangelium, das ich verkündigt habe, stammt nicht von Menschen.",
-            "patr_resp2": "Ich habe es nicht von einem Menschen empfangen, sondern durch die Offenbarung Jesu Christi.",
-            "patr_resp3": "Die Wahrheit Christi ist in mir, weil ich euch das Evangelium Gottes verkündigt habe."
-          },
-          "Laudes": {
-            "button": "Hl. Julian",
-            "genitiv": "des heiligen Julian"
-          }
-        }
-      }
-    },
-    "2": {
-      "9": {
-        "d1": {
-          "major": {
-            "comm_1": "Jgfr",
-            "oration": "Allmächtiger, gütiger Gott, der Glaube an die Gegenwart deines Sohnes im Sakrament des Altares hat die selige Jungfrau Maria Theresia gedrängt, die Nöte der Menschen ihrer Zeit wahrzunehmen und ohne Unterschied allen beizustehen, die ihrer Hilfe bedurften; erfülle auch uns mit dem Geist der Barmherzigkeit, damit wir dir in unseren notleidenden Schwestern und Brüdern dienen.^ORV",
-            "oration_lat": "Omnípotens et miséricors Deus, qui beátam Maríam Terésiam, vírginem, in sacramentálem Christi præséntiam fide íntegra succénsam, ad fratres in omni necessitáte remóto discrímine sublevándos roborásti, da nobis, eiúsdem spíritu caritátis, tibi in próximo indefésse ministráre.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Maria Theresia Bonzel (1830–1905)",
-            "patr_werk": "Aus ihren Schriften.",
-            "patr_text": "^hWeisungen über die Nachfolge Jesu Christi^pWir sind fest entschlossen, das Ziel unseres Lebens mit allen Kräften zu suchen. Doch sind wir blind und benötigen einen Führer, der uns sicher führt. Diesen finden wir in unserm Herrn und Heiland Jesus Christus, der uns so liebevoll zu seiner Nachfolge einlädt. Er°sagt: „Ich bin der Weg, die Wahrheit und das Leben.“^pEr ist uns in seinem Fleisch den Weg vorangegangen. In seinem Leben finden wir für alle unsere Verhältnisse ein Vorbild. Wenn wir den Weg einhalten, den der göttliche Heiland uns vorausgegangen ist, gelangen wir sicher zum Ziel! Er°ist das Vorbild aller Auserwählten. Wollen wir selig werden, müssen wir uns ihm eng anschließen, ihm gleichförmig werden und sein Leben zur Richtschnur des unseren machen. Sagt er ja selbst: „Niemand kommt zum Vater, denn durch mich.“^pLasst uns deshalb eingehen durch die Tür, die da ist Christus, unser Herr. Christus nachfolgen ist billig, es ist leicht, es ist notwendig.^pWie angemessen die Nachfolge ist, verstehen wir, wenn wir bedenken, wie es wohl in der Welt aussähe, wenn der Heiland, der Erlöser, nicht gekommen wäre.^pWelches Elend und welcher Jammer lägen auf uns! Das Leben auf der Welt wäre von Angst geprägt und der Tod erfüllt von Bitterkeit, weil wir keine Hoffnung auf den Himmel hegen könnten. Doch jetzt dürfen wir mit dem hl. Bernhard ausrufen: „O glückliche Schuld, die uns einen solchen Erlöser gebracht hat!“ Durch Jesus Christus ist uns die Bahn geebnet, ihm nachfolgend, stehen uns die Pforten des Himmels offen, und Scharen von Heiligen laden uns zur Nachfolge ein.^pJa, es ist leicht, Jesus nachzufolgen. Sagt er doch selbst: „Nehmet mein Joch auf euch, denn mein Joch ist süß und meine Bürde leicht.“^pDrei Dinge sind es, die mir die Nachfolge Jesu erleichtern, nämlich die innere Ruhe, die Freude und der Friede, womit Jesus schon hier auf Erden alle belohnt, die ihm folgen.",
-            "patr_resp1": "Christus ist der Weg und die Wahrheit und das Leben.",
-            "patr_resp2": "Niemand kommt zum Vater außer durch ihn.",
-            "patr_resp3": "Lasst uns deshalb eingehen durch die Tür, die da ist Christus."
-          },
-          "Laudes": {
-            "button": "Sel. Maria Theresia Bonzel",
-            "nominativ": "Die selige Maria Theresia",
-            "genitiv": "der seligen Maria Theresia",
-            "genitiv_lat": "beátæ Maríæ Terésiæ"
-          }
-        }
-      }
-    },
-    "4": {
-      "30": {
-        "d11": {
-          "major": {
-            "comm_1": "Jgfr",
-            "oration": "Allmächtiger Gott, du hast uns in der seligen Pauline von Mallinckrodt ein leuchtendes Zeichen deiner Güte gegeben. Entzünde auf ihre Fürsprache auch in uns das Feuer der Liebe, damit wir allezeit dich suchen und den Menschen deine Liebe bezeugen.^ORV",
-            "oration_lat": "Omnípotens, sempitérne Deus, qui in Beáta Paulína de Mallinckrodt præclárum benignitátis tuæ signum ostendísti, ipsa intercedénte, concéde, ut, igne caritátis succénsi, te semper quærámus atque tuæ dilectiónis testes efficiámur in mundo.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Pauline von Mallinckrodt (1817–1881)",
-            "patr_werk": "Aus ihren Exerzitienaufzeichnungen.",
-            "patr_text": "^hDu der Weinstock, ich die Rebe^pLieber Herr, du weißt besser, was mir frommt, als ich; du hast mich ja so lieb, du bist so gütig, bist allweise: Siehe, ich bin die Magd des Herrn, mir geschehe, wie du willst! Wohl, so lass mich denn fortan allzeit so zu dir reden – und mein Wandel soll die Zunge keiner Lüge strafen.^pBitte, Herr, hilf du dazu! Gib einzig und allein, was du willst: Gesundheit oder Krankheit, Leben oder Tod, Lob oder Tadel der Menschen, Einsamkeit oder Verkehr mit ihnen, trübe oder heitere Stimmung, Fortschritte der blinden Kinder oder fruchtlose Arbeit, schönes oder ärmliches Lokal für die Anstalten – gib, was du willst!^pNur eines, Herr, eines, das schlag mir nicht ab: Lass die Anstalten zu deiner höchsten Ehre sein! Lass nicht zu, dass ich verblendet an einem Werk arbeite, das dir missfällt – o, einem solchen Werk gib nimmer Gedeihen! – Aber gefällt es dir, dann lass mich nichts irremachen, Herr!^pVerwickelt sind die Verhältnisse; viele werden mich scharf beurteilen wegen des Arbeitens an einem (konfessionell) gemischten Institut. Herr, lass mir dann dein Urteil genügen! Hilf mir, dass allzeit der redlichste Wille und die richtige Erkenntnis in mir sei! Lass mich mit nachdrücklichem Ernst die Rechte deiner hl. Kirche wahren, aber zugleich mit der wärmsten Liebe gegen den Nächsten erfüllt sein!^pMach mit meinem ganzen Leben, was du willst! Es°sei mühselig oder ruhig und angenehm – Herr, das gilt gleich –, wenn ich dir nur gefalle. Alles gereicht dem, der Gott liebt, zum Besten; die ganze Welt ist zu seinem Dienste da …^pDir will ich allein dienen, das ist mein Ziel und Ende – zu dir hin soll mich alles Geschaffene geleiten, zu dir hin alles, was mir die Menschen zufügen: Gutes oder Übles. Lehre du mich sein eine Magd des Herrn, lass mir geschehen nach deinem Wort, damit ich meine Bestimmung, die du willst, erreiche!^pIch will dich lieben, Urquell alles Heils, von ganzem Herzen, von ganzer Seele, aus allen meinen Kräften, über alles – und aus Liebe zu dir den Nächsten wie mich selbst. Nur dann wird meine Nächstenliebe probehaltig sein, wenn sie aus dieser Quelle fließt. Wenn ich die Menschen nur um ihrer Talente, ihrer Liebenswürdigkeit willen liebte, das wäre nur natürliche Anhänglichkeit, und sie verdiente den Namen der christlichen Liebe nicht.^pAber wie stark muss denn die Nächstenliebe sein? – „Liebet euren Nächsten wie euch selbst“, spricht Jesus. „Liebet ihn, wie ich euch geliebt habe!“ – Er°liebte uns bis zum Tode des Kreuzes – also das ist der Maßstab!^pGib, Jesus, dass ich dein Bild in mir auspräge, dass ich nur aus dir und in dir und mit dir und durch dich lebe! Du der Weinstock, ich die Rebe! Hilf, dass meine Gesinnungen, meine Handlungen so den deinen gleichen, dass man gleichsam Christus in mir handeln sieht! Lass mich sein: geduldig wie Jesus, sanftmütig wie Jesus, demütig wie Jesus, liebevoll wie Jesus – denn in der Ähnlichkeit mit Jesus, unserm Vorbild, unserm Bruder, besteht alle Heiligkeit.",
-            "patr_resp1": "Ich bin der Weinstock, ihr seid die Reben.",
-            "patr_resp2": "Wer in mir bleibt und in wem ich bleibe, der bringt reiche Frucht.^HALLo",
-            "patr_resp3": "Wie mich der Vater geliebt hat, so habe auch ich euch geliebt. Bleibt in meiner Liebe!"
-          },
-          "Laudes": {
-            "button": "Sel. Pauline von Mallinckrodt",
-            "nominativ": "Die selige Pauline",
-            "genitiv": "der seligen Pauline",
-            "genitiv_lat": "beátæ Paulínæ"
-          }
-        }
-      }
-    },
-    "6": {
-      "7": {
-        "d1": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Allmächtiger Gott, gib, dass wir das Gedächtnis des heiligen Bischofs Erkanbert würdig feiern; du hast ihn erwählt, dein Volk mit Wort und Tat zu leiten; lass uns stets die Hilfe seiner Fürsprache erfahren.^ORV",
-            "oration_lat": "Da nobis, quǽsumus, omnípotens Deus, beáti Erkanbérti epíscopi digne memóriam venerári, et, sicut illum quibus prǽerat, verbo et exémplo prodésse voluísti, ita ipsíus apud te semper intercessiónis suffrágia sentiámus.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Paul VI. (†°1978)",
-            "patr_werk": "Aus dem Apostolischen Schreiben „Evangelii nuntiandi“.",
-            "patr_text": "^hEvangelisierung durch das Zeugnis der°Treue°zu°Jesus^pFür die Kirche ist das Zeugnis eines echt christlichen Lebens mit seiner Hingabe an Gott in einer Gemeinschaft, die durch nichts zerstört werden darf, und gleichzeitig mit einer Hingabe an den Nächsten in grenzenloser Einsatzbereitschaft der erste Weg der Evangelisierung.^p„Der heutige Mensch“, so sagten Wir kürzlich zu einer Gruppe von Laien, „hört lieber auf Zeugen als auf Gelehrte, und wenn er auf Gelehrte hört, dann deshalb, weil sie Zeugen sind.“{1#@Ansprache an die Mitglieder des Laienrates (2.10.1974), in: AAS 66, 1974, 568} Als der heilige Petrus das Bild eines reinen und ehrbaren Lebens zeichnete, brachte er das deutlich zum Ausdruck: „Ohne zu reden, gewannen sie diejenigen, welche sich weigerten, an das Wort zu glauben.“{2#vgl. 1 Petr 3,1}^pDie Evangelisierung der Welt geschieht also vor allem durch das Verhalten, durch das Leben der Kirche, das heißt durch das gelebte Zeugnis der Treue zu Jesus, dem Herrn, durch das gelebte Zeugnis der Armut und inneren Loslösung und der Freiheit gegenüber den Mächten dieser Welt, kurz, der Heiligkeit.^pSodann ist es nicht überflüssig, auf die Bedeutung und Notwendigkeit der Verkündigung hinzuweisen. „Wie sollen sie an den glauben, von dem sie nichts gehört haben? Wie sollen sie hören, wenn niemand verkündet? ... So gründet der Glaube in der Botschaft, die Botschaft im Wort Christi.“{3#Röm 10,14.17} Dieses Gesetz, einst vom Apostel Paulus aufgestellt, behält auch heute noch seine ganze Kraft. Ja, die Verkündigung, diese mündliche Proklamation einer Botschaft, ist nach wie vor unverzichtbar.^pWir wissen sehr wohl, dass der Mensch angesichts der Wortflut in unserer Zeit oft des Hörens müde wird und, schlimmer noch, dem Wort gegenüber abstumpft. Wir kennen auch die Gedanken zahlreicher Psychologen und Soziologen, die behaupten, der moderne Mensch habe die Zivilisation des Wortes, die nun unwirksam und „überflüssig“ geworden sei, hinter sich gelassen und lebe nun in einer Zivilisation des Bildes.^pDas müsste uns gewiss anspornen, die von dieser Zivilisation hervorgebrachten modernen Mittel für die Vermittlung der Botschaft des Evangeliums einzusetzen. Übrigens sind in dieser Richtung schon beachtliche Anstrengungen unternommen worden. Wir können das nur loben und dazu ermutigen, diese Bemühungen noch weiter zu verstärken und zu entfalten.^pDie Müdigkeit, die sich heute angesichts einer solchen Flut leerer Worte und der Aktualität ganz anderer Kommunikationsformen einstellt, darf indes die bleibende Kraft des Wortes nicht schwächen oder das Vertrauen zum Wort verlorengehen lassen. Das Wort bleibt immer aktuell, zumal wenn es die Macht Gottes in sich trägt{4#vgl. 1 Kor 2,1–5}. Darum bleibt auch heute der Grundsatz des hl. Paulus gültig: „Der Glaube gründet in der Botschaft.“{5#Röm 10,17} Es°ist also das vernommene Wort, das zum Glauben führt.",
-            "patr_resp1": "Geht hinaus in die ganze Welt und verkündet das Evangelium der ganzen Schöpfung!",
-            "patr_resp2": "Wer glaubt und sich taufen lässt, wird gerettet.^HALLo",
-            "patr_resp3": "Wenn jemand nicht aus dem Wasser und dem Geist geboren wird, kann er nicht in das Reich Gottes kommen."
-          },
-          "Laudes": {
-            "button": "Hl. Erkanbert",
-            "genitiv": "des heiligen Erkanbert"
-          }
-        }
-      },
-      "12": {
-        "d1": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Herr und Gott, der heilige Papst Leo hat die Anfänge des kirchlichen Lebens in unserem Erzbistum gefestigt. Schütze auch in unserer Zeit die Kirche von Paderborn, und stärke ihre Einheit mit dem Bischof von Rom.^ORV",
-            "oration_lat": "Dómine Deus, qui per sanctum Leónem exórdia Ecclésiæ Paderbornénsis confirmásti, súpplices te rogámus, ut nostro quoque témpore Ecclésiam Paderbornénsem protégere eiúsque uniónem cum Pontífice Románo firmáre dignéris.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Franz Stock (1904–1948)",
-            "patr_werk": "Aus einer Ansprache an deutsche Theologen in französischer Kriegsgefangenschaft.",
-            "patr_text": "^hDie von Gott gewollte Zahl Heiliger genügt, eine Zeit zu retten.^pWenn ein Erdbeben über eine Stadt kommt, fallen die Kirchtürme mit den Hallen und Häusern. Wenn eine wirtschaftliche und soziale Krise die Welt erschüttert, bleiben davon die Einrichtungen und das Leben der Kirche nicht verschont, die sich ja außerhalb der allgemeinen Geschichte nicht halten kann.^pJe tiefer die Krise, je mehr die Fundamentalwerte der menschlichen Existenz aufgewühlt werden, umso stärker rüttelt sie auch am Korpus der Kirche. Und heute ist vieles am Zergehen, am Bersten, nichts Festes und Sicheres ringsum. Die althergebrachten Meinungen, Werte seligen Angedenkens, schwinden dahin, und die bizarresten Hypothesen finden Glauben.^pUnter diesen Bedingungen wäre es seltsam, dass die inkarnierte und menschliche Kirche eine Oase der Ruhe am Rande der allgemeinen Auflösung bliebe. Wenn das, was in ihr göttlich und ewig ist, unveränderlich bleibt, so sieht man das, was an ihr menschlich ist, hinweggerissen wie in dem rasenden spanischen Tanz der Sarabande.^pUnsere Zeit ist aktivistisch, gereizt, ist erotisch, vertauscht das Geistige mit dem Zeitlichen. Unsere Zeit sieht den Triumph des Hasses, ist anarchistisch, revolutionär, katastrophisch, reiht Ruinen an Ruinen in den Städten wie in den Seelen. Unsere Zeit ist gespaltet, in Nationalismen aufgelöst, die so lächerlich sind wie das alte Bekleidungsstück eines Zuaven.^pSo hat unsere Zeit zwei Pole, der eine zieht uns zur Apostasie hin, der andere zur Heiligkeit, der eine stößt die Kirche zurück, der andere zieht sie an. Es°kommt darauf an, Kind seiner Zeit zu sein, die Kirche und die moderne Welt zusammenzubringen.^pDie von Gott gewollte Zahl Heiliger genügt, eine Zeit zu retten.^lHeilige, die sich selbst dieser Berufung verschreiben und die in Tugenden die Wirksamkeiten unserer Zeit verwandeln;^lHeilige, die, wenn sie auf die Liebe der Menschen verzichten, wissen, auf was sie verzichten, die durch das Schau- und Beispiel ihres Lebens den Weg der menschlichen Ordnung leben;^lHeilige, die keine Angst vor Katastrophen noch Revolutionen haben, die aber jede Gelegenheit benutzen und ihr ganzes Sein auf das zweite Kommen des Erlösers ausrichten;^lHeilige, die die Anhänglichkeit an ihr Vaterland mit der Liebe zur Menschheit in Einklang bringen, über die Grenzen der Nationen, Reiche, Rassen und Klassen.",
-            "patr_resp1": "Bemühe dich um Gerechtigkeit, Frömmigkeit, Glauben, Liebe, Standhaftigkeit und Sanftmut.",
-            "patr_resp2": "Kämpfe den guten Kampf des Glaubens. Ergreife das ewige Leben.^HALLo",
-            "patr_resp3": "Ertrage alle Menschen, wie der Herr dich erträgt."
-          },
-          "Laudes": {
-            "button": "Hl. Leo III.",
-            "genitiv": "des heiligen Papstes Leo"
-          }
-        }
-      }
-    },
-    "8": {
-      "7": {
-        "d11": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Verborgener Gott, durch das Wirken deines Geistes hast du die Bischöfe Hathumar, Badurad und Meinwerk zu Zeugen des Evangeliums erwählt. Als gute Hirten haben sie Sorge getragen für die Kirche von Paderborn. Lass uns in der Kraft des Geistes ihren Glauben nachahmen und Zeugen dieser Liebe werden.^ORV",
-            "oration_lat": "Omnípotens, sempitérne Deus, qui ecclésiam Paderbornénsem per sanctos Hathumárum et Badurádum atque beátum Meinwércum epíscopos ad evangélium perduxísti, da, quǽsumus, ut sanctis epíscopis intercedéntibus pópulus tuus et in fide crescat et fructum áfferat in caritáte.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Caspar Klein (1865–1941)",
-            "patr_werk": "Aus einem Hirtenbrief anlässlich der Erhebung des Bistums Paderborn zum Erzbistum.",
-            "patr_text": "^hGott ist der Schutz der Kirche^pAller Erfolg in der priesterlichen und oberhirtlichen Tätigkeit hängt von der Gnade Gottes ab; hier gilt der Ausspruch des großen Völkerlehrers: „Weder der, welcher pflanzt, ist etwas noch der, welcher begießt, sondern Gott, der das Gedeihen gibt.“ ^pDer Schlüssel zu den Gnadenschätzen Gottes aber ist das Gebet. „Bittet, und es wird euch gegeben werden.“ Betrachtet es deshalb als eine angenehme Pflicht, euren Oberhirten mit all seinen Anliegen der Liebe Gottes und der Fürbitte der Heiligen vertrauensvoll wieder und wieder zu empfehlen.^pUnterstützet ihn aber nicht bloß durch Gebet, sondern auch durch die Tat! Keine Hand darf müßig ruhen; die eine muss emsig schaffen am inneren Ausbau des Reiches Gottes auf Erden, die andere muss wehren dem Andrang der zahlreichen und hartnäckigen Feinde.^pFalsch ist es, wenn man euch sagt: „Fürchtet euch nicht, unsere Kirche kann nicht untergehen; auf euren Eifer kommt es nicht an; Gott ist ja der Kirche starker Schutz.“ Wenn diese Sprache, geliebte Erzdiözesanen, nicht Verrat an der Kirche ist, so ist sie doch Unwissenheit oder Glaubensschwäche.^pGewiss, die Kirche kann nicht untergehen. Aber könnt ihr nicht untergehen? In jedem einzelnen Lande kann die Kirche untergehen, nur nicht in allen Ländern auf dem ganzen Erdboden zugleich. Wie jeder einzelne Mensch den Glauben verlieren kann, so jedes einzelne Land. Das Wachstum und die Erhaltung der katholischen Kirche ist in jedem einzelnen Lande an den Eifer der Geistlichkeit und des Volkes derart gebunden, dass Gott selbst seinen Schutz versagen würde, wenn dieser Eifer fehlen sollte.^pWollt ihr als Sieger mit der Kirche aus dem Kampfe hervorgehen, so schart euch alle zusammen, ihr Priester und ihr Laien! Lasst euch führen zum heiligen Kampfe! Umgürtet eure Lenden mit der Wahrheit! Ziehet an den Panzer der Gerechtigkeit! Nehmt den Schild des Glaubens! Bekleidet das Haupt mit dem Helme des Heiles und ergreifet das Schwert des Geistes, das ist das Wort Gottes!^pIn der Lebensgeschichte des edlen Grafen Montalembert in Frankreich lesen wir die Worte: „In jenen Tagen, als das Kreuz von den Kuppeln der Pariser Kirchen herabgestürzt, in den Straßen herumgeschleift und unter dem Beifalljauchzen eines verirrten Volkes in die Seine geworfen wurde, damals sammelte ich die Trümmer dieses entweihten Kreuzes in meinem Herzen und schwur, ihm zu dienen und es zu verteidigen. Und was ich damals angelobt, habe ich seitdem gehalten und werde es mit Gottes Hilfe halten mein Leben lang.“^pSammeln auch wir unseren uralten, allein wahren, vielgeschmähten Glauben in unserem Herzen! Umfassen auch wir unsere vielgelästerte und verfolgte katholische Kirche mit inniger Liebe; schwören auch wir, ihr ewig treu zu bleiben und sie zu verteidigen, bis unser Herz stille steht im Tode!",
-            "patr_resp1": "Christus hat die Kirche geliebt und sich für sie hingegeben.",
-            "patr_resp2": "Sagt Gott dem Vater allezeit Dank im Namen unseres Herrn Jesus Christus.",
-            "patr_resp3": "Selig das Volk, dessen Gott der Herr ist."
-          },
-          "Laudes": {
-            "button": "Hl. Hathumar und hl. Badurad und sel.°Meinwerk",
-            "genitiv": "der heiligen Hathumar und Badurad und des seligen Meinwerk"
-          }
-        }
-      }
-    },
-    "9": {
-      "4": {
-        "d1": {
-          "major": {
-            "comm_1": "Frau",
-            "oration": "Vater im Himmel, du hast uns die heilige Ida zur Fürsprecherin gegeben. Als Frau und Mutter war sie ihrer Familie Vorbild im Glauben, als Witwe gab sie ein Beispiel der Frömmigkeit und Nächstenliebe. Gib auch uns die Kraft, dir in unserem Stand und Beruf treu zu dienen.^ORV",
-            "oration_lat": "Deus, qui beátam Idam famíliæ suæ fídei et matérnæ dilectiónis exémplar dedísti eámque viduátam exímia pietáte et erga próximos caritáte ornásti, præsta, quǽsumus, nobis, ut, de cuius patrocínio lætámur, eius méritis et intercessióne tibi fidéliter servíre valeámus.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Friedrich Normann (1924–1983)",
-            "patr_werk": "Aus einem aszetischen Beitrag.",
-            "patr_text": "^hHeilige haben das stärkere Sündenbewusstsein^pEs bleibt eine letzte, jedoch wesentliche Frage. Ist denn das eine gültige, menschenwürdige Darstellung christlichen Lebens? Sich dauernd vor Gott ducken zu müssen, weil man in uns ein erbärmliches Schuldbewusstsein züchtet? Übt die Kirche so nicht eine unheimliche Macht aus über das menschliche Gewissen? Lebt sie vielleicht nur von der Sündenangst?^pDie Antwort wissen die Heiligen. Sie ist ablesbar an ihrem Leben. Je lebendiger ihr Kontakt mit Gott wurde, umso größer wurde er für sie, aber auch umso herrlicher, umso liebenswerter.^pJe tiefer sie sich freuten an seiner Lebensfülle, umso mehr auch erfuhren sie ihre eigene Unzulänglichkeit. Darum haben die Heiligen auch das stärkere Sündenbewusstsein, nicht etwa die Schwerverbrecher, die Gott kaum kennen, oder die gedankenlosen Menschen, welche „die Sünde trinken wie Wasser“{#vgl. Ijob 15,16}. Je mehr ich Gott erlebe, umso mehr muss mich alles schmerzen, was mich von ihm trennt.^pSolches Leid wird mich dann nicht niederknüppeln, es soll mir vielmehr einen Aufschwung geben zur Bekehrung. Unser Glück besteht darin, dass Gott uns „trotzdem liebt“. Er°ist in Jesus Christus sogar mit unwiderruflicher Liebe auf mich zugekommen, er ist allezeit offen für mich geworden. Wenn ich mich „berge in seinen Wunden“, bleibt mein Leben nicht steril, vielmehr sind dann auch meine Werke fruchtbar, „denn sie sind in Gott getan“.",
-            "patr_resp1": "Alle haben gesündigt und die Herrlichkeit Gottes verloren.",
-            "patr_resp2": "Ohne es verdient zu haben, werden sie gerecht durch die Erlösung in Christus Jesus.",
-            "patr_resp3": "Ihn hat Gott dazu bestimmt, Sühne zu leisten mit seinem Blut."
-          },
-          "Laudes": {
-            "button": "Hl. Ida von Herzfeld",
-            "genitiv": "der heiligen Ida",
-            "genitiv_lat": "sanctæ Idæ"
-          }
-        }
-      },
-      "25": {
-        "d11": {
-          "major": {
-            "comm_1": "Mann_Ord",
-            "oration": "Gott, in deiner unaussprechlichen Barmherzigkeit hat der heiligen Adalhard den unergründlichen Reichtum der Liebe Christi verkündet; lass uns auf seine Fürsprache in deiner Erkenntnis wachsen, Frucht bringen in guten Werken und in der Wahrheit des Evangeliums treu vor dir wandeln.^ORV",
-            "oration_lat": "Deus, cuius ineffábili misericórdia beátus Adalhárdus evangelizávit investigábiles divítias Christi, da nos, eius intercessióne, créscere in sciéntia tua, et, in omni ópere bono fructificántes, secúndum Evangélii veritátem coram te fidéliter ambuláre.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Benedikt von Nursia († 547)",
-            "patr_werk": "Aus dem Prolog der°Benediktusregel.",
-            "patr_text": "^hNeige das Ohr deines Herzens^pHöre, mein Sohn, auf die Weisung des Meisters, neige das Ohr deines Herzens, nimm den Zuspruch des gütigen Vaters willig an und erfülle ihn durch die Tat! So kehrst du durch die Mühe des Gehorsams zu dem zurück, den du durch die Trägheit des Ungehorsams verlassen hast.^pAn dich also richte ich jetzt mein Wort, wer immer du bist, wenn du nur dem Eigenwillen widersagst, für Christus, den Herrn und wahren König, kämpfen willst und den starken und glänzenden Schild des Gehorsams ergreifst.^pVor allem: wenn du etwas Gutes beginnst, bestürme ihn beharrlich im Gebet, er möge es vollenden. Dann muss er, der uns jetzt zu seinen Söhnen zählt, einst nicht über unser böses Tun traurig sein.^pWeil er Gutes in uns wirkt, müssen wir ihm jederzeit gehorchen; dann wird er uns einst nicht enterben wie ein erzürnter Vater seine Söhne; er wird auch nicht wie ein furchterregender Herr über unsere Bosheit ergrimmt sein und uns wie verkommene Knechte der ewigen Strafe preisgeben, da wir ihm in die Herrlichkeit nicht folgen wollten.^pStehen wir also endlich einmal auf! Die Schrift rüttelt uns wach und ruft: „Die Stunde ist da, vom Schlaf aufzustehen.“{1#Röm 13,11} Öffnen wir unsere Augen dem göttlichen Licht, und hören wir mit aufgeschrecktem Ohr, wozu uns die Stimme Gottes täglich mahnt und aufruft: „Heute, wenn ihr seine Stimme hört, verhärtet eure Herzen nicht!“{2#Ps 95,8} Und wiederum: „Wer Ohren hat zu hören, der höre, was der Geist den Gemeinden sagt!“{3#Offb 2,7}^pUnd was sagt er? „Kommt, ihr Söhne, hört auf mich! Die Furcht des Herrn will ich euch lehren. Lauft, solange ihr das Licht des Lebens habt, damit die Schatten des Todes euch nicht überwältigen.“{4#Ps 34,12; Joh 12,35}^pUnd der Herr sucht in der Volksmenge, der er dies zuruft, einen Arbeiter für sich und sagt wieder: „Wer ist der Mensch, der das Leben liebt und gute Tage zu sehen wünscht?“{5#Ps 34,13}^pWenn du das hörst und antwortest: „Ich“, dann sagt Gott zu dir: „Willst du wahres und unvergängliches Leben, bewahre deine Zunge vor Bösem und deine Lippen vor falscher Rede! Wende dich ab vom Bösen und tu das Gute; suche den Frieden und jage ihm nach! Wenn ihr das tut, blicken meine Augen auf euch, und meine Ohren hören auf eure Gebete; und noch bevor ihr zu mir ruft, sage ich euch: Seht, ich bin da.“{6#vgl. Ps 34,14.16; Jes 65,24; Jes 58,9}^pLiebe Brüder, was kann beglückender für uns sein als dieses Wort des Herrn, der uns einlädt? Seht, in seiner Güte zeigt uns der Herr den Weg des Lebens.{7#vgl. Ps 16,11}",
-            "patr_resp1": "Ihr seid Licht im Herrn. Lebt als Kinder des Lichts!",
-            "patr_resp2": "Das Licht bringt lauter Güte, Gerechtigkeit und Wahrheit hervor.",
-            "patr_resp3": "Ihr seid das Licht der Welt. Euer Licht soll vor den Menschen leuchten."
-          },
-          "Laudes": {
-            "button": "Hl. Adalbert von Corvey",
-            "nominativ": "Der heilige Adalbert von Corvey",
-            "genitiv": "des heiligen Adalbert von Corvey",
-            "genitiv_lat": "sancti Adalbérti"
-          }
-        }
-      }
-    },
-    "11": {
-      "7": {
-        "d11": {
-          "major": {
-            "comm_1": "MärtSg",
-            "comm_2": "Hirten"
-          },
-          "Laudes": {
-            "referenz": "Köln-11-7-oblig",
-            "button": "Hl. Engelbert"
-          }
-        }
-      },
-      "25": {
-        "d11": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Gott, unser Vater, du Ursprung alles Guten, dem seligen Bischof Niels Stensen hast du die Gnade geschenkt, deine wunderbare Weisheit in der Schöpfung zu erkennen und von der Hingabe deines Sohnes am Kreuz ganz erfüllt zu werden. Hilf uns auf seine Fürsprache, dass wir in unserer irdischen Pilgerschaft Christus, unserem einzigen Hirten, folgen und in der ewigen Vollendung dein Angesicht schauen dürfen.^ORV",
-            "oration_lat": "Deus, qui beáto Nicoláo epíscopo tuam in creátis sapiéntiam mirabíliter contemplári ac Fílii tui cruce inebriári donásti, eius, quǽsumus, intercessióne concéde, ut adhuc in terris peregrinántes Christum Pastórem únicum sequámur tuúmque in cælis vultum intuéri mereámur.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Niels Stensen (1638–1686)",
-            "patr_werk": "Aus der Schrift „Hirtenpflicht“.",
-            "patr_text": "^hDie Liebe zu jedem Menschen^pDie Worte Christi, womit er den hl.°Petrus nach der Auferstehung das letzte Mal anspricht, betonen ganz klar die individuelle Seelsorge, wenn er ihn fragt, ob er ihn liebe, und dann hinzufügt: Weide meine Schafe. Ferner:°Folge°mir°nach.^pDaraus ersieht man nicht bloß das Werk des Weidens selbst, sondern auch das Motiv zum Handeln, die Liebe, und die Art und Weise des Werkes, das Beispiel Christi.^pWas anders heißt es denn, Jesus zu lieben, als ihm alles Gute wollen, was er sich selbst wünscht? Was anders aber wünscht sich Jesus als das Heil der einzelnen sowohl als aller Seelen, wenn er jene Sorge seine Speise nennt und bezeugt, in der Absicht gekommen zu sein, um dieser einzigen Ursache willen Armut, Schmähungen, Schmerzen und den Tod zu erleiden?^pWenn wir ihn also lieben, müssen auch wir diesen Willen anziehen. Die beiden Sätze hängen also gegenseitig voneinander ab: „Wenn du mich liebst, weide meine Schafe“, das heißt: „Wenn du mich liebst, liebe auch die, die ich geliebt habe, und liebe sie in derselben Ordnung wie ich. Ich aber habe nach meinem Vater nichts so geliebt wie meine Schafe.^pIch habe ihnen meine Liebe ja nicht bloß durch die natürlichen Gnaden bewiesen, indem ich sie schuf und sie erhalte, sondern auch durch die übernatürlichen Gnaden, indem ich sie von jeder Befleckung der Sünde reinigte, sie mit aller Wissenschaft und aller Tugend erfüllte und sie bis ans Ende erhalte.^pWenn du mich also ebenso nach den dir gewährten oder noch zu gewährenden Kräften liebst, dann wirke dahin, dass den einzelnen dir anvertrauten Seelen die Tugend der Gerechtigkeit beständig zufließe, indem du an ihnen die Werke der leiblichen und geistigen Barmherzigkeit übst.^pUnd zwar nicht bloß an den Reichen oder Mächtigen oder den dir durch Bande der Freundschaft Verbundenen, sondern auch am armseligsten Bettler, ja auch an den Feinden. Ich verkehrte ja auch selbst mit den Armen und Sündern, und selbst unter meinen Kreuzigern fand ich solche, die ich retten konnte.^pWenn du die Methode wissen willst, dann sieh auf mich. Folge mir nach. Ich habe ja selbst alle Orte durchwandert, spendete allen Wohltaten, predigte vielen auf dem Berge, vom Schiffe, im Tempel, in der Synagoge und bei Gastmählern.^pIch predigte auch den Einzelnen persönlich: dem Zachäus, indem ich mich überdies bei ihm einlud, Maria Magdalene, die zu meinen Füßen saß, dem Nikodemus zu nächtlicher Zeit, der Samaritanerin, die ich zur Mittagszeit aufsuchte, dem Andreas und seinem Begleiter, die mich den ganzen Tag fragten, dem Räuber am Kreuz, verschiedenen Menschen an verschiedenen Orten und zu verschiedenen Zeiten, persönlich oder durch Entsendung meiner Schüler, damit die Wahrheit allen kundgetan werde.^pIch lehrte die Freunde, ich lehrte die Feinde, die Verfolger, den Verräter und meine Mörder. Ich habe niemanden gescheut, bin bis zum Kreuze vor keiner Todesgefahr geflohen, ja habe selbst am Kreuz bis zum Tode das Werk des Weidens fortgesetzt.“^pWer immer also einen Teil der Gottesherde anvertraut erhielt und sie annahm, muss Christus nachahmen, der die Einzelnen kannte und von den Einzelnen gekannt war und bereit, für jeden sein eigenes Leben einzusetzen und jedenfalls für alle eifrige Sorge zu tragen.",
-            "patr_resp1": "Weidet die Herde Gottes bei euch, aber nicht, weil ihr dazu gezwungen seid, sondern freiwillig,",
-            "patr_resp2": "wie°Gott°es°will.",
-            "patr_resp3": "Wenn dann der höchste Hirte erscheint, werdet ihr den nie verwelkenden Kranz der Herrlichkeit empfangen,"
-          },
-          "Laudes": {
-            "button": "Sel. Niels Stensen",
-            "genitiv": "des seligen Nils Stensen"
-          }
-        }
-      }
-    },
-    "12": {
-      "4": {
-        "d11": {
-          "Laudes": {
-            "referenz": "AAA-12-4-n3",
-            "button": "Sel. Adolph Kolping"
-          }
-        }
-      },
-      "16": {
-        "d1": {
-          "major": {
-            "comm_1": "Mann_Ord",
-            "oration": "Herr und Gott, durch das Wirken des heiligen Abtes Sturmius hast du unsere Heimat zum Glauben berufen. Lass seine Fürsprache, die er sterbend seinen Brüdern zugesagt hat, auch uns zugutekommen, damit unser Glaube zunehme und fruchtbar werde in der Liebe.^ORV",
-            "oration_lat": "Deus, qui per beátum Stúrmium abbátem patres nostros vocásti ad fidem, præsta, quǽsumus, ut ipsíus intercéssio, quam frátribus ex hac vita migratúrus promísit, nobis profíciat ad augméntum fídei in caritáte fecúndæ.^ORlV"
-          },
-          "Lesehore": {
-            "patr_autor": "Eigil († 822)",
-            "patr_werk": "Aus der Lebensbeschreibung des°heiligen°Sturmius.",
-            "patr_text": "^hDie Gründung des Klosters Fulda^pDer heilige Sturmius nahm sieben Brüder mit sich und wanderte an den Ort, wo jetzt das heilige Kloster gelegen ist. Und im 744.°Jahr der Menschwerdung Christi, am 12.°März, betrat er den heiligen und von Gott schon lange vorherbestimmten Ort.^pDen Herrn Christus flehten sie an, er möge ihn immer beschützen und mit seiner unbesiegbaren Macht verteidigen. Sie dienten dem Herrn mit heiligen Psalmengesängen, Fasten, Wachen und Gebeten Tag und Nacht, bemühten sich aber auch, mit eigener Arbeit, soweit sie konnten, den Wald zu roden und den Ort zu reinigen.^pNachdem zwei Monate verflossen waren, kam der verehrungswürdige Erzbischof Bonifatius mit einer großen Schar von Leuten zu ihnen. Als er alle Vorteile dieses Ortes sah und den unermesslichen Nutzen erkannte, jubelte er im Heiligen Geist und brachte Christus Dank und Lob dar, dass er seinen Knechten eine solche Stätte in der Wildnis zu gewähren sich würdigte. Den Leuten aber, die mit ihm gekommen waren, befahl er, an der Stelle, wo es ihm und zusammen mit ihm den Knechten Gottes gut erschien, eine Kirche zu errichten, den Wald und alles Gesträuch abzuhauen.^pIm nächsten Jahr jedoch eilte der heilige Bischof erneut dorthin und kam zu seinem neuen Kloster, das man schon damals nach dem Fluss „Fulda“ zu nennen begonnen hatte. Er°sah und begrüßte die Brüder und verbrachte mehrere Tage bei ihnen, in denen er seine neuen Mönche zu unterweisen suchte. Nicht lange danach, nach einem geheimen Gespräch mit Sturmius, in dem er ihn darüber belehrte, wie er den anderen vorstehen müsse, reiste er von dort ab. In dieser Weise pflegte sie der Bischof oft zu besuchen.^pDa nun die Brüder begierig darauf waren, die Regel des heiligen Vaters Benedikt zu beobachten, fassten sie den heilsamen Entschluss, dass einige von ihnen in große Klöster anderswo geschickt werden sollten, um die Übereinkunft und das reguläre Leben der Brüder dort genau kennenzulernen.^pAls dies dem heiligen Bischof kundgetan wurde, lobte er klug ihren Entschluss und beauftragte mit dieser Gesandtschaft den eifrigen Sturmius. Nach den notwendigen Reisevorbereitungen fuhr dieser in Begleitung von zwei Brüdern nach Rom.^pEr besuchte in jenem Land alle Klöster und lernte das Leben der dort wohnenden Brüder und die Überlieferungen der Klöster gründlich kennen. Ein ganzes Jahr hielt er sich in jenen Mönchsgemeinschaften auf und kehrte im zweiten Jahr, erfüllt von den Tugenden, die er gesehen hatte, von dort zurück und zog weiter zum Bischof Bonifatius.^pDer Bischof freute sich sehr, als er ihn sah, und dankte dem Herrn für seine Ankunft. Und als er erkannte, wie klug er die Ordnungen der Mönche darlegte, meinte er: „Geh und richte das neue Kloster Fulda so weit wie möglich nach dem Vorbild jener Mönche ein, deren Leben du dir angesehen hast.“^pSogleich begab sich der selige Mann Sturmius, nachdem er den Bischof um sein Gebet ersucht hatte, in die Wildnis und gelangte dort am vierten Tag an, voll Dankbarkeit, seine Brüder wiederzusehen.^pWas er in Italien und in den Klöstern der Provinz Tuszien von den heiligen Vätern gelernt hatte, legte er ihnen in klugen Worten dar und zeigte es beispielhaft an sich selbst. Denn in jeder Regelung, die er den Brüdern vorlegte, war er bestrebt, zunächst sich selbst zu üben, damit nicht einer über ihn sagen konnte: Warum tust du nicht selbst, was du lehrst?^pDamals herrschte unter den Brüdern ein ungeheures Verlangen, allem, was ihnen gesagt und durch das Beispiel der Heiligen gezeigt war, mit ganzer Hingabe zu entsprechen; die Regel des heiligen Benedikt, die sie zu erfüllen gelobt hatten, beobachteten sie in allem.",
-            "patr_resp1": "Herr, umschirme diese Stadt und lass deine Engel ihre Mauern bewachen.",
-            "patr_resp2": "Erhöre dein Volk in deinem Erbarmen.",
-            "patr_resp3": "Herr, wende deinen Zorn ab von deinem Volk und von deiner heiligen Stadt."
-          },
-          "Laudes": {
-            "button": "Hl. Sturmius",
-            "nominativ": "Der heilige Sturmius",
-            "genitiv": "des heiligen Sturmius",
-            "genitiv_lat": "sancti Stúrmii"
-          }
-        }
-      }
-    }
-  },
-  "Speyer": {
-    "8": {
-      "15": {
-        "oblig": {
-          "Invitatorium": {
-            "ant0": "Heute wurde die Mutter Christi, Unsere Liebe Frau und Patronin, in den Himmel erhoben; kommt, wir beten ihren Sohn an, den König der Könige!"
-          },
-          "Lesehore": {
-            "patr_text": "REF&Speyer-08-15"
-          },
-          "Laudes": {
-            "referenz": "AAA-8-15-oblig",
-            "bitten_e": "Gepriesen sei Jesus Christus, der seine Mutter mit Leib und Seele in den Himmel erhoben hat. Ihr, der Königin im Himmelreich, ist unser Bistum geweiht. Am Fest ihrer Aufnahme in die ewige Herrlichkeit rufen wir zu ihrem Sohn:",
-            "bitten_r": "Höre auf die Fürsprache deiner Mutter.",
-            "bitten": "Jesus, Gott von Gott, den Namen Gottes hat Maria „heilig“ genannt, und von der Sorge um seine Heiligung war ihr Leben erfüllt;^qgib, dass in der Kirche von Speyer der Name Gottes immer mehr geheiligt wird.^pJesus, als Sonne der Gerechtigkeit bist du aus Maria aufgestrahlt;^qstrahle auf in unserem Bistum und in deiner ganzen Kirche.^pJesus, Sohn des Ewigen Vaters und Sohn der Jungfrau Maria;^qschenke unserem Bistum gläubige Mütter, die ihre Kinder in selbstloser Liebe auf dich hin erziehen.^pJesus, König der Ewigkeit, deine Mutter hat stets gesucht, „was im Himmel ist“ (Kol 3, 1-3);^qgib in unserem Bistum allen den aufrichtigen Willen, hochherzig das Himmlische zu suchen und das Irdische maßvoll zu gebrauchen."
-          },
-          "Vesper": {
-            "bitten_e": "Am Fest Mariä Aufnahme in den Himmel schauen wir voll Vertrauen auf zur erhöhten Gottesmutter, der Schutzherrin unseres Bistums, die bei Gott für uns eintritt und beten zum Vater:",
-            "bitten_r": "Höre auf die Fürbitte der seligen Jungfrau.",
-            "bitten": "Du hast Maria die Fülle der Gnade geschenkt;^qgieße deine Gnade in Fülle aus über die Kirche von Speyer.^pDu hast Maria bei der Botschaft des Engels die Antwort ins Herz gelegt: Siehe, ich bin die Magd des Herrn;^qhilf den Getauften, dir in allen Lebenslagen, besonders in schweren Entscheidungen, zu antworten wie sie.^pDu hast Maria zur Hilfe der Christen bestellt;^qerhalte unserem Bistum immer ihren mütterlichen Schutz und erbarme dich aller Bedrängten, die im Namen Mariens zu dir flehen.^pDu hast Maria durch Kreuz und Leid mit Leib und Seele in die Verklärung geführt;^qführe auch uns durch die Leiden dieser Zeit mit Leib und Seele in die ewige Verklärung.^pDu hast Maria zur Königin voll Herrlichkeit gekrönt;^qschenke allen heimgegangenen Hirten und Gläubigen unseres Bistums und den Stiftern des Domes die Krone der Herrlichkeit."
-          }
-        }
-      },
-      "1": {
-        "d1": {
-          "major": {
-            "comm_1": "Mann_Ord",
-            "oration": "Allmächtiger Gott, du schenkst uns in deinen Heiligen ein Vorbild zu einem vollkommeneren Leben aus dem Glauben. Lehre uns, nach dem Beispiel des heiligen Petrus Faber dich über alles zu lieben und den Brüdern aufrichtig zu dienen.^ORV"
-          },
-          "Lesehore": {
-            "patr_text": "Speyer-08-01"
-          },
-          "Laudes": {
-            "button": "Hl. Petrus Faber",
-            "nominativ": "Der heilige Petrus Faber",
-            "genitiv": "des heiligen Petrus Faber",
-            "genitiv_lat": "sancti Petri Faber"
-          }
-        }
-      },
-      "9": {
-        "oblig": {
-          "each": {
-            "oration": "Gott, unser Vater, du hast die heilige Märtyrin Teresia Benedicta vom Kreuz ^(Edith Stein^) zur Erkenntnis deines gekreuzigten Sohnes geführt und in seine Nachfolge bis zum Tode gerufen. Auf ihre Fürsprache lass alle Menschen im Gekreuzigten den Erlöser erkennen und durch ihn zur ewigen Schau deiner Herrlichkeit gelangen.^ORV"
-          },
-          "Lesehore": {
-            "patr_text": "Speyer-08-09"
-          },
-          "Laudes": {
-            "referenz": "AAA-8-9-oblig",
-            "button": "Hl. Teresia Benedicta vom Kreuz (Edith°Stein)",
-            "farbe": "r"
-          }
-        }
-      }
-    },
-    "10": {
-      "5": {
-        "oblig": {
-          "Invitatorium": {
-            "ant0": "Christus, den König der Könige, durch den die Herrscher herrschen – kommt,°wir°beten°ihn°an!"
-          },
-          "Lesehore": {
-            "les_buch": "Aus der Offenbarung des Johannes.",
-            "les_stelle": "21,9-27",
-            "les_text": "^hEr°zeigte mir die heilige Stadt Jerusalem^pEs kam einer von den sieben Engeln, die die sieben Schalen mit den sieben letzten Plagen getragen hatten. Er°sagte zu mir: Komm, ich will dir die Braut zeigen, die Frau des Lammes.^pDa entrückte er mich in der Verzückung auf einen großen, hohen Berg und zeigte mir die heilige Stadt Jerusalem, wie sie von Gott her aus dem Himmel herabkam, erfüllt von der Herrlichkeit Gottes. Sie glänzte wie ein kostbarer Edelstein, wie ein kristallklarer Jaspis. Die Stadt hat eine große und hohe Mauer mit zwölf Toren und zwölf Engeln darauf. Auf die Tore sind Namen geschrieben: die Namen der zwölf Stämme der Söhne Israels. Im Osten hat die Stadt drei Tore und im Norden drei Tore und im Süden drei Tore und im Westen drei Tore. Die Mauer der Stadt hat zwölf Grundsteine; auf ihnen stehen die zwölf Namen der zwölf Apostel des Lammes.^pUnd der Engel, der zu mir sprach, hatte einen goldenen Messstab, mit dem die Stadt, ihre Tore und ihre Mauer gemessen wurden. Die Stadt war viereckig angelegt und ebenso lang wie breit. Er°maß die Stadt mit dem Messstab; ihre Länge, Breite und Höhe sind gleich: zwölftausend Stadien. Und er maß ihre Mauer; sie ist hundertvierundvierzig Ellen hoch nach Menschenmaß, das der Engel benutzt hatte. Ihre Mauer ist aus Jaspis gebaut und die Stadt ist aus reinem Gold, wie aus reinem Glas.^pDie Grundsteine der Stadtmauer sind mit edlen Steinen aller Art geschmückt; der erste Grundstein ist ein Jaspis, der zweite ein Saphir, der dritte ein Chalzedon, der vierte ein Smaragd, der fünfte ein Sardonyx, der sechste ein Sardion, der siebte ein Chrysolith, der achte ein Beryll, der neunte ein Topas, der zehnte ein Chrysopras, der elfte ein Hyazinth, der zwölfte ein Amethyst. Die zwölf Tore sind zwölf Perlen; jedes der Tore besteht aus einer einzigen Perle. Die Straße der Stadt ist aus reinem Gold, wie aus klarem Glas.^pEinen Tempel sah ich nicht in der Stadt. Denn der Herr, ihr Gott, der Herrscher über die ganze Schöpfung, ist ihr Tempel, er und das Lamm. Die Stadt braucht weder Sonne noch Mond, die ihr leuchten. Denn die Herrlichkeit Gottes erleuchtet sie, und ihre Leuchte ist das Lamm. Die Völker werden in diesem Licht einhergehen, und die Könige der Erde werden ihre Pracht in die Stadt bringen.^pIhre Tore werden den ganzen Tag nicht geschlossen – Nacht wird es dort nicht mehr geben. Und man wird die Pracht und die Kostbarkeiten der Völker in die Stadt bringen. Aber nichts Unreines wird hineinkommen, keiner, der Gräuel verübt und lügt. Nur die, die im Lebensbuch des Lammes eingetragen sind, werden eingelassen.",
-            "resp1": "Deine Plätze, Jerusalem, sind aus reinem Gold; sie hallen wider von Lobgesängen.",
-            "resp2": "Auf all deinen Straßen erschallt der Ruf: Halleluja.",
-            "resp3": "Als strahlendes Licht erleuchtest du alle Länder der Erde.",
-            "patr_text": "Speyer-10-05"
-          },
-          "Laudes": {
-            "bitten_e": "Gepriesen sei Jesus Christus, der jeden Ort heiligt, wo er wohnt, und dem die Mutterkirche unseres Bistums eine heilige Stätte ist. Zu ihm lasst uns beten:",
-            "bitten_r": "Herr, gedenke deiner Kirche.",
-            "bitten": "Du hast gebetet, dass alle eins seien;^qerhalte die Kirche von Speyer unerschütterlich in der Einheit mit Petrus, dem Felsen.^pDie Kirche ist dein geheimnisvoller Leib;^qdurchströme alle Zellen dieses Leibes mit der Kraft deines Blutes und dem Feuer deiner Liebe.^pDie Mutterkirche unseres Bistums bezeugt machtvoll den Glauben unserer Vorfahren;^qstärke uns, damit auch wir in unserer Zeit standhaft den Glauben bewahren und bezeugen.^pDeine Kirche ist die lebendige Herberge in der Fremde der Welt;^qmach uns selber zu einem Ort der Geborgenheit, zur Heimat und Zuflucht für andere.",
-            "button": "Jahrestag der Weihe des Domes zu Speyer"
-          },
-          "Vesper": {
-            "bitten_e": "Am Fest der Weihe unseres Domes lasst uns zu Jesus Christus beten, dessen Freude es ist, bei uns Menschen zu wohnen.",
-            "bitten_r": "O lass im Hause dein uns all geborgen sein.",
-            "bitten": "Du bist der lebendige Grundstein;^qsegne das Bistum Speyer und erbaue es dir immer neu zu deiner lebendigen Kirche.^pAuf dem Grundriss des Kreuzes erhebt sich unser Dom;^qstärke uns, dass wir im Aufblick zu dir unsere Kreuze tragen und dass so unser Leben zu einem Haus des Geistes wird.^pAuf den Glauben haben die Stifter des Domes ihre staatliche Ordnung gegründet;^qschenke den Regierenden wahre Weisheit und gib, dass der Glaube auch heute das Fundament unserer staatlichen Ordnung sei.^pMaria, der Mutter der Kirche, sind Dom und Bistum geweiht;^qlass uns mit ihrem Beistand den guten Kampf kämpfen, bis wir für immer beim Vater geborgen sind.^pDeine Kirche ist Zeichen des himmlischen Jerusalem;^qöffne allen Heimgegangenen, besonders den Erbauern des Domes, den Hirten und Gläubigen des Bistums, die Tore zur Stadt des lebendigen Gottes."
-          },
-          "each": {
-            "comm_1": "Kirchw",
-            "oration": "^RUBRIm Dom zu Speyer:^0RUBR^lGroßer und heiliger Gott, jedes Jahr feiern wir den Weihetag dieses heiligen Hauses. Höre auf die Bitten deines Volkes. Hilf uns, dass wir an diesem Ort in rechter Gesinnung den heiligen Dienst vollziehen und den Reichtum der Erlösungsgnade empfangen.^ORV^p^RUBRIn den übrigen Kirchen:^0RUBR^lErhabener Gott, du erbaust dir aus lebendigen und erlesenen Steinen ein ewiges Haus. Mache die Kirche reich an Früchten des Geistes, den du ihr geschenkt hast, und lass alle Gläubigen in der Gnade wachsen, bis das Volk, das dir gehört, im himmlischen Jerusalem vollendet wird.^ORV"
-          }
-        }
-      }
-    },
-    "1": {
-      "27": {
-        "d1": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Gütiger Gott, du hast den seligen Priester Paul Josef in deiner Kirche zu einem selbstlosen Hirten und zu einem Vater der Armen gemacht; wir bitten dich: Lass uns nach seinem Beispiel und auf seine Fürsprache immer tiefer in dir verwurzelt werden und immer mehr wachsen in der Liebe zu unseren Nächsten.^ORV"
-          },
-          "Lesehore": {
-            "patr_text": "Speyer-01-27"
-          },
-          "Laudes": {
-            "button": "Sel. Paul Josef Nardini",
-            "genitiv": "des seligen Paul Josef Nardini"
-          }
-        }
-      }
-    },
-    "5": {
-      "4": {
-        "d11": {
-          "major": {
-            "comm_1": "Mann_Ord",
-            "oration": "Herr, unser Gott, voll Freude begehen wir den Tag, an dem du der Kirche von Speyer den Leib des seligen Abtes Guido anvertraut hast. Seine Gegenwart in unserer Mitte sei uns Ansporn und Hilfe, dass wir nicht müde werden, uns selbst zu erneuern und dich über alles zu lieben.^ORV"
-          },
-          "Lesehore": {
-            "patr_text": "Speyer-04-05"
-          },
-          "Laudes": {
-            "button": "Hl. Guido von Pomposa",
-            "nominativ": "Der heilige Guido von Pomposa",
-            "genitiv": "des heiligen Guido von Pomposa",
-            "genitiv_lat": "sancti Guidónis",
-            "antev": "Der gute Herrscher schenkte Speyer die Gebeine des Seligen zu würdiger Verehrung. Geht, ihr Gläubigen, lauft eilends, nehmt sie entgegen wie eine große Gnade!^HALLo"
-          },
-          "Vesper": {
-            "antev": "Heute ist Jahrestag der göttlichen Schenkung; gläubiges Speyer, gedenke seiner! Alles Erbetene wird dir der selige Guido gewähren.^HALLo"
-          }
-        }
-      },
-      "5": {
-        "d11": {
-          "major": {
-            "comm_1": "Hirten",
-            "oration": "Gott, du hast deinem Diener, dem Priester Philipp, die Gnade geschenkt, den Glanz der Welt zu verachten, um dir in einsamer Zelle zu dienen und deine Geschöpfe zu lieben. Wir bitten dich: Gib, dass wir dir in deiner Schöpfung mit Ehrfurcht begegnen und dich selbst über alles lieben.^ORV"
-          },
-          "Lesehore": {
-            "patr_text": "Speyer-05-05"
-          },
-          "Laudes": {
-            "button": "Hl. Philipp von Zell",
-            "genitiv": "des heiligen Philipp von Zell"
-          }
-        }
-      }
-    },
-    "6": {
-      "30": {
-        "d11": {
-          "Lesehore": {
-            "patr_text": "Speyer-06-30"
-          },
-          "Laudes": {
-            "referenz": "AAA-6-30-n2",
-            "button": "Hl. Otto"
-          }
-        }
-      }
-    },
-    "7": {
-      "8": {
-        "d1": {
-          "Lesehore": {
-            "patr_text": "Speyer-07-08"
-          },
-          "Laudes": {
-            "referenz": "Trier-7-8-d1",
-            "button": "Hl. Disibod",
-            "antev": "O staunenswertes Wunder! Ein Bild, das tief verborgen, leuchtet auf, ragt hoch empor in herrlicher Gestalt, wo die lebendige Gottheit Geheimnisvolles kündet. Darum wirst du, o Disibod, am Ende dich erheben, wenn du erst auferstanden bist in Kraft der Blüte aller Zweige dieser Welt."
-          },
-          "Vesper": {
-            "antev": "Disibod, du Auserwählter, selig deine Kindheit war, so von Gott erleuchtet, dass aus Gottes wunderbarer Kraft du später heilige Werke hast vollbracht, duftend süß wie Balsam."
-          }
-        }
-      },
-      "15": {
-        "d1": {
-          "major": {
-            "comm_1": "Mann",
-            "oration": "Allmächtiger Gott, du hast dem seligen Markgrafen Bernhard von Baden die Kraft gegeben, sich selbstlos für dein Volk einzusetzen. Gib, dass auch wir die Aufgaben der Zeit erkennen und für Gerechtigkeit, Freiheit und Frieden in der Welt eintreten.^ORV"
-          },
-          "Lesehore": {
-            "patr_text": "Speyer-07-15"
-          },
-          "Laudes": {
-            "button": "Sel. Bernhard von Baden",
-            "nominativ": "Der selige Bernhard von Baden",
-            "genitiv": "des seligen Bernhard von Baden",
-            "genitiv_lat": "beáti Bernárdi"
-          }
-        }
-      }
-    },
-    "9": {
-      "10": {
-        "d1": {
-          "major": {
-            "comm_1": "Hirten",
-            "comm_2": "MärtSg",
-            "oration": "Allmächtiger Gott, du hast dem heiligen Theodard Starkmut und Tapferkeit geschenkt, so dass er sein Leben für Recht und Gerechtigkeit hingab. Gib auch uns die Bereitschaft, unser Leben in dieser Welt um Christi willen zu verlieren, damit wir es wiederfinden im Himmel.^ORV"
-          },
-          "Lesehore": {
-            "patr_text": "Speyer-09-10"
-          },
-          "Laudes": {
-            "button": "Hl. Theodard",
-            "farbe": "r",
-            "genitiv": "des heiligen Theodard"
-          }
-        }
-      },
-      "17": {
-        "d1": {
-          "Lesehore": {
-            "patr_text": "Speyer-09-17"
-          },
-          "Laudes": {
-            "referenz": "AAA-9-17-n1",
-            "button": "Hl. Hildegard von Bingen",
-            "antev": "O würdevolle Braut Christi! Als Licht der Weissagung leuchtete sie, apostolischer Eifer entflammte sie, die Krone der Jungfrauen schmückte sie, das Feuer der göttlichen Liebe verzehrte sie."
-          },
-          "Vesper": {
-            "antev": "Die Prophetin Hildegard, erleuchtet vom Heiligen Geist, wies uns die Wege des Herrn."
-          }
-        }
-      }
-    },
-    "11": {
-      "3": {
-        "d1": {
-          "Lesehore": {
-            "patr_text": "Speyer-11-03"
-          },
-          "Laudes": {
-            "referenz": "AAA-11-3-n2",
-            "button": "Hl. Pirmin",
-            "antev": "Er°zog weg aus seinem Vaterhaus und aus seiner Verwandtschaft und kam in das Land, das Gott ihm gezeigt hatte."
-          },
-          "Vesper": {
-            "antev": "Ihr habt alles verlassen und seid mir nachgefolgt: Das Hundertfache werdet ihr dafür erhalten und das ewige Leben gewinnen."
-          }
-        },
-        "d2": {
-          "Lesehore": {
-            "patr_autor": "Julius Kardinal Döpfner († 1976)"
-          },
-          "Laudes": {
-            "referenz": "AAA-11-3-n4",
-            "button": "Sel. Rupert Mayer"
-          }
-        }
-      }
-    },
-    "12": {
-      "4": {
-        "d11": {
-          "Laudes": {
-            "referenz": "AAA-12-4-n3",
-            "button": "Sel. Adolph Kolping"
           }
         }
       }

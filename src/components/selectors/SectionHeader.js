@@ -141,6 +141,7 @@ const SectionHeader = ({
         const hasEig = texts[hour][selectedSource]?.[field];
         const hasWt = texts[hour].wt?.[field];
         // alternative Psalmen an Aschermittwoch und Gründonnerstag (Fr der III. Woche)
+        // sowie am 24. Dezember (Sa der IV. Woche)
         const hasAltPsalms = !!texts[hour].alt?.[field];
         // labelCommN enthält zugleich die Button-Beschriftung des jeweiligen Commune
         // (nie leer dank Rückfallwert '1'/'2'), sonst undefined
@@ -295,6 +296,9 @@ const SectionHeader = ({
     const isGoodFriday = texts?.swd?.combined === 'q-6-5' && hour === 'vesper';
     const allSouls = texts?.date?.mmdd === '11-02' && texts?.dayOfWeek > 0;
     const showAltPsalms = hasAltPsalms && isPsalmodie;
+    // Herkunft der alternativen Psalmen: Aschermittwoch und Gründonnerstag vom Fr der III. Woche,
+    // 24. Dezember vom Sa der IV. Woche
+    const altPsalmsLabel = texts?.date?.mmdd === '12-24' ? 'Sa der IV. Woche' : 'Fr der III. Woche';
 
     const invPsalms = (hour === 'invitatorium' && title === 'PSALMODIE')
         ? texts?.invitatorium?.psalms : null;
@@ -695,7 +699,7 @@ const SectionHeader = ({
                         onClick={() => setPref('alternativePsalms', 1)}
                         className={userPrefs.alternativePsalms === 1 ? 'underline' : ''}
                     >
-                        Fr der III. Woche
+                        {altPsalmsLabel}
                     </button>
                 </ButtonGroup>
             )}

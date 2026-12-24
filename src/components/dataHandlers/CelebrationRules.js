@@ -130,7 +130,7 @@ export function getCelebrationDates(todayDate, options) {
  * Entspricht den Zweigen bei der Zusammenstellung der oblig-, n- und d-Sources
  * in getPrayerTexts (BrevierDataProcessor.js).
  *
- * @param {object} info      getLiturgicalInfo für den Tag selbst
+ * @param {object} info      getLiturgicalInfo für den Tag selbst (info.date.mmdd: Datum des Tages)
  * @param {number} rankDate  rank_date der Feier, die heute gilt (bei Verlegung: des
  *                           ursprünglichen Datums, s. getCelebrationDates)
  * @param {object} [day]
@@ -139,7 +139,8 @@ export function getCelebrationDates(todayDate, options) {
  * @returns {{ branch: string, saintAsOptional?: boolean, marianSaturday?: boolean }}
  *   branch:
  *   - 'epiphany'        Erscheinung (66) bzw. Taufe des Herrn (67), unter fiktivem Datum gespeichert
- *   - 'alt'             Aschermittwoch, Gründonnerstag: alternative Psalmen, keine Heiligen
+ *   - 'alt'             Aschermittwoch, Gründonnerstag: alternative Psalmen, keine Heiligen;
+ *                       24. Dezember (auch am Sonntag): alternative Psalmen in Lesehore und Laudes
  *   - 'aroundPentecost' Himmelfahrt, Feste nach Pfingsten, Mutter der Kirche, Herz Mariä,
  *                       sofern die Feier des Datums keinen höheren Rang hat;
  *                       saintAsOptional: ein gebotener Gedenktag des Datums wird nichtgeboten (n1)
@@ -152,8 +153,9 @@ export function getCelebrationDates(todayDate, options) {
  */
 export function classifyDay(info, rankDate, { marianMemorial = false } = {}) {
     const { aroundEpiphany, aroundPentecost, swdCombined, isCommemoration, rank_wt, season, dayOfWeek } = info;
+    const mmdd = info.date?.mmdd;
     if ([66, 67].includes(aroundEpiphany)) return { branch: 'epiphany' };
-    if (swdCombined === 'q-0-3' || swdCombined === 'q-6-4') return { branch: 'alt' };
+    if (swdCombined === 'q-0-3' || swdCombined === 'q-6-4' || mmdd === '12-24') return { branch: 'alt' };
     // Rang der beweglichen Feier: Mutter der Kirche (61) und Herz Mariä (66) sind gebotene
     // Gedenktage (2, vgl. rank.aroundPentecost in processBrevierData); Himmelfahrt und die
     // Hochfeste nach Pfingsten haben rank_wt 5. Hat die Feier des Datums einen höheren Rang,
