@@ -17,6 +17,10 @@ interface PersonalEntry {
   ant1?: string;
   ant2?: string;
   ant3?: string;
+  mode0?: string;
+  mode1?: string;
+  mode2?: string;
+  mode3?: string;
   versikel0?: string;
   versikel1?: string;
   les_buch?: string;
@@ -33,6 +37,7 @@ interface PersonalEntry {
   patr_resp2?: string;
   patr_resp3?: string;
   antev?: string;
+  modeev?: string;
   bitten_e?: string;
   bitten_r?: string;
   bitten?: string;
@@ -54,7 +59,8 @@ export const personalData = {
     "2": {
       "each": {
         "Invitatorium": {
-          "ant0": "Fallt nieder vor dem Herrn, unserm König; er wird kommen und uns retten."
+          "ant0": "Fallt nieder vor dem Herrn, unserm König; er wird kommen und uns retten.^ODER^ANTDen Herrn, den König der kommen wird – kommt,°wir°beten°ihn°an!",
+          "mode0": "III^ODER^ANTVIII"
         }
       }
     },
@@ -68,18 +74,8 @@ export const personalData = {
         }
       }
     },
-    "each": {
-      "each": {
-        "Invitatorium": {
-          "ant0": "Den Herrn, den König, der kommen wird – kommt, wir beten ihn an!"
-        }
-      }
-    },
     "last": {
       "each": {
-        "Invitatorium": {
-          "ant0": "Der Herr ist nahe – kommt, wir beten ihn an!"
-        },
         "Lesehore": {
           "hymn_1": 3112.0
         },
@@ -214,7 +210,7 @@ export const personalData = {
     "last": {
       "each": {
         "Laudes": {
-          "hymn_1": 0
+          "hymn_1": 0.0
         },
         "Lesehore": {
           "hymn_1": 0.0
@@ -229,14 +225,16 @@ export const personalData = {
     "2": {
       "each": {
         "Invitatorium": {
-          "ant0": "Verhärtet eure Herzen nicht, hört auf die Stimme des Herrn!"
+          "ant0": "Verhärtet eure Herzen nicht, hört auf die Stimme des Herrn!^ODER^ANTChristus, der Herr, wurde für uns versucht und hat für uns gelitten; kommt,°wir°beten°ihn°an!",
+          "mode0": "IV^ODER^ANTII"
         }
       }
     },
     "3": {
       "each": {
         "Invitatorium": {
-          "ant0": "Verhärtet eure Herzen nicht, hört auf die Stimme des Herrn!"
+          "ant0": "Verhärtet eure Herzen nicht, hört auf die Stimme des Herrn!^ODER^ANTChristus, der Herr, wurde für uns versucht und hat für uns gelitten; kommt,°wir°beten°ihn°an!",
+          "mode0": "IV^ODER^ANTII"
         },
         "Vesper": {
           "hymn_1": 3342.0
@@ -295,7 +293,8 @@ export const personalData = {
       },
       "each": {
         "Invitatorium": {
-          "ant0": "Verhärtet eure Herzen nicht, hört auf die Stimme des Herrn!"
+          "ant0": "Verhärtet eure Herzen nicht, hört auf die Stimme des Herrn!^ODER^ANTChristus, der Herr, wurde für uns versucht und hat für uns gelitten; kommt,°wir°beten°ihn°an!",
+          "mode0": "IV^ODER^ANTII"
         },
         "Terz": {
           "ant0": "Es war vor dem Paschafest. Jesus wusste, dass seine Stunde gekommen war. Und da er die Seinen liebte, liebte er sie bis zur Vollendung.",
@@ -312,6 +311,14 @@ export const personalData = {
     },
     "5": {
       "each": {
+        "Sext": {
+          "ant0": "Wie mich der Vater kennt, so kenne ich den Vater; ich gebe mein Leben hin für meine Schafe.",
+          "ant1": "",
+          "ant2": "",
+          "ant3": "",
+          "resp0": "Er wurde geopfert, weil er selbst es wollte.",
+          "resp1": "Und tat seinen Mund nicht auf."
+        },
         "Laudes": {
           "hymn_1": 3323.0
         },
@@ -335,9 +342,7 @@ export const personalData = {
     },
     "each": {
       "each": {
-        "Invitatorium": {
-          "ant0": "Christus, der Herr, wurde für uns versucht und hat für uns gelitten; kommt, wir beten ihn an."
-        },
+        "Invitatorium": {},
         "Lesehore": {
           "hymn_1": 3312.0
         }
