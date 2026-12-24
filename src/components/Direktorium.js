@@ -694,9 +694,9 @@ const PrayerTextDisplay = ({
       note = "Ein gesegnetes neues Jahr!"
     // 24. Dezember: Psalmen vom Tag (Vorauswahl) oder vom Sa der IV. Woche (alt, s. SectionHeader.js)
     if (texts.date.mmdd === '12-24' && ['lesehore', 'laudes'].includes(hour))
-      note = "Das Stundenbuch enthält heute eine widersprüchliche Rubrik zur Wahl der Psalmen. Dem Vorbild der Liturgia Horarum entsprechend, werden hier die Psalmen vom Tag angezeigt; es gibt aber die Option, der Rubrik im Stundenbuch entsprechend "
+      note = "Das Stundenbuch enthält heute eine widersprüchliche Rubrik zur Wahl der Psalmen. Dem°Vorbild der Liturgia Horarum entsprechend, werden hier "
         + (hour === 'lesehore' ? "die Psalmen" : "Psalmen und Canticum")
-        + " vom Samstag der IV. Woche zu wählen."
+        + " vom°Tag angezeigt; es°gibt aber die Option, sie°der°Rubrik im Stundenbuch entsprechend vom Samstag der IV.°Woche zu nehmen."
     // Vesper am Gründonnerstag
     if (texts?.swd?.combined === 'q-6-4' && hour === 'vesper') {
       userPrefLanguage === '_lat'
