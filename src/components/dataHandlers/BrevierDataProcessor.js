@@ -1098,6 +1098,14 @@ function processKompletData(data, dateToRead) {
     if (['q-0-3', 'q-6-1', 'q-6-2', 'q-6-3'].includes(swdCombined)) {
         showKompletWt = true;
     }
+    // nach der 1. Vesper
+    else if (rank?.hasErsteVesper) {
+        showKompletWt = false; prefKomplet = 'k1'
+    }
+    // an Sonntagen: nach der 2. Vesper
+    else if (dayOfWeek === 0) {
+        showKompletWt = false; prefKomplet = 'k2'
+    }
     // Weihnachts- und Osteroktav: 1. oder 2. Kp nach Belieben,
     // deshalb bleibt 'wt' als Vorauswahl (wird als "Bitte wählen Sie ..." angezeigt)
     else if ((kompletMonth === 12 && kompletDay > 25)
@@ -1106,14 +1114,6 @@ function processKompletData(data, dateToRead) {
     }
     // an Hochfesten: nach der 2. Vesper
     else if (rank.date > 4 || rank.wt === 5) {
-        showKompletWt = false; prefKomplet = 'k2'
-    }
-    // nach der 1. Vesper
-    else if (rank?.hasErsteVesper) {
-        showKompletWt = false; prefKomplet = 'k1'
-    }
-    // an Sonntagen: nach der 2. Vesper
-    else if (dayOfWeek === 0) {
         showKompletWt = false; prefKomplet = 'k2'
     }
     return {

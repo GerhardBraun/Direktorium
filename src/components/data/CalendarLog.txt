@@ -1,13 +1,7 @@
-Calendar Data Processing Log - 2026-12-24 05:52:02.544192
+Calendar Data Processing Log - 2026-12-26 01:02:31.325069
 ============================================================
 
 nur lateinischer Eintrag: AAA-10-7-oblig-each
-nur lateinischer Eintrag: AAA-12-24-oblig-Invitatorium
-nur lateinischer Eintrag: AAA-12-24-oblig-Lesehore
-nur lateinischer Eintrag: AAA-12-24-oblig-Laudes
-nur lateinischer Eintrag: AAA-12-24-oblig-Terz
-nur lateinischer Eintrag: AAA-12-24-oblig-Sext
-nur lateinischer Eintrag: AAA-12-24-oblig-Non
 ÜBERSCHNEIDUNG [Limburg]: 01-05 d1 (bestehende Quellen: d1)
 ÜBERSCHNEIDUNG [Limburg]: 02-14 d1 (bestehende Quellen: d1)
 ÜBERSCHNEIDUNG [Limburg]: 05-15 d1 (bestehende Quellen: d1)

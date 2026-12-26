@@ -13073,37 +13073,6 @@
             "psalm2": 196.0,
             "psalm3": 8.0
           }
-        },
-        "oblig": {
-          "Invitatorium": {
-            "ant0_lat": "Hódie sciétis quia véniet Dóminus, et mane vidébitis glóriam eius."
-          },
-          "Lesehore": {
-            "versikel0_lat": "Annúntiat Dóminus verbum suum Iacob.",
-            "versikel1_lat": "Iustítias et iudícia sua Israel."
-          },
-          "Laudes": {
-            "ant1_lat": "Tu, Béthlehem, terra Iuda, non eris mínima: ex te enim éxiet Dux qui regat pópulum meum Israel.",
-            "ant2_lat": "Leváte cápita vestra: ecce appropínquat redémptio vestra.",
-            "ant3_lat": "Crástina erit vobis salus, dicit Dóminus Deus exercítuum.",
-            "resp1_lat": "Crástina die",
-            "resp2_lat": "delébitur iníquitas terræ.",
-            "resp3_lat": "Et regnábit super nos Salvátor mundi.",
-            "antev_lat": "Compléti sunt dies Maríæ ut páreret Fílium suum primogénitum.",
-            "bitten_e_lat": "Christum redemptórem, fratres caríssimi, devotióne mentis orémus, qui véniet cum glória et potestáte magna, atque súpplices invocémus:",
-            "bitten_r_lat": "Veni, Dómine Iesu.",
-            "bitten_lat": "Christe Dómine, qui excélsus in fortitúdine vénies, réspice humília nostra,^qut dignos nos fácias munéribus tuis.^pQui Evangélium homínibus manifestáre venísti,^qda tuam nos semper prædicáre salútem.^pTu, qui es benedíctus et vivis et ómnia regis,^qda nos gaudéntes exspectáre beátam spem et advéntum magnificéntiæ tuæ.^pEt nos, qui advéntus tui grátiæ anhelámus,^qdivinitátis tuæ múnere consoláre.",
-            "les_text_lat": "Egrediétur virga de stirpe Iesse, et flos de radíce eius ascéndet; et requiéscet super eum spíritus Dómini: spíritus sapiéntiæ et intelléctus, spíritus consílii et fortitúdinis, spíritus sciéntiæ et timóris Dómini; et delíciæ eius in timóre Dómini."
-          },
-          "Terz": {
-            "les_text_lat": "In die illa erit germen Dómini in splendórem et glóriam et fructus terræ sublímis et exsultátio his, qui salváti fúerint de Israel."
-          },
-          "Sext": {
-            "les_text_lat": "Omnis qui relíctus fúerit in Sion et resíduus in Ierúsalem, sanctus vocábitur, omnis, qui scriptus est ad vitam in Ierúsalem."
-          },
-          "Non": {
-            "les_text_lat": "Sicut terra profert germen suum et sicut hortus semen suum gérminat, sic Dóminus Deus germinábit iustítiam et laudem coram univérsis géntibus."
-          }
         }
       },
       "25": {
