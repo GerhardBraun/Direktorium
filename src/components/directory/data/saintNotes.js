@@ -31,10 +31,10 @@
 export const holyFamilyNotes = (ctx, onFriday) => [
     onFriday ? 'Das Fest der Heiligen Familie wird in diesem Jahr am 30. Dezember gefeiert, da in die Weihnachtsoktav kein Sonntag fällt.' : '',
     (onFriday ? 'An diesem Fest wird auch der ^fFamilientag^n begangen. ' : 'Am morgigen ^fFest der hl. Familie^n wird der ^fFamiliensonntag^n begangen. ')
-        + '^fLeitthema und Arbeitshilfen unter www.ehe-familie-kirche.de^n. Diözesen, Gemeinden, Verbände und kirchliche Einrichtungen sind eingeladen, sich mit eigenen Veranstaltungen und Initiativen zum Jahresthema einzubringen und das Jahresmotto ggf.°an einem anderen Sonntag im Kirchenjahr aufzugreifen.',
+    + '^fLeitthema und Arbeitshilfen unter www.ehe-familie-kirche.de^n. Diözesen, Gemeinden, Verbände und kirchliche Einrichtungen sind eingeladen, sich mit eigenen Veranstaltungen und Initiativen zum Jahresthema einzubringen und das Jahresmotto ggf.°an einem anderen Sonntag im Kirchenjahr aufzugreifen.',
     'Zum morgigen ^fFest der hl. Familie^n ist es angebracht, eine ^ffeierliche Segnung der Kinder^n zu halten. Ein Vorschlag findet sich im '
-        + ctx.after('{Ben_Kinder}', 's.°')
-        + '. Es können aber auch Familien oder Familienteile gesegnet werden, etwa nach der Homilie oder im Anschluss an die hl. Messe (vgl. {Ben_Fam}: Segnung einer Familie durch den Priester).  – Fürbitten für die Familien.',
+    + ctx.after('{Ben_Kinder}', 's.°')
+    + '. Es können aber auch Familien oder Familienteile gesegnet werden, etwa nach der Homilie oder im Anschluss an die hl. Messe (vgl. {Ben_Fam}: Segnung einer Familie durch den Priester).  – Fürbitten für die Familien.',
 ];
 
 export const saintNotes = {
@@ -42,12 +42,12 @@ export const saintNotes = {
         // Hinweis für die Schlussredaktion (nur im Druck): Formatvorlage Fz_Lekt für die Fußzeile
         { raw: '^!Leerzeichen mit FV Fz_Lekt^0!^h' },
         'Morgen ist der ^f'
-            + (ctx.year - 1967)
-            + '. Welttag des Friedens^n (Papstwort zum Welttag, Arbeitshilfe, Fürbitten).',
+        + (ctx.year - 1967)
+        + '. Welttag des Friedens^n (Papstwort zum Welttag, Arbeitshilfe, Fürbitten).',
         '^fEin vollkommener Ablass^n{Dir_Ablass} kann unter den üblichen Bedingungen (Beichte, entschlossene Abkehr von jeder Sünde, Kommunionempfang, Gebet in den Anliegen des Papstes) gewonnen werden, wenn man morgen in einer Kirche oder Kapelle andächtig dem ^ffeierlichen Gesang des Hymnus „Veni, Creator Spiritus“^n (GL°341) bzw. ^f„Komm, Heil’ger Geist“^n (GL°342) beiwohnt.',
         'Das ^fMessformular „Zum Jahresbeginn“^n (^<MB°1061/²1088, Nr.°24) kann am morgigen Hochfest und an den Wochentagen der Weihnachtszeit nicht genommen werden{Dir_Votiv}, erst an den Wochentagen der Zeit im Jahreskreis ab dem '
-            + ctx.firstWeekdayInOrdinaryTime
-            + '. Jan.',
+        + ctx.firstWeekdayInOrdinaryTime
+        + '. Jan.',
         'Am Schluss der Komplet steht in der Weihnachtszeit die Marianische Antiphon ^f„Alma Redemptoris Mater“^n (^<GL°666^v,1^0v) bzw. ^f„Erhabene Mutter des Erlösers“^n (vgl.°^<GL°530).',
     ],
     '01-06': (f, ctx) => [
@@ -58,9 +58,9 @@ export const saintNotes = {
     ],
     '01-18': (f, ctx) => [
         'In der ^fWeltgebetswoche für die Einheit der Christen vom 18. bis 25. Januar^n'
-            + (ctx.unityWeek?.theme ? ' unter dem ^fThema „' + ctx.unityWeek.theme + '“^n' : '')
-            + (ctx.unityWeek?.ref ? ' (' + ctx.unityWeek.ref + ')' : '')
-            + ' kann an beliebigen Wochentagen, auch am Sonntag, eine ^fVotivmesse um die Einheit der Christen^n gefeiert werden. Formular: Ms für besondere Anliegen Nr.°13°A,°B°oder°C (^<MB°1040^_1047/²1062^_1069), am Sonntag mit Gl, eig°Präf, Farbe:°grün. LL°und°Evv:°^<ML°VIII°110^_130. ^fIn den Fürbitten möge täglich um die Einheit aller Christen gebetet werden.^n',
+        + (ctx.unityWeek?.theme ? ' unter dem ^fThema „' + ctx.unityWeek.theme + '“^n' : '')
+        + (ctx.unityWeek?.ref ? ' (' + ctx.unityWeek.ref + ')' : '')
+        + ' kann an beliebigen Wochentagen, auch am Sonntag, eine ^fVotivmesse um die Einheit der Christen^n gefeiert werden. Formular: Ms für besondere Anliegen Nr.°13°A,°B°oder°C (^<MB°1040^_1047/²1062^_1069), am Sonntag mit Gl, eig°Präf, Farbe:°grün. LL°und°Evv:°^<ML°VIII°110^_130. ^fIn den Fürbitten möge täglich um die Einheit aller Christen gebetet werden.^n',
     ],
     '01-21': ['^fDie hl. Agnes steht im ARK als gebotener Ged.^n Wenn nicht der Ged des hl. Meinrad begangen wird, sind daher im Off und in der Ms die Texte zum Ged der hl. Agnes zu nehmen.'],
     '01-25': ['Zum morgigen Fest passen die ^fLieder ^<GL°275^n (auch nach den Melodien ^<GL°484 oder ^<GL°81 singbar) ^fund ^<GL°873^v,3+4^0v^n (auch nach den Melodien von ^<GL°280 oder ^<GL°872 singbar). Für den Gesang des Hymnus aus dem Stundenbuch als Gemeindelied steht unter www.direktorium.bistum-fulda.de ein Liedblatt zum Download bereit.'],
@@ -82,14 +82,14 @@ export const saintNotes = {
             ctx.dow === 0 ? app + '^hAuch in den Sonntagsmessen können aber ' + hymns : app,
             ctx.dow === 0 ? '' : 'Zum morgigen ^fFest des hl. Rabanus Maurus (^<FD)^n können ' + hymns,
             'Morgen findet zum '
-                + (ctx.year - 2020)
-                + '. Mal der ^f„Internationale Welttag der Geschwisterlichkeit aller Menschen“^n statt, den die Vereinten Nationen (UN) am 21. Dezember 2020 ausgerufen haben. Der Tag wurde in Anlehnung an das Unterzeichnungsdatum des ^fAbu-Dhabi-Dokumentes von Papst Franziskus und dem Großimam von Al-Azhar, Kairo/Ägypten, Ahmad Al-Tayyeb „Über die Brüderlichkeit aller Menschen für ein friedliches Zusammenleben in der Welt“ am 4. Februar 2019^n gewählt, greift die Anliegen und Ziele dieses Dokumentes auf und schreibt sie fort.',
+            + (ctx.year - 2020)
+            + '. Mal der ^f„Internationale Welttag der Geschwisterlichkeit aller Menschen“^n statt, den die Vereinten Nationen (UN) am 21. Dezember 2020 ausgerufen haben. Der Tag wurde in Anlehnung an das Unterzeichnungsdatum des ^fAbu-Dhabi-Dokumentes von Papst Franziskus und dem Großimam von Al-Azhar, Kairo/Ägypten, Ahmad Al-Tayyeb „Über die Brüderlichkeit aller Menschen für ein friedliches Zusammenleben in der Welt“ am 4. Februar 2019^n gewählt, greift die Anliegen und Ziele dieses Dokumentes auf und schreibt sie fort.',
         ];
     },
     '02-08': (f, ctx) => [
         'Morgen ist zum '
-            + (ctx.year - 2014)
-            + '. Mal der von Papst Franziskus im Januar 2015 ausgerufene ^fWeltgebets- und Aktionstag gegen den Menschenhandel (zur Verhinderung von Verbrechen gegen die Menschlichkeit)^n. Gebet, Besinnung und Fürbitte in diesem Anliegen. Vgl. hierzu Botschaft von Papst Franziskus zum Weltfriedenstag 2015 und Gebet zur hl. Josefine Bakhita vom 10.02.2019.',
+        + (ctx.year - 2014)
+        + '. Mal der von Papst Franziskus im Januar 2015 ausgerufene ^fWeltgebets- und Aktionstag gegen den Menschenhandel (zur Verhinderung von Verbrechen gegen die Menschlichkeit)^n. Gebet, Besinnung und Fürbitte in diesem Anliegen. Vgl. hierzu Botschaft von Papst Franziskus zum Weltfriedenstag 2015 und Gebet zur hl. Josefine Bakhita vom 10.02.2019.',
     ],
     '02-11': (f, ctx) => ['Morgen ist der '
         + (ctx.year - 1992)
@@ -109,8 +109,8 @@ export const saintNotes = {
     '05-03': ['Morgen ist der ^fGedenktag des hl. Alexander^n, der um das Jahr 130 in Rom das Martyrium erlitten hat. Er gehört zu den seit alten Zeiten verehrten Heiligen, die im Römischen Messkanon genannt werden, deren Gedenktag heute aber nicht mehr im ARK verzeichnet ist. Durch die ^fWahl des Hg°I^n kann sein Gedächtnis weiter geehrt werden.'],
     '05-24': (f, ctx) => [
         'Morgen wird zum '
-            + (ctx.year - 2007)
-            + '. Mal der von Papst Benedikt XVI. am 20. Juni 2007 in seinem Brief an die Katholiken Chinas bekanntgegebene und auf den ^fGedenktag „Maria, Hilfe der Christen“^n am 24. Mai festgelegte ^fWeltgebetstag für die katholische Kirche in China^n begangen. – Gebet und Fürbitte im Anliegen, „dass die chinesischen Katholiken ihre Gemeinschaft des Glaubens an Jesus, unseren Herrn und in der Treue zum Papst erneuern und dass die Einheit unter ihnen immer tiefer und sichtbarer werde“ (Papst Benedikt XVI., 2007). Informationen, Gebete und Fürbitten unter www.china-zentrum.de, www.kirche-in-not.de. ',
+        + (ctx.year - 2007)
+        + '. Mal der von Papst Benedikt XVI. am 20. Juni 2007 in seinem Brief an die Katholiken Chinas bekanntgegebene und auf den ^fGedenktag „Maria, Hilfe der Christen“^n am 24. Mai festgelegte ^fWeltgebetstag für die katholische Kirche in China^n begangen. – Gebet und Fürbitte im Anliegen, „dass die chinesischen Katholiken ihre Gemeinschaft des Glaubens an Jesus, unseren Herrn und in der Treue zum Papst erneuern und dass die Einheit unter ihnen immer tiefer und sichtbarer werde“ (Papst Benedikt XVI., 2007). Informationen, Gebete und Fürbitten unter www.china-zentrum.de, www.kirche-in-not.de. ',
     ],
     '05-26': ['Morgen ist der ^fGedenktag der hl. Brüder Johannes und Paulus^n, die zwischen 301 und 303 in Rom das Martyrium erlitten haben. Sie gehören zu den seit alten Zeiten verehrten Heiligen, die im Römischen Messkanon genannt werden, deren Gedenktag heute aber nicht mehr im ARK verzeichnet ist. Durch die ^fWahl des Hg°I^n kann ihr Gedächtnis weiter geehrt werden.'],
     '06-05': [
@@ -131,8 +131,8 @@ export const saintNotes = {
     '07-23': ['^fZum morgigen Fest der hl. Birgitta von Schweden^n ist in den älteren Ausgaben der liturgischen Bücher (^<MB und ^<MBkl, ^<ML°V, Schott-Messbuch für die Wochentage II, StB°II und Lektionare zum StB I/6 und II/6) ggf. die Bezeichnung „Patronin Europas“ zu ergänzen und der Rang „Gedenktag“ durch „Fest“ zu ersetzen sowie in den Messbüchern vor dem Tagesgebet „Gloria“ und in den Lektionaren zum StB nach dem Responsorium zur 2.°Lesung „Te°Deum“ einzufügen.'],
     '07-26': (f, ctx) => [
         'Zum Gedenktag der hll. Joachim und Anna vgl. den Hinweis zum „Welttag der Senioren“ vor dem '
-            + ctx.dayMonth(ctx.seniorsDay, '°')
-            + '.',
+        + ctx.dayMonth(ctx.seniorsDay, '°')
+        + '.',
     ],
     '07-29': [
         'In allen Kirchen und Gemeinden der Stadt Fulda wird morgen das Hochfest der hll. Stadtpatrone Simplicius, Faustinus und Beatrix gefeiert. Besondere Fürbitten in den Hochfestmessen der Gemeinden und Kirchen Fuldas für alle, die in Fulda leben, arbeiten und sich aufhalten.',
@@ -141,8 +141,8 @@ export const saintNotes = {
     ],
     '08-06': (f, ctx) => [
         'Das morgige Fest der Verklärung des Herrn wird ^fim Dom zu Fulda als Titularfest im Rang eines Hochfestes^n begangen'
-            + (ctx.dow === 0 ? '' : ': Kl.°Hore:°eig°Ant,°ErgPs – Ms°mit°Gl°und°Cr – 2.°Kp°vom°So')
-            + '.',
+        + (ctx.dow === 0 ? '' : ': Kl.°Hore:°eig°Ant,°ErgPs – Ms°mit°Gl°und°Cr – 2.°Kp°vom°So')
+        + '.',
         'Zum morgigen Fest bzw. Hochfest passen besonders die Lieder ^<GL°363 (auch nach der Melodie von ^<GL°375 singbar) und ^<GL°368^v,5+6^0v (auch nach der Melodie von ^<GL°329 singbar).',
         ctx.dow === 6 ? '^fDie Vorabendmesse zum '
             + ctx.nextWeek
@@ -155,16 +155,16 @@ export const saintNotes = {
     '08-12': ['Der Gedenktag der hl. Johanna Franziska von Chantal ist wegen des neuen Gedenktages Unserer Lieben Frau in Guadalupe vom bisherigen 12.°Dezember auf den 12.°August verlegt worden (vgl.°oben,°Kap.°I.A.1,°Nr.°11, und ^<MBkl°2007, S.°745).'],
     '08-14': (f, ctx) => [
         '^fDer Gedenktag des hl. Maximilian Maria Kolbe^n (im RK und GK am 14. Aug.) wird im Bistum Fulda ^fam 17. August^n gefeiert'
-            + (ctx.dow === 4 ? ', entfällt aber in diesem Jahr' : '')
-            + '.',
+        + (ctx.dow === 4 ? ', entfällt aber in diesem Jahr' : '')
+        + '.',
         'Das Weihefest der Fuldaer Kathedrale wird ^fim Dom zu Fulda als Hochfest der eigenen Kirchweihe^n begangen; alles wie ^o-unten^0o-^o+oben^0o+ angegeben, außer: Kl.°Hore:°Ant°aus dem Com, ErgPs – Ms aus dem Com Kirchweihe A (^<MB°878/²879) mit Gl°und°Cr, in den Hg°I^_III eig°Einschub.',
         'Nutzer der Stundenbuch-App des DLI finden die ^fTexte für das Stundengebet zur morgigen Eigenfeier des Diözesankalenders in der Datei ^<FD-Stundengebet.PDF^n{Dir_PDF}.',
     ],
     '08-17': ['^fZum morgigen Gedenktag des hl. Maximilian Kolbe^n, der früher nichtgebotener Gedenktag war, ist in den älteren Ausgaben der liturgischen Bücher (^<MB und ^<MBkl, ^<ML°VI, Schott-Messbuch für die Wochentage II, StB°III und Lektionare zum StB I/6 und II/6) am 14. August die Bezeichnung „Gedenktag“ zu ergänzen.'],
     '08-22': (f, ctx) => [
         'Morgen findet zum '
-            + (ctx.year - 2018)
-            + '. Mal der ^f„Internationale Gedenktag für Opfer von Gewalt wegen ihrer Religion oder ihres Glaubens“^n statt. Er wurde bei der UN-Vollversammlung am 28. Mai 2019 verabschiedet und auf den 22. August gelegt. ^f(Fürbitt^-)Gebet^n für alle Opfer (und auch Verursacher) religiöser Gewalt, für Religions-, Glaubens- und Gewissensfreiheit weltweit.',
+        + (ctx.year - 2018)
+        + '. Mal der ^f„Internationale Gedenktag für Opfer von Gewalt wegen ihrer Religion oder ihres Glaubens“^n statt. Er wurde bei der UN-Vollversammlung am 28. Mai 2019 verabschiedet und auf den 22. August gelegt. ^f(Fürbitt^-)Gebet^n für alle Opfer (und auch Verursacher) religiöser Gewalt, für Religions-, Glaubens- und Gewissensfreiheit weltweit.',
         ctx.dow === 0 ? '' : 'Am Schluss der Komplet kann morgen passenderweise die ^fMarianische Antiphon „Ave Regina caelorum“^n (^<GL°666^v,2^0v) bzw. ^f„Ave, du Himmelskönigin“^n (vgl.°^<GL°868) gewählt werden.',
     ],
     '09-01': ['Papst Franziskus hat im August 2015 einen künftig jährlich am 1.°September stattfindenden ^f„Weltgebetstag zur Bewahrung der Schöpfung“^n ins Leben gerufen (Mitteilung des Vatikan vom 10.08.2015). Er wird gemeinsam mit den orthodoxen Kirchen begangen, die ihn schon seit 1988 am 1.°September haben.'],
@@ -204,8 +204,8 @@ export const saintNotes = {
         '^fDas Hochfest Allerheiligen ist im Bistum Fulda kirchlich gebotener Feiertag.^n Es besteht ^fApplikations- sowie Sonn- und Feiertagspflicht^n{Dir_Appl}.',
         'Finden zu Allerheiligen und Allerseelen auf den Friedhöfen ^fTotengedächtnisse^n statt, soll in ihnen die österliche Auferstehungshoffnung zum Ausdruck kommen. Für die ^fGräbersegnung^n {Ben_Gräber}.',
         'Auf die ^fGewinnung der vollkommenen Ablässe vom 1. bis 8.°November^n kann nochmals hingewiesen werden (vgl. Hinweis vor dem '
-            + ctx.dayMonth(ctx.sundayOnOrAfter(-7))
-            + ').',
+        + ctx.dayMonth(ctx.sundayOnOrAfter(-7))
+        + ').',
     ],
     '11-02': (f, ctx) => [
         ctx.dow === 0 ? '^fDas Hochfest der Kirchweihe als „Sollemnitas externa“ am allgemeinen Kirchweihsonntag^n (1.°Sonntag im November) kann in diesem Jahr ^fmorgen nicht, aber am kommenden Sonntag, dem 9. November^n, gefeiert werden. Es kann auch am kommenden Sonntag das Gedächtnis und die Feier der eigenen Kirchweihe mit der Feier der Liturgie des Weihefestes der Lateranbasilika auf geeignete Weise mitbedacht und verknüpft werden.' : '',
@@ -246,6 +246,10 @@ export const saintNotes = {
         'Die O-Antiphonen werden in der Messfeier als Ruf vor dem Evangelium gesungen (vgl. GL°222 mit GL°173^v,1^0v oder 173^v,3^0v als Halleluja-Ruf in der passenden Tonart).',
         '^fDie Messfeier ist immer vom Kalendertag (^<MB°27ff/ᴺ25ff)^n, ausgenommen der 4.°Adventssonntag. Es wird vor allem die AdvPräf°V genommen.',
         '^fGedenktage von Heiligen^n, die auf einen Wochentag vom 17. bis 31. Dez. fallen, ^fkönnen kommemoriert werden^n {Dir_Komm}.',
+    ],
+    '12-24': (f, ctx) => [
+        ctx.dow === 6 ? "" :
+            '^fDas Stundenbuch enthält heute eine widersprüchliche Rubrik zur Wahl der Psalmen.^n Gemäß°dem°Vorbild der Liturgia Horarum werden ^fin allen Horen Psalmen und Canticum vom Wochentag^n genommen, in der Lesehore mit den Antiphonen vom Wochentag, in den Laudes mit den eigenen Antiphonen vom 24.°Dezember. In der Liturgia Horarum nicht vorgesehen ist die im Stundenbuch genannte ^fMöglichkeit, in Lesehore und Laudes stattdessen Antiphonen, Psalmen und Canticum vom Samstag der IV.°Woche (Stb°I°756ff.) zu nehmen^n. In den Kleinen Horen werden in jedem Fall die Psalmen vom Wochentag genommen.',
     ],
     '12-25': [
         'Morgen darf jeder Priester dreimal (kon)zelebrieren, jedoch nur zur jeweils entsprechenden Zeit: die erste Messe in der Nacht (Christmette), die zweite am M^<orgen (Hirtenmesse), die dritte am Tag (Festhochamt).',

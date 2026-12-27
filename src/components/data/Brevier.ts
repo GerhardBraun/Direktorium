@@ -579,7 +579,6 @@ export const brevierData = {
         "ErsteV": {
           "hymn_1": 3141.0,
           "hymn_2": 3142.0,
-          "hymn_kl": 0.0,
           "les_text": "a-each-0-erstev",
           "resp1": "Herr, zeig uns dein Erbarmen,",
           "resp2": "gewähre uns dein Heil.",
@@ -864,7 +863,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 3121.0,
-          "hymn_kl": 0.0,
           "resp1": "Über dir, Jerusalem, erstrahlt der°Herr,",
           "resp2": "er geht auf über dir gleich der Sonne.",
           "resp3": "Und seine Herrlichkeit erscheint über°dir.",
@@ -922,7 +920,6 @@ export const brevierData = {
         "Vesper": {
           "hymn_1": 3141.0,
           "hymn_2": 3142.0,
-          "hymn_kl": 0.0,
           "resp1": "Der du auf den Kerubim thronst, erscheine.",
           "resp2": "Erwecke deine Macht und komm.",
           "resp3": "Lass dein Angesicht leuchten, dann ist uns geholfen.",
@@ -1197,8 +1194,7 @@ export const brevierData = {
       "each": {
         "ErsteV": {
           "hymn_1": 3141.0,
-          "hymn_2": 3142.1,
-          "hymn_kl": 0.0
+          "hymn_2": 3142.1
         },
         "Invitatorium": {
           "ant0": "Der Herr ist nahe; kommt,°wir°beten°ihn°an!",
@@ -1208,7 +1204,6 @@ export const brevierData = {
         "Vesper": {
           "hymn_1": 3141.0,
           "hymn_2": 3142.1,
-          "hymn_kl": 0.0,
           "hymn_1_lat": 3144.0,
           "hymn_2_lat": 0.0
         },
@@ -2594,8 +2589,7 @@ export const brevierData = {
         "Lesehore": {
           "hymn_1": 2111.0,
           "hymn_2": 0.0,
-          "hymn_3": 0.0,
-          "hymn_nacht": 0.0
+          "hymn_3": 0.0
         },
         "Laudes": {
           "button": "Kl",
@@ -3209,6 +3203,7 @@ export const brevierData = {
         "Lesehore": {
           "hymn_1": 1026.0,
           "hymn_2": 1027.0,
+          "hymn_nacht": 0.0,
           "hymn_1_lat": 5463.0,
           "hymn_2_lat": 5464.0,
           "hymn_3_lat": 5457.0
@@ -3508,7 +3503,6 @@ export const brevierData = {
         "Lesehore": {
           "hymn_2": 0.0,
           "hymn_3": 0.0,
-          "hymn_nacht": 0.0,
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "7,9–17",
           "les_text": "^hDie große Schar vor Gottes Thron^pIch, Johannes, sah: eine große Schar aus allen Nationen und Stämmen, Völkern und Sprachen; niemand konnte sie zählen. Sie standen in weißen Gewändern vor dem Thron und vor dem Lamm und trugen Palmzweige in den Händen. Sie riefen mit lauter Stimme: Die Rettung kommt von unserem Gott, der auf dem Thron sitzt, und von dem Lamm.^pUnd alle Engel standen rings um den Thron, um die Ältesten und die vier Lebewesen. Sie warfen sich vor dem Thron nieder, beteten Gott an und sprachen: ^pAmen, Lob und Herrlichkeit, ^lWeisheit und Dank, ^lEhre und Macht und Stärke ^lunserem Gott in alle Ewigkeit! Amen. ^pDa fragte mich einer der Ältesten: Wer sind diese, die weiße Gewänder tragen, und woher sind sie gekommen? Ich erwiderte ihm: Mein Herr, das musst du wissen. Und er sagte zu mir: Es°sind die, die aus der großen Bedrängnis kommen; sie haben ihre Gewänder gewaschen und im Blut des Lammes weiß gemacht. Deshalb stehen sie vor dem Thron Gottes und dienen ihm bei Tag und Nacht in seinem Tempel; und der, der auf dem Thron sitzt, wird sein Zelt über ihnen aufschlagen. Sie werden keinen Hunger und keinen Durst mehr leiden und weder Sonnenglut noch irgendeine sengende Hitze wird auf ihnen lasten. Denn das Lamm in der Mitte vor dem Thron wird sie weiden und zu den Quellen führen, aus denen das Wasser des Lebens strömt, und Gott wird alle Tränen von ihren Augen abwischen.",
@@ -3620,7 +3614,6 @@ export const brevierData = {
         "Lesehore": {
           "hymn_2": 0.0,
           "hymn_3": 0.0,
-          "hymn_nacht": 0.0,
           "les_buch": "Aus dem Buch der Weisheit.",
           "les_stelle": "3,1–15",
           "les_text": "^hDie Seelen der Gerechten sind in Gottes Hand^pDie Seelen der Gerechten sind in Gottes Hand und keine Qual kann sie berühren. In den Augen der Toren sind sie gestorben, ihr Heimgang gilt als Unglück, ihr Scheiden von uns als Vernichtung; sie aber sind in Frieden. In den Augen der Menschen wurden sie gestraft; doch ihre Hoffnung ist voll Unsterblichkeit. Ein wenig nur werden sie gezüchtigt; doch sie empfangen große Wohltat. Denn Gott hat sie geprüft und fand sie seiner würdig. Wie Gold im Schmelzofen hat er sie erprobt und sie angenommen als ein vollgültiges Opfer.^pBeim Endgericht werden sie aufleuchten wie Funken, die durch ein Stoppelfeld sprühen. Sie werden Völker richten und über Nationen herrschen und der Herr wird ihr König sein in Ewigkeit. Alle, die auf ihn vertrauen, werden die Wahrheit erkennen und die Treuen werden bei ihm bleiben in Liebe. Denn Gnade und Erbarmen wird seinen Erwählten zuteil.^pDie Frevler aber werden für ihre Pläne bestraft, sie, die den Gerechten missachtet haben und vom Herrn abgefallen sind. Unglücklich sind alle, die Weisheit und Belehrung verachten; leer ist ihre Hoffnung, vergeblich sind ihre Mühen und wertlos ihre Taten. Ihre Frauen sind unverständig und ihre Kinder böse, fluchbeladen ist ihr Geschlecht.^pSelig ist die Kinderlose, die unschuldig blieb und kein Lager der Sünde kannte; sie wird gleich einer Mutter geehrt, wenn die Seelen ihren Lohn empfangen. Selig ist auch der Kinderlose, der sich nicht frevelhaft verging und gegen den Herrn nichts Böses plante; besondere Gnade wird seiner Treue zuteil und ein gar köstlicher Anteil am Tempel des Herrn. Denn ruhmreich ist der Lohn guter Mühe und unvergänglich die Wurzel der Klugheit.",
@@ -4011,7 +4004,6 @@ export const brevierData = {
         "Lesehore": {
           "hymn_2": 0.0,
           "hymn_3": 0.0,
-          "hymn_nacht": 0.0,
           "les_buch": "Aus der Offenbarung des Johannes.",
           "les_stelle": "7,9–17",
           "les_text": "^hDie große Schar vor Gottes Thron^pIch, Johannes, sah: eine große Schar aus allen Nationen und Stämmen, Völkern und Sprachen; niemand konnte sie zählen. Sie standen in weißen Gewändern vor dem Thron und vor dem Lamm und trugen Palmzweige in den Händen. Sie riefen mit lauter Stimme: Die Rettung kommt von unserem Gott, der auf dem Thron sitzt, und von dem Lamm.^pUnd alle Engel standen rings um den Thron, um die Ältesten und die vier Lebewesen. Sie warfen sich vor dem Thron nieder, beteten Gott an und sprachen: ^pAmen, Lob und Herrlichkeit, ^lWeisheit und Dank, ^lEhre und Macht und Stärke ^lunserem Gott in alle Ewigkeit! Amen. ^pDa fragte mich einer der Ältesten: Wer sind diese, die weiße Gewänder tragen, und woher sind sie gekommen? Ich erwiderte ihm: Mein Herr, das musst du wissen. Und er sagte zu mir: Es°sind die, die aus der großen Bedrängnis kommen; sie haben ihre Gewänder gewaschen und im Blut des Lammes weiß gemacht. Deshalb stehen sie vor dem Thron Gottes und dienen ihm bei Tag und Nacht in seinem Tempel; und der, der auf dem Thron sitzt, wird sein Zelt über ihnen aufschlagen. Sie werden keinen Hunger und keinen Durst mehr leiden und weder Sonnenglut noch irgendeine sengende Hitze wird auf ihnen lasten. Denn das Lamm in der Mitte vor dem Thron wird sie weiden und zu den Quellen führen, aus denen das Wasser des Lebens strömt, und Gott wird alle Tränen von ihren Augen abwischen.",
@@ -4107,7 +4099,6 @@ export const brevierData = {
         "Lesehore": {
           "hymn_2": 0.0,
           "hymn_3": 0.0,
-          "hymn_nacht": 0.0,
           "les_buch": "Aus dem Buch Jesus Sirach.",
           "les_stelle": "51,1–12",
           "les_text": "^hDanklied^pIch will dich preisen, mein Herr und König, ich will dich loben, Gott meines Heils. Ich will deinen Namen verkünden, du Hort meines Lebens, denn du hast mich vom Tod errettet. Du hast meinen Leib vor dem Grab bewahrt, meinen Fuß dem Griff der Unterwelt entrissen. Du hast mich befreit von der Geißel böser Zungen, von den Lippen treuloser Lügner. Gegen meine Widersacher standest du mir zur Seite, in deiner großen Huld hast du mir geholfen aus der Schlinge derer, die auf meinen Fall lauern, aus der Hand jener, die mir nach dem Leben trachten.^pAus vielen Nöten hast du mich erlöst, aus der Bedrängnis der Flammen, die mich umringten, aus Gluten, die nicht (wirklich) geschürt, aus dem Schoß der Flut, nicht (wirklich) von Wasser, (sondern) von schändlichen Lippen und Erfindern von Lüge, von den Pfeilen der falschen Zunge.^pSchon war ich dem Tod nahe und mein Leben den Tiefen der Unterwelt. Ich wandte mich nach allen Seiten und fand keinen Helfer, ich spähte nach einem Beistand, doch keiner war da. Da dachte ich an das Erbarmen des Herrn, an die Taten seiner Huld, die seit Ewigkeit bestehen. Er°hilft allen, die auf ihn vertrauen, und erlöst sie aus jeder Gefahr. So erhob ich von der Erde meine Stimme, ich schrie von den Toren der Unterwelt her. Ich rief:^pHerr, mein Vater bist du,^lmein Gott, mein rettender Held.^lVerlass mich nicht am Tag der Not,^lam Tag der Vernichtung und Verwüstung!^l Deinen Namen will ich allzeit loben,^lan dich denken im Gebet.^pDa hörte der Herr meine Stimme^lund achtete auf mein Flehen.^l Er°erlöste mich von allem Unheil^lund rettete mich am Tag der Not.^lDarum danke ich dem Herrn^lund will seinen Namen loben und verherrlichen.",
@@ -7610,14 +7601,14 @@ export const brevierData = {
           "versikel1": "Vor den Augen der Völker.^HALLxq",
           "les_buch": "Aus dem Brief an die Epheser.",
           "les_stelle": "5,21–6,4",
-          "les_text": "^hChristliches Leben in Familie und Gesellschaft^pEiner ordne sich dem andern unter in der gemeinsamen Ehrfurcht vor Christus!^pIhr Frauen, ordnet euch euren Männern unter wie dem Herrn (Christus); denn der Mann ist das Haupt der Frau, wie auch Christus das Haupt der Kirche ist; er hat sie gerettet, denn sie ist sein Leib. Wie aber die Kirche sich Christus unterordnet, sollen sich die Frauen in allem den Männern unterordnen.^pIhr Männer, liebt eure Frauen, wie Christus die Kirche geliebt und sich für sie hingegeben hat, um sie im Wasser und durch das Wort rein und heilig zu machen. So will er die Kirche herrlich vor sich erscheinen lassen, ohne Flecken, Falten oder andere Fehler; heilig soll sie sein und makellos. Darum sind die Männer verpflichtet, ihre Frauen zu lieben wie ihren eigenen Leib. Wer seine Frau liebt, liebt sich selbst. Keiner hat je seinen eigenen Leib gehasst, sondern er nährt und pflegt ihn, wie auch Christus die Kirche. Denn wir sind Glieder seines Leibes. Darum wird der Mann Vater und Mutter verlassen und sich an seine Frau binden, und die zwei werden EIN Fleisch sein. Dies ist ein tiefes Geheimnis; ich beziehe es auf Christus und die Kirche. Was euch angeht, so liebe jeder von euch seine Frau wie sich selbst, die Frau aber ehre den Mann.^pIhr Kinder, gehorcht euren Eltern, wie es vor dem Herrn recht ist! Ehre deinen Vater und deine Mutter: das ist ein Hauptgebot, und ihm folgt die Verheißung: damit es dir gut geht und du lange lebst auf der Erde. Ihr Väter, reizt eure Kinder nicht zum Zorn, sondern erzieht sie in der Zucht und Weisung des Herrn!",
+          "les_text": "^hChristliches Leben in Familie und Gesellschaft^pEiner ordne sich dem andern unter in der gemeinsamen Ehrfurcht vor Christus!^pIhr Frauen, ordnet euch euren Männern unter wie dem Herrn (Christus); denn der Mann ist das Haupt der Frau, wie auch Christus das Haupt der Kirche ist; er hat sie gerettet, denn sie ist sein Leib. Wie aber die Kirche sich Christus unterordnet, sollen sich die Frauen in allem den Männern unterordnen.^pIhr Männer, liebt eure Frauen, wie Christus die Kirche geliebt und sich für sie hingegeben hat, um sie im Wasser und durch das Wort rein und heilig zu machen. So will er die Kirche herrlich vor sich erscheinen lassen, ohne Flecken, Falten oder andere Fehler; heilig soll sie sein und makellos. Darum sind die Männer verpflichtet, ihre Frauen zu lieben wie ihren eigenen Leib. Wer seine Frau liebt, liebt sich selbst.^pKeiner hat je seinen eigenen Leib gehasst, sondern er nährt und pflegt ihn, wie auch Christus die Kirche. Denn wir sind Glieder seines Leibes. Darum wird der Mann Vater und Mutter verlassen und sich an seine Frau binden, und die zwei werden EIN Fleisch sein. Dies ist ein tiefes Geheimnis; ich beziehe es auf Christus und die Kirche.^pWas euch angeht, so liebe jeder von euch seine Frau wie sich selbst, die Frau aber ehre den Mann.^pIhr Kinder, gehorcht euren Eltern, wie es vor dem Herrn recht ist! Ehre deinen Vater und deine Mutter: das ist ein Hauptgebot, und ihm folgt die Verheißung: damit es dir gut geht und du lange lebst auf der Erde.^pIhr Väter, reizt eure Kinder nicht zum Zorn, sondern erzieht sie in der Zucht und Weisung des Herrn!",
           "les_text_neu": "",
-          "resp1": "Ihr Kinder, gehorcht euren Eltern, wie es vor dem Herrn recht ist;",
-          "resp2": "ehre deinen Vater und deine Mutter!",
+          "resp1": "Ihr Kinder, gehorcht euren Eltern, wie es vor dem Herrn recht ist.",
+          "resp2": "Ehre deinen Vater und deine Mutter!",
           "resp3": "Jesus kehrte mit Maria und Josef nach Nazaret zurück und war ihnen gehorsam.",
           "patr_autor": "Paul VI. (†°1978)",
           "patr_werk": "Aus seiner Ansprache in Nazaret.",
-          "patr_text": "^hDas Beispiel von Nazaret^pDas Haus von Nazaret ist eine Schule, in der man beginnt, Christi Leben zu verstehen. Es ist die Schule des Evangeliums.^pHier nämlich lernen wir vor allem sehen, hören, betrachten und verstehen, welch große und geheime Kraft in dieser schlichten, demütigen und köstlichen Offenbarung des Sohnes Gottes steckt. Nach und nach lernen wir vielleicht auch, ihm nachzufolgen.^pHier lernen wir mit Leichtigkeit die Weise und den Weg der Christuserkenntnis. Hier wird uns besonders klar, wie sehr man auf die ganze Umwelt achten muss, in der sein Wohnen unter uns eingebettet ist: Zeit, Ort, Gebräuche, Sprache, heilige Riten und endlich alles, wodurch Jesus sich der Welt offenbarte. All das kommt hier zu Wort; hier erhält es für uns sein Gewicht. Hier in dieser Schule sieht man, wie notwendig eine geistliche Ordnung ist, wenn man der Lehre des Evangeliums folgen und Jünger Christi sein möchte.^pWie gerne wäre ich wieder jung und vertraute mich dieser demütigen und doch so erhabenen Schule von Nazaret an. Was für eine Freude wäre es, nach dem Beispiel Marias mit neuem Eifer wahre Lebensweisheit und Einsicht in die göttliche Wahrheit zu erwerben!^pAber ich bin nur als Pilger hier und muss auf meinen Wunsch verzichten, hier in diesem Haus den niemals abgeschlossenen Unterricht in der Erkenntnis des Evangeliums fortzusetzen. Doch möchte ich nicht weggehen, ohne schnell und gleichsam verstohlen von dem Lehrstuhl Nazaret aus einige mahnende Winke zu geben.^pDie Schule von Nazaret lehrt zuerst das Schweigen. Möge in uns eine große Wertschätzung des Schweigens lebendig werden. Denn in dem lauten und allzu aufgeregten Leben von heute, in dem wir von so vielen lauten Stimmen, von Lärm und Geschrei bedrängt werden, ist das Schweigen eine bewundernswerte und notwendige Geisteshaltung.^pDas Schweigen von Nazaret lehre uns, den Geist auf gute Gedanken zu lenken, auf das innere Leben zu achten und bereitwillig auf die geheimen Ratschlüsse und die Anweisungen der wahren Lehrer zu hören; es lehre uns, wie notwendig und wertvoll die innere Vorbereitung ist, das Studium, die Betrachtung, die Ordnung des persönlichen geistlichen Lebens und das Gebet, das Gott allein im Verborgenen sieht {1#vgl.°Mt 6,4}.^pHier lernen wir, wie wichtig das häusliche Leben ist. Nazaret gemahne uns an das, was eine Familie ist, an ihre Gemeinschaft in der Liebe, an ihre strahlende Schönheit, ihre Heiligkeit und Unverletzlichkeit, an ihre durch nichts zu ersetzende Bedeutung. Nazaret zeige uns, wie kostbar die Unterweisung in der Familie ist, eine Unterweisung, die durch nichts ersetzt werden kann. Nazaret lehre uns, welche Aufgabe die Familie ihrer Natur nach in der Ordnung der Gesellschaft hat.^pSchließlich lernen wir hier die zuchtvolle Ordnung der Arbeit.^pO Lehrstuhl von Nazaret, Haus des Handwerkersohns! Hier möchte ich das strenge, aber erlösende Gesetz menschlicher Arbeit erkennen und feiern. Ich möchte die Würde der Arbeit hier so herausstellen, dass alle ihrer inne werden. Unter diesem Dach erinnere ich daran, dass die Arbeit nicht Selbstzweck ist, dass sie vielmehr Freiheit und Wert nicht nur aus ihrer sogenannten wirtschaftlichen Bedeutung bezieht, sondern auch aus den Wirklichkeiten, durch die sie auf ihr erhabenes Ziel ausgerichtet wird. Schließlich möchte ich hier den Arbeitern der ganzen Welt Glück wünschen und ihnen das große Vorbild zeigen, den göttlichen Bruder, den Wortführer all der gerechten Anliegen, die sie betreffen, Christus, unseren Herrn.",
+          "patr_text": "^hDas Beispiel von Nazaret^pDas Haus von Nazaret ist eine Schule, in der man beginnt, Christi Leben zu verstehen. Es ist die Schule des Evangeliums.^pHier nämlich lernen wir vor allem sehen, hören, betrachten und verstehen, welch große und geheime Kraft in dieser schlichten, demütigen und köstlichen Offenbarung des Sohnes Gottes steckt. Nach und nach lernen wir vielleicht auch, ihm nachzufolgen.^pHier lernen wir mit Leichtigkeit die Weise und den Weg der Christuserkenntnis. Hier wird uns besonders klar, wie sehr man auf die ganze Umwelt achten muss, in der sein Wohnen unter uns eingebettet ist: Zeit, Ort, Gebräuche, Sprache, heilige Riten und endlich alles, wodurch Jesus sich der Welt offenbarte. All das kommt hier zu Wort; hier erhält es für uns sein Gewicht. Hier in dieser Schule sieht man, wie notwendig eine geistliche Ordnung ist, wenn man der Lehre des Evangeliums folgen und Jünger Christi sein möchte.^pWie gerne wäre ich wieder jung und vertraute mich dieser demütigen und doch so erhabenen Schule von Nazaret an. Was für eine Freude wäre es, nach dem Beispiel Marias mit neuem Eifer wahre Lebensweisheit und Einsicht in die göttliche Wahrheit zu erwerben!^pAber ich bin nur als Pilger hier und muss auf meinen Wunsch verzichten, hier in diesem Haus den niemals abgeschlossenen Unterricht in der Erkenntnis des Evangeliums fortzusetzen. Doch möchte ich nicht weggehen, ohne schnell und gleichsam verstohlen von dem Lehrstuhl Nazaret aus einige mahnende Winke zu geben.^pDie Schule von Nazaret lehrt zuerst das Schweigen. Möge in uns eine große Wertschätzung des Schweigens lebendig werden. Denn in dem lauten und allzu aufgeregten Leben von heute, in dem wir von so vielen lauten Stimmen, von Lärm und Geschrei bedrängt werden, ist das Schweigen eine bewundernswerte und notwendige Geisteshaltung.^pDas Schweigen von Nazaret lehre uns, den Geist auf gute Gedanken zu lenken, auf das innere Leben zu achten und bereitwillig auf die geheimen Ratschlüsse und die Anweisungen der wahren Lehrer zu hören; es lehre uns, wie notwendig und wertvoll die innere Vorbereitung ist, das Studium, die Betrachtung, die Ordnung des persönlichen geistlichen Lebens und das Gebet, das Gott allein im Verborgenen sieht {1#vgl.°Mt 6,4}.^pHier lernen wir, wie wichtig das häusliche Leben ist. Nazaret gemahne uns an das, was eine Familie ist, an ihre Gemeinschaft in der Liebe, an ihre strahlende Schönheit, ihre Heiligkeit und Unverletzlichkeit, an ihre durch nichts zu ersetzende Bedeutung. Nazaret zeige uns, wie kostbar die Unterweisung in der Familie ist, eine Unterweisung, die durch nichts ersetzt werden kann. Nazaret lehre uns, welche Aufgabe die Familie ihrer Natur nach in der Ordnung der Gesellschaft hat.^pSchließlich lernen wir hier die zuchtvolle Ordnung der Arbeit. O Lehrstuhl von Nazaret, Haus des Handwerkersohns! Hier möchte ich das strenge, aber erlösende Gesetz menschlicher Arbeit erkennen und feiern.^pIch möchte die Würde der Arbeit hier so herausstellen, dass alle ihrer inne werden.^lUnter diesem Dach erinnere ich daran, dass die Arbeit nicht Selbstzweck ist, dass sie vielmehr Freiheit und Wert nicht nur aus ihrer sogenannten wirtschaftlichen Bedeutung bezieht, sondern auch aus den Wirklichkeiten, durch die sie auf ihr erhabenes Ziel ausgerichtet wird.^lSchließlich möchte ich hier den Arbeitern der ganzen Welt Glück wünschen und ihnen das große Vorbild zeigen, den göttlichen Bruder, den Wortführer all der gerechten Anliegen, die sie betreffen, Christus, unseren Herrn.",
           "patr_resp1": "Freut euch, lasst euch erneuern und ermahnen, seid eines Sinnes und lebt in Frieden.",
           "patr_resp2": "Singt und jubelt aus vollem Herzen zum Lob des Herrn.",
           "patr_resp3": "Tut eure Arbeit gern, als sei sie für den Herrn, nicht für die Menschen.",
@@ -7895,7 +7886,6 @@ export const brevierData = {
           "hymn_1": 0.0,
           "hymn_2": 0.0,
           "hymn_3": 0.0,
-          "hymn_kl": 0.0,
           "psalm1": 0.0,
           "psalm2": 0.0,
           "psalm3": 0.0,
@@ -8146,7 +8136,6 @@ export const brevierData = {
           "hymn_2_lat": 0.0
         },
         "Laudes": {
-          "hymn_kl": 0.0,
           "ant1": "Auferstanden ist Christus; er erleuchtet sein Volk, das er mit seinem Blut erlöst hat.^HALLo",
           "ant2": "Unser Erlöser ist aus dem Grab erstanden; singt unserem Herrn und Gott den Lobgesang.^HALLo",
           "ant3": "Halleluja. Auferstanden ist der Herr, wie er euch gesagt hat.^HALLo",
@@ -8216,7 +8205,6 @@ export const brevierData = {
           "resp1_lat": "Exsultémus et lætémur in ea.^ALLo"
         },
         "Vesper": {
-          "hymn_kl": 0.0,
           "psalm1": 110.0,
           "psalm2": 114.0,
           "psalm3": 157.0,
@@ -8293,7 +8281,6 @@ export const brevierData = {
           "les_text": "Mk 16,1-20"
         },
         "Laudes": {
-          "hymn_kl": 0.0,
           "ant1": "Auferstanden ist Christus; er erleuchtet sein Volk, das er mit seinem Blut erlöst hat.^HALLo",
           "ant2": "Unser Erlöser ist aus dem Grab erstanden; singt unserem Herrn und Gott den Lobgesang.^HALLo",
           "ant3": "Halleluja. Auferstanden ist der Herr, wie er euch gesagt hat.^HALLo",
@@ -8364,7 +8351,6 @@ export const brevierData = {
           "resp1_lat": "Exsultémus et lætémur in ea.^ALLo"
         },
         "Vesper": {
-          "hymn_kl": 0.0,
           "psalm1": 110.0,
           "psalm2": 114.0,
           "psalm3": 157.0,
@@ -9477,7 +9463,6 @@ export const brevierData = {
           "hymn_1": 3428.0,
           "hymn_2": 0.0,
           "hymn_3": 0.0,
-          "hymn_kl": 0.0,
           "ant1": "Wie gut und freundlich ist dein Geist in uns, o°Herr.^HALLo",
           "ant2": "Ihr Quellen und alles, was sich regt im Wasser, singt Gott ein Loblied.^HALLo",
           "ant3": "In vielen Sprachen verkünden die Apostel Gottes große Taten.^HALLo",
@@ -9568,7 +9553,6 @@ export const brevierData = {
           "hymn_1": 3444.0,
           "hymn_2": 3448.0,
           "hymn_3": 3449.0,
-          "hymn_kl": 0.0,
           "psalm1": 110.0,
           "psalm2": 114.0,
           "psalm3": 157.0,
@@ -10022,7 +10006,6 @@ export const brevierData = {
         "ErsteV": {
           "hymn_1": 3441.0,
           "hymn_2": 3442.0,
-          "hymn_kl": 0.0,
           "resp1": "Der Herr ist den Jüngern erschienen.",
           "resp2": "Halleluja, halleluja.",
           "resp3": "Sie sahen ihn und freuten sich.",
@@ -10047,7 +10030,6 @@ export const brevierData = {
         "Laudes": {
           "hymn_1": 3421.0,
           "hymn_2": 3422.0,
-          "hymn_kl": 0.0,
           "resp1": "Der Herr ist aus dem Grab erstanden.",
           "resp2": "Halleluja, halleluja.",
           "resp3": "Der für uns am Kreuz gehangen.",
@@ -10108,7 +10090,6 @@ export const brevierData = {
         "Vesper": {
           "hymn_1": 3441.0,
           "hymn_2": 3442.0,
-          "hymn_kl": 0.0,
           "resp1": "Der Herr ist den Jüngern erschienen.",
           "resp2": "Halleluja, halleluja.",
           "resp3": "Sie sahen ihn und freuten sich.",
@@ -10284,7 +10265,6 @@ export const brevierData = {
           "hymn_1": 3424.0,
           "hymn_2": 0.0,
           "hymn_3": 0.0,
-          "hymn_kl": 0.0,
           "hymn_1_lat": 3424.1,
           "hymn_2_lat": 0.0
         },
@@ -10292,7 +10272,6 @@ export const brevierData = {
           "hymn_1": 3444.0,
           "hymn_2": 0.0,
           "hymn_3": 0.0,
-          "hymn_kl": 0.0,
           "resp1": "Der Beistand, den der Vater senden wird, er wird euch alles lehren.",
           "resp2": "Halleluja, halleluja.",
           "resp3": "An alles, was ich euch sagte, wird er euch erinnern.",
@@ -11459,7 +11438,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2211.0,
-          "hymn_kl": 1110.0,
           "psalm1": 42.0,
           "psalm2": 171.0,
           "psalm3": 19.1,
@@ -11599,7 +11577,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2212.0,
-          "hymn_kl": 2111.0,
           "psalm1": 43.0,
           "psalm2": 172.0,
           "psalm3": 65.0,
@@ -11737,7 +11714,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2213.0,
-          "hymn_kl": 2112.0,
           "psalm1": 77.0,
           "psalm2": 173.0,
           "psalm3": 97.0,
@@ -11875,7 +11851,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2214.0,
-          "hymn_kl": 3112.0,
           "psalm1": 80.0,
           "psalm2": 174.0,
           "psalm3": 81.0,
@@ -12015,7 +11990,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2215.0,
-          "hymn_kl": 2113.0,
           "psalm1": 51.0,
           "psalm2": 175.0,
           "psalm3": 147.2,
@@ -12154,7 +12128,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2216.0,
-          "hymn_kl": 1027.0,
           "psalm1": 92.0,
           "psalm2": 176.0,
           "psalm3": 8.0,
@@ -12240,7 +12213,6 @@ export const brevierData = {
       "0": {
         "ErsteV": {
           "hymn_1": 2406.0,
-          "hymn_kl": 2903.0,
           "psalm1": 113.0,
           "psalm2": 116.2,
           "psalm3": 156.0,
@@ -12292,7 +12264,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2210.0,
-          "hymn_kl": 1307.0,
           "psalm1": 93.0,
           "psalm2": 160.0,
           "psalm3": 148.0,
@@ -12374,7 +12345,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 2410.0,
-          "hymn_kl": 1151.0,
           "psalm1": 110.0,
           "psalm2": 111.0,
           "psalm3": 157.0,
@@ -12428,7 +12398,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2211.0,
-          "hymn_kl": 1310.0,
           "psalm1": 84.0,
           "psalm2": 181.0,
           "psalm3": 96.0,
@@ -12512,7 +12481,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 2411.0,
-          "hymn_kl": 1304.0,
           "psalm1": 123.0,
           "psalm2": 124.0,
           "psalm3": 151.0,
@@ -12569,7 +12537,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2212.0,
-          "hymn_kl": 3902.0,
           "psalm1": 85.0,
           "psalm2": 182.0,
           "psalm3": 67.0,
@@ -12651,7 +12618,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 2412.0,
-          "hymn_kl": 2501.0,
           "psalm1": 125.0,
           "psalm2": 131.0,
           "psalm3": 152.0,
@@ -12708,7 +12674,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2213.0,
-          "hymn_kl": 3444.0,
           "psalm1": 86.0,
           "psalm2": 183.0,
           "psalm3": 98.0,
@@ -12789,7 +12754,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 2413.0,
-          "hymn_kl": 1302.0,
           "psalm1": 126.0,
           "psalm2": 127.0,
           "psalm3": 153.0,
@@ -12846,7 +12810,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2214.0,
-          "hymn_kl": 1311.0,
           "psalm1": 87.0,
           "psalm2": 184.0,
           "psalm3": 99.0,
@@ -12929,7 +12892,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 2414.0,
-          "hymn_kl": 1301.0,
           "psalm1": 132.1,
           "psalm2": 132.2,
           "psalm3": 154.0,
@@ -12989,7 +12951,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2215.0,
-          "hymn_kl": 1312.0,
           "psalm1": 51.0,
           "psalm2": 185.0,
           "psalm3": 100.0,
@@ -13072,7 +13033,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 2415.0,
-          "hymn_kl": 3991.0,
           "psalm1": 135.1,
           "psalm2": 135.2,
           "psalm3": 155.0,
@@ -13129,7 +13089,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2216.0,
-          "hymn_kl": 1043.0,
           "psalm1": 119.145,
           "psalm2": 186.0,
           "psalm3": 117.0,
@@ -13216,7 +13175,6 @@ export const brevierData = {
       "0": {
         "ErsteV": {
           "hymn_1": 2416.0,
-          "hymn_kl": 3994.0,
           "psalm1": 122.0,
           "psalm2": 130.0,
           "psalm3": 156.0,
@@ -13268,7 +13226,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2220.0,
-          "hymn_kl": 2110.0,
           "psalm1": 118.0,
           "psalm2": 170.0,
           "psalm3": 150.0,
@@ -13347,7 +13304,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 2420.0,
-          "hymn_kl": 1304.0,
           "psalm1": 110.0,
           "psalm2": 112.0,
           "psalm3": 157.0,
@@ -13401,7 +13357,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2211.0,
-          "hymn_kl": 1303.0,
           "psalm1": 90.0,
           "psalm2": 191.0,
           "psalm3": 135.1,
@@ -13483,7 +13438,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 2421.0,
-          "hymn_kl": 2502.0,
           "psalm1": 136.1,
           "psalm2": 136.5,
           "psalm3": 151.0,
@@ -13540,7 +13494,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2212.0,
-          "hymn_kl": 3904.0,
           "psalm1": 101.0,
           "psalm2": 192.0,
           "psalm3": 144.3,
@@ -13623,7 +13576,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 2422.0,
-          "hymn_kl": 1306.0,
           "psalm1": 137.0,
           "psalm2": 138.0,
           "psalm3": 152.0,
@@ -13680,7 +13632,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2213.0,
-          "hymn_kl": 2114.0,
           "psalm1": 108.0,
           "psalm2": 193.0,
           "psalm3": 146.0,
@@ -13763,7 +13714,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 2423.0,
-          "hymn_kl": 1305.0,
           "psalm1": 139.1,
           "psalm2": 139.2,
           "psalm3": 153.0,
@@ -13820,7 +13770,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2214.0,
-          "hymn_kl": 3942.0,
           "psalm1": 143.0,
           "psalm2": 194.0,
           "psalm3": 147.1,
@@ -13904,7 +13853,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 2424.0,
-          "hymn_kl": 1306.0,
           "psalm1": 144.1,
           "psalm2": 144.2,
           "psalm3": 154.0,
@@ -13961,7 +13909,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2215.0,
-          "hymn_kl": 3954.0,
           "psalm1": 51.0,
           "psalm2": 195.0,
           "psalm3": 147.2,
@@ -14045,7 +13992,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 2425.0,
-          "hymn_kl": 3952.0,
           "psalm1": 145.4,
           "psalm2": 145.3,
           "psalm3": 155.0,
@@ -14101,7 +14047,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 2216.0,
-          "hymn_kl": 1026.0,
           "psalm1": 92.0,
           "psalm2": 196.0,
           "psalm3": 8.0,
@@ -14202,6 +14147,31 @@ export const brevierData = {
       }
     },
     "2": {
+      "1": {
+        "Laudes": {
+          "hymn_kl": 1110.0
+        }
+      },
+      "2": {
+        "Laudes": {
+          "hymn_kl": 2111.0
+        }
+      },
+      "3": {
+        "Laudes": {
+          "hymn_kl": 2112.0
+        }
+      },
+      "4": {
+        "Laudes": {
+          "hymn_kl": 3112.0
+        }
+      },
+      "5": {
+        "Laudes": {
+          "hymn_kl": 2113.0
+        }
+      },
       "6": {
         "Lesehore": {
           "psalm1": 136.1,
@@ -14213,10 +14183,114 @@ export const brevierData = {
           "ant1_lat": "Dóminus facit mirabília magna solus, in ætérnum misericórdia eius.",
           "ant2_lat": "Edúxit Israel de médio Ægýpti, in manu poténti et brácchio exténto.",
           "ant3_lat": "Confitémini Deo cæli; ipse redémit nos ab inimícis nostris."
+        },
+        "Laudes": {
+          "hymn_kl": 1027.0
+        }
+      }
+    },
+    "3": {
+      "0": {
+        "ErsteV": {
+          "hymn_kl": 2903.0
+        },
+        "Laudes": {
+          "hymn_kl": 1307.0
+        },
+        "Vesper": {
+          "hymn_kl": 1151.0
+        }
+      },
+      "1": {
+        "Laudes": {
+          "hymn_kl": 1310.0
+        },
+        "Vesper": {
+          "hymn_kl": 1304.0
+        }
+      },
+      "2": {
+        "Laudes": {
+          "hymn_kl": 3902.0
+        },
+        "Vesper": {
+          "hymn_kl": 2501.0
+        }
+      },
+      "3": {
+        "Laudes": {
+          "hymn_kl": 3444.0
+        },
+        "Vesper": {
+          "hymn_kl": 1302.0
+        }
+      },
+      "4": {
+        "Laudes": {
+          "hymn_kl": 1311.0
+        },
+        "Vesper": {
+          "hymn_kl": 1301.0
+        }
+      },
+      "5": {
+        "Laudes": {
+          "hymn_kl": 1312.0
+        },
+        "Vesper": {
+          "hymn_kl": 3991.0
+        }
+      },
+      "6": {
+        "Laudes": {
+          "hymn_kl": 1043.0
         }
       }
     },
     "4": {
+      "0": {
+        "ErsteV": {
+          "hymn_kl": 3994.0
+        },
+        "Laudes": {
+          "hymn_kl": 2110.0
+        },
+        "Vesper": {
+          "hymn_kl": 1304.0
+        }
+      },
+      "1": {
+        "Laudes": {
+          "hymn_kl": 1303.0
+        },
+        "Vesper": {
+          "hymn_kl": 2502.0
+        }
+      },
+      "2": {
+        "Laudes": {
+          "hymn_kl": 3904.0
+        },
+        "Vesper": {
+          "hymn_kl": 1306.0
+        }
+      },
+      "3": {
+        "Laudes": {
+          "hymn_kl": 2114.0
+        },
+        "Vesper": {
+          "hymn_kl": 1305.0
+        }
+      },
+      "4": {
+        "Laudes": {
+          "hymn_kl": 3942.0
+        },
+        "Vesper": {
+          "hymn_kl": 1306.0
+        }
+      },
       "5": {
         "Lesehore": {
           "psalm1": 55.3,
@@ -14228,6 +14302,12 @@ export const brevierData = {
           "ant1_lat": "Deus meus, ne despéxeris deprecatiónem meam, a tribulatióne peccatóris.",
           "ant2_lat": "Liberábit nos Dóminus de manu inimíci et insidiatóris.",
           "ant3_lat": "Iacta super Dóminum curam tuam, et ipse te enútriet."
+        },
+        "Laudes": {
+          "hymn_kl": 3954.0
+        },
+        "Vesper": {
+          "hymn_kl": 3952.0
         }
       },
       "6": {
@@ -14241,6 +14321,9 @@ export const brevierData = {
           "ant1_lat": "Dóminus advocávit cælum et terram, ut discérnat pópulum suum.",
           "ant2_lat": "Invoca me in die tribulatiónis, et éruam te.",
           "ant3_lat": "Sacrifícium laudis honorificábit me."
+        },
+        "Laudes": {
+          "hymn_kl": 1026.0
         }
       }
     }
@@ -16736,7 +16819,6 @@ export const brevierData = {
         "Vesper": {
           "hymn_1": 3343.0,
           "hymn_2": 0.0,
-          "hymn_kl": 0.0,
           "resp1": "Wir beten dich an, Herr Jesus Christus,",
           "resp2": "wir preisen dein heiliges Leiden.",
           "resp3": "Durch deinen Tod am Kreuz hast du die Welt erlöst.",
@@ -16759,7 +16841,6 @@ export const brevierData = {
         "ErsteV": {
           "hymn_1": 3341.0,
           "hymn_2": 3342.0,
-          "hymn_kl": 0.0,
           "les_buch": "›2°Kor",
           "les_stelle": "6,1–4a",
           "les_text": "Wir ermahnen euch, dass ihr die Gnade Gottes nicht vergebens empfangt. Denn es heißt: „Zur Zeit der Gnade erhöre ich dich, am Tag der Rettung helfe ich dir“. Jetzt ist sie da, die Zeit der Gnade; jetzt ist er da, der Tag der Rettung. Niemand geben wir auch nur den geringsten Anstoß, damit unser Dienst nicht getadelt werden kann. In allem erweisen wir uns als Gottes Diener.",
@@ -17185,7 +17266,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 3321.0,
-          "hymn_kl": 0.0,
           "resp1": "Er°rettet mich aus der Schlinge des Jägers,",
           "resp2": "er befreit mich aus allem Verderben.",
           "resp3": "Der Herr ist meine Zuflucht, zum Schutze hab’ ich mir erwählt den Höchsten.",
@@ -17257,7 +17337,6 @@ export const brevierData = {
         "Vesper": {
           "hymn_1": 3341.0,
           "hymn_2": 3342.0,
-          "hymn_kl": 0.0,
           "resp1": "Sei mir gnädig und heile mich,",
           "resp2": "ich habe vor dir gesündigt.",
           "resp3": "Verschließe mir nicht dein Erbarmen; Herr, eile mir zu Hilfe.",
@@ -17403,7 +17482,6 @@ export const brevierData = {
       "each": {
         "ErsteV": {
           "hymn_1": 3241.0,
-          "hymn_kl": 0.0,
           "resp1": "Das Wort ist Fleisch geworden und hat unter uns gewohnt.",
           "resp2": "Halleluja, halleluja.",
           "resp3": "Aus seiner Fülle haben wir empfangen, Gnade über Gnade.",
@@ -17430,7 +17508,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 3221.0,
-          "hymn_kl": 0.0,
           "resp1": "Der Herr hat kundgemacht sein Heil.",
           "resp2": "Halleluja, halleluja.",
           "resp3": "Vor den Augen der Völker hat er sein Walten enthüllt.",
@@ -17489,7 +17566,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 3241.0,
-          "hymn_kl": 0.0,
           "resp1": "Das Wort ist Fleisch geworden und hat unter uns gewohnt.",
           "resp2": "Halleluja, halleluja.",
           "resp3": "Aus seiner Fülle haben wir empfangen, Gnade über Gnade.",
@@ -17505,7 +17581,6 @@ export const brevierData = {
       "each": {
         "ErsteV": {
           "hymn_1": 3244.0,
-          "hymn_kl": 0.0,
           "resp1": "In ihm sind gesegnet alle Völker der Erde.",
           "resp2": "Halleluja, halleluja.",
           "resp3": "Alle Stämme sollen ihn preisen.",
@@ -17527,7 +17602,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 3224.0,
-          "hymn_kl": 0.0,
           "resp1": "Alle Könige müssen ihm huldigen, alle Völker ihm dienen.",
           "resp2": "Halleluja, halleluja.",
           "resp3": "Sein Name wird ewig bestehen, seine Herrlichkeit erfüllt die Erde.",
@@ -17589,7 +17663,6 @@ export const brevierData = {
         },
         "Vesper": {
           "hymn_1": 3244.0,
-          "hymn_kl": 0.0,
           "resp1": "In ihm sind gesegnet alle Völker der Erde.",
           "resp2": "Halleluja, halleluja.",
           "resp3": "Alle Stämme sollen ihn preisen.",
@@ -17617,7 +17690,6 @@ export const brevierData = {
           "hymn_1": 3241.0,
           "hymn_2": 0.0,
           "hymn_3": 0.0,
-          "hymn_kl": 0.0,
           "psalm1": 110.0,
           "psalm2": 130.0,
           "psalm3": 153.0,
@@ -17759,7 +17831,6 @@ export const brevierData = {
         },
         "Laudes": {
           "hymn_1": 3229.0,
-          "hymn_kl": 0.0,
           "ant1": "Johannes tauft den Heiland: der Soldat seinen König, der Knecht seinen Herrn. Die Wasser des Jordan erbeben, die Taube gibt Zeugnis, und die Stimme des Vaters erschallt aus dem Himmel: Dieser ist mein Sohn.",
           "ant2": "Schöpft Wasser aus den Quellen des Heils: Im Wasser hat Christus die Schöpfung geheiligt, da seine Herrlichkeit dem Erdkreis erschien.",
           "ant3": "Durch Geist und Feuer tilgst du die Sünde der Welt; dich rühmen wir als unsern Gott und Heiland.",
@@ -17989,7 +18060,6 @@ export const brevierData = {
           "hymn_1": 2904.0,
           "hymn_2": 0.0,
           "hymn_3": 0.0,
-          "hymn_kl": 0.0,
           "psalm1": 110.0,
           "psalm2": 47.0,
           "psalm3": 154.0,
