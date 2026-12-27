@@ -53,6 +53,7 @@
           },
           "Lesehore": {
             "hymn_1": 1038.0,
+            "hymn_nacht": 0.0,
             "psalm1": 24.0,
             "psalm2": 87.0,
             "psalm3": 99.0,
@@ -158,6 +159,7 @@
           },
           "Vesper": {
             "hymn_1": 8101.4,
+            "hymn_kl": 0.0,
             "ant0": "",
             "ant1": "O wunderbarer Tausch! Der den Menschen erschuf, nimmt menschliches Leben an und wird aus der Jungfrau geboren. Von keinem Mann gezeugt, kommt er in die Welt und schenkt uns sein göttliches Leben.",
             "ant2": "O unsagbar tiefes Geheimnis! In der Geburt aus der Jungfrau erfüllte sich die Schrift: Wie der Tau auf Gideons Vlies kamst du herab und hast die Menschen errettet. Dich loben wir, du, unser Gott.",
@@ -417,6 +419,7 @@
           },
           "Vesper": {
             "hymn_1": 8125.0,
+            "hymn_kl": 0.0,
             "ant1": "Mit Freuden rühme ich mich meiner Schwachheit, dass Christi Kraft in mir wohne.",
             "ant2": "Ich habe gepflanzt, Apollos hat begossen, Gott aber gab das Wachstum.",
             "ant3": "Für mich ist Christus das Leben, und Sterben ist mir Gewinn. Im Kreuze unseres Herrn Jesus Christus muss ich mich rühmen.",
@@ -452,6 +455,7 @@
           "ErsteV": {
             "button": "1. Vesper zu Erscheinung des Herrn",
             "hymn_1": 3244.0,
+            "hymn_kl": 0.0,
             "psalm1": 135.1,
             "psalm2": 135.2,
             "psalm3": 159.0,
@@ -490,6 +494,7 @@
           },
           "Lesehore": {
             "hymn_1": 3214.0,
+            "hymn_nacht": 0.0,
             "psalm1": 72.0,
             "psalm2": 96.0,
             "psalm3": 97.0,
@@ -526,6 +531,7 @@
           "Laudes": {
             "button": "Erscheinung des Herrn",
             "hymn_1": 3224.0,
+            "hymn_kl": 0.0,
             "ant1": "Mit großer Freude schauten die Weisen den Stern. Sie traten in das Haus und taten ihre Schätze auf: Gold, Weihrauch und Myrrhe.^HALLxq",
             "ant2": "Preist den Herrn, ihr Meere und Ströme; ihr Quellen, singt ihm ein Loblied.^HALLxq",
             "ant3": "Dein Licht ist gekommen, Jerusalem, und die Herrlichkeit des Herrn geht strahlend auf über dir. Die Völker ziehen hin zu deinem Licht.^HALLxq",
@@ -584,6 +590,7 @@
           },
           "Vesper": {
             "hymn_1": 3244.0,
+            "hymn_kl": 0.0,
             "psalm1": 110.0,
             "psalm2": 112.0,
             "psalm3": 159.0,
@@ -623,6 +630,7 @@
           "ErsteV": {
             "button": "1. Vesper zu Taufe des Herrn",
             "hymn_1": 3229.0,
+            "hymn_kl": 0.0,
             "psalm1": 135.1,
             "psalm2": 135.2,
             "psalm3": 159.0,
@@ -792,6 +800,7 @@
           },
           "Vesper": {
             "hymn_1": 3229.0,
+            "hymn_kl": 0.0,
             "psalm1": 110.0,
             "psalm2": 112.0,
             "psalm3": 159.0,
@@ -1382,6 +1391,7 @@
           "ErsteV": {
             "button": "1. Vesper zu Darstellung des Herrn",
             "hymn_1": 8202.2,
+            "hymn_kl": 0.0,
             "psalm1": 113.0,
             "psalm2": 147.2,
             "psalm3": 156.0,
@@ -1529,6 +1539,7 @@
           },
           "Vesper": {
             "hymn_1": 8202.2,
+            "hymn_kl": 0.0,
             "psalm1": 110.0,
             "psalm2": 130.0,
             "psalm3": 153.0,
@@ -1647,6 +1658,7 @@
           "Laudes": {
             "button": "Kathedra Petri",
             "hymn_1": 8222.0,
+            "hymn_kl": 0.0,
             "ant1": "Der Herr sprach zu Simon: Fürchte dich nicht! Von jetzt an wirst du Menschen fangen.",
             "ant2": "Petrus bekannte und sagte: Du bist der Messias, der Sohn des lebendigen Gottes. Jesus sprach zu ihm: Selig bist du, Simon Petrus.",
             "ant3": "Der Herr sprach zu Petrus: Die Schlüssel des Himmelreiches will ich dir geben.",
@@ -1689,6 +1701,7 @@
           },
           "Vesper": {
             "hymn_1": 8222.0,
+            "hymn_kl": 0.0,
             "ant1": "Petrus, liebst du mich? – Herr, du weißt, dass ich dich liebe. – Weide meine Schafe.",
             "ant2": "Petrus wurde im Gefängnis bewacht. Die Gemeinde aber betete für ihn zu Gott ohne Unterlass.",
             "ant3": "Du bist Petrus, und auf diesen Felsen will ich meine Kirche bauen. Und die Mächte der Unterwelt werden sie nicht überwältigen.",
@@ -2576,6 +2589,7 @@
             "hymn_1": 8325.0,
             "hymn_2": 0.0,
             "hymn_3": 0.0,
+            "hymn_kl": 0.0,
             "ant1": "Der Engel Gabriel wurde zu Maria, der Jungfrau, gesandt, die mit Josef verlobt war.^HALLo",
             "ant2": "Du bist gebenedeit unter den Frauen, und gebenedeit ist die Frucht deines Leibes.^HALLo",
             "ant3": "Die Jungfrau empfing durch das Wort; Jungfrau blieb sie und hat als Jungfrau den Heiland geboren.^HALLo",
@@ -4120,6 +4134,7 @@
             "hymn_1": 2904.0,
             "hymn_2": 0.0,
             "hymn_3": 0.0,
+            "hymn_kl": 0.0,
             "psalm1": 113.0,
             "psalm2": 117.0,
             "psalm3": 154.0,
@@ -4164,6 +4179,7 @@
             "hymn_1": 3414.0,
             "hymn_2": 0.0,
             "hymn_3": 0.0,
+            "hymn_nacht": 0.0,
             "psalm1": 68.1,
             "psalm2": 68.2,
             "psalm3": 68.3,
@@ -4188,6 +4204,7 @@
             "hymn_1": 3424.0,
             "hymn_2": 0.0,
             "hymn_3": 0.0,
+            "hymn_kl": 0.0,
             "ant1": "Ihr Männer von Galiläa, was schaut ihr auf zum Himmel? Wie dieser Jesus vor euren Augen zum Himmel emporstieg, so kommt er wieder.^HALLo",
             "ant2": "Preist den König der Könige. Singt das Lob unseres Gottes.^HALLo",
             "ant3": "Vor ihren Augen wurde Jesus erhoben. Eine Wolke nahm ihn auf und entzog ihn ihren Blicken.^HALLo",
@@ -5712,6 +5729,7 @@
           "ErsteV": {
             "button": "1. Vesper zum Hochfest",
             "hymn_1": 8624.0,
+            "hymn_kl": 0.0,
             "ant1": "Elisabeth gebar dem Zacharias einen Sohn: Johannes, den Täufer, den großen Mann, den Wegbereiter des Herrn.",
             "ant2": "Der Schoß der Kinderlosen wird fruchtbar, die Greisin gebiert einen Sohn: Johannes, den Wegbereiter des Herrn.",
             "ant3": "Unter allen vom Weibe Geborenen trat kein Größerer auf als Johannes der Täufer.",
@@ -5752,6 +5770,7 @@
           },
           "Lesehore": {
             "hymn_1": 8624.5,
+            "hymn_nacht": 0.0,
             "ant1": "Schon im Mutterleib hat mich der Herr berufen; er hat mich beim Namen genannt, noch ehe ich geboren war.",
             "ant2": "Er°machte meinen Mund zu einem scharfen Schwert; er barg mich im Schatten seiner Hand.",
             "ant3": "Johannes legte Zeugnis ab und rief: Der nach mir kommt, ist mir voraus; denn er war eher als ich.",
@@ -5788,6 +5807,7 @@
           "Laudes": {
             "button": "Geburt des hl. Johannes des Täufers",
             "hymn_1": 8624.5,
+            "hymn_kl": 0.0,
             "ant1": "Johannes soll sein Name sein; viele werden sich freuen über seine Geburt.",
             "ant2": "Er°wird dem Herrn vorausgehen mit dem Geist und der Kraft des Elija und wird das Volk bereitmachen für den Herrn.",
             "ant3": "Prophet des Höchsten wird er heißen, denn er wird dem Herrn vorausgehen und ihm den Weg bereiten.",
@@ -5859,6 +5879,7 @@
           },
           "Vesper": {
             "hymn_1": 8624.0,
+            "hymn_kl": 0.0,
             "ant1": "Ein Mann trat auf, von Gott gesandt, sein Name war Johannes.",
             "ant2": "Er°kam als Zeuge, um Zeugnis zu geben für die Wahrheit.",
             "ant3": "Johannes war wie eine helle Fackel, die brennt und leuchtet.",
@@ -5904,6 +5925,7 @@
             "button": "1. Vesper zu Peter und Paul",
             "farbe": "r",
             "hymn_1": 8629.4,
+            "hymn_kl": 0.0,
             "ant1": "Petrus bekannte und sagte: Du bist der Messias, der Sohn des lebendigen Gottes. Jesus sprach zu ihm: Selig bist du, Simon Petrus.",
             "ant2": "Du bist Petrus, und auf diesen Felsen will ich meine Kirche bauen. Und die Mächte der Unterwelt werden sie nicht überwältigen.",
             "ant3": "Heiliger Apostel Paulus, auserwähltes Werkzeug des Herrn, Verkünder der Wahrheit in der ganzen Welt!",
@@ -5940,6 +5962,7 @@
           "Lesehore": {
             "comm_1": "Apostel",
             "hymn_1": 8629.5,
+            "hymn_nacht": 0.0,
             "ant1": "Weil du mich liebst, Simon Petrus, weide meine Schafe.",
             "ant2": "Für mich ist Christus das Leben, und Sterben ist mir Gewinn. Im Kreuze unseres Herrn Jesus Christus muss ich mich rühmen.",
             "ant3": "Herr, wenn du es bist, so befiehl, dass ich zu dir komme auf dem Wasser.",
@@ -5978,6 +6001,7 @@
             "farbe": "r",
             "hymn_1": 8629.5,
             "hymn_2": 8629.4,
+            "hymn_kl": 0.0,
             "ant1": "Ich weiß, wem ich glaube, und ich bin sicher: er, mein gerechter Richter, hat die Macht, das mir anvertraute Gut zu bewahren bis zu seinem Tag.",
             "ant2": "Durch die Gnade Gottes bin ich, was ich bin. Sein gnädiges Handeln an mir blieb nicht ohne Wirkung.",
             "ant3": "Ich habe den guten Kampf gekämpft, den Lauf vollendet, den Glauben bewahrt.",
@@ -6048,6 +6072,7 @@
           "Vesper": {
             "comm_1": "Apostel",
             "hymn_1": 8629.4,
+            "hymn_kl": 0.0,
             "ant1": "Simon, ich habe für dich gebetet, dass dein Glaube nicht wanke. Du aber stärke deine Brüder.",
             "ant2": "Mit Freuden rühme ich mich meiner Schwachheit, dass Christi Kraft in mir wohne.",
             "ant3": "Du bist der Hirt der Herde, der Erste der Apostel, dir wurden die Schlüssel des Himmelreiches übergeben.",
@@ -6884,6 +6909,7 @@
           },
           "Lesehore": {
             "hymn_1": 8711.101,
+            "hymn_nacht": 0.0,
             "patr_autor": "Benedikt von Nursia († 547)",
             "patr_werk": "Aus seiner Regel – Prolog.",
             "patr_text": "^hSie sollen Christus nichts vorziehen^pSooft du etwas Gutes zu tun beginnst, bitte zuerst inständig darum, dass Gott es vollende. Dann braucht er, der uns jetzt gnädig unter seine Söhne aufgenommen hat, nicht dereinst über unser böses Tun betrübt zu sein.^pDenn immer müssen wir ihm mit den Gaben, die er in uns legt, so gehorchen, dass er nie als erzürnter Vater uns, seine Söhne, enterbt oder als strenger Herr, zornig über unsere Sünden, uns wie nichtsnutzige Knechte der ewigen Strafe überantwortet, weil wir ihm zur Herrlichkeit nicht folgen wollten.^pStehen wir also endlich einmal auf; die Schrift weckt uns und sagt: Die Stunde ist gekommen, sich vom Schlaf zu erheben {1#vgl.°Röm 13,11}. Öffnen wir unsere Augen dem göttlichen Licht, und hören wir mit aufmerksamem Ohr, was die Stimme Gottes uns jeden Tag mahnend zuruft: „Wenn ihr heute seine Stimme hört, verhärtet euer Herz nicht!“ {2#Ps 95,7-8 Vg} Ferner: „Wer Ohren hat zum Hören, der höre, was der Geist den Gemeinden sagt.“ {3#Mk 4,11; Offb 2,7} Und was sagt er? „Kommt, meine Söhne, hört mir zu! Ich will euch in der Furcht des Herrn unterweisen.“ {4#Ps°34,12} „Lauft, solange ihr noch das Licht des Lebens habt, damit euch nicht die Finsternis des Todes überfällt.“ {5#vgl.°Joh 12,35}^pDas ruft der Herr der Volksmenge zu, in der er seinen Arbeiter sucht; er ruft noch einmal: „Wer ist der Mensch, der das Leben liebt und gute Tage zu sehen wünscht?“ {6#Ps 34,13}^pWenn du das hörst und antwortest: ‚Ich‘, dann sagt Gott zu dir: Willst du das wahre und ewige Leben haben, so „bewahre deine Zunge vor dem Bösen und deine Lippen vor falscher Rede! Meide das Böse und tu das Gute, suche Frieden und jage ihm nach!“ {7#Ps 34,14-15} Wenn ihr das tut, dann richte ich meine Augen auf euch und höre eure Gebete, und noch ehe ihr mich anruft, sage ich zu euch: „Hier bin ich.“ {8#Jes 58,9}^pWas könnte uns, liebe Brüder, willkommener sein als diese Stimme des Herrn, der uns einlädt? Seht doch, in seiner Güte zeigt uns der Herr den Weg zum Leben.^pUmgürten wir uns also mit dem Glauben {9#vgl.°Eph 6,14-15} und der Übung der guten Werke, und gehen wir unter der Führung des Evangeliums seine Wege, damit wir ihn schauen dürfen, der uns in sein Reich gerufen hat {10#vgl.°1 Thess 2,12}. Wenn wir im Zelt seines Reiches wohnen wollen, müssen wir mit guten Taten vorwärtseilen; sonst werden wir nie dorthin gelangen.^pWie es einen bösen und bitteren Eifer gibt, der von Gott trennt und zur Hölle führt, so gibt es auch einen guten Eifer, der von der Sünde trennt und zu Gott und zum ewigen Leben führt.^pDas ist der Eifer, den die Mönche in glühender Liebe betätigen sollen: „Sie sollen einander in gegenseitiger Achtung übertreffen.“ {11#Röm 12,10} Sie sollen ihre leiblichen und charakterlichen Schwächen mit größter Geduld ertragen. Sie sollen sich im gegenseitigen Gehorsam zu überbieten suchen. Keiner soll den eigenen Vorteil suchen, sondern mehr den des anderen. Sie sollen selbstlos die brüderliche Liebe erweisen.^pGott sollen sie in Liebe fürchten. Ihrem Abt seien sie in aufrichtiger und demütiger Liebe zugetan. Christus sollen sie gar nichts vorziehen, der uns alle zusammen zum ewigen Leben führen möge.",
@@ -6897,6 +6923,7 @@
             "nominativ": "Der heilige Benedikt",
             "genitiv": "des heiligen Benedikt",
             "hymn_1": 8711.101,
+            "hymn_kl": 0.0,
             "antev": "Benedikt, wahrhaft ein Gesegneter des Herrn, ein Mann von verehrungswürdigem Leben!",
             "modeev": "VIII",
             "genitiv_lat": "sancti Benedícti",
@@ -6905,6 +6932,7 @@
           },
           "Vesper": {
             "hymn_1": 8711.0,
+            "hymn_kl": 0.0,
             "antev": "Er°hat Segen empfangen vom Herrn und Heil von Gott, seinem Helfer; denn er gehörte zu jenen, die Gottes Antlitz suchen.",
             "modeev": "VII",
             "hymn_1_lat": 8711.4,
@@ -7840,6 +7868,7 @@
           "ErsteV": {
             "button": "1. Vesper zu Verklärung des Herrn",
             "hymn_1": 8806.4,
+            "hymn_kl": 0.0,
             "psalm1": 113.0,
             "psalm2": 117.0,
             "psalm3": 157.0,
@@ -7876,6 +7905,7 @@
           },
           "Lesehore": {
             "hymn_1": 8806.1,
+            "hymn_nacht": 0.0,
             "psalm1": 84.0,
             "psalm2": 97.0,
             "psalm3": 99.0,
@@ -7915,6 +7945,7 @@
           "Laudes": {
             "button": "Verklärung des Herrn",
             "hymn_1": 8806.2,
+            "hymn_kl": 0.0,
             "ant1": "Heute wurde der Herr auf dem Berge verklärt: Sein Antlitz strahlte wie die Sonne, und seine Kleider wurden weiß wie der Schnee.",
             "ant2": "Heute hat die Stimme des Vaters den Sohn bezeugt. Und Mose und Elija erschienen mit dem Herrn in strahlendem Licht und sprachen über das Ende, dem er entgegenging.",
             "ant3": "Mose, der Verkünder des Gesetzes, und Elija, der Prophet, sprachen mit dem Herrn, von göttlichem Licht umstrahlt, auf dem Berg der Verklärung.",
@@ -7987,6 +8018,7 @@
           },
           "Vesper": {
             "hymn_1": 8806.4,
+            "hymn_kl": 0.0,
             "psalm1": 110.0,
             "psalm2": 121.0,
             "psalm3": 159.0,
@@ -8093,6 +8125,7 @@
             "button": "1. Vesper zu Mariae Himmelfahrt",
             "farbe": "m",
             "hymn_1": 8815.0,
+            "hymn_kl": 0.0,
             "ant1": "Christus ist aufgestiegen über die Himmel und hat seiner reinen Mutter eine Wohnung bereitet im ewigen Leben.^HALLxq",
             "ant2": "Des Paradieses Pforte war seit Eva verschlossen. Durch Maria, die Jungfrau, ist sie wieder aufgetan.^HALLxq",
             "ant3": "Über alle Himmel wurde die Jungfrau Maria erhoben. Kommt, lasst uns Christus preisen, den König, dessen Reich in Ewigkeit währt.",
@@ -8134,6 +8167,7 @@
           "Lesehore": {
             "hymn_1": 8815.5,
             "hymn_2": 1038.5,
+            "hymn_nacht": 0.0,
             "ant1": "Erhebe dich, königliche Jungfrau, steige im Glanz deiner Schönheit empor zum Palast des ewigen Königs.",
             "ant2": "Gott hat sie erwählt und sie vor allen erkoren, in seinem Zelt ließ er sie wohnen.",
             "ant3": "Herrliches sagt man von dir, Jungfrau Maria.",
@@ -8167,6 +8201,7 @@
             "button": "Aufnahme Mariens in den Himmel",
             "farbe": "m",
             "hymn_1": 1038.0,
+            "hymn_kl": 0.0,
             "ant1": "Selig bist du, Jungfrau Maria; durch dich ist Christus gekommen, das Heil der Welt. Nun freust du dich vor ihm in deiner Herrlichkeit.",
             "ant2": "Über die Chöre der Engel wurde die Jungfrau Maria erhoben. Freut euch, ihr Gläubigen, und preist den Herrn.",
             "ant3": "Der Herr hat deinen Namen groß gemacht: Dein Lob wird nicht mehr verstummen im Munde der Menschen.",
@@ -8237,6 +8272,7 @@
           },
           "Vesper": {
             "hymn_1": 8815.0,
+            "hymn_kl": 0.0,
             "ant1": "Aufgenommen in den Himmel ist die Jungfrau Maria. Die Engel freuen sich und preisen den Herrn.",
             "ant2": "Die Jungfrau Maria ist aufgenommen in die Herrlichkeit des Himmels, wo der König der Könige im Licht der Sterne thront.",
             "ant3": "Gesegnet bist du, Tochter, vom Herrn, dem erhabenen Gott; die Frucht des Lebens wurde uns durch dich zuteil.",
@@ -8329,6 +8365,7 @@
           },
           "Lesehore": {
             "hymn_1": 1110.0,
+            "hymn_nacht": 0.0,
             "patr_autor": "Beda Venerabilis {† 735}",
             "patr_werk": "Aus einer Homilie zum Gedenktag der Enthauptung Johannes’°des°Täufers.",
             "patr_text": "^hJohannes ist der Vorläufer Christi in°Geburt°und°Tod^pDer Vorläufer des Herrn in Geburt, Predigt und Tod bewies eine Kraft des Kampfes, würdig der Zuschauer im Himmel, wie die Heilige Schrift sagt: Wenn er auch vor den Menschen Qualen erdulden musste, so ist doch seine Hoffnung voll Unsterblichkeit {1#vgl. Weish 3,4}.^pMit Recht feiern wir wieder den Gedächtnistag, den er uns selbst durch sein Leiden zum Fest gemacht und den er mit dem rosenroten Leuchten seines Blutes geschmückt hat. Mit Recht verehren wir sein Andenken in geistlicher Freude; denn er hat das Zeugnis für Jesus Christus mit dem Siegel des Martyriums abgeschlossen.^pKein Zweifel: Der heilige Johannes hat Gefängnis und Ketten ertragen zum Zeugnis für Jesus Christus, unsern Erlöser. Ihm ging er voran und hat für ihn das Leben hingegeben. Von Johannes verlangte der Verfolger nicht, Christus zu verleugnen, sondern die Wahrheit zu verschweigen; dennoch ist er für Christus gestorben. Christus hat selbst gesagt: „Ich bin die Wahrheit“{2#Joh 14,6}, und so vergoss Johannes sein Blut für Christus, weil er es für die Wahrheit tat.^pDurch Geburt, Predigt und Taufe legte er Zeugnis ab für Christus, der nach ihm geboren wurde, der nach ihm predigte und von ihm getauft wurde. Auch auf das Leiden Christi wies er hin; denn er hat vor ihm gelitten.^pSolche Größe besaß der Mann, der nach dem Leiden einer langen Gefangenschaft sein irdisches Leben im Vergießen seines Blutes beendete. Er, der die Freiheit eines überirdischen Friedens verkündigt, wird von den Gottlosen in Ketten gelegt. Er°wird in das Dunkel des Kerkers eingeschlossen, er, der gekommen ist, um Zeugnis abzulegen vom Licht{3#vgl. Joh 1,8}, und den Christus – das Licht selbst – eine brennende und leuchtende Lampe genannt hat {4#vgl. Joh 5,35}.^pIn seinem eigenen Blut wird er getauft, der den Erlöser der Welt taufen durfte, der über ihm die Stimme des Vaters hörte und sah, wie die Gnade des Heiligen Geistes auf ihn herabkam{5#vgl. Joh 1,32}.^pDoch für solche Menschen wie Johannes war es nicht schwer, nein, es war leicht und der Sehnsucht wert, so für die Wahrheit zeitliche Qualen zu erdulden; denn Johannes wusste, dass sie mit ewigem Glück vergolten werden. Menschen wie Johannes begehren, durch das Bekenntnis zum Namen Christi mit dem Tod, der ohnehin unvermeidlich ist, die Palme des ewigen Lebens zu empfangen.^pTreffend sagt der Apostel: „Euch wurde die Gnade zuteil, nicht nur an Christus zu glauben, sondern auch seinetwegen zu leiden“{6#Phil 1,29}. Dass die Auserwählten für Christus leiden, nennt er deshalb ein Geschenk Christi, wie er auch sagt: „Ich bin überzeugt, dass die Leiden der gegenwärtigen Zeit nichts bedeuten im Vergleich zu der Herrlichkeit, die an uns offenbar werden soll“{7#Röm 8,18}.",
@@ -8341,6 +8378,7 @@
             "button": "Enthauptung des hl. Johannes des Täufers",
             "farbe": "rLuV",
             "hymn_1": 1118.0,
+            "hymn_kl": 0.0,
             "ant1": "Der Herr streckte seine Hand aus und berührte meinen Mund; zum Propheten für die Völker hat er mich bestimmt.",
             "ant2": "Herodes fürchtete sich vor Johannes, da er wusste, dass er ein gerechter und heiliger Mann war. Darum ließ er ihn bewachen.",
             "ant3": "Sooft Herodes den Johannes hörte, war er ratlos und bestürzt. Doch hörte er ihn gerne.",
@@ -8374,6 +8412,7 @@
           },
           "Vesper": {
             "hymn_1": 1123.0,
+            "hymn_kl": 0.0,
             "ant1": "Fürchte dich nicht vor ihnen, denn ich bin mit dir, spricht der Herr.",
             "ant2": "Herodes gab einem Soldaten den Befehl, in den Kerker zu gehen und Johannes zu enthaupten.",
             "ant3": "Die Jünger des Johannes kamen, holten seinen Leichnam und legten ihn in ein Grab.",
@@ -9583,6 +9622,7 @@
           },
           "Lesehore": {
             "hymn_1": 8915.1,
+            "hymn_nacht": 0.0,
             "patr_autor": "Bernhard von Clairvaux († 1153)",
             "patr_werk": "Aus einer Predigt zum Festgeheimnis von Mariä°Himmelfahrt.",
             "patr_text": "^hBei dem Kreuz stand die Mutter^pDas Martyrium der Jungfrau wird uns in der Weissagung des Simeon und in der Geschichte des Leidens Christi ans Herz gelegt. Der Greis sagt von dem Kind Jesus: „Dieser ist als Zeichen aufgerichtet, dem widersprochen wird.“ Zu Maria aber sagte er: „Dir selbst wird ein Schwert durch die Seele dringen.“{1#Lk 2,34-35}^pDeine Seele, heilige Mutter, durchdrang wahrhaft ein Schwert. Nur durch deine Seele hindurch durchbohrte es auch den Leib deines Sohnes. Nachdem Jesus, dein Jesus – der Jesus aller, aber im besonderen dein Jesus –, den Geist ausgehaucht hatte, schonte die grausame Lanze den Toten nicht. Doch sie konnte ihm nicht mehr schaden und öffnete nur seine Seite; seiner Seele konnte sie nichts mehr anhaben. Aber ^wdeine^0w Seele durchdrang sie. Seine Seele war nicht mehr da, aber deine Seele konnte von dort nicht losgerissen werden.^pDie Kraft des Schmerzes durchdrang deine Seele. Wir könnten dich daher mit Recht als Königin der Märtyrer preisen, da in deinem Herzen die Wirkung des Mit^-Leidens stärker war als die des leiblichen Leidens.^pWar dir das Wort „Frau, siehe dein Sohn“ {2#Joh 19,26} nicht schärfer als ein Schwert, ging es dir nicht wirklich durch dein Herz, durchdringend bis zur Scheidung von Seele und Geist{3#vgl. Hebr 4,12}? Welch ein Tausch! Du erhältst Johannes statt Jesu, den Knecht statt des Herrn, den Jünger statt des Meisters, den Sohn des Zebedäus statt des Sohnes Gottes, einen reinen Menschen statt des wahren Gottes. Wie sollte es dein empfindsames Herz nicht durchbohren, wenn schon die bloße Erinnerung daran unser Herz zerreißt, so steinern und eisern es ist!^pWundert euch nicht, Brüder, dass wir sagen, Maria sei in ihrer Seele Märtyrin gewesen. Wundern kann sich darüber nur, wer vergisst, dass Paulus die Gefühllosigkeit zu den schlimmsten Sünden der Heiden rechnet {4#vgl. Röm 1,31}. Gefühllosigkeit aber war vom Herzen Marias weit entfernt und sollte auch ihren Dienern fremd sein.^pDoch vielleicht wendet jemand ein: „Wusste sie denn nicht im Voraus, dass er sterben würde?“ Ohne Zweifel! „Hoffte sie nicht, dass er sogleich wieder auferstehen werde?“ Aber gewiss! „Und trotzdem schmerzte es sie, dass er gekreuzigt wurde?“ Ja, es schmerzte sie heftig!^pWer bist du, Bruder, und woher hast du deine Weisheit? Warum wunderst du dich mehr über das Mit^-Leiden Marias als über das Leiden ihres Sohnes? Da er dem Leibe nach sterben konnte, wie hätte da ihr Herz vermocht, nicht mit ihm zu sterben? Jenes bewirkte die Liebe, die größte, die es gibt. Aber auch dieses tat die Liebe, die zweitgrößte nach jener.",
@@ -9595,6 +9635,7 @@
             "button": "Mariae Schmerzen",
             "farbe": "mLuV",
             "hymn_1": 8915.0,
+            "hymn_kl": 0.0,
             "ant1": "Gott, du mein Gott, dich suche ich; Herr, meine Seele hängt an dir.",
             "ant2": "Freut euch, dass ihr Anteil habt an den Leiden Christi.",
             "ant3": "Gott wollte alles mit sich versöhnen durch das Blut Jesu Christi.",
@@ -9622,6 +9663,7 @@
           },
           "Vesper": {
             "hymn_1": 8915.0,
+            "hymn_kl": 0.0,
             "ant1": "Christus ist unser Friede. Er°hat uns durch sein Kreuz mit Gott versöhnt.",
             "ant2": "Lasst uns hintreten zur Stadt des lebendigen Gottes, zu Jesus, dem Mittler eines neuen Bundes.",
             "ant3": "Durch Christi Blut haben wir die Erlösung, die Vergebung der Sünden.",
@@ -9714,6 +9756,7 @@
           },
           "Lesehore": {
             "hymn_1": 8929.2,
+            "hymn_nacht": 0.0,
             "psalm1": 97.0,
             "psalm2": 103.4,
             "psalm3": 103.5,
@@ -9752,6 +9795,7 @@
           "Laudes": {
             "button": "Hll. Erzengel Michael, Gabriel und Rafael",
             "hymn_1": 8929.4,
+            "hymn_kl": 0.0,
             "ant1": "Lasst uns rühmen den Herrn, den die Engel lobpreisen, dem Kerubim und Serafim in Ewigkeit singen: Heilig, heilig, heilig.",
             "ant2": "Preist den Herrn, ihr Engel des Herrn, preist ihn in Ewigkeit.",
             "ant3": "Dich loben alle Engel in der Höhe und rufen wie aus einem Munde: Dir gebührt Lobgesang, heiliger Gott.",
@@ -9834,6 +9878,7 @@
           },
           "Vesper": {
             "hymn_1": 8929.4,
+            "hymn_kl": 0.0,
             "psalm1": 8.0,
             "psalm2": 138.0,
             "psalm3": 153.0,
@@ -10687,6 +10732,7 @@
         "oblig": {
           "Laudes": {
             "hymn_1": 1038.0,
+            "hymn_kl": 0.0,
             "ant1": "Von Maria wurde Jesus geboren, der Christus genannt wird.",
             "ant2": "Mit dir, o°Mutter, preisen wir den Herrn; sterbend hat er uns dir als Kinder anvertraut.",
             "ant3": "Maria wurde erhoben über die Chöre der Engel; auf ihrem Haupt leuchtet ein Kranz von zwölf Sternen.",
@@ -10717,6 +10763,7 @@
           "Vesper": {
             "hymn_1": 1019.0,
             "hymn_2": 1043.0,
+            "hymn_kl": 0.0,
             "ant1": "Der Engel des Herrn brachte Maria die Botschaft, und sie empfing vom Heiligen Geist.",
             "ant2": "Bei dem Kreuze Jesu stand Maria, seine Mutter.",
             "ant3": "Jungfrau und Mutter, freue dich! Christus ist aus dem Grabe erstanden.^HALLxq",
@@ -11598,6 +11645,7 @@
           "Lesehore": {
             "hymn_1": 2514.0,
             "hymn_2": 1425.0,
+            "hymn_nacht": 0.0,
             "psalm1": 40.1,
             "psalm2": 40.2,
             "psalm3": 42.0,
@@ -11702,6 +11750,7 @@
           "ErsteV": {
             "button": "1. Vesper zu Allerheiligen",
             "hymn_1": 9101.4,
+            "hymn_kl": 0.0,
             "psalm1": 113.0,
             "psalm2": 147.2,
             "psalm3": 157.0,
@@ -11743,6 +11792,7 @@
           },
           "Lesehore": {
             "hymn_1": 9101.0,
+            "hymn_nacht": 0.0,
             "psalm1": 8.0,
             "psalm2": 15.0,
             "psalm3": 16.0,
@@ -11776,6 +11826,7 @@
           "Laudes": {
             "button": "Allerheiligen",
             "hymn_1": 9101.4,
+            "hymn_kl": 0.0,
             "ant1": "In der Herrlichkeit des Himmels wohnen die Heiligen und finden Ruhe im Reich der Ewigkeit.^HALLxq",
             "ant2": "Preist den Herrn, ihr Heiligen des Herrn, preist ihn in Ewigkeit.",
             "ant3": "Ruhm verleiht der Herr all seinen Heiligen, Israels Söhnen, dem Volk, das ihm nahen darf.",
@@ -11856,6 +11907,7 @@
           },
           "Vesper": {
             "hymn_1": 9101.4,
+            "hymn_kl": 0.0,
             "psalm1": 110.0,
             "psalm2": 116.2,
             "psalm3": 152.0,
@@ -11943,6 +11995,7 @@
           },
           "Lesehore": {
             "hymn_1": 1215.0,
+            "hymn_nacht": 0.0,
             "patr_autor": "Sulpicius Severus († um 420)",
             "patr_werk": "Aus einem Brief über den Tod des°heiligen°Martin.",
             "patr_text": "^hMartin, in diesem Leben arm und gering, ging°reich°in°den°Himmel°ein^pMartin sah seinen Tod voraus und sagte seinen Brüdern, die Auflösung seines Leibes stehe nahe bevor. Inzwischen ergab es sich, dass er die Pfarrei Candes besuchen musste. Die Kleriker dieser Kirche waren unter sich zerstritten, und er wünschte den Frieden wiederherzustellen. Obwohl er wusste, dass seine Tage zu Ende gingen, weigerte er sich nicht, in Anbetracht eines so wichtigen Anlasses die Reise zu unternehmen. Er°hielt es für einen guten Abschluss seines Tugendlebens, der Kirche den wiederhergestellten Frieden zu hinterlassen.^pEr verbrachte eine Weile in diesem Stadtteil oder in der Kirche, die er aufgesucht hatte. Er°stellte den Frieden wieder her und gedachte nun ins Kloster zurückzukehren, als plötzlich seine Körperkräfte verfielen. Er°rief die Brüder zusammen und eröffnete ihnen, er werde nun sterben.^pDa gab es bei allen große Trauer, und sie klagten mit einer Stimme: „Vater, warum verlässt du uns? Wem hinterlässt du uns in unserer Trostlosigkeit? Reißende Wölfe werden in deine Herde einbrechen. Wer soll uns vor ihren Bissen retten, wenn der Hirte geschlagen ist? Wir wissen, dass du nach Christus verlangst. Aber dein Lohn ist dir doch sicher, und er wird durch einen Aufschub nicht geringer. Hab Mitleid mit uns, die du verlässt!“^pIhre Tränen bewegten Martin so sehr, dass sein Herz im Herrn von Erbarmen überfloss, und es heißt, er habe geweint. Er°wandte sich an den Herrn, und seine Antwort an die Weinenden war: „Herr, wenn ich deinem Volk noch nötig bin, verweigere ich nicht Arbeit und Mühsal. Dein Wille geschehe!“^pWas für ein bewundernswerter Mann! Die Arbeit hatte ihn nicht überwunden, und der Tod sollte ihn nicht besiegen! Keiner Seite neigte er sich zu: Er°fürchtete sich nicht zu sterben und weigerte sich nicht zu leben. Er°hob Augen und Hände zum Himmel, und unbesiegt hörte sein Geist nicht auf zu beten.^pDie Priester, die damals bei ihm zusammengekommen waren, wollten ihn anders betten, um so seinem Leib etwas Erleichterung zu verschaffen. Aber er sagte: „Lasst mich, Brüder, lasst mich doch lieber den Himmel anschauen als die Erde, damit mein Geist, der nun seinen Weg gehen soll, die Richtung zum Herrn findet!“^pAls er das gesagt hatte, sah er den Teufel in der Nähe stehen. Da sprach er: „Was stehst du da, blutige Bestie! Du Finsterer, an mir wirst du nichts finden; mich nimmt der Schoß Abrahams auf!“^pMit diesen Worten gab er seinen Geist dem Himmel zurück. Freudig wurde Martin in den Schoß Abrahams aufgenommen. Martin, in diesem Leben arm und gering, ging reich in den Himmel ein.",
@@ -11956,6 +12009,7 @@
             "farbe": "LuV",
             "genitiv": "des heiligen Martin",
             "hymn_1": 1215.0,
+            "hymn_kl": 0.0,
             "ant1": "Martin, Priester des Herrn, dir steht der Himmel offen und das Reich meines Vaters.",
             "ant2": "Martin verharrte unermüdlich im Gebet. Augen und Hände zum Himmel erhoben.^HALLxq",
             "ant3": "Martin, auf Erden arm und gering, geht reich in den Himmel ein und genießt in Abrahams Schoß ewige Freude.^HALLxq",
@@ -11972,6 +12026,7 @@
           },
           "Vesper": {
             "hymn_1": 1215.0,
+            "hymn_kl": 0.0,
             "ant1": "O unvergleichlicher Mann! Die Mühe des Lebens konnte dich nicht bezwingen, der Tod dich nicht besiegen! Obwohl du bereit warst, zu sterben, hast du dich nicht geweigert, die Bürde des Lebens weiterzutragen.",
             "ant2": "Herr, wenn dein Volk meiner noch bedarf, so weigere ich mich nicht. Dein Wille geschehe!",
             "ant3": "Der Bischof Martin hat die Welt verlassen. Nun herrscht er mit Christus im Himmel.",
@@ -12880,6 +12935,7 @@
             "button": "1. Vesper zu Mariae Empfängnis",
             "farbe": "m",
             "hymn_1": 9208.0,
+            "hymn_kl": 0.0,
             "ant1": "Feindschaft stifte ich zwischen dir und der Frau, zwischen deinem Spross und ihrem Spross.",
             "ant2": "In Gewänder des Heils hat der Herr mich gekleidet und mich umhüllt mit dem Mantel der Gerechtigkeit.",
             "ant3": "Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir.",
@@ -12918,6 +12974,7 @@
           },
           "Lesehore": {
             "hymn_1": 9208.1,
+            "hymn_nacht": 0.0,
             "ant1": "Jungfrau Maria, du bist ohne Makel von Anfang an; Segen empfingst du vom Herrn und Heil von Gott, deinem Helfer.",
             "ant2": "Schon in der ersten Frühe brachte Gott dir Hilfe: Der Höchste hat seine Wohnung geheiligt.",
             "ant3": "Herrliches sagt man von dir, du Stadt unseres Gottes; auf heiligen Bergen hat der Herr dich gegründet.",
@@ -12950,6 +13007,7 @@
             "button": "Unbefleckte Empfängnis Mariens",
             "farbe": "m",
             "hymn_1": 9208.0,
+            "hymn_kl": 0.0,
             "ant1": "Du bist ganz ohne Makel, Mutter Maria, auserwählt, in deinem Schoße Gott zu tragen.",
             "ant2": "Gesegnet bist du, Jungfrau Maria, vom Herrn, dem erhabenen Gott, vor allen Frauen auf Erden.",
             "ant3": "Rufe uns zu dir, Jungfrau Maria, damit wir dir folgen. Dein Name ist wie duftendes Salböl.",
@@ -13022,6 +13080,7 @@
           },
           "Vesper": {
             "hymn_1": 9208.0,
+            "hymn_kl": 0.0,
             "ant1": "Ganz schön bist du, Jungfrau Maria, vor dem Makel der Urschuld hat Gott dich bewahrt.",
             "ant2": "Du bist der Ruhm Jerusalems, du die Freude Israels und der Stolz unseres Volkes.",
             "ant3": "Dein Gewand ist weiß wie der Schnee, und dein Antlitz leuchtet wie die Sonne.",
@@ -13084,6 +13143,7 @@
           "ErsteV": {
             "button": "1. Vesper zu Weihnachten",
             "hymn_1": 3241.0,
+            "hymn_kl": 0.0,
             "psalm1": 113.0,
             "psalm2": 147.2,
             "psalm3": 156.0,
@@ -13267,6 +13327,7 @@
           },
           "Lesehore": {
             "hymn_1": 9227.0,
+            "hymn_nacht": 0.0,
             "psalm1": 19.1,
             "psalm2": 64.0,
             "psalm3": 99.0,
@@ -13334,6 +13395,7 @@
           },
           "Lesehore": {
             "hymn_1": 9228.0,
+            "hymn_nacht": 0.0,
             "ant1": "Deine Kinder hüpfen und spielen wie die jungen Lämmer. Sie preisen dich, Herr, denn du hast sie befreit.",
             "ant2": "Diese sind aus den Menschen erkauft als Erstlingsgabe für Gott und das Lamm. Ohne Makel sind sie vor dem Throne Gottes.",
             "ant3": "Ewige Freude leuchtet aus ihren Gesichtern; sie erlangen Freude und Wonne, Kummer und Seufzen entfliehen.",
@@ -14445,6 +14507,7 @@
             "genitiv": "des heiligen Rabanus Maurus",
             "hymn_1": 8204.1,
             "hymn_2": 8204.2,
+            "hymn_kl": 0.0,
             "ant1": "Der Herr hat ihn erfüllt mit dem Geist der Weisheit und der Einsicht.",
             "ant2": "Wir rühmen uns des Kreuzes Jesu Christi, unseres Herrn.",
             "ant3": "Lebendig ist das Wort Gottes, kraftvoll und schärfer als jedes zweischneidige Schwert.",
@@ -14503,6 +14566,7 @@
           "Vesper": {
             "hymn_1": 8204.4,
             "hymn_2": 8204.5,
+            "hymn_kl": 0.0,
             "ant1": "Wer darf Gast sein in Gottes Zelt? Der makellos lebt und das Rechte tut.",
             "ant2": "Wohl dem Mann, der gütig und zum Helfen bereit ist.",
             "ant3": "Die viele zum rechten Tun geführt haben, werden immer und ewig wie die Sterne leuchten.",
@@ -14608,6 +14672,7 @@
             "farbe": "r",
             "hymn_1": 8605.4,
             "hymn_2": 8605.5,
+            "hymn_kl": 0.0,
             "ant1": "Der Herr gab ihm einen Sitz bei den Edlen seines Volkes und als Vermächtnis das ewige Priestertum.^HALLo",
             "ant2": "Er°liebte den Namen des Herrn, ewig wird er jubeln über seinen Gott.^HALLo",
             "ant3": "Bonifatius, der große Missionar und Seelsorger, betrachtete Tag und Nacht die Gebote des Höchsten.^HALLo",
@@ -14642,6 +14707,7 @@
             "hymn_1": 8605.1,
             "hymn_2": 8605.6,
             "hymn_3": 8605.7,
+            "hymn_nacht": 0.0,
             "ant1": "Herr, du hast deinem Gerechten den Wunsch seines Herzens erfüllt, du kamst ihm entgegen mit Segen und Glück.^HALLo",
             "ant2": "Er°hat ihn bestellt für das ewige Priesteramt und über ihn seine Hoheit ausgebreitet.^HALLo",
             "ant3": "Ich setze dich über Völker und Reiche; du sollst ausreißen und niederreißen, aufbauen und einpflanzen.^HALLo",
@@ -14670,6 +14736,7 @@
             "hymn_1": 8605.2,
             "hymn_2": 8605.6,
             "hymn_3": 8605.7,
+            "hymn_kl": 0.0,
             "ant1": "Trotz aller Not ströme ich über von Freude.^HALLo",
             "ant2": "Ihr Märtyrer des Herrn, preist den Herrn in Ewigkeit.^HALLo",
             "ant3": "Ich will deinen Namen verkünden, Gott, du Hort meines Lebens.",
@@ -14741,6 +14808,7 @@
             "comm_1": "MärtSg",
             "hymn_1": 8605.4,
             "hymn_2": 8605.5,
+            "hymn_kl": 0.0,
             "ant1": "Fürchte dich nicht vor ihnen; denn ich bin mit dir, um dich zu retten – Wort des Herrn.^HALLo",
             "ant2": "Das Wort Gottes ist nicht gefesselt. Deshalb erdulde ich alles um der Auserwählten willen, damit auch sie das Heil erlangen.^HALLo",
             "ant3": "Getreu bis in den Tod, wurde er mit Herrlichkeit und Ehre gekrönt.^HALLo",
@@ -14875,6 +14943,7 @@
             "hymn_1": 8928.1,
             "hymn_2": 8928.6,
             "hymn_3": 8928.7,
+            "hymn_nacht": 0.0,
             "ant1": "Ich will dich lieben, Herr, meine Stärke.",
             "ant2": "Meinem Geliebten gehöre ich, und mir gehört der Geliebte, der in den Lilien weidet.",
             "ant3": "Aus Eifer für das Evangelium vergaß ich mein Volk und mein Vaterhaus.",
@@ -14906,6 +14975,7 @@
             "hymn_1": 8928.2,
             "hymn_2": 8928.6,
             "hymn_3": 8928.7,
+            "hymn_kl": 0.0,
             "ant1": "Meine Seele dürstet nach dir, mein Gott.",
             "ant2": "Meine Lippen sollen überströmen von Lobpreis, denn du lehrst mich deine Gesetze.",
             "ant3": "Uneigennützig lernte ich die Weisheit, und neidlos gebe ich sie weiter.",
@@ -14965,6 +15035,7 @@
           "Vesper": {
             "hymn_1": 8928.4,
             "hymn_2": 8928.5,
+            "hymn_kl": 0.0,
             "ant1": "Lioba sorgte sich um die Sache des Herrn, sie wollte dem Herrn gefallen.",
             "ant2": "Sie öffnete ihren Mund mit Weisheit, und gütige Weisung war auf ihrer Zunge.",
             "ant3": "Christus beschenkte sie durch seine Gnade reich mit aller Weisheit und Einsicht.",
@@ -15002,6 +15073,7 @@
             "button": "1. Vesper zur hl. Elisabeth",
             "hymn_1": 9119.2,
             "hymn_2": 9119.3,
+            "hymn_kl": 0.0,
             "ant1": "Elisabeth erhielt ihren Sitz bei den Edlen des Volkes Gottes.",
             "ant2": "Elisabeth, preise den Herrn, denn er hat dich in seiner heiligen Stadt gesegnet.",
             "ant3": "Es strahlet, o°Hehre, über Länder und Meere deiner Heiligkeit Ehre.",
@@ -15037,6 +15109,7 @@
           "Lesehore": {
             "hymn_1": 9119.1,
             "hymn_2": 9119.6,
+            "hymn_nacht": 0.0,
             "ant1": "Zu dir, Herr, erhebe ich meine Seele, denn du bist der Gott meines Heiles.",
             "ant2": "Von Jugend an sorge ich mich um die Sache des Herrn, um heilig zu sein an Leib und Geist.",
             "ant3": "Ich hielt mich an die Wege des Herrn und fiel nicht ab von meinem Gott.",
@@ -15066,6 +15139,7 @@
             "genitiv": "der heiligen Elisabeth",
             "hymn_1": 9119.2,
             "hymn_2": 9119.3,
+            "hymn_kl": 0.0,
             "ant1": "Im Erdenleben hat Elisabeth Gott gesucht; nun herrscht sie auf ewig mit ihm im Licht des Himmels.",
             "ant2": "Preisen sollen Gott alle Geschöpfe, denn er hat der heiligen Elisabeth ein Herz voll Erbarmen gegeben.",
             "ant3": "Lobet Gott, er hat sich wunderbar erwiesen an seiner Magd Elisabeth.",
@@ -15136,6 +15210,7 @@
           "Vesper": {
             "hymn_1": 9119.4,
             "hymn_2": 9119.5,
+            "hymn_kl": 0.0,
             "ant1": "Freudig ging sie zum Haus des Herrn, ihre Füße standen in den Vorhöfen ihres Gottes.",
             "ant2": "Sie aß das Brot der Mühsal und wurde nicht zuschanden, denn der Herr beschützte sie.",
             "ant3": "Früh vollendet, hat sie doch ein volles Leben gehabt.",
@@ -15182,6 +15257,7 @@
           },
           "Lesehore": {
             "hymn_1": 9201.0,
+            "hymn_nacht": 0.0,
             "patr_autor": "LEER",
             "patr_werk": "LEER",
             "patr_text": "^hTreue zur Kirche Roms^pVor seiner Bischofsweihe leistete der heilige Bonifatius den folgenden Eid:^pIm Namen Gottes des Herrn und unseres Heilands Jesus Christus.^pIch, Bonifatius, durch Gottes Gnade Bischof, verspreche euch, dem heiligen Apostelfürsten Petrus, und deinem Stellvertreter, dem seligen Papst Gregor sowie dessen Nachfolgern, bei dem Vater, dem Sohn und dem Heiligen Geist, der untrennbaren Dreifaltigkeit, und bei diesem deinem hochheiligen Leib: Ich will den katholischen Glauben in aller Treue und Reinheit bekennen und mit Gottes Hilfe in der Einheit dieses Glaubens verharren. Denn es steht zweifelsfrei fest, dass in diesem Glauben alles Heil der Christen beschlossen ist.^pAuf keinen Fall will ich mich von irgendjemand überreden lassen, mich gegen die Einheit der gemeinsamen und allgemeinen Kirche zu verfehlen; vielmehr will ich, wie gesagt, dir und dem Wohl deiner Kirche, der von Gott dem Herrn die Vollmacht zu binden und zu lösen übertragen ist{1#vgl.°Mt 16,19}, sowie deinem erwähnten Stellvertreter und seinen Nachfolgern in allem Treue, Loyalität und Hilfe zuteil werden lassen.^pFerner will ich, wenn ich erfahre, dass Bischöfe sich entgegen den überlieferten Weisungen der heiligen Väter verhalten, mit diesen keine Gemeinschaft oder Verbindung halten; vielmehr will ich sie an ihrem Treiben hindern, wenn ich es vermag, andernfalls unverzüglich meinem apostolischen Herrn wahrheitsgemäß berichten.^pWenn ich, was ferne sei, versuchen sollte, etwas entgegen diesen meinen Versprechungen zu unternehmen, auf welche Weise, mit welcher Absicht und bei welcher Gelegenheit auch immer, will ich dafür im ewigen Gericht schuldig befunden werden und die Strafe des Hananias und der Saphira{2#vgl.°Apg 5,1–6} erleiden, die euch vorsätzlich um ihr Eigentum betrogen und belogen haben.^pDiese Eidesformel habe ich, der geringe Bischof Bonifatius, eigenhändig unterschrieben und auf deinen hochheiligen Leib niedergelegt. So habe ich den obenstehenden Eid vor Gott als Zeugen und Richter geleistet, und ich verspreche, ihn auch zu halten.",
@@ -15200,6 +15276,7 @@
           },
           "Vesper": {
             "hymn_1": 9201.0,
+            "hymn_kl": 0.0,
             "antev": "Dank sei dir, Christus, guter Hirte! Du hast mich zur Herrlichkeit geführt, gib auch der Herde, die du mir anvertraut hast, Anteil an deiner Gnade auf ewig.",
             "hymn_1_lat": 9201.1,
             "hymn_2_lat": 0.0,
@@ -15222,6 +15299,7 @@
             "hymn_1": 9216.1,
             "hymn_2": 9216.6,
             "hymn_3": 9216.7,
+            "hymn_nacht": 0.0,
             "ant1": "Die Brüder sagten zum heiligen Sturmius: Vater, wir sind gewiss, dass du zum Herrn hinübergehen und das ewige Leben erlangen wirst.",
             "ant2": "Wir bitten dich, Vater, dass du bei Gott unser gedenken wollest.",
             "ant3": "Erweist euch durch euren Lebenswandel würdig, damit ich zu eurem Heil für euch bitten kann.",
@@ -15253,6 +15331,7 @@
             "hymn_1": 9216.2,
             "hymn_2": 9216.6,
             "hymn_3": 9216.7,
+            "hymn_kl": 0.0,
             "ant1": "Ich will ihn in die Einsamkeit führen und dort zu seinem Herzen sprechen.",
             "ant2": "Wie willkommen ist der Freudenbote, der Frieden ankündigt und Rettung verheißt.",
             "ant3": "Die Einöde soll sich freuen und erblühen wie eine Lilie.",
@@ -15310,6 +15389,7 @@
           "Vesper": {
             "hymn_1": 9216.4,
             "hymn_2": 9216.5,
+            "hymn_kl": 0.0,
             "ant1": "Gut ist es für den Mann, das Joch des Herrn zu tragen von Jugend an.",
             "ant2": "Denkt an eure Vorsteher, die euch das Wort Gottes verkündet haben; schaut auf das Ende ihres Lebens und ahmt ihren Glauben nach!",
             "ant3": "O heiliger Mann, dessen Seele die Freude des Paradieses erlangt hat! Tritt für uns ein beim Herrn Jesus Christus!",
@@ -15758,6 +15838,7 @@
           "Laudes": {
             "hymn_1": 8521.2,
             "hymn_2": 1248.0,
+            "hymn_kl": 0.0,
             "referenz": "AAA-5-21-n1",
             "button": "Hl. Hermann Josef"
           },
@@ -15781,6 +15862,7 @@
           },
           "Lesehore": {
             "hymn_1": 3244.1,
+            "hymn_nacht": 0.0,
             "patr_autor": "Leo der Große (†°461)",
             "patr_werk": "Aus einer Predigt am Fest der Erscheinung des Herrn.",
             "patr_text": "^hDer Glaube der Weisen erleuchtet unseren°Glauben^pGeliebte! Als die Weisen, geführt von dem voranziehenden Stern, nach Bethlehem kamen, „wurden sie von sehr großer Freude erfüllt“, wie der Evangelist erzählt. „Sie gingen in das Haus und sahen das Kind und Maria, seine Mutter; da fielen sie nieder und huldigten ihm. Dann holten sie ihre Schätze hervor und brachten ihm Gold, Weihrauch und Myrrhe als Gaben dar“ {1#Mt 2,10-11}.^pAußer dem Glanz des Sterns, der den Blick ihrer leiblichen Augen auf sich zog, erleuchtete der noch strahlendere Glanz der Wahrheit ihr Herz. So erkannten sie schon, ehe sie ihre mühevolle Wanderung begannen, durch dieses Zeichen jenen, den das Gold als König ehren sollte, der Weihrauch als Gott anbeten und die Myrrhe als sterblichen Menschen bekennen.^pDiese Überzeugung, diese Erkenntnis hätte schon genügt, um in ihnen das Licht des Glaubens zu entzünden. Sie brauchten also nicht erst mit leiblichem Auge das zu suchen, in was ihr Geist bereits einen so tiefen Einblick gewonnen hatte. Aber in ihrem Pflichteifer und Scharfsinn ruhten sie nicht eher, bis sie den Knaben wirklich gesehen hatten. Dadurch stellten sie sich in den Dienst der künftigen Völker und der jetzt lebenden Menschen.^pWie es für uns alle von Nutzen war, dass die Hand des Apostels Thomas nach der Auferstehung des Herrn die Wundmale an seinem Leib erkundete, so sollte es für uns auch von Vorteil sein, wenn durch das, was die Magier gesehen hatten, die Kindheit des Herrn bestätigt würde.^pSo sahen denn die Weisen den aus dem Stamm Juda hervorgegangenen Knaben und huldigten ihm, „der dem Fleisch nach geboren ist als Nachkomme Davids“{2#Röm 1,3}, „geboren von einer Frau und dem Gesetz unterstellt“{3#Gal 4,4}, das er durch seine Ankunft nicht aufheben, sondern erfüllen wollte{4#vgl. Mt 5,17}. Sie sahen und verehrten den Knaben, der noch klein und fremder Hilfe bedürftig war, der noch nicht sprechen konnte und sich in nichts von der Kindesnatur, wie sie allen Menschen eigen ist, unterschied.^pGenauso wie jene Zeugnisse zuverlässig waren, die in ihm die Majestät der unsichtbaren Gottheit bestätigen sollten, so musste es auch ganz sicher sein, dass das Wort Fleisch geworden war{5#vgl. Joh 1,14}, dass die ewige Wesenheit des Gottessohnes die wahre menschliche Natur angenommen hatte.",
@@ -15792,6 +15874,7 @@
             "button": "Übertragung der Reliquien der°Heiligen°Drei°Könige",
             "farbe": "LuV",
             "hymn_1": 8723.502,
+            "hymn_kl": 0.0,
             "ant1": "Drei Geschenke brachten die Weisen dem Herrn, dem Sohne Gottes, dem großen König: Gold, Weihrauch, Myrrhe.",
             "ant2": "Mit großer Freude schauten die Weisen den Stern. Sie traten in das Haus und taten ihre Schätze auf: Gold, Weihrauch und Myrrhe.",
             "ant3": "Dieser Stern leuchtet auf wie loderndes Feuer. Er°zeigt Gott an, den König der Könige. Die Weisen sahen den Stern und brachten dem König ihre Gaben dar.",
@@ -15810,6 +15893,7 @@
           "Vesper": {
             "comm_1": "Mann",
             "hymn_1": 8723.504,
+            "hymn_kl": 0.0,
             "ant1": "Drei Geschenke brachten die Weisen dem Herrn, dem Sohne Gottes, dem großen König: Gold, Weihrauch, Myrrhe.",
             "ant2": "Mit großer Freude schauten die Weisen den Stern. Sie traten in das Haus und taten ihre Schätze auf: Gold, Weihrauch und Myrrhe",
             "ant3": "Dieser Stern leuchtet auf wie loderndes Feuer. Er°zeigt Gott an, den König der Könige. Die Weisen sahen den Stern und brachten dem König ihre Gaben dar.",
@@ -15912,6 +15996,7 @@
           },
           "ErsteV": {
             "hymn_1": 9010.1,
+            "hymn_kl": 0.0,
             "ant1": "Der Herr Jesus Christus, siegreich in seinem Leiden, hat die thebäische Legion erwählt, seinen Namen zu verherrlichen.",
             "ant2": "Diese Männer, berühmt durch Tapferkeit, berühmter noch durch Glaubenskraft, befolgen auch als Soldaten des Evangeliums Gebote.",
             "ant3": "Die Schar der Heiligen war entschlossen, lieber zu sterben als Christus zu verlassen und dem heilbringenden Glauben zu entsagen.",
@@ -15964,6 +16049,7 @@
           },
           "Lesehore": {
             "hymn_1": 9010.1,
+            "hymn_nacht": 0.0,
             "resp1": "Dir, dem König der Könige, huldigen wir, denn du wirkst Wunder in deinen Heiligen. Dich, Christus, loben wir, denn du vollbringst machtvolle Taten.",
             "resp2": "Von dir her strömt wie aus frischer Quelle der Ruhm deiner Heiligen.",
             "resp3": "Dein Volk ehrt und preist dich, denn von dir kommt all seine Kraft.",
@@ -15980,6 +16066,7 @@
             "genitiv": "des heiligen Gereon",
             "hymn_1": 9010.2,
             "hymn_2": 9010.1,
+            "hymn_kl": 0.0,
             "psalm1": 63.0,
             "psalm2": 160.0,
             "psalm3": 149.0,
@@ -15996,6 +16083,7 @@
           },
           "Vesper": {
             "hymn_1": 9010.1,
+            "hymn_kl": 0.0,
             "ant1": "Der Herr Jesus Christus, siegreich in seinem Leiden, hat die thebäische Legion erwählt, seinen Namen zu verherrlichen.",
             "ant2": "Diese Männer, berühmt durch Tapferkeit, berühmter noch durch Glaubenskraft, befolgen auch als Soldaten des Evangeliums Gebote.",
             "ant3": "Die Schar der Heiligen war entschlossen, lieber zu sterben als Christus zu verlassen und dem heilbringenden Glauben zu entsagen.",
@@ -16017,6 +16105,7 @@
           },
           "ErsteV": {
             "hymn_1": 9021.4,
+            "hymn_kl": 0.0,
             "ant1": "Die heilige Ursula und ihre Gefährtinnen gelobten Gott unversehrte Jungfräulichkeit.",
             "ant2": "Die heilige Jungfrau Ursula führte ihre ganze Schar zur himmlischen Siegeskrone.",
             "ant3": "Lieber wollten sie sterben, als von Christus, ihrem Bräutigam, getrennt zu werden.",
@@ -16036,6 +16125,7 @@
           },
           "Lesehore": {
             "hymn_1": 9021.1,
+            "hymn_nacht": 0.0,
             "ant1": "Sie gaben ihren Leib hin in den Tod; nun dürfen sie ewige Kronen tragen.",
             "ant2": "Die Schar der heiligen Jungfrauen blieb nach Gottes Willen ihrem Stand treu bis in den blutigen Tod.",
             "ant3": "Erhaben ist die Jungfräulichkeit: Sie strahlt in den Märtyrern, sie selbst bringt Märtyrer hervor.",
@@ -16055,6 +16145,7 @@
             "hymn_1": 9021.2,
             "hymn_2": 9021.1,
             "hymn_3": 9021.4,
+            "hymn_kl": 0.0,
             "ant1": "Die heilige Ursula und ihre Gefährtinnen gelobten Gott unversehrte Jungfräulichkeit.",
             "ant2": "Die heilige Ursula führte ihre ganze Schar zur himmlischen Siegeskrone.",
             "ant3": "Lieber wollten sie sterben, als von Christus, ihrem Bräutigam, getrennt zu werden.",
@@ -16096,6 +16187,7 @@
           },
           "Vesper": {
             "hymn_1": 9021.4,
+            "hymn_kl": 0.0,
             "ant1": "Die heilige Ursula und ihre Gefährtinnen gelobten Gott unversehrte Jungfräulichkeit.",
             "ant2": "Die heilige Jungfrau Ursula führte ihre ganze Schar zur himmlischen Siegeskrone.",
             "ant3": "Lieber wollten sie sterben, als von Christus, ihrem Bräutigam, getrennt zu werden.",
@@ -16388,6 +16480,7 @@
           },
           "Lesehore": {
             "hymn_1": 8105.1,
+            "hymn_nacht": 0.0,
             "les_buch": "Aus dem zweiten Korintherbrief.",
             "les_stelle": "11,16.23b-31",
             "les_text": "Noch einmal sage ich: Keiner soll mich für einen Narren halten. Tut ihr es aber doch, dann lasst mich auch als Narren gewähren, damit auch ich ein wenig prahlen kann.^pIch ertrug mehr Mühsal, war häufiger im Gefängnis, wurde mehr geschlagen, war oft in Todesgefahr. Fünfmal erhielt ich von Juden die neunundreißig Hiebe; dreimal wurde ich ausgepeitscht, einmal gesteinigt, dreimal erlitt ich Schiffbruch, eine Nacht und einen Tag trieb ich auf hoher See. Ich war oft auf Reisen, gefährdet durch Flüsse, gefährdet durch Räuber, gefährdet durch das eigene Volk, gefährdet durch Heiden, gefährdet in der Stadt, gefährdet in der Wüste, gefährdet auf dem Meer, gefährdet durch falsche Brüder. Ich erduldete Mühsal und Plage, durchwachte viele Nächte, ertrug Hunger und Durst, häufiges Fasten, Kälte und Blöße. Um von allem anderen zu schweigen, weise ich noch auf den täglichen Andrang zu mir und die Sorge für alle Gemeinden hin. Wer leidet unter seiner Schwachheit, ohne dass ich mit ihm leide? Wer kommt zu Fall, ohne dass ich von Sorge verzehrt werde? Wenn schon geprahlt sein muss, will ich mit meiner Schwachheit prahlen. Gott, der Vater Jesu, des Herrn, er, der gepriesen ist in Ewigkeit, weiß, dass ich nicht lüge.",
@@ -16404,6 +16497,7 @@
           "Laudes": {
             "hymn_1": 8105.2,
             "hymn_2": 1210.0,
+            "hymn_kl": 0.0,
             "les_buch": "1°Thess",
             "les_stelle": "2,13",
             "les_text": "Wir danken Gott unablässig dafür, dass ihr das Wort Gottes, das ihr durch unsere Verkündigung empfangen habt, nicht als Menschenwort, sondern – was es in Wahrheit ist – als Wort Gottes angenommen habt; und jetzt ist es in euch, den Gläubigen, wirksam.",
@@ -16417,6 +16511,7 @@
           "Vesper": {
             "hymn_1": 8105.2,
             "hymn_2": 1151.0,
+            "hymn_kl": 0.0,
             "les_buch": "1°Petr",
             "les_stelle": "5,2-4",
             "les_text": "Sorgt als Hirten für die euch anvertraute Herde Gottes, nicht aus Zwang, sondern freiwillig, wie Gott es will; auch nicht aus Gewinnsucht, sondern aus Neigung; seid nicht Beherrscher eurer Gemeinden, sondern Vorbilder für die Herde! Wenn dann der oberste Hirt erscheint, werdet ihr den nie verwelkenden Kranz der Herrlichkeit empfangen.",
@@ -16440,6 +16535,7 @@
           },
           "Lesehore": {
             "hymn_1": 1123.0,
+            "hymn_nacht": 0.0,
             "versikel0": "Der Gerechte blüht wie die Palme,",
             "versikel1": "wie die Zeder des Libanon wächst er empor.",
             "les_buch": "Aus dem zweiten Korintherbrief.",
@@ -16463,6 +16559,7 @@
           },
           "Vesper": {
             "hymn_1": 1123.0,
+            "hymn_kl": 0.0,
             "les_buch": "Offb",
             "les_stelle": "3,7a.10-11",
             "les_text": "So spricht der Heilige, der Wahrhaftige: Du hast dich an mein Gebot gehalten, standhaft zu bleiben: daher werde ich auch zu dir halten und dich bewahren vor der Stunde der Versuchung, die über die ganze Erde kommen soll, um die Bewohner der Erde auf die Probe zu stellen. Ich komme bald. Halte fest, was du hast, damit kein anderer deinen Kranz bekommt.",
@@ -16506,6 +16603,7 @@
             "button": "1. Vesper zum Hochfest des hl. Georg",
             "farbe": "r",
             "hymn_1": 8423.4,
+            "hymn_kl": 0.0,
             "ant1": "Heiliger Georg, du Zeuge für Christus, lass uns mit dir Gott loben und preisen.^HALLo",
             "ant2": "Wer sich zu mir vor den Menschen bekennt, zu dem werde ich mich auch vor meinem Vater bekennen.^HALLo",
             "ant3": "Der heilige Georg ist für Christus gestorben, nun lebt er in Ewigkeit.^HALLo",
@@ -16525,6 +16623,7 @@
           },
           "Lesehore": {
             "hymn_1": 8423.1,
+            "hymn_nacht": 0.0,
             "ant1": "Um meines Namens willen werden alle euch hassen. Wer aber standhaft bleibt bis zum Ende, der wird gerettet.^HALLo",
             "ant2": "Wer rechtschaffen lebt, darf Gottes Angesicht schauen.^HALLo",
             "ant3": "Ich ruf’ dich an, Herr Gott, erhöre mich.^HALLo",
@@ -16542,6 +16641,7 @@
             "referenz": "AAA-4-23-n2",
             "hymn_1": 9029.1,
             "hymn_2": 8423.2,
+            "hymn_kl": 0.0,
             "ant1": "Meine Lippen preisen dich, Herr; denn deine Huld ist besser als Leben.^HALLo",
             "ant2": "Preist den Herrn, ihr Märtyrer des Herrn, preist ihn in Ewigkeit.^HALLo",
             "ant3": "Wer siegt, den mache ich zu einer Säule im Tempel meines Gottes, und meinen Namen schreibe ich auf ihn.^HALLo",
@@ -16588,6 +16688,7 @@
           },
           "Vesper": {
             "hymn_1": 8423.4,
+            "hymn_kl": 0.0,
             "ant1": "Heiliger Georg, du Zeuge für Christus, lass uns mit dir Gott loben und preisen.^HALLo",
             "ant2": "Wer sich zu mir vor den Menschen bekennt, zu dem werde ich mich auch vor meinem Vater bekennen.^HALLo",
             "ant3": "Der heilige Georg ist für Christus gestorben, nun lebt er in Ewigkeit.^HALLo",
@@ -16721,11 +16822,13 @@
         "oblig": {
           "ErsteV": {
             "hymn_1": 8811.2,
-            "hymn_2": 8811.3
+            "hymn_2": 8811.3,
+            "hymn_kl": 0.0
           },
           "Vesper": {
             "hymn_1": 8811.2,
-            "hymn_2": 8811.3
+            "hymn_2": 8811.3,
+            "hymn_kl": 0.0
           },
           "each": {
             "comm_1": "Kirchw",
@@ -16756,6 +16859,7 @@
           "Lesehore": {
             "hymn_1": 3323.0,
             "hymn_2": 8818.1,
+            "hymn_nacht": 0.0,
             "les_buch": "Aus dem Buch der Sprichwörter.",
             "les_stelle": "31,10-31",
             "les_text": "^h^pEine tüchtige Frau, wer findet sie? Sie übertrifft alle Perlen an Wert. Das Herz ihres Mannes vertraut auf sie, und es fehlt ihm nicht an Gewinn. Sie tut ihm Gutes und nichts Böses alle Tage ihres Lebens. Sie sorgt für Wolle und Flachs und schafft mit emsigen Händen. Sie gleicht den Schiffen des Kaufmanns: Aus der Ferne holt sie ihre Nahrung. Noch bei Nacht steht sie auf, um ihrem Haus Speise zu geben [und den Mägden, was ihnen zusteht]. Sie überlegt es und kauft einen Acker, vom Ertrag ihrer Hände pflanzt sie einen Weinberg. Sie gürtet ihre Hüften mit Kraft und macht ihre Arme stark. Sie spürt den Erfolg ihrer Arbeit, auch des Nachts erlischt ihre Lampe nicht. Nach dem Spinnrocken greift ihre Hand, ihre Finger fassen die Spindel. Sie öffnet ihre Hand für den Bedürftigen und reicht ihre Hände dem Armen. Ihr bangt nicht für ihr Haus vor dem Schnee; denn ihr ganzes Haus hat wollene Kleider. Sie hat sich Decken gefertigt, Leinen und Purpur sind ihr Gewand.^pIhr Mann ist in den Torhallen geachtet, wenn er zu Rat sitzt mit den Ältesten des Landes. Sie webt Tücher und verkauft sie, Gürtel liefert sie dem Händler. Kraft und Würde sind ihr Gewand, sie spottet der drohenden Zukunft. Öffnet sie ihren Mund, dann redet sie klug, und gütige Lehre ist auf ihrer Zunge.^pSie achtet auf das, was vorgeht im Haus, und isst nicht träge ihr Brot. Ihre Söhne stehen auf und preisen sie glücklich, auch ihr Mann erhebt sich und rühmt sie:^pViele Frauen erwiesen sich tüchtig, doch du übertriffst sie alle. Trügerisch ist Anmut, vergänglich die Schönheit, nur eine gottesfürchtige Frau verdient Lob. Preist sie für den Ertrag ihrer Hände, ihre Werke soll man am Stadttor loben.",
@@ -16811,6 +16915,7 @@
           "Lesehore": {
             "hymn_1": 8911.1,
             "hymn_2": 2112.0,
+            "hymn_nacht": 0.0,
             "les_buch": "Aus dem ersten Thessalonicherbrief.",
             "les_stelle": "2,1-13.19-20",
             "les_text": "^h^pIhr wisst selbst, Brüder, dass wir nicht vergebens zu euch gekommen sind.^pWir hatten vorher in Philippi viel zu leiden und wurden misshandelt, wie ihr wisst; dennoch haben wir im Vertrauen auf unseren Gott das Evangelium Gottes trotz harter Kämpfe freimütig und furchtlos bei euch verkündet.^pDenn wir predigen nicht, um euch irrezuführen, in schmutziger Weise auszunutzen oder zu betrügen, sondern wir tun es, weil Gott uns geprüft und uns das Evangelium anvertraut hat, nicht also um den Menschen, sondern um Gott zu gefallen, der unsere Herzen prüft.^pNie haben wir mit unseren Worten schmeicheln versucht, das wisst ihr, und nie haben wir aus versteckter Habgier gehandelt, dafür ist Gott Zeuge. Wir haben auch keine Ehre bei den Menschen gesucht, weder bei euch noch bei anderen, obwohl wir als Apostel Christi unser Ansehen hätten geltend machen können.^pIm Gegenteil, wir sind euch freundlich begegnet: Wie eine Mutter für ihre Kinder sorgt, so waren wir euch zugetan und wollten euch nicht nur am Evangelium Gottes teilhaben lassen, sondern auch an unserem eigenen Leben; denn ihr wart uns sehr lieb geworden.^pIhr erinnert euch, Brüder, wie wir uns gemüht und geplagt haben. Bei Tag und Nacht haben wir gearbeitet, um keinem von euch zur Last zu fallen, und haben euch so das Evangelium Gottes verkündet. Ihr seid Zeugen, und auch Gott ist Zeuge, wie gottgefällig, gerecht und untadelig wir uns euch, den Gläubigen, gegenüber verhalten haben. Ihr wisst auch, dass wir, wie ein Vater seine Kinder, jeden einzelnen von euch ermahnt, ermutigt und beschworen haben zu leben, wie es Gottes würdig ist, der euch zu seinem Reich und zu seiner Herrlichkeit beruft.^pDarum danken wir Gott unablässig dafür, dass ihr das Wort Gottes, das ihr durch unsere Verkündigung empfangen habt, nicht als Menschenwort, sondern – was es in Wahrheit ist – als Gottes Wort angenommen habt; und jetzt ist es in euch, den Gläubigen, wirksam.^pDenn, Brüder, ihr seid den Gemeinden Gottes in Judäa gleich geworden, die sich zu Christus Jesus bekennen. Ihr habt von euren Mitbürgern das gleiche erlitten wie jene von den Juden. Diese haben sogar Jesus, den Herrn, und die Propheten getötet; auch uns haben sie verfolgt.^pSie missfallen Gott und sind Feinde aller Menschen; sie hindern uns daran, den Heiden das Evangelium zu verkünden und ihnen so das Heil zu bringen. Dadurch machen sie unablässig das Maß ihrer Sünden voll. Aber der ganze Zorn ist schon über sie gekommen.^pFür kurze Zeit, Brüder, sind wir verwaist, weil ihr uns fern seid, den Augen fern, nicht dem Herzen; deshalb haben wir uns in größter Sehnsucht umso eifriger bemüht, euch wiederzusehen. Ja, wir hatten uns fest vorgenommen, zu euch zu kommen, und das wollte ich, Paulus, schon einige Male; aber der Satan hat uns daran gehindert.^pDenn wer ist unsere Hoffnung, unsere Freude, der Kranz unseres Ruhmes vor Jesus, unserem Herrn, wenn er kommen wird? Nicht etwa auch ihr? Ja, ihr seid unsere Ehre und Freude.",
@@ -16822,6 +16927,7 @@
           "Laudes": {
             "hymn_1": 8911.1,
             "hymn_2": 8911.2,
+            "hymn_kl": 0.0,
             "les_buch": "Hebr",
             "les_stelle": "2,9b.10",
             "les_text": "Wir sehen Jesus um seines Todesleidens willen mit Herrlichkeit und Ehre gekrönt; es war nämlich Gottes gnädiger Wille, dass er für alle den Tod erlitt. Denn es war angemessen, dass Gott, für den und durch den das All ist und der viele Söhne zur Herrlichkeit führen wollte, den Urheber ihres Heils durch Leiden vollendete.",
@@ -16835,6 +16941,7 @@
           "Vesper": {
             "hymn_1": 8911.1,
             "hymn_2": 8911.2,
+            "hymn_kl": 0.0,
             "antev": "Die weise waren, werden wie der Glanz des Firmamentes leuchten; die viele in Gerechtigkeit unterwiesen, werden wie die Sterne in Ewigkeit strahlen."
           },
           "major": {
@@ -16860,6 +16967,7 @@
           "Lesehore": {
             "hymn_1": 8911.1,
             "hymn_2": 9013.1,
+            "hymn_nacht": 0.0,
             "les_buch": "Aus dem ersten Petrusbrief.",
             "les_stelle": "5,1-11",
             "les_text": "^hHirt und Herde^pEure Ältesten ermahne ich, da ich ein Ältester bin wie sie und ein Zeuge der Leiden Christi und auch an der Herrlichkeit teilhaben soll, die sich offenbaren wird:^pSorgt als Hirten für die euch anvertraute Herde Gottes, nicht aus Zwang, sondern freiwillig, wie Gott es will; auch nicht aus Gewinnsucht, sondern aus Neigung; seid nicht Beherrscher eurer Gemeinden, sondern Vorbilder für die Herde!^pWenn dann der oberste Hirt erscheint, werdet ihr den nie verwelkenden Kranz der Herrlichkeit empfangen.^pSodann, ihr Jüngeren: ordnet euch den Ältesten unter! Alle aber begegnet einander in Demut! Denn Gott tritt den Stolzen entgegen, den Demütigen aber schenkt er seine Gnade. Beugt euch also in Demut unter die mächtige Hand Gottes, damit er euch erhöht, wenn die Zeit gekommen ist. Werft alle eure Sorge auf ihn, denn er kümmert sich um euch. Seid nüchtern und wachsam! Euer Widersacher, der Teufel, geht wie ein brüllender Löwe umher und sucht, wen er verschlingen kann.^pLeistet ihm Widerstand in der Kraft des Glaubens! Wisst, dass eure Brüder in der ganzen Welt die gleichen Leiden ertragen müssen! Der Gott aller Gnade aber, der euch in (der Gemeinschaft mit) Christus zu seiner ewigen Herrlichkeit berufen hat, wird euch, die ihr kurze Zeit leiden müsst, wiederaufrichten, stärken, kräftigen und auf festen Grund stellen. Sein ist die Macht in Ewigkeit. Amen.",
@@ -16883,6 +16991,7 @@
           },
           "Lesehore": {
             "hymn_1": 9029.1,
+            "hymn_nacht": 0.0,
             "les_buch": "Aus dem zweiten Korintherbrief.",
             "les_stelle": "4,7-5,8",
             "les_text": "^hLeidensgemeinschaft mit Christus^pDiesen Schatz tragen wir in zerbrechlichen Gefäßen; so wird deutlich, dass das Übermaß der Kraft von Gott und nicht von uns kommt. Von allen Seiten werden wir in die Enge getrieben und finden doch noch Raum; wir wissen weder aus noch ein und verzweifeln dennoch nicht; wir werden gehetzt und sind doch nicht verlassen; wir werden niedergestreckt und doch nicht vernichtet.^pWohin wir auch kommen, immer tragen wir das Todesleiden Jesu an unserem Leib, damit auch das Leben Jesu an unserem Leib sichtbar wird. Denn immer werden wir, obgleich wir leben, um Jesu willen dem Tod ausgeliefert, damit auch das Leben Jesu an unserem sterblichen Fleisch offenbar wird. So erweist an uns der Tod, an euch aber das Leben seine Macht.^pDoch haben wir den gleichen Geist des Glaubens, von dem es in der Schrift heißt: Ich habe geglaubt, darum habe ich geredet. Auch wir glauben, und darum reden wir.^pDenn wir wissen, dass der, welcher Jesus, den Herrn, auferweckt hat, auch uns mit Jesus auferwecken und uns zusammen mit euch (vor sein Angesicht) stellen wird. Alles tun wir euretwegen, damit immer mehr Menschen aufgrund der überreich gewordenen Gnade den Dank vervielfachen, Gott zur Ehre.^pDarum werden wir nicht müde; wenn auch unser äußerer Mensch aufgerieben wird, der innere wird Tag für Tag erneuert. Denn die kleine Last unserer gegenwärtigen Not schafft uns in maßlosem Übermaß ein ewiges Gewicht an Herrlichkeit, uns, die wir nicht auf das Sichtbare starren, sondern nach dem Unsichtbaren ausblicken; denn das Sichtbare ist vergänglich, das Unsichtbare ist ewig.^pWir wissen: Wenn unser irdisches Zelt abgebrochen wird, dann haben wir eine Wohnung von Gott, ein nicht von Menschenhand errichtetes ewiges Haus im Himmel.^pIm gegenwärtigen Zustand seufzen wir und sehnen uns danach, mit dem himmlischen Haus überkleidet zu werden. So bekleidet, werden wir nicht nackt erscheinen. Solange wir nämlich in diesem Zelt leben, seufzen wir unter schwerem Druck, weil wir nicht entkleidet, sondern überkleidet werden möchten, damit so das Sterbliche vom Leben verschlungen werde.^pGott aber, der uns gerade dazu fähig gemacht hat, er hat uns auch als ersten Anteil den Geist gegeben.^pWir sind also immer zuversichtlich, auch wenn wir wissen, dass wir fern vom Herrn in der Fremde leben, solange wir in diesem Leib zu Hause sind; denn als Glaubende gehen wir unseren Weg, nicht als Schauende. Weil wir aber zuversichtlich sind, ziehen wir es vor, aus dem Leib auszuwandern und daheim beim Herrn zu sein.",
@@ -16899,6 +17008,7 @@
           "Laudes": {
             "hymn_1": 9029.2,
             "hymn_2": 1118.0,
+            "hymn_kl": 0.0,
             "les_buch": "1°Petr",
             "les_stelle": "4,1-2",
             "les_text": "Da Christus im Fleisch gelitten hat, wappnet auch ihr euch mit diesem Gedanken: Wer im Fleisch gelitten hat, für den hat die Sünde ein Ende. Darum richtet euch, solange ihr noch auf Erden lebt, nicht mehr nach den menschlichen Begierden, sondern nach dem Willen Gottes!",
@@ -16911,6 +17021,7 @@
           "Vesper": {
             "hymn_1": 9029.2,
             "hymn_2": 1123.0,
+            "hymn_kl": 0.0,
             "les_buch": "1°Petr",
             "les_stelle": "3,13-15a",
             "les_text": "Wer wird euch Böses zufügen, wenn ihr euch voll Eifer um das Gute bemüht? Aber auch wenn ihr um der Gerechtigkeit willen leiden müsst, seid ihr seligzupreisen. Fürchtet euch nicht vor ihnen und lasst euch nicht erschrecken, sondern haltet in eurem Herzen Christus, den Herrn, heilig!",
@@ -16940,6 +17051,7 @@
             "hymn_1": 8723.401,
             "hymn_2": 8723.402,
             "hymn_3": 8723.403,
+            "hymn_kl": 0.0,
             "ant1": "Liborius gelte der Jubel Frankreichs, das einen solchen Mann hervorgebracht; glücklicher schätze dich, deutsches Land: Sein kostbarer Leib ward dir anvertraut.",
             "ant2": "Selig, dem beim Hinübergang Martin zur Seite stand; der Himmel selbst rief den Gottesmann.",
             "ant3": "Du glückliche Stadt an der Pader, in dir erstrahlt heute, den des Himmels Güte Tag für Tag mit Wunderzeichen ziert.",
@@ -16967,6 +17079,7 @@
           },
           "Lesehore": {
             "hymn_1": 8723.1,
+            "hymn_nacht": 0.0,
             "versikel0": "",
             "versikel1": "",
             "les_buch": "Aus dem ersten Brief des Apostels Paulus an die Gemeinde in Thessaloniki.",
@@ -16990,6 +17103,7 @@
           "Laudes": {
             "button": "Hl. Liborius",
             "hymn_1": 8723.2,
+            "hymn_kl": 0.0,
             "ant1": "Gott preise in Liborius der Aussätzigen, Blinden und Lahmen Schar, die seine Hilfe gesunden, sehen und gehen ließ.",
             "ant2": "Während der Himmel den Heiligen aufnahm, kündeten Wunderzeichen seinen seligen Heimgang.",
             "ant3": "Groß sind die Wunder, die Gott auf die Fürsprache des heiligen Liborius gewirkt hat. Den Herrn wollen wir aus ganzem Herzen preisen.",
@@ -17027,6 +17141,7 @@
           "Vesper": {
             "hymn_1": 8723.4,
             "hymn_2": 8723.403,
+            "hymn_kl": 0.0,
             "ant1": "Liborius gelte der Jubel Frankreichs, das einen solchen Mann hervorgebracht; glücklicher schätze dich, deutsches Land: Sein kostbarer Leib ward dir anvertraut.",
             "ant2": "Selig, dem beim Hinübergang Martin zur Seite stand; der Himmel selbst rief den Gottesmann.",
             "ant3": "Du glückliche Stadt an der Pader, in dir erstrahlt heute, den des Himmels Güte Tag für Tag mit Wunderzeichen ziert.",
@@ -17761,6 +17876,7 @@
             "button": "1. Vesper zum Hochfest des hl. Matthias",
             "farbe": "rBuM",
             "hymn_1": 8224.4,
+            "hymn_kl": 0.0,
             "ant1": "Im Kreise des Jahres kehrt der Tag des Apostels Matthias wieder und mehrt unsere Freude.",
             "ant2": "In Christus bin ich durch das Los berufen, vorherbestimmt nach dem Willen Gottes.",
             "ant3": "Apostel Christi bin ich: Mein Dienst ist mir der Ehre wert.",
@@ -17773,6 +17889,7 @@
           },
           "Lesehore": {
             "hymn_1": 8224.1,
+            "hymn_nacht": 0.0,
             "ant1": "Petrus stand inmitten der Brüder auf und sprach: Die Schrift muss erfüllt werden. Judas ist weggegangen an seinen Ort, sein Amt muss ein anderer erhalten.",
             "ant2": "Herr, zeige uns deinen Knecht, an dem du Gefallen gefunden hast, der nach deinem Willen den Aposteldienst übernehmen soll.",
             "ant3": "Du bist mein Zeuge und mein Knecht. Dich habe ich erwählt. Fürchte dich nicht; denn ich bin mit dir, spricht der Herr.",
@@ -17783,6 +17900,7 @@
             "button": "Hl. Matthias",
             "farbe": "r",
             "hymn_1": 8224.2,
+            "hymn_kl": 0.0,
             "ant1": "Du bist mein Knecht, so spricht der Herr, ich habe dich erwählt und nicht verworfen.",
             "ant2": "Der Herr gab dir Anteil unter den anderen Brüdern, damit du ihm für ewig ein treuer Zeuge seist.",
             "ant3": "Das Los fiel auf Matthias, und er wurde den elf Aposteln beigezählt.",
@@ -17821,6 +17939,7 @@
           },
           "Vesper": {
             "hymn_1": 8224.4,
+            "hymn_kl": 0.0,
             "ant1": "Im Kreise des Jahres kehrt der Tag des Apostels Matthias wieder und mehrt unsere Freude.",
             "ant2": "In Christus bin ich durch das Los berufen, vorherbestimmt nach dem Willen Gottes.",
             "ant3": "Apostel Christi bin ich: Mein Dienst ist mir der Ehre wert.",
@@ -17910,6 +18029,7 @@
           },
           "Lesehore": {
             "hymn_1": 9209.1,
+            "hymn_nacht": 0.0,
             "ant1": "Eifert euren Vätern nach und denkt an die Werke, die sie unter euch getan haben.",
             "ant2": "Inmitten der Völker geht der Same auf, den sie gesät; ihre Nachkommen sind von Gott gesegnet.",
             "ant3": "Ihre Kinder bewahren das Erbe, in Heiligkeit hüten es die Enkel.",
@@ -17931,6 +18051,7 @@
           "Laudes": {
             "button": "Hl. Eucharius",
             "hymn_1": 9209.2,
+            "hymn_kl": 0.0,
             "ant1": "Im Glauben besiegten die Heiligen die Mächte der Finsternis; die Frucht ihres Wirkens waren Heiligkeit und Gerechtigkeit.",
             "ant2": "Freut euch mit Jerusalem und jubelt in ihm alle, die ihr es liebt!",
             "ant3": "Unsere Väter haben uns das Werk erzählt, das du, Eucharius, unter ihnen gewirkt in fernen Tagen.",
@@ -17971,6 +18092,7 @@
           },
           "Vesper": {
             "hymn_1": 9209.1,
+            "hymn_kl": 0.0,
             "ant1": "Eifert euren Vätern nach und denkt an die Werke, die sie unter euch getan haben.",
             "ant2": "Inmitten der Völker geht der Same auf, den sie gesät; ihre Nachkommen sind von Gott gesegnet.",
             "ant3": "Ihre Kinder bewahren das Erbe, in Heiligkeit hüten es die Enkel.",
@@ -18041,6 +18163,7 @@
           },
           "Lesehore": {
             "hymn_1": 8599.1,
+            "hymn_nacht": 0.0,
             "psalm1": 2.0,
             "psalm2": 11.0,
             "psalm3": 17.0,
@@ -18066,6 +18189,7 @@
             "button": "Gedenktag des hl. Rockes",
             "farbe": "rLuVTSN",
             "hymn_1": 8599.2,
+            "hymn_kl": 0.0,
             "psalm1": 63.0,
             "psalm2": 160.0,
             "psalm3": 149.0,
@@ -18106,6 +18230,7 @@
           },
           "Vesper": {
             "hymn_1": 8599.4,
+            "hymn_kl": 0.0,
             "psalm1": 116.1,
             "psalm2": 116.2,
             "psalm3": 152.0,
