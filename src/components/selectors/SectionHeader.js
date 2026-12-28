@@ -360,6 +360,9 @@ const SectionHeader = ({
     if (["ERÖFFNUNG", "SCHULDBEKENNTNIS", "HYMNUS", "RESPONSORIUM", "ABSCHLUSS"].includes(title))
         skipCommune = true;
 
+    if (hour === 'vigil')
+        skipCommune = true;
+
     // einfacher Header ohne Buttons
     if (!invPsalms && !showComm && !showLanguageToggle && !showLongformToggle
         && !showPsalmsWt && !showContinuous && !showTSN && !showErgPs && !showErgPsWt && !showAltPsalms
