@@ -9869,7 +9869,7 @@ export const deceasedData =  {
         "birthdate": "2232-12-21",
         "name": "Dr.°Heinz°Fischer, Pfr.i.R., Msgr., GR, Breitnau",
         "birth": "21.°Dezember°1932°in°Witten (D¥-5845.)",
-        "grave": "",
+        "grave": "Friedhof°Breitnau°(D¥-79874)",
         "age": 93
       }
     ],
@@ -10216,7 +10216,7 @@ export const deceasedData =  {
         "year": 2020,
         "birthdate": "2233-06-07",
         "name": "Paolo°Gilardi°(Alba)",
-        "birth": "7.°Juni°1933°in°Torre°Bormida",
+        "birth": "7.°Juni°1933°in°Torre°Bormida ()",
         "grave": "",
         "age": 87
       }
@@ -10601,6 +10601,14 @@ export const deceasedData =  {
         "birth": "25.°April°1934°in°Aachen",
         "grave": "Friedhof°Treis-Karden°(D¥-56253)",
         "age": 53
+      },
+      {
+        "year": 2026,
+        "birthdate": "2245-01-17",
+        "name": "Werner°Poths, Diakon, OStR, Bruchköbel",
+        "birth": "17.°Januar°1945°in°Königstein",
+        "grave": "Neuer°Friedhof°Bruchköbel",
+        "age": 81
       }
     ],
     "20": [
