@@ -153,7 +153,7 @@ export const calendarData: CalendarData = {
             "bitten_e": "Lasst uns beten zu unserem Herrn Jesus Christus, der sein Volk zusammenführt aus allen Sprachen und Nationen:",
             "bitten_r": "Erhöre uns, Christus.",
             "bitten": "In deiner Geburt ist die Güte und Menschenfreundlichkeit Gottes offenbar geworden.^qGib, dass dein Volk nie aufhört, dir zu danken.^pDu hast Maria, deine Mutter, mit Gnade erfüllt.^qlass alle Menschen teilhaben am Reichtum deiner Gnade.^pDu bist gesandt, die Frohe Botschaft zu verkünden.^qSchenke Frieden der ganzen Welt.^pDurch die Geburt aus der Jungfrau Maria bist du der Bruder aller Menschen geworden.^qHilf ihnen, als Brüder und Schwestern miteinander zu leben.^pDu bist der Welt erschienen als die Sonne unseres Heils.^qZeige den Verstorbenen dein leuchtendes Antlitz.",
-            "oration": "Barmherziger Gott, durch die Geburt deines Sohnes aus der Jungfrau Maria hast du der Menschheit das ewige Heil geschenkt. lass uns auch im neuen Jahr immer und überall die Fürbitte der gnadenvollen Mutter erfahren, die uns den Urheber des Lebens geboren hat, Jesus Christus, deinen Sohn, unseren Herrn und Gott,^ORR",
+            "oration": "Barmherziger Gott, durch die Geburt deines Sohnes aus der Jungfrau Maria hast du der Menschheit das ewige Heil geschenkt. Lass uns auch im neuen Jahr immer und überall die Fürbitte der gnadenvollen Mutter erfahren, die uns den Urheber des Lebens geboren hat, Jesus Christus, deinen Sohn, unseren Herrn und Gott,^ORR",
             "hymn_1_lat": 8101.104,
             "hymn_2_lat": 0.0,
             "hymn_3_lat": 0.0,
@@ -188,7 +188,7 @@ export const calendarData: CalendarData = {
             "les_stelle": "2,9–17",
             "les_text": "^hChristus in allem den Brüdern gleich^pJesus, der nur für kurze Zeit unter die Engel erniedrigt war, ihn sehen wir um seines Todesleidens willen mit Herrlichkeit und Ehre gekrönt; so war es Gottes gnädiger Wille, dass er für alle den Tod erlitten hat. Denn es war angemessen, dass Gott, für den und durch den das All ist und der viele Söhne zur Herrlichkeit führen wollte, den Urheber ihres Heils durch Leiden vollendete.^pDenn er, der heiligt, und sie, die geheiligt werden, stammen alle von Einem ab; darum scheut er sich nicht, sie Brüder zu nennen und zu sagen:^lIch will deinen Namen meinen Brüdern verkünden, inmitten der Gemeinde dich preisen;^lund ferner:^lIch will auf ihn mein Vertrauen setzen;^lund:^lSeht, ich und die Kinder, die Gott mir geschenkt hat.^pDa nun die Kinder Menschen von Fleisch und Blut sind, hat auch er in gleicher Weise Fleisch und Blut angenommen, um durch seinen Tod den zu entmachten, der die Gewalt über den Tod hat, nämlich den Teufel, und um die zu befreien, die durch die Furcht vor dem Tod ihr Leben lang der Knechtschaft verfallen waren. Denn er nimmt sich keineswegs der Engel an, sondern der Nachkommen Abrahams nimmt er sich an. Darum musste er in allem seinen Brüdern gleich sein, um ein barmherziger und treuer Hoherpriester vor Gott zu sein und die Sünden des Volkes zu sühnen.",
             "resp1": "Gesegnet bist du, Jungfrau Maria; denn du hast den Herrn getragen, den Schöpfer der Welt.",
-            "resp2": "Du hast den geboren, der dich erschaffen hat, und bleibst Jungfrau für immer,",
+            "resp2": "Du hast den geboren, der dich erschaffen hat, und bleibst Jungfrau für immer.",
             "resp3": "Sei gegrüßt, Maria, du Begnadete, der Herr ist mit dir.",
             "patr_text": "k-1-1",
             "hymn_1_lat": 8101.101,
@@ -199,8 +199,8 @@ export const calendarData: CalendarData = {
             "versikel1_lat": "Et habitávit in nobis.^ALLxq"
           },
           "Vigil": {
-            "ant0": "O reine Mutter und Jungfrau, ohne Makel empfängst du den Erlöser, ohne Schmerzen gebärst du ihn.^HALLxq",
-            "les_text": "LEER",
+            "ant0": "O reine Mutter und Jungfrau, ohne Makel empfingst du den Erlöser, ohne Schmerzen gebarst du ihn.^HALLxq",
+            "les_text": "vigil-Maria",
             "ant0_lat": "O quam casta Mater, et virgo fecúnda María, quæ sine ulla contaminatióne concépit, et sine dolóre péperit Salvatórem."
           },
           "Laudes": {
